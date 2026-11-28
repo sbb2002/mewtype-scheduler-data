@@ -1,0 +1,824 @@
+{
+  "backfillOnly": false,
+  "cmd": [],
+  "date": "2026-11-28",
+  "downRanges": [],
+  "eventCount": 99,
+  "hasLog": true,
+  "notice": [
+    {
+      "d": "banner mode: notice · 소식 none",
+      "nid": null,
+      "t": "00:04",
+      "tone": "ok",
+      "ts": "2026-11-28T15:04:25Z",
+      "via": "ingest"
+    }
+  ],
+  "nowHm": null,
+  "ops": [],
+  "preview": [
+    {
+      "member": "arale",
+      "segs": [],
+      "title": null
+    },
+    {
+      "member": "yuno",
+      "segs": [],
+      "title": null
+    },
+    {
+      "member": "nonoka",
+      "segs": [
+        {
+          "from": "10:11",
+          "id": "pv_ec9dc0f2",
+          "s": "upcoming",
+          "title": "???💦",
+          "to": "19:30",
+          "vid": "7yQn4lMvQjQ"
+        },
+        {
+          "from": "19:30",
+          "id": "pv_ec9dc0f2",
+          "s": "watching",
+          "title": "???💦",
+          "to": "20:01",
+          "vid": "7yQn4lMvQjQ"
+        },
+        {
+          "from": "20:01",
+          "id": "pv_ec9dc0f2",
+          "s": "live",
+          "title": "???💦",
+          "to": "20:07",
+          "vid": "7yQn4lMvQjQ"
+        },
+        {
+          "from": "20:07",
+          "id": "pv_ec9dc0f2",
+          "s": "end",
+          "title": "???💦",
+          "to": "20:40",
+          "vid": "7yQn4lMvQjQ"
+        },
+        {
+          "from": "20:40",
+          "id": "pv_ec9dc0f2",
+          "s": "out",
+          "title": "やばい💦夏終わる💦たすけて💦",
+          "to": "20:43",
+          "vid": "7yQn4lMvQjQ"
+        }
+      ],
+      "title": "やばい💦夏終わる💦たすけて💦"
+    },
+    {
+      "member": "ritsu",
+      "segs": [],
+      "title": null
+    },
+    {
+      "member": "miyako",
+      "segs": [
+        {
+          "from": "18:23",
+          "id": "pv_1bd7b124",
+          "s": "upcoming",
+          "title": "【Refind Self: 性格診断ゲーム】3年ぶり再診断❕人は変わるものなのか❔【ゆめみた/藤都子】",
+          "to": "18:23",
+          "vid": "vVxrmkNpRP8"
+        },
+        {
+          "from": "18:23",
+          "id": "pv_205e14bc",
+          "s": "upcoming",
+          "title": "【＃アワーノーツ】きみはまるくん！藤都子によるストーリー読み配信【ゆめみた/藤都子】",
+          "to": "21:00",
+          "vid": "NplVpRdr73M"
+        },
+        {
+          "from": "21:00",
+          "id": "pv_4b3aa945",
+          "s": "watching",
+          "title": "【歌枠】ボカロをうたいまくり隊【ゆめみた/藤都子】",
+          "to": "21:31",
+          "vid": "O8w36mKQpTU"
+        },
+        {
+          "from": "21:31",
+          "id": "pv_4b3aa945",
+          "s": "live",
+          "title": "【歌枠】ボカロをうたいまくり隊【ゆめみた/藤都子】",
+          "to": "22:49",
+          "vid": "O8w36mKQpTU"
+        },
+        {
+          "from": "22:49",
+          "id": "pv_4b3aa945",
+          "s": "end",
+          "title": "【歌枠】ボカロをうたいまくり隊【ゆめみた/藤都子】",
+          "to": "23:20",
+          "vid": "O8w36mKQpTU"
+        },
+        {
+          "from": "23:20",
+          "id": "pv_4b3aa945",
+          "s": "out",
+          "title": "【歌枠】ボカロをうたいまくり隊【ゆめみた/藤都子】",
+          "to": "23:23",
+          "vid": "O8w36mKQpTU"
+        }
+      ],
+      "title": "【歌枠】ボカロをうたいまくり隊【ゆめみた/藤都子】"
+    }
+  ],
+  "relay": [
+    {
+      "d": "mode: none · 공식 글 아님 · 리트윗: 폰 원문이 @BushiM_info 의 글",
+      "nid": null,
+      "t": "21:38",
+      "tone": "ok",
+      "ts": "2026-11-28T12:38:46Z",
+      "via": "ingest"
+    }
+  ],
+  "snapshotAt": "2026-11-28T21:10:00Z",
+  "song": [
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "06:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "06:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "07:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "08:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "09:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "10:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "11:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "12:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "13:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "14:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "15:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "16:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "17:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "18:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "19:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "20:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "21:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "22:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "23:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "00:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "01:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "02:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "03:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "04:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "05:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    }
+  ],
+  "ticks": [
+    {
+      "d": "candidates=5 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "10:11"
+    },
+    {
+      "d": "candidates=77 preview_changed=False",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 2,
+      "t": "10:20"
+    },
+    {
+      "d": "candidates=6 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "18:23"
+    },
+    {
+      "d": "candidates=7 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "18:23"
+    },
+    {
+      "d": "candidates=62 preview_changed=False",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 2,
+      "t": "18:30"
+    },
+    {
+      "d": "candidates=7 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "20:01"
+    },
+    {
+      "d": "candidates=7 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "20:07"
+    },
+    {
+      "d": "candidates=7 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "20:28"
+    },
+    {
+      "d": "candidates=77 preview_changed=False",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 2,
+      "t": "20:30"
+    },
+    {
+      "d": "candidates=7 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "20:40"
+    },
+    {
+      "d": "candidates=6 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "21:31"
+    },
+    {
+      "d": "candidates=6 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "22:49"
+    },
+    {
+      "d": "candidates=6 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "22:55"
+    },
+    {
+      "d": "candidates=6 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "23:20"
+    }
+  ],
+  "tweet": [
+    {
+      "d": "gap-fill · 2126486032250249381 · +7분 · mode: added",
+      "member": "nonoka",
+      "t": "10:27",
+      "tid": "2126486032250249381",
+      "tone": "warn",
+      "ts": "2026-11-28T01:27:06Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill · 2126520853735350359 · +8분 · mode: added",
+      "member": "arale",
+      "t": "12:46",
+      "tid": "2126520853735350359",
+      "tone": "warn",
+      "ts": "2026-11-28T03:46:06Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill · 2126523445978783775 · +7분 · mode: added",
+      "member": "nonoka",
+      "t": "12:55",
+      "tid": "2126523445978783775",
+      "tone": "warn",
+      "ts": "2026-11-28T03:55:06Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill · 2126603051708613102 · +7분 · mode: added",
+      "member": "arale",
+      "t": "18:12",
+      "tid": "2126603051708613102",
+      "tone": "warn",
+      "ts": "2026-11-28T09:12:06Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill(자기 답글) · 2126605466243674219 · +0분 · mode: added · 원글 함께",
+      "member": "miyako",
+      "t": "18:14",
+      "tid": "2126605466243674219",
+      "tone": "ok",
+      "ts": "2026-11-28T09:14:06Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill · 2126608822756385229 · +7분 · mode: added",
+      "member": "arale",
+      "t": "18:35",
+      "tid": "2126608822756385229",
+      "tone": "warn",
+      "ts": "2026-11-28T09:35:06Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill · 2126610745244979453 · +7분 · mode: added",
+      "member": "nonoka",
+      "t": "18:42",
+      "tid": "2126610745244979453",
+      "tone": "warn",
+      "ts": "2026-11-28T09:42:07Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "nonoka",
+      "t": "21:13",
+      "tid": "2126650605645262949",
+      "tone": "ok",
+      "ts": "2026-11-28T12:13:43Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill(자기 답글) · 2126650946289909951 · +0분 · mode: added",
+      "member": "nonoka",
+      "t": "21:15",
+      "tid": "2126650946289909951",
+      "tone": "ok",
+      "ts": "2026-11-28T12:15:05Z",
+      "via": "ingest"
+    },
+    {
+      "d": "retweet skip: 폰 원문이 @ukyomigi 의 글",
+      "member": "nonoka",
+      "t": "22:11",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2026-11-28T13:11:44Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "arale",
+      "t": "22:20",
+      "tid": "2126667226321399996",
+      "tone": "ok",
+      "ts": "2026-11-28T13:20:34Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "miyako",
+      "t": "23:07",
+      "tid": "2126679314209120313",
+      "tone": "ok",
+      "ts": "2026-11-28T14:07:17Z",
+      "via": "ingest"
+    },
+    {
+      "d": "url-schedule skip: 이미 끝난 방송 O8w36mKQpTU",
+      "member": "miyako",
+      "t": "23:07",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2026-11-28T14:07:17Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "miyako",
+      "t": "23:09",
+      "tid": "2126679805349466212",
+      "tone": "ok",
+      "ts": "2026-11-28T14:09:14Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "arale",
+      "t": "00:04",
+      "tid": "2126693798373998880",
+      "tone": "ok",
+      "ts": "2026-11-28T15:04:49Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "arale",
+      "t": "00:05",
+      "tid": "2126693965676392686",
+      "tone": "ok",
+      "ts": "2026-11-28T15:05:29Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 인사와 굿나잇 인사만 포함하고 있어 방송 취소나 일정 변경을 알리는 내용이 없으므로",
+      "member": "arale",
+      "t": "00:05",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2026-11-28T15:05:29Z",
+      "via": "ingest"
+    }
+  ],
+  "upstream": [
+    {
+      "d": "개인 트윗 · gap-fill · 2126486032250249381 · +7분 · mode: added",
+      "derived": true,
+      "src": "x",
+      "t": "10:27",
+      "tone": "ok",
+      "who": "nonoka"
+    },
+    {
+      "d": "개인 트윗 · gap-fill · 2126520853735350359 · +8분 · mode: added",
+      "derived": true,
+      "src": "x",
+      "t": "12:46",
+      "tone": "ok",
+      "who": "arale"
+    },
+    {
+      "d": "개인 트윗 · gap-fill · 2126523445978783775 · +7분 · mode: added",
+      "derived": true,
+      "src": "x",
+      "t": "12:55",
+      "tone": "ok",
+      "who": "nonoka"
+    },
+    {
+      "d": "개인 트윗 · gap-fill · 2126603051708613102 · +7분 · mode: added",
+      "derived": true,
+      "src": "x",
+      "t": "18:12",
+      "tone": "ok",
+      "who": "arale"
+    },
+    {
+      "d": "개인 트윗 · gap-fill(자기 답글) · 2126605466243674219 · +0분 · mode: added · 원글 함께",
+      "derived": true,
+      "src": "x",
+      "t": "18:14",
+      "tone": "ok",
+      "who": "miyako"
+    },
+    {
+      "d": "개인 트윗 · gap-fill · 2126608822756385229 · +7분 · mode: added",
+      "derived": true,
+      "src": "x",
+      "t": "18:35",
+      "tone": "ok",
+      "who": "arale"
+    },
+    {
+      "d": "개인 트윗 · gap-fill · 2126610745244979453 · +7분 · mode: added",
+      "derived": true,
+      "src": "x",
+      "t": "18:42",
+      "tone": "ok",
+      "who": "nonoka"
+    },
+    {
+      "d": "유튜브 tunein",
+      "src": "yt",
+      "t": "19:30",
+      "tone": "ok",
+      "who": "???💦"
+    },
+    {
+      "d": "유튜브 tunein",
+      "src": "yt",
+      "t": "21:00",
+      "tone": "ok",
+      "who": "【歌枠】ボカロをうたいまくり隊【ゆめみた/藤都子】"
+    },
+    {
+      "d": "무시(반영 대상 아님)",
+      "src": "yt",
+      "t": "21:03",
+      "tone": "ok",
+      "who": "라이네라가 지멋대로 말아주는 방구석 콘서트, 네라카세 (2026.06)"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "21:13",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "유튜브 reminder",
+      "src": "yt",
+      "t": "21:31",
+      "tone": "ok",
+      "who": "藤都子 -Fuji Miyako- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"
+    },
+    {
+      "d": "무시(반영 대상 아님) · 공식 글 아님 · 리트윗: 폰 원문이 @BushiM_info 의 글",
+      "src": "x",
+      "t": "21:38",
+      "tone": "ok",
+      "who": "夢限大みゅーたいぷ"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "22:11",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "22:20",
+      "tone": "ok",
+      "who": "仲町あられ"
+    },
+    {
+      "d": "개인 트윗 · miyako",
+      "src": "x",
+      "t": "23:07",
+      "tone": "ok",
+      "who": "藤都子"
+    },
+    {
+      "d": "개인 트윗 · miyako",
+      "src": "x",
+      "t": "23:09",
+      "tone": "ok",
+      "who": "藤都子"
+    },
+    {
+      "d": "처리됨",
+      "src": "x",
+      "t": "00:04",
+      "tone": "ok",
+      "who": "バンドリ！アワーノーツ"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "00:05",
+      "tone": "ok",
+      "who": "仲町あられ"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "00:05",
+      "tone": "ok",
+      "who": "仲町あられ"
+    }
+  ],
+  "vercelDeploys": {
+    "error": 0,
+    "preview": 2,
+    "production": 0,
+    "total": 2
+  }
+}
