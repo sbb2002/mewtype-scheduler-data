@@ -26,3 +26,4 @@
 {"detail": "mode: updated", "flow": "notice", "notice_id": "2126873795659207047", "result": "ok", "ts": "2026-11-29T03:07:06Z", "via": "ingest", "who": ""}
 {"detail": "banner mode: notice · 소식 updated", "flow": "notice", "result": "ok", "ts": "2026-11-29T03:07:06Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-29T03:07:30Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-29T03:19:59Z", "tweet_id": "2126878801821110652", "via": "ingest", "who": "miyako"}
