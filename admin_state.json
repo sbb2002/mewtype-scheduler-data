@@ -30,21 +30,21 @@
     }
   ],
   "undo": {
-    "action": "소식 updated (CDお渡し会)",
-    "at": "2026-11-29T01:00:06Z",
+    "action": "소식 updated (🚅JR東海×『BanG Dream! Our Notes』)",
+    "at": "2026-11-29T03:07:06Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "fd35511846fc541b3303338b85c8b200c0e72a25",
+    "new_sha": "b70be56fc8c481a5360dbac5f185af29e66401f9",
     "path": "notices.json",
     "prev_content": {
       "generated_at": "2026-11-29T01:00:06Z",
       "notices": [
         {
-          "anchor_a": "23914",
+          "anchor_a": "event",
           "anchor_b": "アニメ・スタいしかわ2026",
-          "body_for_llm": "＼事前購入整理券 受付開始📢／ 📅 (日)開催 「アニメ・スタいしかわ 2026」にて CDお渡し会を開催🎉 ⏰受付期間: (金) 🔗受付はこちら ※先着順・上限数に達し次第終了 💿詳細はこちら お見逃しなく✨ #バンドリ #ゆめみた",
-          "body_ko": "＼사전 구매 정리표 접수 시작📢／\n\n📅11/29(일) 개최\n「애니·스타 이시카와 2026」에서\nCD 전달회를 개최🎉\n\n⏰접수 기간:~11/27(금) 23:59\n\n🔗접수는 여기\nhttps://livepocket.jp/e/ymmt_iskw\n※선착순·한도에 도달하면 종료\n\n💿상세는 여기\nhttps://bushiroad-music.com/topics/23914/\n\n놓치지 마세요✨\n\n#뱅드림 #유메미타",
-          "body_raw": "＼事前購入整理券 受付開始📢／\n\n📅11/29(日)開催\n「アニメ・スタいしかわ 2026」にて\nCDお渡し会を開催🎉\n\n⏰受付期間:〜11/27(金) 23:59\n\n🔗受付はこちら\nhttps://livepocket.jp/e/ymmt_iskw\n※先着順・上限数に達し次第終了\n\n💿詳細はこちら\nhttps://bushiroad-music.com/topics/23914/\n\nお見逃しなく✨\n\n#バンドリ #ゆめみた",
+          "body_for_llm": "＼#ゆめみた 本日出演🛸／ ✨アニメ・スタいしかわ 2026✨ 💿 〜 CDお渡し会 💭 〜 スペシャルトークショー 公式HPはこちら #アニメスタいしかわ #バンドリ",
+          "body_ko": "＼#유메미타 본일 출연🛸／\n\n✨애니메·스타 이시카와 2026✨\n\n💿13:00〜\nCD 전달회\n\n💭16:30〜\n스페셜 토크쇼\n\n공식 HP은 여기\nhttps://www.animest-ishikawa.com/event/\n\n#アニメスタいしかわ #뱅드림",
+          "body_raw": "＼#ゆめみた 本日出演🛸／\n\n✨アニメ・スタいしかわ 2026✨\n\n💿13:00〜\nCDお渡し会\n\n💭16:30〜\nスペシャルトークショー\n\n公式HPはこちら\nhttps://www.animest-ishikawa.com/event/\n\n#アニメスタいしかわ #バンドリ",
           "categories": [
             "event",
             "goods"
@@ -55,21 +55,22 @@
           "expires_at": "2026-11-29T15:00:00Z",
           "first_seen": "2026-11-18T09:00:05Z",
           "id": "2122978123545505876",
-          "last_updated": "2026-11-23T10:00:03Z",
+          "last_updated": "2026-11-29T01:00:06Z",
           "participants": null,
           "seen_ids": [
             "2122978123545505876",
-            "2124805156256760078"
+            "2124805156256760078",
+            "2126843592140329115"
           ],
-          "site": "store",
+          "site": "web",
           "src_handle": "@BDP_yumemita",
-          "time": "23:59",
-          "title": "事前購入整理券受付開始！アニメ・スタいしかわ2026でCDお渡し会",
-          "title_ko": "사전 구매 정리권 접수 시작! 애니메·스타 이시카와 2026에서 CD 전달회",
-          "title_raw": "CDお渡し会を開催",
-          "title_slug": "cdお渡し会を開催",
-          "tweet_url": "https://x.com/i/status/2124805156256760078",
-          "url": "https://bushiroad-music.com/topics/23914/"
+          "time": "13:00",
+          "title": "ゆめみた 本日出演！アニメ・スタいしかわ 2026 CDお渡し会＆スペシャルトークショー #バンドリ",
+          "title_ko": "꿈을 본 오늘 출연! 애니메 스타이시카와 2026 CD 전달회 및 스페셜 토크쇼 #뱅드림",
+          "title_raw": "CDお渡し会",
+          "title_slug": "cdお渡し会",
+          "tweet_url": "https://x.com/i/status/2126843592140329115",
+          "url": "https://www.animest-ishikawa.com/event/"
         },
         {
           "anchor_a": null,
