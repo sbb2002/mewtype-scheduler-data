@@ -130,3 +130,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-11-29T17:00:01Z", "who": "group"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 7yQn4lMvQjQ · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:7yQn4lMvQjQ", "result": "ok", "title": "やばい💦夏終わる💦たすけて💦", "ts": "2026-11-29T17:26:17Z", "video_id": "7yQn4lMvQjQ", "who": "nonoka"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-11-29T18:00:01Z", "who": "group"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-11-29T19:00:01Z", "who": "group"}
