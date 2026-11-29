@@ -5030,6 +5030,37 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8034d613f0",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HYQvz89XQAAPuka.jpg"
+        ],
+        "raw": "11月29日(日)15:00より開催中✨\n「誰が為のサクリファイスガチャ」\n\n下記のメンバーとスナップが新登場！\n\n【メンバー】\n・SSR和泉 朋花\n・SSR汐見 蛍\n\n【スナップ】\n・SSR和泉 朋花\n・SSR伊沢 なつめ\n\n※詳細はお知らせをご確認ください。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2126923361041166834"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내 가챠 이벤트와 신규 캐릭터·스냅 추가를 알리는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「「誰が為のサクリファイスガチャ」」 「下記のメンバーとスナップが新登場！」) / 본문과 이미지에서 가챠 이름과 기간을 추출하여 가챠 항목을 하나 뽑았습니다.",
+      "summary": "행사 배너 추가 — 誰が為のサクリファイスガチャ",
+      "ts": "2026-11-29T06:20:41Z",
+      "undo": {
+        "items": [
+          {
+            "before": null,
+            "id": "bn_cbe30da8",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
