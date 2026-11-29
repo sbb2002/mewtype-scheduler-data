@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-11-29T13:08:51Z",
+  "generated_at": "2026-11-29T13:10:01Z",
   "items": [
     {
       "actual_start": null,
@@ -98,7 +98,6 @@
       "kind": "song",
       "last_updated": "2026-11-29T13:08:51Z",
       "membership": false,
-      "needs_tl": true,
       "scheduled_start": "2026-11-29T14:30:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2126994580495069374",
@@ -107,7 +106,7 @@
       "thumbnail": "https://i.ytimg.com/vi/FDH3qmpsXSc/maxresdefault.jpg?v=6b0c237f",
       "time_tbd": false,
       "title": "【🟡WS開封】ゆめみたBP、3BOXおかわりしてサインカード当てたい……！！！！！！【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡WS 개봉】유메미타 BP, 3BOX 추가해서 사인 카드 받고 싶어……！！！！！！【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=FDH3qmpsXSc",
       "video_id": "FDH3qmpsXSc"
     },
