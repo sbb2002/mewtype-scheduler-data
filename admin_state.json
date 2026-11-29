@@ -30,11 +30,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 arale (FDH3qmpsXSc)",
-    "at": "2026-11-29T13:10:22Z",
+    "action": "본인 예고 센고쿠 유노 (〈配信のおしらせ〉\n11/29 23:00～ #アニメスタいしかわ 振り返り &)",
+    "at": "2026-11-29T13:45:17Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "07515314625c9f45b0f929f11e94b3423b71fe12",
+    "new_sha": "05d6c0f58e5f9e39efb855c13b3223d799aa91d5",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -117,7 +117,7 @@
           ]
         }
       },
-      "generated_at": "2026-11-29T13:10:01Z",
+      "generated_at": "2026-11-29T13:10:22Z",
       "items": [
         {
           "actual_start": null,
@@ -134,7 +134,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "song",
-          "last_updated": "2026-11-29T13:08:51Z",
+          "last_updated": "2026-11-29T13:10:22Z",
           "membership": false,
           "scheduled_start": "2026-11-29T14:30:00Z",
           "source": "api",
