@@ -24,3 +24,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-29T22:36:54Z", "tweet_id": "2127169946526617821", "via": "ingest", "who": "miyako"}
 {"detail": "url-schedule skip: 이미 끝난 방송 KI0PzQEZc80", "flow": "tweet", "result": "ok", "ts": "2026-11-29T22:36:54Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 방송 취소나 일정 변경에 대한 언급 없이 인사와 영상 링크를 공유하고 있어 취소·변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-11-29T22:36:54Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-29T22:37:11Z", "who": "藤都子"}
