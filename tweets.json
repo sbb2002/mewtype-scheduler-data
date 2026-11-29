@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:20:38Z",
+  "generated_at": "2026-11-29T13:36:27Z",
   "tweets": {
     "arale": [
       {
@@ -511,6 +511,26 @@
         "text": "そうだね、ゆのちゃん\n抜刀！だね…\n\n…わかったよ、しまおうね\n\nそれじゃ新幹線乗れないよ…",
         "text_ko": "그렇네, 유노짱\n칼 뽑아!네…\n…알겠어, 치워줄게\n그럼 신칸센 못 타겠네…",
         "url": "https://x.com/i/status/2126966338421948892"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-01T13:36:24Z",
+        "handle": "yuno_yumemita",
+        "id": "2127033940078944530",
+        "media": [],
+        "posted_at": "2026-11-29T13:36:24Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HYQjivlagAA2xxa.jpg"
+          ],
+          "text": "🙋‍♀️NOW ON AIR🎙\n#ニッポン放送\n📻「話しTARINAI!キズナラジオ!特別番組」\n\n🎙Morfonica Dr.二葉つくし役 mikaさん\n🎙夢限大みゅーたいぷ DJ & Mp.千石ユノさん\n\n#バンドリキズナラジオ はじまりました！愛美さんと2人のここでしか聴けないトークをお楽しみください👀👂\nhttps://radiko.jp/share/?sid=LFR&t=20261129190000",
+          "text_ko": "🙋‍♀️NOW ON AIR🎙\n#ニッポン放送\n📻「말 못해!키즈나 라디오!특별 프로그램」\n\n🎙Morfonica Dr.니하라 츠쿠시 역 mika씨\n🎙무겐다이 뮤타입 DJ & Mp.센고쿠 유노씨\n\n#뱅드림키즈나 라디오가 시작되었습니다! 아이미씨와 두 사람만 여기서 들을 수 있는 토크를 즐겨 주세요👀👂\nhttps://radiko.jp/share/?sid=LFR&t=20261129190000"
+        },
+        "received_at": "2026-11-29T13:36:27Z",
+        "reply_to_id": null,
+        "text": "#バンドリキズナラジオ ありがとうございました！\nたくさんお話させて頂き、楽しかったです…！\n\nアーカイブでもぜひお楽しみください！",
+        "text_ko": "#뱅드림키즈나라디오 감사합니다!\n많이 이야기해서 즐거웠어요…!\n\n아카이브에서도 꼭 즐겨 주세요!",
+        "url": "https://x.com/i/status/2127033940078944530"
       }
     ]
   }
