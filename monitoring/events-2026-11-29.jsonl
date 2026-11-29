@@ -120,3 +120,4 @@
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-11-29T15:45:00Z", "who": "FDH3qmpsXSc"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_a758b20c", "result": "ok", "title": "【🟡WS開封】ゆめみたBP、3BOXおかわりしてサインカード当てたい……！！！！！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "end", "ts": "2026-11-29T15:45:00Z", "video_id": "FDH3qmpsXSc", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-29T15:45:14Z", "tweet_id": "2127066351923773678", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-29T15:45:22Z", "who": "仲町あられ"}
