@@ -5216,6 +5216,25 @@
       },
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b78344bacc",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n11/29 23:00～ #アニメスタいしかわ 振り返り & 雑談とかおしらせとか\n\nただいまー！\n弾丸で行って帰ってきました！\n\n今日の配信は30分！\nみんなとお話したいな！",
+        "tag": "p#https://x.com/#1tweet-2127036167594054091"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/29 23:00에 진행될 방송을 알리고 있으며, 취소나 일정 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-29T13:45:17Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
