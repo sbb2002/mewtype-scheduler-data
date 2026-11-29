@@ -30,75 +30,15 @@
     }
   ],
   "undo": {
-    "action": "소식 added (本日23:00〜)",
-    "at": "2026-11-28T13:20:34Z",
+    "action": "소식 updated (CDお渡し会)",
+    "at": "2026-11-29T01:00:06Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "8b7c016b3aa18d37923ad1a71396b570780947c1",
+    "new_sha": "fd35511846fc541b3303338b85c8b200c0e72a25",
     "path": "notices.json",
     "prev_content": {
-      "generated_at": "2026-11-28T01:27:06Z",
+      "generated_at": "2026-11-29T01:00:06Z",
       "notices": [
-        {
-          "anchor_a": "event",
-          "anchor_b": "アニメ・スタいしかわ2026",
-          "body_for_llm": "＼🛸お知らせ📢／ (土)・29(日)開催 「アニメ・スタいしかわ 2026」 夢限大みゅーたいぷの出演が決定🎉 (日) より、 スペシャルトークショーを実施✨ 🔗お申込みはこちら #アニメスタいしかわ #バンドリ",
-          "body_ko": "＼🛸공지📢／\n\n11/28(토)·29(일) 개최\n「애니메·스타 이시카와 2026」\n\n무겐다이 뮤타입의 출연이 확정🎉\n\n11/29(일) 16:30부터,\n스페셜 토크쇼를 진행✨\n\n🔗신청은 여기서\nhttps://animest-ishikawa.com/event/\n\n#アニメスタいしかわ #뱅드림",
-          "body_raw": "＼🛸お知らせ📢／\n\n11/28(土)・29(日)開催\n「アニメ・スタいしかわ 2026」\n\n夢限大みゅーたいぷの出演が決定🎉\n\n11/29(日) 16:30より、\nスペシャルトークショーを実施✨\n\n🔗お申込みはこちら\nhttps://animest-ishikawa.com/event/\n\n#アニメスタいしかわ #バンドリ",
-          "categories": [
-            "event"
-          ],
-          "category": "etc",
-          "date": "2026-11-28",
-          "deadline": false,
-          "expires_at": "2026-11-28T15:00:00Z",
-          "first_seen": "2026-10-01T08:02:28Z",
-          "id": "2105568407240544703",
-          "last_updated": "2026-10-23T07:26:56Z",
-          "participants": null,
-          "seen_ids": [
-            "2105568407240544703"
-          ],
-          "site": "web",
-          "src_handle": "@BDP_yumemita",
-          "time": "16:30",
-          "title": "アニメ・スタいしかわ 2026 夢限大みゅーたいぷ出演決定！スペシャルトークショー開催",
-          "title_ko": "애니메 스타이시카와 2026 무겐다이 뮤타입 출연 확정! 스페셜 토크쇼 개최",
-          "title_raw": "「アニメ・スタいしかわ 2026」",
-          "title_slug": "アニメ・スタいしかわ2026",
-          "tweet_url": "https://x.com/i/status/2105568407240544703",
-          "url": "https://animest-ishikawa.com/event/"
-        },
-        {
-          "anchor_a": "7yQn4lMvQjQ",
-          "anchor_b": null,
-          "body_for_llm": "♡🐰動画投稿予告🩹♡ ୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧ - プレミア公開 ୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧ 本日 、動画を投稿します☆ おあつまりください☆ ???💦",
-          "body_ko": "♡🐰영상 업로드 예고🩹♡\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n11/28 20:00- 프리미어 공개\n\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n오늘 20:00, 영상을 올립니다☆\n모여 주세요☆\n\n???💦\nhttps://youtu.be/7yQn4lMvQjQ",
-          "body_raw": "♡🐰動画投稿予告🩹♡\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n11/28 20:00- プレミア公開\n\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n本日20:00、動画を投稿します☆\nおあつまりください☆\n\n???💦\nhttps://youtu.be/7yQn4lMvQjQ",
-          "categories": [
-            "etc"
-          ],
-          "category": "live",
-          "date": "2026-11-28",
-          "deadline": false,
-          "expires_at": "2026-11-28T15:00:00Z",
-          "first_seen": "2026-11-28T01:27:06Z",
-          "id": "2126486032250249381",
-          "last_updated": "2026-11-28T01:27:06Z",
-          "participants": null,
-          "seen_ids": [
-            "2126486032250249381"
-          ],
-          "site": "web",
-          "src_handle": "@BDP_yumemita",
-          "time": "20:00",
-          "title": "動画投稿予告 - 本日プレミア公開",
-          "title_ko": "영상 업로드 예고 - 오늘 프리미어 공개",
-          "title_raw": "11/28 20:00- プレミア公開",
-          "title_slug": "プレミア公開",
-          "tweet_url": "https://x.com/i/status/2126486032250249381",
-          "url": "https://youtu.be/7yQn4lMvQjQ"
-        },
         {
           "anchor_a": "23914",
           "anchor_b": "アニメ・スタいしかわ2026",
