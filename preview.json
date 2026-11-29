@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-11-29T15:50:00Z",
+  "generated_at": "2026-11-29T16:15:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-11-29T15:50:00Z",
+      "last_updated": "2026-11-29T16:15:00Z",
       "membership": false,
       "scheduled_start": "2026-12-02T12:30:00Z",
       "source": "api",
@@ -124,7 +124,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-11-29T15:50:00Z",
+      "last_updated": "2026-11-29T16:15:00Z",
       "membership": false,
       "scheduled_start": "2026-12-05T12:30:00Z",
       "source": "api",
@@ -152,7 +152,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-11-29T15:50:00Z",
+      "last_updated": "2026-11-29T16:15:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -181,7 +181,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-11-29T15:50:00Z",
+      "last_updated": "2026-11-29T16:15:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -223,37 +223,6 @@
       "title_ko": null,
       "url": null,
       "video_id": null
-    },
-    {
-      "actual_end": "2026-11-29T15:44:09Z",
-      "actual_start": "2026-11-29T14:31:45Z",
-      "api_start_seen": "2026-11-29T14:30:00Z",
-      "assumed_live": false,
-      "channel_key": "arale",
-      "collab_with": null,
-      "concurrent_viewers": 1623,
-      "expires_at": "2026-11-29T17:30:00Z",
-      "first_seen": "2026-11-25T23:25:27Z",
-      "host": null,
-      "id": "pv_a758b20c",
-      "info_at": null,
-      "info_source": "api",
-      "is_premiere": false,
-      "kind": "song",
-      "last_updated": "2026-11-29T15:50:00Z",
-      "membership": false,
-      "scheduled_start": "2026-11-29T14:30:00Z",
-      "source": "api",
-      "src_url": "https://x.com/i/status/2126994580495069374",
-      "state": "end",
-      "state_since": "2026-11-29T15:45:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/FDH3qmpsXSc/maxresdefault.jpg",
-      "time_tbd": false,
-      "title": "【🟡WS開封】ゆめみたBP、3BOXおかわりしてサインカード当てたい……！！！！！！【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": "【🟡WS 개봉】유메미타 BP, 3BOX 추가해서 사인 카드 받고 싶어……！！！！！！【 나카마치 아라레 / 무겐다이 뮤타입 】",
-      "url": "https://www.youtube.com/watch?v=FDH3qmpsXSc",
-      "video_id": "FDH3qmpsXSc",
-      "yt_tunein": true
     }
   ]
 }
