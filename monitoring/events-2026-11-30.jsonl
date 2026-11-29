@@ -21,3 +21,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-11-29T22:02:00Z", "who": "group"}
 {"candidates": 63, "detail": "candidates=63 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-11-29T22:02:00Z", "who": ""}
 {"action": "notify", "count": 1, "detail": "알림 수신 · KI0PzQEZc80 · 예고 live", "flow": "websub", "merge_key": "websub-notify:KI0PzQEZc80", "result": "ok", "title": "【朝活】ただいま！石川県に行ってきたよ♪ぽかえり！【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber", "ts": "2026-11-29T22:33:39Z", "video_id": "KI0PzQEZc80", "who": "miyako"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-29T22:36:54Z", "tweet_id": "2127169946526617821", "via": "ingest", "who": "miyako"}
