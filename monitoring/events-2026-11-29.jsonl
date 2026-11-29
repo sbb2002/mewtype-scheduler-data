@@ -88,3 +88,4 @@
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_4c9a6f64", "result": "ok", "title": "【ただいま】#アニメスタいしかわ ありがとうございました！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-11-29T13:55:40Z", "video_id": "U41vaUfSEUM", "who": "yuno"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · U41vaUfSEUM · 예고 watching", "flow": "websub", "merge_key": "websub-notify:U41vaUfSEUM", "result": "ok", "title": "【ただいま】#アニメスタいしかわ ありがとうございました！【 #千石ユノ / #バンドリ 】", "ts": "2026-11-29T13:55:40Z", "video_id": "U41vaUfSEUM", "who": "yuno"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-29T13:59:27Z", "tweet_id": "2127039732819587137", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-29T13:59:38Z", "who": "藤都子"}
