@@ -19,6 +19,370 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a336985197",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n本日11/8(日)21:30～作曲配信🎵\nまるくんソングを作る回　そのつ～❣\n\n🔗https://youtube.com/live/0ldvPXYnrtY?feature=share\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2119254131680666108"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/8 21:30에 진행될 방송을 새롭게 알리는 내용이며 취소·변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-08T02:22:15Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_bb903b8c6e",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nお待たせしましたおはようございます‼️🤩\nタイトルまよってます！\nかじゃ！\n\n# 10【魔法少女ノ魔女裁判】かわいい魔法少女ゲームをあそぶ【宮永ののか】【ゆめみた/夢限大みゅーたいぷ】#まのさば実況 #まのさばネタバレ https://www.youtube.com/live/2BVXWlRP5EQ?si=JaQkmUXGvJ550nOV",
+        "tag": "p#https://x.com/#1tweet-2119255452005662997"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 현재 방송 시작을 알리는 내용이며, 기존에 예고된 방송을 취소하거나 일정 변경한다는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-08T02:27:30Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_010f1830be",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HWlKp0ubcAAEah-.jpg"
+        ],
+        "raw": "チャレンジライブイベント「移ろう月のサルタティオ」開催！\n\n本イベントは11月17日(火)14:59まで✨\n\nAve Mujicaのオリジナル楽曲『ふたつの月  ~Deep Into The Forest~』もチャレンジライブでプレイ可能です🌙ぜひチェックしてくださいね！\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2119310878806053122"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 챌린지 라이브 이벤트와 곡 플레이가 안내된 글이므로 게임 앱 안에서 하는 일이다. (근거: 「チャレンジライブイベント「移ろう月のサルタティオ」開催！」 「本イベントは11月17日(火)14:59まで✨」 「Ave Mujicaのオリジナル楽曲『ふたつの月  ~Deep Into The」) / 본문과 이미지에서 인게임 이벤트를 추출함",
+      "summary": "행사 배너 갱신 — 移ろう月のサルタティオ",
+      "ts": "2026-11-08T06:08:25Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": "2026-11-17T05:59:00Z",
+              "first_seen": "2026-11-07T09:00:23Z",
+              "gachas": [
+                {
+                  "end_at": "2026-11-18T05:59:00Z",
+                  "id": "gc_186ec567",
+                  "image_urls": [],
+                  "start_at": "2026-11-08T06:00:00Z",
+                  "title_ja": "光降る宮殿のエピソディウムガチャ",
+                  "title_ko": "빛이 내리는 궁전의 에피소듐 가챠"
+                }
+              ],
+              "hold": null,
+              "id": "bn_21ebb00a",
+              "image_urls": [
+                "https://pbs.twimg.com/media/HWgpkJAaAAAh-Bb.jpg"
+              ],
+              "last_updated": "2026-11-07T09:10:02Z",
+              "match_keys": [
+                "移ろう月のサルタティオ",
+                "光降る宮殿のエピソディウムガチャ"
+              ],
+              "name_ja": "移ろう月のサルタティオ",
+              "name_ko": "변하는 달의 살타티오",
+              "src_ids": [
+                "2118991935637741892",
+                "2118992384327360715",
+                "2118993358194385335",
+                "2118993861402104264",
+                "2118994365116715032"
+              ],
+              "start_at": "2026-11-08T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_21ebb00a",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f3fb64d866",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HWlKp0ubcAAEah-.jpg"
+        ],
+        "raw": "チャレンジライブイベント「移ろう月のサルタティオ」開催！\n\n本イベントは11月17日(火)14:59まで✨\n\nAve Mujicaのオリジナル楽曲『ふたつの月  ~Deep Into The Forest~』もチャレンジライブでプレイ可能です🌙ぜひチェックしてくださいね！\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2119310878806053122"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 챌린지 라이브 이벤트와 곡 플레이가 안내된 글이므로 게임 앱 안에서 하는 일이다. (근거: 「チャレンジライブイベント「移ろう月のサルタティオ」開催！」 「本イベントは11月17日(火)14:59まで✨」 「Ave Mujicaのオリジナル楽曲『ふたつの月  ~Deep Into The」) / 본문과 이미지에서 인게임 이벤트 하나를 추출했습니다.",
+      "summary": "행사 배너 — 이미 반영한 글 — 移ろう月のサルタティオ",
+      "ts": "2026-11-08T06:08:25Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_bd60022c72",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HWlKtPmbAAA1RGD.jpg"
+        ],
+        "raw": "11月8日(日)15:00より開催中✨\n「光降る宮殿のエピソディウムガチャ」\n\n下記のメンバーとスナップが新登場！\n\n【メンバー】\n・SSRモーティス\n・SSRアモーリス\n\n【スナップ】\n・SSRモーティス\n・SSRオブリビオニス\n\n※詳細はお知らせをご確認ください。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2119311304192324048"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 가챠 이벤트를 알리는 내용이므로 in_game이다. (근거: 「「光降る宮殿のエピソディウムガチャ」」 「下記のメンバーとスナップが新登場！」 「※詳細はお知らせをご確認ください。」) / 본문과 이미지에서 가챠 정보를 추출했습니다.",
+      "summary": "행사 배너 갱신 — 光降る宮殿のエピソディウムガチャ",
+      "ts": "2026-11-08T06:29:49Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": "2026-11-17T05:59:00Z",
+              "first_seen": "2026-11-07T09:00:23Z",
+              "gachas": [
+                {
+                  "end_at": "2026-11-18T05:59:00Z",
+                  "id": "gc_186ec567",
+                  "image_urls": [],
+                  "start_at": "2026-11-08T06:00:00Z",
+                  "title_ja": "光降る宮殿のエピソディウムガチャ",
+                  "title_ko": "빛이 내리는 궁전의 에피소듐 가챠"
+                }
+              ],
+              "hold": null,
+              "id": "bn_21ebb00a",
+              "image_urls": [
+                "https://pbs.twimg.com/media/HWgpkJAaAAAh-Bb.jpg",
+                "https://pbs.twimg.com/media/HWlKp0ubcAAEah-.jpg"
+              ],
+              "last_updated": "2026-11-08T06:08:25Z",
+              "match_keys": [
+                "移ろう月のサルタティオ",
+                "光降る宮殿のエピソディウムガチャ"
+              ],
+              "name_ja": "移ろう月のサルタティオ",
+              "name_ko": "변하는 달의 살타티오",
+              "src_ids": [
+                "2118991935637741892",
+                "2118992384327360715",
+                "2118993358194385335",
+                "2118993861402104264",
+                "2118994365116715032",
+                "2119310878806053122"
+              ],
+              "start_at": "2026-11-08T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_21ebb00a",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c0c7a7372b",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HWlKtPmbAAA1RGD.jpg"
+        ],
+        "raw": "11月8日(日)15:00より開催中✨\n「光降る宮殿のエピソディウムガチャ」\n\n下記のメンバーとスナップが新登場！\n\n【メンバー】\n・SSRモーティス\n・SSRアモーリス\n\n【スナップ】\n・SSRモーティス\n・SSRオブリビオニス\n\n※詳細はお知らせをご確認ください。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2119311304192324048"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 가챠 이벤트를 알리는 내용이므로 in_game이다. (근거: 「「光降る宮殿のエピソディウムガチャ」」 「下記のメンバーとスナップが新登場！」 「※詳細はお知らせをご確認ください。」) / 본문과 이미지에서 가챠 정보를 추출했습니다.",
+      "summary": "행사 배너 — 이미 반영한 글 — 光降る宮殿のエピソディウムガチャ",
+      "ts": "2026-11-08T06:29:48Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_087ef29103",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵\n\n11/08\n　𝗦𝗧𝗔𝗥𝗧 21:00～\n【律の人生】人生やりたいことリスト作る！\n\n↻ ＵＲＬ\nhttps://youtube.com/live/d1k53WJd6e4?feature=share\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2119318067620786187"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/08 21:00에 진행될 방송을 예고하는 내용이며, 취소나 일정 변경을 알리는 표현이 없기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-08T06:39:17Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b4abcfb0f3",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵\n\n11/08\n　𝗦𝗧𝗔𝗥𝗧 21:00～\n【律の人生】人生やりたいことリスト作る！\n\n↻ ＵＲＬ\nhttps://youtube.com/live/d1k53WJd6e4?feature=share\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "やるよーーー♡",
+        "tag": "p#https://x.com/#1tweet-2119399854904693002"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 \"やるよーーー♡\" 라는 진행 의사 표현만 있어 방송 취소나 일정 변경을 알리는 내용이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-08T12:02:31Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_03b4812085",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "💜配信よてい💜\n本日11/8(日)21:30～作曲配信🎵\nまるくんソングを作る回　そのつ～❣\n\n🔗https://youtube.com/live/0ldvPXYnrtY?feature=share\n＃みるみやこ",
+        "raw": "まるくんそんぐをつくる❣\n配信はじまる♪",
+        "tag": "p#https://x.com/#1tweet-2119407362448728405"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/08 21:30에 시작하는 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-08T12:39:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5265da2970",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "💜配信よてい💜\n本日11/8(日)21:30～作曲配信🎵\nまるくんソングを作る回　そのつ～❣\n\n🔗https://youtube.com/live/0ldvPXYnrtY?feature=share\n＃みるみやこ",
+        "raw": "まるくんそんぐ作曲配信\nありゃとうございました❣\n\n「まるくんいちばんぼし」\n暫定歌詞はこちら♪\n今日の配信で出した案をもとに\nまるまるメロディをねりねりしてきます♪\n\nぽまえらも、まるまるしてきただろう❣\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2119424505957458423"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/8(일) 21:30에 진행될 예정인 새로운 작곡 방송을 알리는 내용이며, 제시된 방송 목록의 11/9 07:00 또는 11/11 22:00 방송과는 관련이 없으므로 취소나 일정 변경이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-08T13:46:30Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a01698cae6",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n11/9（月）7:00~朝活☀\n縦型配信につきURLは直前についーよ🔔\n\nあしたのあさ、さむさむにまけずに\nぽふとんをめくりあげなさい❣\nぽやしみ～🐶💤",
+        "tag": "p#https://x.com/#1tweet-2119426576295338420"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "작성자가 \"配信よてい\"와 구체적인 날짜·시간(11/9 월 7:00)을 함께 적어 앞으로 할 방송을 알리는 예고이기 때문입니다. (근거: 「配信よてい\n11/9（月）7:00~」)",
+      "summary": "본인 예고로 등록 — 07:00 JST · 💜配信よてい💜\n11/9（月）7:00~朝活☀\n縦型配信につきURLは直前につい",
+      "ts": "2026-11-08T13:48:53Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "miyako",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-11-09T01:00:00Z",
+            "first_seen": "2026-11-08T01:25:02Z",
+            "host": null,
+            "id": "pv_c7fbe69f",
+            "info_at": "2026-11-08T01:25:02Z",
+            "info_source": "x-relay",
+            "kind": "morning",
+            "last_updated": "2026-11-08T01:25:02Z",
+            "membership": false,
+            "needs_tl": false,
+            "scheduled_start": "2026-11-08T22:00:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2119218342108213255",
+            "state": "announced",
+            "state_since": "2026-11-08T01:25:02Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f226c6fccd",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n11/9（月）7:00~朝活☀\n縦型配信につきURLは直前についーよ🔔\n\nあしたのあさ、さむさむにまけずに\nぽふとんをめくりあげなさい❣\nぽやしみ～🐶💤",
+        "tag": "p#https://x.com/#1tweet-2119426576295338420"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/9 7시 방송을 예고하는 내용이며, 취소나 일정 변경을 알리는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-08T13:48:53Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
