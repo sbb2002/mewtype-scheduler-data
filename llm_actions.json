@@ -5163,6 +5163,59 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ad5778e962",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n11/29 23:00～ #アニメスタいしかわ 振り返り & 雑談とかおしらせとか\n\nただいまー！\n弾丸で行って帰ってきました！\n\n今日の配信は30分！\nみんなとお話したいな！",
+        "tag": "p#https://x.com/#1tweet-2127036167594054091"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "작성자가 11월 29일 23시부터 진행할 방송 일시와 내용을 명시했으므로 앞으로 할 방송을 알리는 예고이다. (근거: 「11/29 23:00～ #アニメスタいしかわ 振り返り & 雑談とかおしらせとか」)",
+      "summary": "본인 예고로 등록 — 23:00 JST · 〈配信のおしらせ〉\n11/29 23:00～ #アニメスタいしかわ 振り返り &",
+      "ts": "2026-11-29T13:45:17Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "yuno",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-11-29T17:00:00Z",
+            "first_seen": "2026-11-29T11:00:13Z",
+            "host": null,
+            "id": "pv_bdf78d51",
+            "info_at": "2026-11-29T11:00:13Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "talk",
+            "last_updated": "2026-11-29T11:00:13Z",
+            "membership": false,
+            "needs_tl": false,
+            "scheduled_start": "2026-11-29T14:00:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2126994580495069374",
+            "state": "announced",
+            "state_since": "2026-11-29T11:00:13Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
