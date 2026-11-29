@@ -41,7 +41,29 @@
       ],
       "start_at": "2026-11-18T06:00:00Z",
       "start_time_tbd": null
+    },
+    {
+      "end_at": "2026-12-09T05:59:00Z",
+      "first_seen": "2026-11-29T06:20:41Z",
+      "gacha_only": true,
+      "gachas": [],
+      "hold": null,
+      "id": "bn_cbe30da8",
+      "image_urls": [
+        "https://pbs.twimg.com/media/HYQvz89XQAAPuka.jpg"
+      ],
+      "last_updated": "2026-11-29T06:20:41Z",
+      "match_keys": [
+        "誰が為のサクリファイスガチャ"
+      ],
+      "name_ja": "誰が為のサクリファイスガチャ",
+      "name_ko": "누구를 위한 희생 가챠",
+      "src_ids": [
+        "2126923361041166834"
+      ],
+      "start_at": "2026-11-29T06:00:00Z",
+      "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-11-26T03:30:05Z"
+  "generated_at": "2026-11-29T06:20:41Z"
 }
