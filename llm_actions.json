@@ -4955,6 +4955,59 @@
       },
       "undone": null,
       "who": "notice"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_08090e1d09",
+      "input": {
+        "raw": "明日よりコラボ開催！\n🚅JR東海×『BanG Dream! Our Notes』\n\nいよいよ明日より開催いたします🎉ぜひお楽しみに！\n\n📅開催期間\n2026年11月30日(月)〜2027年2月28日(日)\n\n▼詳細はこちら\nhttps://recommend.jr-central.co.jp/oshi-tabi/bang-dream-ournotes/\n\n#アワーノーツ #推し旅",
+        "tag": "p#https://x.com/#1tweet-2126873795659207047",
+        "title": "バンドリ！アワーノーツ"
+      },
+      "kind": "duplicate_notice",
+      "parent_id": null,
+      "reason": "기존 소식 2112419038190281019",
+      "summary": "같은 소식으로 판정 — 🚅JR東海×『BanG Dream! Our Notes』",
+      "ts": "2026-11-29T03:07:06Z",
+      "undo": {
+        "before": {
+          "anchor_a": null,
+          "anchor_b": "bangdream!ournotes",
+          "body_for_llm": "📢#推し旅 コラボ開催決定！🚅 JR東海×『BanG Dream! Our Notes』 ここだけのコンテンツを盛りだくさんでお届け✨ ・オリジナルボイスドラマ ・キャストクロストークムービー ・東海道新幹線乗車特典 📅開催期間 2026年 (月)〜2027年 (日) ▼詳細はこちら",
+          "body_ko": "📢#오시여행 콜라보 개최 결정!🚅\nJR동해×『BanG Dream! Our Notes』\n\n여기서만 볼 수 있는 콘텐츠를 가득 담아 전해드려요✨\n・오리지널 보이스드라마\n・캐스트 크로스토크 무비\n・동해도 신칸센 탑승 특전\n\n📅 개최 기간\n2026년 11월 30일(월)〜2027년 2월 28일(일)\n\n▼ 자세한 내용은 여기",
+          "body_raw": "📢#推し旅 コラボ開催決定！🚅\nJR東海×『BanG Dream! Our Notes』\n\nここだけのコンテンツを盛りだくさんでお届け✨\n・オリジナルボイスドラマ\n・キャストクロストークムービー\n・東海道新幹線乗車特典\n\n📅開催期間\n2026年11月30日(月)〜2027年2月28日(日)\n\n▼詳細はこちら",
+          "categories": [
+            "game"
+          ],
+          "category": "etc",
+          "date": "2026-11-30",
+          "deadline": false,
+          "expires_at": "2026-11-30T15:00:00Z",
+          "first_seen": "2026-10-21T13:07:07Z",
+          "id": "2112419038190281019",
+          "last_updated": "2026-10-23T07:26:56Z",
+          "participants": null,
+          "seen_ids": [
+            "2112419038190281019"
+          ],
+          "site": "x",
+          "src_handle": "@bang_dream_on",
+          "time": null,
+          "title": "JR東海×『BanG Dream! Our Notes』 コラボ開催決定！",
+          "title_ko": "JR동해×『BanG Dream! Our Notes』 콜라보 개최 결정!",
+          "title_raw": "JR東海×『BanG Dream! Our Notes』",
+          "title_slug": "jr東海bangdreamournotes",
+          "tweet_url": "https://x.com/i/status/2112419038190281019",
+          "url": null
+        },
+        "id": "2112419038190281019",
+        "parsed_id": "2126873795659207047",
+        "type": "restore_notice"
+      },
+      "undone": null,
+      "who": "notice"
     }
   ]
 }
