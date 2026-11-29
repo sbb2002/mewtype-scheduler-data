@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:32:38Z",
+  "generated_at": "2026-11-29T14:48:29Z",
   "tweets": {
     "arale": [
       {
@@ -355,6 +355,22 @@
         "text": "ぽみやげ あんやと\n#ぬいみやこ",
         "text_ko": "선물 안야토",
         "url": "https://x.com/i/status/2127039732819587137"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-01T14:48:27Z",
+        "handle": "miyako_yumemita",
+        "id": "2127052072638136513",
+        "media": [
+          "https://pbs.twimg.com/media/HYTOleCbwAAaHuk.jpg"
+        ],
+        "posted_at": "2026-11-29T14:48:27Z",
+        "quote": null,
+        "received_at": "2026-11-29T14:48:29Z",
+        "reply_to_id": null,
+        "text": "💜配信よてい💜\n11/30（月）7:00〜あさかつ☀️\n#アニメスタいしかわ のぽもいで話など♪\nぽふとんをはぎとり起きなさい❣️\n\n配信URLは直前につい〜よ🔔\n#みるみやこ",
+        "text_ko": "💜방송 예정💜\n11/30(월) 7:00~아침 활동☀️\n#アニメスタいしかわ 의 포모이 이야기 등♪\n이불을 벗고 일어나세요❣️\n방송 URL은 직전까지 틱~해🔔\n#みるみやこ",
+        "url": "https://x.com/i/status/2127052072638136513"
       }
     ],
     "nonoka": [
