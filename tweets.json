@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:46:23Z",
+  "generated_at": "2026-11-29T09:07:49Z",
   "tweets": {
     "arale": [
       {
@@ -477,6 +477,22 @@
         "text": "本日 #アニメスタいしかわ に出演させて頂きます！\n\nお渡し会とトークショー！\nよろしくお願いします！",
         "text_ko": "오늘 #アニメスタいしかわ 에 출연합니다! 전달회와 토크쇼! 잘 부탁드립니다!",
         "url": "https://x.com/i/status/2126866521742041355"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-01T09:07:46Z",
+        "handle": "yuno_yumemita",
+        "id": "2126966338421948892",
+        "media": [
+          "https://pbs.twimg.com/media/HYSAm-gbEAE32rT.jpg"
+        ],
+        "posted_at": "2026-11-29T09:07:46Z",
+        "quote": null,
+        "received_at": "2026-11-29T09:07:49Z",
+        "reply_to_id": null,
+        "text": "そうだね、ゆのちゃん\n抜刀！だね…\n\n…わかったよ、しまおうね\n\nそれじゃ新幹線乗れないよ…",
+        "text_ko": "그렇네, 유노짱\n칼 뽑아!네…\n…알겠어, 치워줄게\n그럼 신칸센 못 타겠네…",
+        "url": "https://x.com/i/status/2126966338421948892"
       }
     ]
   }
