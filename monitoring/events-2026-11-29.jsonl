@@ -89,3 +89,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · U41vaUfSEUM · 예고 watching", "flow": "websub", "merge_key": "websub-notify:U41vaUfSEUM", "result": "ok", "title": "【ただいま】#アニメスタいしかわ ありがとうございました！【 #千石ユノ / #バンドリ 】", "ts": "2026-11-29T13:55:40Z", "video_id": "U41vaUfSEUM", "who": "yuno"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-29T13:59:27Z", "tweet_id": "2127039732819587137", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-29T13:59:38Z", "who": "藤都子"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-11-29T14:00:02Z", "who": "group"}
