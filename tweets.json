@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:28:59Z",
+  "generated_at": "2026-11-29T02:31:12Z",
   "tweets": {
     "arale": [
       {
@@ -417,6 +417,26 @@
         "text": "ヤバい\nユノの機体(聞いたことない単語)のステッカー出るらしい\n買います",
         "text_ko": "대박\n유노의 기체(들어본 적 없는 단어) 스티커가 나온다네요\n구입합니다",
         "url": "https://x.com/i/status/2126245620025606409"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-01T02:31:08Z",
+        "handle": "yuno_yumemita",
+        "id": "2126866521742041355",
+        "media": [],
+        "posted_at": "2026-11-29T02:31:08Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HYBbN0JbQAAB-02.jpg"
+          ],
+          "text": "＼#ゆめみた 本日出演🛸／\n\n✨アニメ・スタいしかわ 2026✨\n\n💿13:00～\nCDお渡し会\n\n💭16:30～\nスペシャルトークショー\n\n公式HPはこちら\nhttps://www.animest-ishikawa.com/event/\n\n#アニメスタいしかわ #バンドリ",
+          "text_ko": "＼#유메미타 본일 출연🛸／\n\n✨애니메·스타 이시카와 2026✨\n\n💿13:00～\nCD 전달회\n\n💭16:30～\n스페셜 토크쇼\n\n공식 HP는 여기\nhttps://www.animest-ishikawa.com/event/\n\n#アニメスタいしかわ #뱅드림"
+        },
+        "received_at": "2026-11-29T02:31:12Z",
+        "reply_to_id": null,
+        "text": "本日 #アニメスタいしかわ に出演させて頂きます！\n\nお渡し会とトークショー！\nよろしくお願いします！",
+        "text_ko": "오늘 #アニメスタいしかわ 에 출연합니다! 전달회와 토크쇼! 잘 부탁드립니다!",
+        "url": "https://x.com/i/status/2126866521742041355"
       }
     ]
   }
