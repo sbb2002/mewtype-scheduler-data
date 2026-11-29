@@ -25,3 +25,5 @@
 {"detail": "url-schedule skip: 이미 끝난 방송 KI0PzQEZc80", "flow": "tweet", "result": "ok", "ts": "2026-11-29T22:36:54Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 방송 취소나 일정 변경에 대한 언급 없이 인사와 영상 링크를 공유하고 있어 취소·변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-11-29T22:36:54Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-29T22:37:11Z", "who": "藤都子"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-11-29T22:40:00Z", "who": "KI0PzQEZc80"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_00e6d528", "result": "ok", "title": "【朝活】ただいま！石川県に行ってきたよ♪ぽかえり！【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber", "to_state": "end", "ts": "2026-11-29T22:40:00Z", "video_id": "KI0PzQEZc80", "who": "miyako"}
