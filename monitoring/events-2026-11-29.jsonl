@@ -83,3 +83,4 @@
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-29T13:39:47Z", "who": "千石ユノ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-29T13:45:17Z", "tweet_id": "2127036167594054091", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 11/29 23:00에 진행될 방송을 알리고 있으며, 취소나 일정 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-11-29T13:45:17Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-29T13:45:52Z", "who": "千石ユノ"}
