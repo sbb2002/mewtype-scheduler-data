@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-11-29T13:55:40Z",
+  "generated_at": "2026-11-29T14:00:02Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-11-29T13:55:40Z",
       "membership": false,
-      "needs_tl": true,
       "scheduled_start": "2026-11-29T14:00:00Z",
       "source": "api",
       "state": "watching",
@@ -107,7 +106,7 @@
       "thumbnail": "https://i.ytimg.com/vi/U41vaUfSEUM/maxresdefault.jpg?v=6b0c2ea0",
       "time_tbd": false,
       "title": "【ただいま】#アニメスタいしかわ ありがとうございました！【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【지금 돌아왔어요】#アニメスタいしかわ 감사합니다!【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=U41vaUfSEUM",
       "video_id": "U41vaUfSEUM"
     },
