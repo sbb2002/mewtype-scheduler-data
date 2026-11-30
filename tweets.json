@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:29:30Z",
+  "generated_at": "2026-11-30T02:31:20Z",
   "tweets": {
     "arale": [
       {
@@ -565,6 +565,20 @@
         "text": "ねむねむ(´-ωก`)",
         "text_ko": "졸졸(´-ωก`)",
         "url": "https://x.com/i/status/2127228486553395241"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-02T02:31:18Z",
+        "handle": "nonoka_yumemita",
+        "id": "2127228952561480099",
+        "media": [],
+        "posted_at": "2026-11-30T02:31:18Z",
+        "quote": null,
+        "received_at": "2026-11-30T02:31:20Z",
+        "reply_to_id": null,
+        "text": "でぃむー",
+        "text_ko": "디무",
+        "url": "https://x.com/i/status/2127228952561480099"
       }
     ],
     "ritsu": [
