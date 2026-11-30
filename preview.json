@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-11-30T13:33:05Z",
+  "generated_at": "2026-11-30T13:35:47Z",
   "items": [
     {
       "actual_start": "2026-11-30T13:07:25Z",
@@ -116,7 +116,7 @@
       "assumed_live": false,
       "channel_key": "nonoka",
       "collab_with": null,
-      "concurrent_viewers": null,
+      "concurrent_viewers": 229,
       "expires_at": "2026-11-30T16:32:43Z",
       "first_seen": "2026-11-30T13:32:48Z",
       "host": null,
@@ -125,11 +125,12 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-11-30T13:33:05Z",
+      "last_updated": "2026-11-30T13:35:47Z",
       "membership": false,
       "needs_tl": true,
       "scheduled_start": "2026-11-30T13:32:43Z",
       "source": "api",
+      "src_url": "https://x.com/i/status/2127396085505433806",
       "state": "live",
       "state_since": "2026-11-30T13:33:05Z",
       "thumbnail": "https://i.ytimg.com/vi/kdx8JmjaksI/maxresdefault.jpg?v=6b0d7aff",
