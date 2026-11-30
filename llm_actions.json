@@ -5078,6 +5078,25 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a9c50d2830",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\n新シリーズ、ない曲シリーズいきます🔥\nはじめまつ🎶ドキドキ🎶\n\n【重ね録り】ない曲をかさねどってみます【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts https://www.youtube.com/live/kdx8JmjaksI?si=QfsWYu76qbdU8J5o",
+        "tag": "p#https://x.com/#1tweet-2127396085505433806"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새로운 방송 시작을 알리는 내용이며, 기존에 예고된 방송을 취소하거나 일정 변경한다는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-30T13:35:47Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
