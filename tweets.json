@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:54:49Z",
+  "generated_at": "2026-11-30T02:29:30Z",
   "tweets": {
     "arale": [
       {
@@ -567,6 +567,20 @@
         "text": "すみません、昔のツイートが掘り返されて1000いいねくらい増えていてきまずい💦\nむかしはさ、ほら、💦ね💦",
         "text_ko": "죄송합니다, 옛 트윗이 다시 올라와서 1000좋아요 정도 늘어나서 기분이 안 좋네요💦  \n예전엔 말이야, 있잖아, 💦네💦",
         "url": "https://x.com/i/status/2127026633504907687"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-02T02:29:27Z",
+        "handle": "nonoka_yumemita",
+        "id": "2127228486553395241",
+        "media": [],
+        "posted_at": "2026-11-30T02:29:27Z",
+        "quote": null,
+        "received_at": "2026-11-30T02:29:30Z",
+        "reply_to_id": null,
+        "text": "ねむねむ(´-ωก`)",
+        "text_ko": "졸졸(´-ωก`)",
+        "url": "https://x.com/i/status/2127228486553395241"
       }
     ],
     "ritsu": [
