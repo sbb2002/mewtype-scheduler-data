@@ -108,3 +108,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-11-30T13:33:16Z", "who": "【重ね録り】ない曲をかさねどってみます【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts"}
 {"detail": "회원 방송 시작 · arale (noop)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-11-30T13:33:19Z", "who": "仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: 【🟡メン限】めんげんお"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-30T13:35:47Z", "tweet_id": "2127396085505433806", "via": "ingest", "who": "nonoka"}
+{"detail": "broadcast-change none · 게시물은 새로운 방송 시작을 알리는 내용이며, 기존에 예고된 방송을 취소하거나 일정 변경한다는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-11-30T13:35:47Z", "via": "ingest", "who": "nonoka"}
