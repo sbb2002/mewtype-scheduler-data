@@ -5058,6 +5058,26 @@
       },
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_3b0262810f",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸 #ゆめみた\n11/30(月)の配信スケジュール🌟\n＼\n\n【メン限】22:00～ 仲町あられ\nhttps://www.youtube.com/@arale_yumemita\n\n✨22:30～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n※URLは本人のXで告知いたします。\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
+        "raw": "♡🐰配信告知🩹♡\n\n今日22:30- アコギ弾き語り🎶\n\nちょっと久しぶりかも！\nアコギであったかナイトにしましょういえい🎶",
+        "tag": "p#https://x.com/#1tweet-2127358825510670621"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 22:30에 아코기 연주 방송을 알리는 내용이며, 기존 일정에 있는 22:30宮永ののか 방송을 취소하거나 변경한다는 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-30T11:10:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
