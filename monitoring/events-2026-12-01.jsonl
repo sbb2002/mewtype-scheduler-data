@@ -3,3 +3,4 @@
 {"detail": "보관함 정리 tweet · 12건 → tweet_archive/2026-11-23.json · 캐시 73KB", "flow": "archive", "result": "ok", "ts": "2026-11-30T21:10:00Z", "who": ""}
 {"detail": "보관함 정리 llm · 9건 → llm_actions/2026-11-09.json · 캐시 237KB", "flow": "archive", "result": "ok", "ts": "2026-11-30T21:10:00Z", "who": ""}
 {"detail": "보관함 정리 preview · 5건 → preview_archive/2026-11-23.json, preview_archive/2026-11-24.json · 캐시 25KB", "flow": "archive", "result": "ok", "ts": "2026-11-30T21:10:00Z", "who": ""}
+{"action": "verify", "detail": "허브 검증 통과 (subscribe) · 임대 432000초", "flow": "websub", "lease": "432000", "result": "ok", "ts": "2026-11-30T21:20:02Z", "who": "arale"}
