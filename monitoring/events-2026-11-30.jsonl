@@ -44,3 +44,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-30T02:29:30Z", "tweet_id": "2127228486553395241", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-30T02:29:41Z", "who": "宮永ののか🐰🩹"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-30T02:31:20Z", "tweet_id": "2127228952561480099", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-30T02:31:27Z", "who": "宮永ののか🐰🩹"}
