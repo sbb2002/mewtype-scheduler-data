@@ -800,6 +800,40 @@
       "title_slug": "本日",
       "tweet_url": "https://x.com/i/status/2126667226321399996",
       "url": "https://www.instagram.com/arale_yumemita"
+    },
+    {
+      "anchor_a": "event",
+      "anchor_b": "アニメ・スタいしかわ2026",
+      "archived_at": "2026-11-30T01:04:23Z",
+      "body_for_llm": "＼#ゆめみた 本日出演🛸／ ✨アニメ・スタいしかわ 2026✨ 💿 〜 CDお渡し会 💭 〜 スペシャルトークショー 公式HPはこちら #アニメスタいしかわ #バンドリ",
+      "body_ko": "＼#유메미타 본일 출연🛸／\n\n✨애니메·스타 이시카와 2026✨\n\n💿13:00〜\nCD 전달회\n\n💭16:30〜\n스페셜 토크쇼\n\n공식 HP은 여기\nhttps://www.animest-ishikawa.com/event/\n\n#アニメスタいしかわ #뱅드림",
+      "body_raw": "＼#ゆめみた 本日出演🛸／\n\n✨アニメ・スタいしかわ 2026✨\n\n💿13:00〜\nCDお渡し会\n\n💭16:30〜\nスペシャルトークショー\n\n公式HPはこちら\nhttps://www.animest-ishikawa.com/event/\n\n#アニメスタいしかわ #バンドリ",
+      "categories": [
+        "event",
+        "goods"
+      ],
+      "category": "release",
+      "date": "2026-11-29",
+      "deadline": false,
+      "expires_at": "2026-11-29T15:00:00Z",
+      "first_seen": "2026-11-18T09:00:05Z",
+      "id": "2122978123545505876",
+      "last_updated": "2026-11-29T01:00:06Z",
+      "participants": null,
+      "seen_ids": [
+        "2122978123545505876",
+        "2124805156256760078",
+        "2126843592140329115"
+      ],
+      "site": "web",
+      "src_handle": "@BDP_yumemita",
+      "time": "13:00",
+      "title": "ゆめみた 本日出演！アニメ・スタいしかわ 2026 CDお渡し会＆スペシャルトークショー #バンドリ",
+      "title_ko": "꿈을 본 오늘 출연! 애니메 스타이시카와 2026 CD 전달회 및 스페셜 토크쇼 #뱅드림",
+      "title_raw": "CDお渡し会",
+      "title_slug": "cdお渡し会",
+      "tweet_url": "https://x.com/i/status/2126843592140329115",
+      "url": "https://www.animest-ishikawa.com/event/"
     }
   ]
 }
