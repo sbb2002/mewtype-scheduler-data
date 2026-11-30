@@ -118,3 +118,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-30T14:52:25Z", "who": "峰月律"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-11-30T15:00:02Z", "who": "group"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-11-30T15:31:22Z", "tweet_id": "2127424654814183447", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-11-30T15:31:35Z", "who": "峰月律"}
