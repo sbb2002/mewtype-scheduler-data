@@ -127,7 +127,6 @@
       "kind": null,
       "last_updated": "2026-11-30T16:40:07Z",
       "membership": false,
-      "needs_tl": true,
       "scheduled_start": "2026-12-01T14:00:00Z",
       "source": "api",
       "state": "upcoming",
@@ -135,7 +134,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ehCNtofdioQ/maxresdefault.jpg?v=6b0da1cc",
       "time_tbd": false,
       "title": "【歌枠】おうたとざつだんのじかん🌟グッズ紹介もあるよ【峰月律/ゆめみた】",
-      "title_ko": null,
+      "title_ko": "【노래 방송】노래와 잡담 시간🌟굿즈 소개도 있어요【미네츠키 리츠/유메미타】",
       "url": "https://www.youtube.com/watch?v=ehCNtofdioQ",
       "video_id": "ehCNtofdioQ"
     },
