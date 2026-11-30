@@ -97,3 +97,4 @@
 {"detail": "mode: yt-member-live updated", "flow": "relay", "result": "ok", "ts": "2026-11-30T13:07:32Z", "via": "ingest", "who": "arale"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_0f5bbf4f", "result": "ok", "title": "【🟡メン限】めんげんおはなし...あつまれーー！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-11-30T13:07:32Z", "video_id": "3aCMOr8-XJQ", "who": "arale"}
 {"detail": "회원 방송 시작 · arale (updated)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-11-30T13:07:42Z", "who": "仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: 【🟡メン限】めんげんお"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-11-30T13:09:00Z", "who": "3aCMOr8-XJQ"}
