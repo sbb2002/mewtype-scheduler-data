@@ -30,11 +30,11 @@
     }
   ],
   "undo": {
-    "action": "ingest 夢限大みゅーたいぷ",
-    "at": "2026-11-30T09:30:02Z",
+    "action": "본인 예고 미야나가 노노카 (♡🐰配信告知🩹♡\n\n今日22:30- アコギ弾き語り🎶\n\nちょっと久しぶりかも！)",
+    "at": "2026-11-30T11:10:06Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "76f35df403b5c800b5af2e1f73e633847b7033e0",
+    "new_sha": "688dce450704bdbd0339b22b84fbfc2a4889550a",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -117,7 +117,7 @@
           ]
         }
       },
-      "generated_at": "2026-11-29T23:10:00Z",
+      "generated_at": "2026-11-30T09:30:02Z",
       "items": [
         {
           "actual_start": null,
@@ -231,6 +231,66 @@
           "title_ko": "🖤YUNO의 자유 채팅🩷",
           "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
           "video_id": "ZZMwYj6PM9o"
+        },
+        {
+          "actual_start": null,
+          "api_start_seen": null,
+          "assumed_live": false,
+          "channel_key": "arale",
+          "collab_with": null,
+          "concurrent_viewers": null,
+          "expires_at": "2026-11-30T18:00:00Z",
+          "first_seen": "2026-11-30T09:30:02Z",
+          "host": null,
+          "id": "pv_2b8e6fa0",
+          "info_at": "2026-11-30T09:30:02Z",
+          "info_source": "x-relay",
+          "is_premiere": false,
+          "kind": "unknown",
+          "last_updated": "2026-11-30T09:30:02Z",
+          "membership": true,
+          "needs_tl": false,
+          "scheduled_start": "2026-11-30T13:00:00Z",
+          "source": "x-relay",
+          "src_url": "https://x.com/i/status/2127334319433679022",
+          "state": "announced",
+          "state_since": "2026-11-30T09:30:02Z",
+          "thumbnail": null,
+          "time_tbd": false,
+          "title": null,
+          "title_ko": null,
+          "url": null,
+          "video_id": null
+        },
+        {
+          "actual_start": null,
+          "api_start_seen": null,
+          "assumed_live": false,
+          "channel_key": "nonoka",
+          "collab_with": null,
+          "concurrent_viewers": null,
+          "expires_at": "2026-11-30T16:30:00Z",
+          "first_seen": "2026-11-30T09:30:02Z",
+          "host": null,
+          "id": "pv_cdce6f29",
+          "info_at": "2026-11-30T09:30:02Z",
+          "info_source": "x-relay",
+          "is_premiere": false,
+          "kind": "unknown",
+          "last_updated": "2026-11-30T09:30:02Z",
+          "membership": false,
+          "needs_tl": false,
+          "scheduled_start": "2026-11-30T13:30:00Z",
+          "source": "x-relay",
+          "src_url": "https://x.com/i/status/2127334319433679022",
+          "state": "announced",
+          "state_since": "2026-11-30T09:30:02Z",
+          "thumbnail": null,
+          "time_tbd": false,
+          "title": null,
+          "title_ko": null,
+          "url": null,
+          "video_id": null
         }
       ]
     }
