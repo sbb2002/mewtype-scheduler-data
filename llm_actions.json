@@ -4982,6 +4982,28 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_604f40f248",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HYQwC04bkAAcnBW.jpg"
+        ],
+        "raw": "本日よりコラボ開催🎉\n🚅JR東海×『BanG Dream! Our Notes』\n\nオリジナルボイスドラマなど、ここだけのコンテンツが盛りだくさん✨\n\n📅開催期間\n2026年11月30日(月)〜2027年2月28日(日)\n\n▼詳細はこちら\nhttps://recommend.jr-central.co.jp/oshi-tabi/bang-dream-ournotes/\n\n#アワーノーツ #推し旅",
+        "tag": "p#https://x.com/#1tweet-2127205984489640217"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — JR東海와의 콜라보는 게임 외부 기업과의 협업으로, 앱 밖에서 진행되는 이벤트이므로 outside이다. (근거: 「本日よりコラボ開催🎉」 「🚅JR東海×『BanG Dream! Our Notes』」 「オリジナルボイスドラマなど、ここだけのコンテンツが盛りだくさん✨」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 updated)",
+      "ts": "2026-11-30T01:04:23Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
