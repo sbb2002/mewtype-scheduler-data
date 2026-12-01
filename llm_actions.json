@@ -4779,6 +4779,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_27d462eba3",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜23:00~ \n歌枠and雑談andグッズ紹介🧸\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/ehCNtofdioQ?si=7prig2j5vLn5bH_d\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "ﾊｼﾞﾒﾏｽ！",
+        "tag": "p#https://x.com/#1tweet-2127764932737515618"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 기존 방송을 취소하거나 일정 변경한다는 내용이 없고, 새 방송 예고만 포함되어 있다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-01T14:01:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
