@@ -40,3 +40,4 @@
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_1dcb29c3", "result": "ok", "title": "【 #アワーノーツ 】視聴者参加型！好きな曲やる！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-12-01T11:46:52Z", "video_id": "pnT9_khXi1c", "who": "yuno"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · pnT9_khXi1c · 예고 watching", "flow": "websub", "merge_key": "websub-notify:pnT9_khXi1c", "result": "ok", "title": "【 #アワーノーツ 】視聴者参加型！好きな曲やる！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-01T11:46:52Z", "video_id": "pnT9_khXi1c", "who": "yuno"}
 {"candidates": 50, "detail": "candidates=50 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-01T11:50:01Z", "who": ""}
+{"detail": "broadcast-change none · 게시물은 12/1 21:00에 진행될 방송을 알리는 내용이며 취소·변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-01T11:58:07Z", "via": "ingest", "who": "yuno"}
