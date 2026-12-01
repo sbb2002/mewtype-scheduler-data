@@ -49,3 +49,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_1dcb29c3", "result": "ok", "title": "【 #アワーノーツ 】視聴者参加型！好きな曲やる！【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-01T12:06:16Z", "video_id": "pnT9_khXi1c", "who": "yuno"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +15분 · 2127732035020263516", "flow": "tweet", "result": "ok", "ts": "2026-12-01T12:06:15Z", "tweet_id": "2127732035020263516", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-01T12:06:26Z", "who": "千石ユノ"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · pnT9_khXi1c · 예고 live", "flow": "websub", "merge_key": "websub-notify:pnT9_khXi1c", "result": "ok", "title": "【 #アワーノーツ 】視聴者参加型！好きな曲やる！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-01T12:07:07Z", "video_id": "pnT9_khXi1c", "who": "yuno"}
