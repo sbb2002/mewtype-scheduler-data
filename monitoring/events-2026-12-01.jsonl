@@ -42,3 +42,4 @@
 {"candidates": 50, "detail": "candidates=50 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-01T11:50:01Z", "who": ""}
 {"detail": "broadcast-change none · 게시물은 12/1 21:00에 진행될 방송을 알리는 내용이며 취소·변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-01T11:58:07Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill · 2127732035020263516 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-01T11:58:07Z", "tweet_id": "2127732035020263516", "via": "ingest", "who": "yuno"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-01T12:00:02Z", "who": "group"}
