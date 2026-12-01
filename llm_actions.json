@@ -4741,6 +4741,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d7c5c25783",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/1 21:00～ #アワーノーツ\n \n視聴者参加型！\nアワーノーツで遊ぼうの会です\n\nhttps://www.youtube.com/live/pnT9_khXi1c?si=iL2BPBgJhysOuye-",
+        "tag": "p#https://x.com/#1tweet-2127732035020263516"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/1 21:00에 진행될 방송을 알리는 내용이며 취소·변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-01T11:58:07Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
