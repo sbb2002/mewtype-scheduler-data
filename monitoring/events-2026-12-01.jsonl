@@ -82,3 +82,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-01T14:01:09Z", "tweet_id": "2127764932737515618", "via": "ingest", "who": "ritsu"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-01T14:01:28Z", "who": "【歌枠】おうたとざつだんのじかん🌟グッズ紹介もあるよ【峰月律/ゆめみた】"}
 {"detail": "broadcast-change none · 게시물에 기존 방송을 취소하거나 일정 변경한다는 내용이 없고, 새 방송 예고만 포함되어 있다.", "flow": "tweet", "result": "ok", "ts": "2026-12-01T14:01:09Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-01T14:01:43Z", "who": "峰月律"}
