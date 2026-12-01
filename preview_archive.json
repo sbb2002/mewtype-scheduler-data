@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:10:00Z",
+  "generated_at": "2026-12-01T13:48:00Z",
   "items": [
     {
       "actual_end": "2026-11-24T13:06:38Z",
@@ -646,6 +646,38 @@
       "title_ko": "【중첩 녹음】없는 곡을 겹쳐서 해볼게요【유메미타/무겐다이 뮤타입】 #반반인간 #shorts",
       "url": "https://www.youtube.com/watch?v=kdx8JmjaksI",
       "video_id": "kdx8JmjaksI"
+    },
+    {
+      "actual_end": "2026-12-01T13:15:02Z",
+      "actual_start": "2026-12-01T12:06:04Z",
+      "announced_start": "2026-12-01T12:00:00Z",
+      "api_start_seen": "2026-12-01T12:00:00Z",
+      "archived_at": "2026-12-01T13:48:00Z",
+      "assumed_live": false,
+      "channel_key": "yuno",
+      "collab_with": null,
+      "concurrent_viewers": 1046,
+      "expires_at": "2026-12-01T15:00:00Z",
+      "first_seen": "2026-12-01T11:46:52Z",
+      "host": null,
+      "id": "pv_1dcb29c3",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-01T13:48:00Z",
+      "membership": false,
+      "scheduled_start": "2026-12-01T12:00:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2127732035020263516",
+      "state": "out",
+      "state_since": "2026-12-01T13:48:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/pnT9_khXi1c/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【 #アワーノーツ 】視聴者参加型！好きな曲やる！【 #千石ユノ / #バンドリ 】",
+      "title_ko": "【 #아워노츠 】시청자 참여형! 좋아하는 곡 해요!【 #센고쿠 유노 / #뱅드림 】",
+      "url": "https://www.youtube.com/watch?v=pnT9_khXi1c",
+      "video_id": "pnT9_khXi1c"
     }
   ]
 }
