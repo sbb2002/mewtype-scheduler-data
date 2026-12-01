@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:38:45Z",
+  "generated_at": "2026-12-01T13:07:11Z",
   "tweets": {
     "arale": [
       {
@@ -123,6 +123,22 @@
         "text": "おはようございます☀️ﾊｻﾞｽｯ\nｻﾑｻﾑ……;:((՞-﹏-՞));:",
         "text_ko": "좋은 아침이에요☀️ 하자스 삼삼……;:((՞-﹏-՞));:",
         "url": "https://x.com/i/status/2127204131425448015"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-03T13:03:33Z",
+        "handle": "arale_yumemita",
+        "id": "2127750448820183335",
+        "media": [
+          "https://pbs.twimg.com/media/HYdJwRJbAAAIkoZ.jpg"
+        ],
+        "posted_at": "2026-12-01T13:03:33Z",
+        "quote": null,
+        "received_at": "2026-12-01T13:07:11Z",
+        "reply_to_id": null,
+        "text": "❑ ━━━ 配信開始！ ━━━ ❑\n\n┊ 12/1(火) 22:00〜┊#イ中田丁なう\n\n┊ 歌枠 ┊4年目初の歌枠！？\n\n🔗 https://youtube.com/live/xqEHSSz9TPU",
+        "text_ko": "❑ ━━━ 방송 시작! ━━━ ❑\n\n┊ 12/1(火) 22:00〜┊#イ中田丁なう\n\n┊ 노래 방송 ┊4년 차 첫 노래 방송!？\n\n🔗 https://youtube.com/live/xqEHSSz9TPU",
+        "url": "https://x.com/i/status/2127750448820183335"
       }
     ],
     "miyako": [
