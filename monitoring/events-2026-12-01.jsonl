@@ -99,3 +99,4 @@
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_cfaea426", "result": "ok", "title": "【歌枠】おうたとざつだんのじかん🌟グッズ紹介もあるよ【峰月律/ゆめみた】", "to_state": "out", "ts": "2026-12-01T16:05:00Z", "video_id": "ehCNtofdioQ", "who": "ritsu"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_9e46e6e4", "result": "ok", "title": "【🟡歌枠】ひとあしはやすぎた【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "out", "ts": "2026-12-01T16:05:00Z", "video_id": "xqEHSSz9TPU", "who": "arale"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-01T17:00:01Z", "who": "group"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-01T18:00:01Z", "who": "group"}
