@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-01T11:46:52Z",
+  "generated_at": "2026-12-01T11:50:01Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-01T11:46:52Z",
       "membership": false,
-      "needs_tl": true,
       "scheduled_start": "2026-12-01T12:00:00Z",
       "source": "api",
       "state": "watching",
@@ -107,7 +106,7 @@
       "thumbnail": "https://i.ytimg.com/vi/pnT9_khXi1c/maxresdefault.jpg?v=6b0eb36f",
       "time_tbd": false,
       "title": "【 #アワーノーツ 】視聴者参加型！好きな曲やる！【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #아워노츠 】시청자 참여형! 좋아하는 곡 해요!【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=pnT9_khXi1c",
       "video_id": "pnT9_khXi1c"
     },
