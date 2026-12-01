@@ -90,3 +90,4 @@
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_9e46e6e4", "result": "ok", "title": "【🟡歌枠】ひとあしはやすぎた【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "end", "ts": "2026-12-01T15:34:10Z", "video_id": "xqEHSSz9TPU", "who": "arale"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · xqEHSSz9TPU · 예고 end", "flow": "websub", "merge_key": "websub-notify:xqEHSSz9TPU", "result": "ok", "title": "【🟡歌枠】ひとあしはやすぎた【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-01T15:34:10Z", "video_id": "xqEHSSz9TPU", "who": "arale"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-01T15:40:00Z", "who": "ehCNtofdioQ"}
+{"detail": "폰 늦게 도착 · 보충 뒤 +7분 · 2127788672678527045", "flow": "tweet", "result": "ok", "ts": "2026-12-01T15:43:11Z", "tweet_id": "2127788672678527045", "via": "ingest", "who": "arale"}
