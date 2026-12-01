@@ -92,3 +92,4 @@
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-01T15:40:00Z", "who": "ehCNtofdioQ"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +7분 · 2127788672678527045", "flow": "tweet", "result": "ok", "ts": "2026-12-01T15:43:11Z", "tweet_id": "2127788672678527045", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-01T15:43:18Z", "who": "仲町あられ"}
+{"detail": "gap-fill · 2127788672678527045 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-01T15:43:06Z", "tweet_id": "2127788672678527045", "via": "ingest", "who": "arale"}
