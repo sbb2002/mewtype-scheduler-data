@@ -64,3 +64,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · xqEHSSz9TPU · 예고 live", "flow": "websub", "merge_key": "websub-notify:xqEHSSz9TPU", "result": "ok", "title": "【🟡歌枠】ひとあしはやすぎた【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-01T13:02:36Z", "video_id": "xqEHSSz9TPU", "who": "arale"}
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-01T13:07:09Z", "who": "仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-01T13:07:11Z", "tweet_id": "2127750448820183335", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 12/1 22:00에 시작하는 새로운 노래 방송을 알리는 내용이며, 기존 일정의 취소나 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-01T13:07:11Z", "via": "ingest", "who": "arale"}
