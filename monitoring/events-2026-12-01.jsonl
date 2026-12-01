@@ -47,3 +47,4 @@
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-01T12:06:16Z", "who": "千石ユノ -Sengoku Yuno- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-01T12:06:16Z", "who": "pnT9_khXi1c"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_1dcb29c3", "result": "ok", "title": "【 #アワーノーツ 】視聴者参加型！好きな曲やる！【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-01T12:06:16Z", "video_id": "pnT9_khXi1c", "who": "yuno"}
+{"detail": "폰 늦게 도착 · 보충 뒤 +15분 · 2127732035020263516", "flow": "tweet", "result": "ok", "ts": "2026-12-01T12:06:15Z", "tweet_id": "2127732035020263516", "via": "ingest", "who": "yuno"}
