@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-01T13:20:00Z",
+  "generated_at": "2026-12-01T13:30:33Z",
   "items": [
     {
       "actual_start": "2026-12-01T13:01:34Z",
@@ -127,19 +127,20 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-01T13:20:00Z",
+      "last_updated": "2026-12-01T13:30:33Z",
       "membership": false,
       "scheduled_start": "2026-12-01T14:00:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2127673100229828622",
-      "state": "upcoming",
-      "state_since": "2026-11-30T16:40:07Z",
+      "state": "watching",
+      "state_since": "2026-12-01T13:30:33Z",
       "thumbnail": "https://i.ytimg.com/vi/ehCNtofdioQ/maxresdefault.jpg?v=6b0da1cc",
       "time_tbd": false,
       "title": "【歌枠】おうたとざつだんのじかん🌟グッズ紹介もあるよ【峰月律/ゆめみた】",
       "title_ko": "【노래 방송】노래와 잡담 시간🌟굿즈 소개도 있어요【미네츠키 리츠/유메미타】",
       "url": "https://www.youtube.com/watch?v=ehCNtofdioQ",
-      "video_id": "ehCNtofdioQ"
+      "video_id": "ehCNtofdioQ",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
