@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "action": "ingest_preview",
+      "error": null,
+      "id": "278195dafa",
+      "job_id": null,
+      "ok": true,
+      "summary": "개인 예고(URL 없음)",
+      "target": "arale",
+      "ts": "2026-12-02T22:32:32Z"
+    },
+    {
       "action": "dismiss_group_pending",
       "error": "확인 대기 목록에 없습니다",
       "id": "0a5e36f3c2",
