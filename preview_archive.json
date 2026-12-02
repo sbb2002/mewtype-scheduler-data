@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:45:00Z",
+  "generated_at": "2026-12-02T22:30:00Z",
   "items": [
     {
       "actual_end": "2026-11-25T23:24:28Z",
@@ -476,6 +476,38 @@
       "url": "https://www.youtube.com/watch?v=NplVpRdr73M",
       "video_id": "NplVpRdr73M",
       "yt_tunein": true
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": null,
+      "archived_at": "2026-12-02T22:30:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-03T00:30:00Z",
+      "first_seen": "2026-12-02T09:30:03Z",
+      "host": null,
+      "id": "pv_6cd64192",
+      "info_at": "2026-12-02T13:10:14Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": "morning",
+      "last_updated": "2026-12-02T22:30:00Z",
+      "membership": false,
+      "needs_tl": false,
+      "scheduled_start": "2026-12-02T21:30:00Z",
+      "search_checked": true,
+      "source": "x-relay",
+      "src_url": "https://x.com/i/status/2128059098864521592",
+      "state": "out",
+      "state_since": "2026-12-02T22:30:00Z",
+      "thumbnail": null,
+      "time_tbd": false,
+      "title": null,
+      "title_ko": null,
+      "url": null,
+      "video_id": null
     }
   ]
 }
