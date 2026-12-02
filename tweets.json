@@ -50,22 +50,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-02T12:38:07Z",
-        "handle": "miyako_yumemita",
-        "id": "2127381661113577676",
-        "media": [
-          "https://pbs.twimg.com/media/HYX6VxWbUAAT5Au.jpg"
-        ],
-        "posted_at": "2026-11-30T12:38:07Z",
-        "quote": null,
-        "received_at": "2026-11-30T12:38:10Z",
-        "reply_to_id": null,
-        "text": "ぽいも\nあとんしあんに\n#ぬいみやこ",
-        "text_ko": "포이모\n아톤시안에\n#ぬ이미야코",
-        "url": "https://x.com/i/status/2127381661113577676"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-03T05:05:13Z",
         "handle": "miyako_yumemita",
         "id": "2127630072349925607",
