@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-02T09:30:03Z",
+  "generated_at": "2026-12-02T12:00:13Z",
   "items": [
     {
       "actual_start": null,
@@ -96,19 +96,20 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "game",
-      "last_updated": "2026-12-02T09:30:03Z",
+      "last_updated": "2026-12-02T12:00:13Z",
       "membership": false,
       "scheduled_start": "2026-12-02T12:30:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2127969758842855540",
-      "state": "upcoming",
-      "state_since": "2026-11-28T09:23:18Z",
+      "state": "watching",
+      "state_since": "2026-12-02T12:00:13Z",
       "thumbnail": "https://i.ytimg.com/vi/NplVpRdr73M/maxresdefault.jpg?v=6b0a9471",
       "time_tbd": false,
       "title": "【＃アワーノーツ】きみはまるくん！藤都子によるストーリー読み配信【ゆめみた/藤都子】",
       "title_ko": "【#아워노트】키미는 마루쿤! 후지 미야코의 스토리 읽기 방송【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=NplVpRdr73M",
-      "video_id": "NplVpRdr73M"
+      "video_id": "NplVpRdr73M",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
