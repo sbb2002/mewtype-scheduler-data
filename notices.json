@@ -185,6 +185,36 @@
       "url": null
     },
     {
+      "anchor_a": null,
+      "anchor_b": null,
+      "body_for_llm": "📢広告掲出中！ 下記店舗にて #アワーノーツ の広告を掲出中です✨ 【AKIHABARAゲーマーズ本店】 一家Dumb Rock! 【アニメイト池袋本店】 millsage 📅掲出期間 (木)まで ▼好評配信中",
+      "body_ko": "📢광고 게시 중!\n\n아래 매장에서 #아워노츠 광고를 게시 중입니다✨\n\n【아키하바라 게이머즈 본점】\n一家Dumb Rock!\n\n【아니메이트 이케부쿠로 본점】\nmillsage\n\n📅게시 기간\n12월 31일(목)까지\n\n▼호평 방송 중",
+      "body_raw": "📢広告掲出中！\n\n下記店舗にて #アワーノーツ の広告を掲出中です✨\n\n【AKIHABARAゲーマーズ本店】\n一家Dumb Rock!\n\n【アニメイト池袋本店】\nmillsage\n\n📅掲出期間\n12月31日(木)まで\n\n▼好評配信中",
+      "categories": [
+        "game"
+      ],
+      "category": "etc",
+      "date": "2026-12-31",
+      "deadline": true,
+      "expires_at": "2026-12-31T15:00:00Z",
+      "first_seen": "2026-12-02T09:04:19Z",
+      "id": "2128051629371105721",
+      "last_updated": "2026-12-02T09:04:19Z",
+      "participants": null,
+      "seen_ids": [
+        "2128051629371105721"
+      ],
+      "site": "x",
+      "src_handle": "@bang_dream_on",
+      "time": null,
+      "title": "広告掲出中！ #アワーノーツ",
+      "title_ko": "광고 게시 중! #아워노츠",
+      "title_raw": "下記店舗にて #アワーノーツ の広告を掲出中です",
+      "title_slug": "下記店舗にての広告を掲出中です",
+      "tweet_url": "https://x.com/i/status/2128051629371105721",
+      "url": null
+    },
+    {
       "anchor_a": "kimchikura",
       "anchor_b": null,
       "body_for_llm": "＼📣出演決定❗／ 2027年 (土)・24日(日)開催 KIMCHIKURA×ANISAMA SEOUL 2027 に 夢限大みゅーたいぷの出演が決定🛸✨ 📍BLUESQUARE Woori WON Banking Hall #ゆめみた はDAY1に出演いたします🌟 イベント詳細は公式Xを✔ #キムチクラ #アニサマ",
