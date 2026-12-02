@@ -30,3 +30,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-02T22:47:08Z", "tweet_id": "2128259691864338545", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill(자기 답글) · 2128259477464092712 · +0분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-02T22:47:06Z", "tweet_id": "2128259477464092712", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-02T22:47:27Z", "who": "仲町あられ"}
+{"candidates": 78, "detail": "candidates=78 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-02T22:50:02Z", "who": ""}
