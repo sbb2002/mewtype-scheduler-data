@@ -84,3 +84,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-02T14:37:51Z", "who": "藤都子"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-02T14:45:00Z", "who": "NplVpRdr73M"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_205e14bc", "result": "ok", "title": "【＃アワーノーツ】きみはまるくん！藤都子によるストーリー読み配信【ゆめみた/藤都子】", "to_state": "out", "ts": "2026-12-02T14:45:00Z", "video_id": "NplVpRdr73M", "who": "miyako"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-02T14:51:12Z", "tweet_id": "2128139921445757143", "via": "ingest", "who": "ritsu"}
