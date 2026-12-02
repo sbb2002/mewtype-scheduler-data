@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:40:13Z",
+  "generated_at": "2026-12-02T22:47:06Z",
   "tweets": {
     "arale": [
       {
@@ -48,7 +48,7 @@
       },
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-04T13:10:14Z",
+        "expires_at": "2026-12-04T22:46:15Z",
         "handle": "arale_yumemita",
         "id": "2128114519587389919",
         "media": [
@@ -75,6 +75,20 @@
         "text": "アラームをかけずに寝てしまいました……おはようございます……ぐっすりでした…",
         "text_ko": "알람 안 맞추고 잠들어버렸어요……좋은 아침이에요……푹 잤어요…",
         "url": "https://x.com/i/status/2128257744805494806"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-04T22:46:15Z",
+        "handle": "arale_yumemita",
+        "id": "2128259477464092712",
+        "media": [],
+        "posted_at": "2026-12-02T22:46:15Z",
+        "quote": null,
+        "received_at": "2026-12-02T22:47:06Z",
+        "reply_to_id": "2128114519587389919",
+        "text": "https://youtube.com/live/xXMP1YCricM?feature=share",
+        "text_ko": "https://youtube.com/live/xXMP1YCricM?feature=share",
+        "url": "https://x.com/i/status/2128259477464092712"
       }
     ],
     "miyako": [
