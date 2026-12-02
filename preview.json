@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-02T22:44:47Z",
+  "generated_at": "2026-12-02T22:47:06Z",
   "items": [
     {
       "actual_start": "2026-12-02T22:44:33Z",
@@ -87,7 +87,7 @@
       "assumed_live": false,
       "channel_key": "arale",
       "collab_with": null,
-      "concurrent_viewers": 1,
+      "concurrent_viewers": 210,
       "expires_at": "2026-12-03T01:44:16Z",
       "first_seen": "2026-12-02T22:44:17Z",
       "host": null,
@@ -96,11 +96,12 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-02T22:44:47Z",
+      "last_updated": "2026-12-02T22:47:06Z",
       "membership": false,
       "needs_tl": true,
       "scheduled_start": "2026-12-02T22:44:16Z",
       "source": "api",
+      "src_url": "https://x.com/i/status/2128259477464092712",
       "state": "live",
       "state_since": "2026-12-02T22:44:47Z",
       "thumbnail": "https://i.ytimg.com/vi/xXMP1YCricM/maxresdefault.jpg?v=6b109f42",
