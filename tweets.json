@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:55:33Z",
+  "generated_at": "2026-12-02T09:20:06Z",
   "tweets": {
     "arale": [
       {
@@ -206,6 +206,26 @@
         "text": "え！？参加しましょうみなさん",
         "text_ko": "어!? 다 같이 참여해요.",
         "url": "https://x.com/i/status/2127743518181605453"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-04T09:17:26Z",
+        "handle": "nonoka_yumemita",
+        "id": "2128055933372878923",
+        "media": [],
+        "posted_at": "2026-12-02T09:17:26Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HXEgpHmbMAAIOP1.jpg"
+          ],
+          "text": "さむいひの おせんたくびよりは、とくべつなひ🧺❄️\nみんなは ふゆのおせんたく、がんばってる〜？ファーファ",
+          "text_ko": "추운 날의 세탁비보는, 특별한 날🧺❄️  \n모두는 겨울 세탁 열심히 하고 있어~? 파파"
+        },
+        "received_at": "2026-12-02T09:20:06Z",
+        "reply_to_id": null,
+        "text": "ファーファ、おせんたく、てがつめたいよ",
+        "text_ko": "파파, 설거지, 손이 차가워요",
+        "url": "https://x.com/i/status/2128055933372878923"
       }
     ],
     "ritsu": [
