@@ -80,3 +80,4 @@
 {"detail": "url-schedule skip: 이미 끝난 방송 NplVpRdr73M", "flow": "tweet", "result": "ok", "ts": "2026-12-02T14:30:05Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 12월 2일에 새로운 스트리밍을 알리는 내용이며, 목록에 있는 12월 5일 방송(pv_1bd7b124)과는 관련이 없으므로 취소나 일정 변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-02T14:30:05Z", "via": "ingest", "who": "miyako"}
 {"detail": "gap-fill · 2128132803779011051 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-02T14:30:05Z", "tweet_id": "2128132803779011051", "via": "ingest", "who": "miyako"}
+{"detail": "폰 늦게 도착 · 보충 뒤 +14분 · 2128132803779011051", "flow": "tweet", "result": "ok", "ts": "2026-12-02T14:37:48Z", "tweet_id": "2128132803779011051", "via": "ingest", "who": "miyako"}
