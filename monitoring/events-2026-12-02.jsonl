@@ -78,3 +78,4 @@
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_205e14bc", "result": "ok", "title": "【＃アワーノーツ】きみはまるくん！藤都子によるストーリー読み配信【ゆめみた/藤都子】", "to_state": "end", "ts": "2026-12-02T14:15:00Z", "video_id": "NplVpRdr73M", "who": "miyako"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-02T14:20:00Z", "who": "NplVpRdr73M"}
 {"detail": "url-schedule skip: 이미 끝난 방송 NplVpRdr73M", "flow": "tweet", "result": "ok", "ts": "2026-12-02T14:30:05Z", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 12월 2일에 새로운 스트리밍을 알리는 내용이며, 목록에 있는 12월 5일 방송(pv_1bd7b124)과는 관련이 없으므로 취소나 일정 변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-02T14:30:05Z", "via": "ingest", "who": "miyako"}
