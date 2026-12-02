@@ -71,3 +71,4 @@
 {"detail": "broadcast-change none · 게시물은 12월 3일 06:30에 진행될 방송을 예고하고 있을 뿐, 기존에 안내된 방송을 취소하거나 일정 변경한다는 내용이 없기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-02T13:18:06Z", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill · 2128114519587389919 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-02T13:18:06Z", "tweet_id": "2128114519587389919", "via": "ingest", "who": "arale"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +8분 · 2128114519587389919", "flow": "tweet", "result": "ok", "ts": "2026-12-02T13:18:53Z", "tweet_id": "2128114519587389919", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-02T13:18:57Z", "who": "仲町あられ"}
