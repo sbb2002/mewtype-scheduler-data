@@ -27,3 +27,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-02T22:44:47Z", "who": "【🟡朝活】めちゃ寝坊しました.............ｺﾞﾒﾝﾝ #Shorts #Vtuber 【 仲町あられ / 夢"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-02T22:44:47Z", "who": "xXMP1YCricM"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_ba1e075d", "result": "ok", "title": "【🟡朝活】めちゃ寝坊しました.............ｺﾞﾒﾝﾝ #Shorts #Vtuber 【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-02T22:44:47Z", "video_id": "xXMP1YCricM", "who": "arale"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-02T22:47:08Z", "tweet_id": "2128259691864338545", "via": "ingest", "who": "arale"}
