@@ -4793,6 +4793,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_217916656d",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "💜配信よてい💜\n12/2(水)21:30~ #アワーノーツ 配信\n\n🔗https://youtube.com/live/NplVpRdr73M?feature=share\n\n「きみはまるくん」ストーリーを読もう♪\nฅ∬꒰ ◠ ᴥ ◠꙳꒱♩♬\n＃みるみやこ",
+        "raw": "＃アワーノーツ きみはまるくん！\nストーリ読み配信ありゃとうございました📚🐶✨\n\nひとりで創作するんじゃなくて、ひとといっしょに音楽をつくっていこうと、己が決めたんやろがい❕\nがんばれ、アワみやこ～～～～❕\n\nฅ∬꒰ ◠ ᴥ ◠꙳꒱ﾎﾞｸﾊ ﾏﾙｸﾝ！\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2128132803779011051"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12월 2일에 새로운 스트리밍을 알리는 내용이며, 목록에 있는 12월 5일 방송(pv_1bd7b124)과는 관련이 없으므로 취소나 일정 변경이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-02T14:30:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
