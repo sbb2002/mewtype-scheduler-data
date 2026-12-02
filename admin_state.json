@@ -30,11 +30,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 miyako (NplVpRdr73M)",
-    "at": "2026-12-02T12:37:05Z",
+    "action": "본인 예고 나카마치 아라레 (❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/3(木) 6:30~┊#イ中田丁なう)",
+    "at": "2026-12-02T13:18:06Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "cebf6013e671260ead9e91a93d23204692548ec7",
+    "new_sha": "f428f68ab35a1a252d9ce474f5fb6322a4acb65b",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -117,7 +117,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-02T12:30:00Z",
+      "generated_at": "2026-12-02T12:37:05Z",
       "items": [
         {
           "actual_start": "2026-12-02T12:29:45Z",
@@ -125,7 +125,7 @@
           "assumed_live": false,
           "channel_key": "miyako",
           "collab_with": null,
-          "concurrent_viewers": 211,
+          "concurrent_viewers": 711,
           "expires_at": "2026-12-02T15:30:00Z",
           "first_seen": "2026-11-28T09:23:18Z",
           "host": null,
@@ -134,7 +134,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "game",
-          "last_updated": "2026-12-02T12:30:00Z",
+          "last_updated": "2026-12-02T12:37:05Z",
           "membership": false,
           "scheduled_start": "2026-12-02T12:30:00Z",
           "source": "api",
