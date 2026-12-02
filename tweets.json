@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:58:30Z",
+  "generated_at": "2026-12-02T08:55:33Z",
   "tweets": {
     "arale": [
       {
@@ -31,6 +31,20 @@
         "text": "おなかすいた...\n歌ってお話しした後ってお腹すくなぁ...😗",
         "text_ko": "배고파...\n노래하고 이야기하고 나면 배가 고프네...😗",
         "url": "https://x.com/i/status/2127788672678527045"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-04T08:53:09Z",
+        "handle": "arale_yumemita",
+        "id": "2128049820539793651",
+        "media": [],
+        "posted_at": "2026-12-02T08:53:09Z",
+        "quote": null,
+        "received_at": "2026-12-02T08:55:33Z",
+        "reply_to_id": null,
+        "text": "12月だから、18時なのにもう真っ暗だ……",
+        "text_ko": "12월이라서, 18시인데도 이미 완전 어두워……",
+        "url": "https://x.com/i/status/2128049820539793651"
       }
     ],
     "miyako": [
