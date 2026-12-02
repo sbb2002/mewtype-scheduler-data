@@ -4774,6 +4774,25 @@
       },
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_25e7cc4205",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/3(木) 6:30~┊#イ中田丁なう\n\n┊ 朝活 ┊いってらっしゃいでお見送り☀️\n\n🔗 縦型の為、URLは直前！",
+        "tag": "p#https://x.com/#1tweet-2128114519587389919"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12월 3일 06:30에 진행될 방송을 예고하고 있을 뿐, 기존에 안내된 방송을 취소하거나 일정 변경한다는 내용이 없기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-02T13:18:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
