@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:39:06Z",
+  "generated_at": "2026-12-02T13:18:06Z",
   "tweets": {
     "arale": [
       {
@@ -45,6 +45,22 @@
         "text": "12月だから、18時なのにもう真っ暗だ……",
         "text_ko": "12월이라서, 18시인데도 이미 완전 어두워……",
         "url": "https://x.com/i/status/2128049820539793651"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-04T13:10:14Z",
+        "handle": "arale_yumemita",
+        "id": "2128114519587389919",
+        "media": [
+          "https://pbs.twimg.com/media/HYiU4CFacAAQGoI.jpg"
+        ],
+        "posted_at": "2026-12-02T13:10:14Z",
+        "quote": null,
+        "received_at": "2026-12-02T13:18:06Z",
+        "reply_to_id": null,
+        "text": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/3(木) 6:30〜┊#イ中田丁なう\n\n┊ 朝活 ┊いってらっしゃいでお見送り☀️\n\n🔗 縦型の為、URLは直前！",
+        "text_ko": "❑ ━━━ 방송 예정━━━ ❑\n\n┊ 12/3(木) 6:30〜┊#イ中田丁なう\n\n┊ 아침 활동 ┊잘 다녀와~ 하고 배웅해요☀️\n\n🔗 세로형 때문에, URL은 직전!",
+        "url": "https://x.com/i/status/2128114519587389919"
       }
     ],
     "miyako": [
