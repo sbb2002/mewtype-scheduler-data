@@ -32,3 +32,6 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-02T22:47:27Z", "who": "仲町あられ"}
 {"candidates": 78, "detail": "candidates=78 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-02T22:50:02Z", "who": ""}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-02T23:00:02Z", "who": "group"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-02T23:48:19Z", "who": "xXMP1YCricM"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_ba1e075d", "result": "ok", "title": "【🟡朝活】めちゃ寝坊しました.............ｺﾞﾒﾝﾝ #Shorts #Vtuber 【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "end", "ts": "2026-12-02T23:48:19Z", "video_id": "xXMP1YCricM", "who": "arale"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · xXMP1YCricM · 예고 end", "flow": "websub", "merge_key": "websub-notify:xXMP1YCricM", "result": "ok", "title": "【🟡朝活】めちゃ寝坊しました.............ｺﾞﾒﾝﾝ #Shorts #Vtuber 【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-02T23:48:19Z", "video_id": "xXMP1YCricM", "who": "arale"}
