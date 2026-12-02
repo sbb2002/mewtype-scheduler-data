@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:43:06Z",
+  "generated_at": "2026-12-02T03:35:04Z",
   "tweets": {
     "arale": [
       {
@@ -143,6 +143,22 @@
         "text": "ぽっぽ〜♪\nぽのみなさん〜（＝ぽまえら）\n12月ですよ〜♪",
         "text_ko": "뽀뽀~♪\n뽀노 여러분~(=뽀마에라)\n12월이에요~♪",
         "url": "https://x.com/i/status/2127630072349925607"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-04T03:35:00Z",
+        "handle": "miyako_yumemita",
+        "id": "2127969758842855540",
+        "media": [
+          "https://pbs.twimg.com/media/HYgRMtJbYAAXuoF.jpg"
+        ],
+        "posted_at": "2026-12-02T03:35:00Z",
+        "quote": null,
+        "received_at": "2026-12-02T03:35:04Z",
+        "reply_to_id": null,
+        "text": "💜配信よてい💜\n12/2(水)21:30〜 #アワーノーツ 配信\n\n🔗https://youtube.com/live/NplVpRdr73M?feature=share\n\n「きみはまるくん」ストーリーを読もう♪\nฅ∬꒰ ◠ ᴥ ◠꙳꒱♩♬\n＃みるみやこ",
+        "text_ko": "💜방송 예정💜\n12/2(수)21:30〜 #아워노츠 방송\n\n🔗https://youtube.com/live/NplVpRdr73M?feature=share\n\n「키미와 마루쿤」스토리를 읽어보자♪\nฅ∬꒰ ◠ ᴥ ◠꙳꒱♩♬\n＃みるみやこ",
+        "url": "https://x.com/i/status/2127969758842855540"
       }
     ],
     "nonoka": [
