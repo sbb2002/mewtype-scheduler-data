@@ -65,3 +65,4 @@
 {"detail": "gap-fill · 2128104735387607249 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-02T12:39:06Z", "tweet_id": "2128104735387607249", "via": "ingest", "who": "yuno"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +10분 · 2128104259178971246", "flow": "tweet", "result": "ok", "ts": "2026-12-02T12:40:18Z", "tweet_id": "2128104259178971246", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-02T12:40:21Z", "who": "藤都子"}
+{"detail": "폰 늦게 도착 · 보충 뒤 +8분 · 2128104735387607249", "flow": "tweet", "result": "ok", "ts": "2026-12-02T12:40:18Z", "tweet_id": "2128104735387607249", "via": "ingest", "who": "yuno"}
