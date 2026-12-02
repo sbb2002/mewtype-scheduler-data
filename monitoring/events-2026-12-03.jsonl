@@ -29,3 +29,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_ba1e075d", "result": "ok", "title": "【🟡朝活】めちゃ寝坊しました.............ｺﾞﾒﾝﾝ #Shorts #Vtuber 【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-02T22:44:47Z", "video_id": "xXMP1YCricM", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-02T22:47:08Z", "tweet_id": "2128259691864338545", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill(자기 답글) · 2128259477464092712 · +0분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-02T22:47:06Z", "tweet_id": "2128259477464092712", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-02T22:47:27Z", "who": "仲町あられ"}
