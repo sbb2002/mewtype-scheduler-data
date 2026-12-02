@@ -44,3 +44,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-02T09:20:06Z", "tweet_id": "2128055933372878923", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-02T09:20:14Z", "who": "宮永ののか🐰🩹"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_6cd64192", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-02T09:30:03Z", "video_id": null, "who": "arale"}
+{"detail": "mode: added · 파싱 2건", "flow": "relay", "result": "ok", "ts": "2026-12-02T09:30:03Z", "via": "ingest", "who": ""}
