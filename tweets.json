@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:05:40Z",
+  "generated_at": "2026-12-03T13:09:06Z",
   "tweets": {
     "arale": [
       {
@@ -253,7 +253,7 @@
       },
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-05T13:05:32Z",
+        "expires_at": "2026-12-05T13:08:43Z",
         "handle": "nonoka_yumemita",
         "id": "2128475724910850386",
         "media": [
@@ -272,6 +272,20 @@
         "text": "みなさんの夏は、どうでしたか？\n\nののちゃんと一緒に、夏の思い出を日記に書きましょう。\n\n#ののらー にて、みなさんの夏、待ってます🎶",
         "text_ko": "여러분의 여름은 어땠나요?\n\n노노카와 함께 여름 추억을 일기에 써봐요.\n\n#ののらー 에서, 여러분의 여름 기다릴게요🎶",
         "url": "https://x.com/i/status/2128475724910850386"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-05T13:08:43Z",
+        "handle": "nonoka_yumemita",
+        "id": "2128476524118692298",
+        "media": [],
+        "posted_at": "2026-12-03T13:08:43Z",
+        "quote": null,
+        "received_at": "2026-12-03T13:09:06Z",
+        "reply_to_id": "2128475724910850386",
+        "text": "ののちゃんの夏はこちらから....👇\n\nやばい💦夏終わる💦たすけて💦 https://youtu.be/7yQn4lMvQjQ?si=pkBEtRAZ0zrqM1PB",
+        "text_ko": "노노카의 여름은 여기부터....👇\n\n미쳤어💦여름 끝나💦도와줘💦 https://youtu.be/7yQn4lMvQjQ?si=pkBEtRAZ0zrqM1PB",
+        "url": "https://x.com/i/status/2128476524118692298"
       }
     ],
     "ritsu": [
