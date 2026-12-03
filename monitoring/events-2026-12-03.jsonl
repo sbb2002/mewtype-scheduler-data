@@ -123,3 +123,4 @@
 {"detail": "banner mode: notice · 소식 none", "flow": "notice", "result": "ok", "ts": "2026-12-03T15:07:20Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-03T15:07:26Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "retweet skip: 폰 원문이 @ukyomigi 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-03T15:34:32Z", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-03T15:34:34Z", "who": "宮永ののか🐰🩹"}
