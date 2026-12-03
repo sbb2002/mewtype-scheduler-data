@@ -116,3 +116,4 @@
 {"candidates": 48, "detail": "candidates=48 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 101, "result": "ok", "ts": "2026-12-03T14:32:00Z", "who": ""}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-03T14:32:39Z", "who": "lzvf4jSNK6w"}
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_b08f5ba1", "result": "ok", "title": "【あい】おねだりパーティー開催中【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-03T14:32:39Z", "video_id": "lzvf4jSNK6w", "who": "yuno"}
+{"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-03T14:32:47Z", "who": "【あい】おねだりパーティー開催中【 #千石ユノ / #バンドリ 】"}
