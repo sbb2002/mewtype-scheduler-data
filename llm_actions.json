@@ -4677,6 +4677,63 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_66170eba23",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "配信ソフトが一生配信ボタンを押せずエラーになるため、今日の配信はおやすみとさせてください………😭😭😭！\n待っててくれたみんな、ごめんね……!!!!\nなぜなんだ！！？？？？？？？？？初めてのエラーでソフトと戦ってきます",
+        "tag": "p#https://x.com/#1tweet-2128462227040776341"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "‘오늘의 방송은 쉬겠습니다’라는 내용으로 오늘(12/03) 21:00에 예정된 방송을 취소한다고 명시하고 있다.",
+      "summary": "방송 취소 1건(취소됨 표시) — 12/03 21:00 【쫀득쫀득】峰月 뷰티 클리닉【미네츠키 리츠/",
+      "ts": "2026-12-03T12:13:24Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": "2026-12-03T12:00:00Z",
+            "assumed_live": false,
+            "channel_key": "ritsu",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-03T15:00:00Z",
+            "first_seen": "2026-12-03T04:43:46Z",
+            "host": null,
+            "id": "pv_236f6db1",
+            "info_at": null,
+            "info_source": "api",
+            "is_premiere": false,
+            "kind": "unknown",
+            "last_updated": "2026-12-03T11:40:00Z",
+            "membership": false,
+            "platform": null,
+            "scheduled_start": "2026-12-03T12:00:00Z",
+            "source": "api",
+            "src_url": "https://x.com/i/status/2128392424682914230",
+            "state": "watching",
+            "state_since": "2026-12-03T11:40:00Z",
+            "thumbnail": "https://i.ytimg.com/vi/ny5K3jBL4UM/maxresdefault.jpg?v=6b10f37d",
+            "time_tbd": false,
+            "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】",
+            "title_ko": "【쫀득쫀득】峰月 뷰티 클리닉【미네츠키 리츠/유메미타】",
+            "url": "https://www.youtube.com/watch?v=ny5K3jBL4UM",
+            "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+            "video_id": "ny5K3jBL4UM"
+          }
+        ],
+        "type": "restore_items",
+        "unsuppress": [
+          "https://www.youtube.com/watch?v=ny5K3jBL4UM"
+        ]
+      },
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
