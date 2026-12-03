@@ -128,20 +128,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-03T05:05:13Z",
-        "handle": "miyako_yumemita",
-        "id": "2127630072349925607",
-        "media": [],
-        "posted_at": "2026-12-01T05:05:13Z",
-        "quote": null,
-        "received_at": "2026-12-01T05:05:16Z",
-        "reply_to_id": null,
-        "text": "ぽっぽ〜♪\nぽのみなさん〜（＝ぽまえら）\n12月ですよ〜♪",
-        "text_ko": "뽀뽀~♪\n뽀노 여러분~(=뽀마에라)\n12월이에요~♪",
-        "url": "https://x.com/i/status/2127630072349925607"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-04T03:35:00Z",
         "handle": "miyako_yumemita",
         "id": "2127969758842855540",
