@@ -79,12 +79,18 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T11:40:00Z",
+  "generated_at": "2026-12-03T12:13:24Z",
   "items": [
     {
       "actual_start": null,
       "api_start_seen": "2026-12-03T12:00:00Z",
       "assumed_live": false,
+      "cancelled": {
+        "at": "2026-12-03T12:13:24Z",
+        "by": "tweet",
+        "tweet_id": "2128462227040776341",
+        "tweet_url": "https://x.com/i/status/2128462227040776341"
+      },
       "channel_key": "ritsu",
       "collab_with": null,
       "concurrent_viewers": null,
@@ -96,7 +102,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-03T11:40:00Z",
+      "last_updated": "2026-12-03T12:13:24Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-03T12:00:00Z",
