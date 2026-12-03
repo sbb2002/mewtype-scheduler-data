@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:55:06Z",
+  "generated_at": "2026-12-03T07:34:54Z",
   "tweets": {
     "arale": [
       {
@@ -407,6 +407,22 @@
         "text": "お花ありがとうございます！！！！！\nとても嬉しい！！！！！",
         "text_ko": "꽃 선물 고마워요!!!!!\n정말 기뻐요!!!!!",
         "url": "https://x.com/i/status/2128382350950289456"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-05T07:34:32Z",
+        "handle": "ritsu_yumemita",
+        "id": "2128392424682914230",
+        "media": [
+          "https://pbs.twimg.com/media/HYmRoNLb0AAv7kM.jpg"
+        ],
+        "posted_at": "2026-12-03T07:34:32Z",
+        "quote": null,
+        "received_at": "2026-12-03T07:34:54Z",
+        "reply_to_id": null,
+        "text": "【配信予定】\n🩵 ･･････････････････････ 🩵\n\n今夜21:00〜配信✩.*˚\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/ny5K3jBL4UM?si=zHTCa0c2wy8BsaDB\n\n🩵 ･･････････････････････ 🩵",
+        "text_ko": "【방송 예정】\n🩵 ･･････････････････････ 🩵\n\n오늘 밤 21:00~방송✩.*˚\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/ny5K3jBL4UM?si=zHTCa0c2wy8BsaDB\n\n🩵 ･･････････････････････ 🩵",
+        "url": "https://x.com/i/status/2128392424682914230"
       }
     ],
     "yuno": [
