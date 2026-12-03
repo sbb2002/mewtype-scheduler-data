@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T12:13:24Z",
+  "generated_at": "2026-12-03T13:55:55Z",
   "items": [
     {
       "actual_start": null,
@@ -217,11 +217,11 @@
       "first_seen": "2026-12-03T09:32:57Z",
       "host": null,
       "id": "pv_0481a194",
-      "info_at": "2026-12-03T09:32:57Z",
-      "info_source": "x-relay",
+      "info_at": "2026-12-03T13:49:37Z",
+      "info_source": "personal",
       "is_premiere": false,
       "kind": "talk",
-      "last_updated": "2026-12-03T09:32:57Z",
+      "last_updated": "2026-12-03T13:55:55Z",
       "membership": false,
       "needs_tl": false,
       "platform": null,
