@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T17:29:59Z",
+  "generated_at": "2026-12-03T17:30:05Z",
   "items": [
     {
       "actual_start": null,
@@ -133,7 +133,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-03T17:29:59Z",
+      "last_updated": "2026-12-03T17:30:05Z",
       "membership": false,
       "needs_tl": true,
       "platform": null,
@@ -141,7 +141,7 @@
       "source": "api",
       "state": "upcoming",
       "state_since": "2026-12-03T17:29:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/ubnk5-KkmwQ/maxresdefault.jpg?v=6b11a712",
+      "thumbnail": "https://i.ytimg.com/vi/ubnk5-KkmwQ/maxresdefault.jpg?v=6b11a716",
       "time_tbd": false,
       "title": "【🟡すやバラ歌枠】アコギで安眠へいざなーう♬【 仲町あられ / 夢限大みゅーたいぷ 】",
       "title_ko": null,
@@ -164,7 +164,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-03T17:29:59Z",
+      "last_updated": "2026-12-03T17:30:05Z",
       "membership": false,
       "scheduled_start": "2026-12-05T12:30:00Z",
       "source": "api",
@@ -193,7 +193,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-03T17:29:59Z",
+      "last_updated": "2026-12-03T17:30:05Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -223,7 +223,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-03T17:29:59Z",
+      "last_updated": "2026-12-03T17:30:05Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
