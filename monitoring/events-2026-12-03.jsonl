@@ -120,3 +120,4 @@
 {"candidates": 64, "detail": "candidates=64 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-03T14:40:02Z", "who": ""}
 {"action": "notify", "count": 1, "detail": "알림 수신 · fJBmf9H-EGE · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:fJBmf9H-EGE", "result": "ok", "title": "💜メン限 雑談💜みやこの部屋#15 【ゆめみた/藤都子】", "ts": "2026-12-03T14:46:32Z", "video_id": "fJBmf9H-EGE", "who": "miyako"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-03T15:00:03Z", "who": "group"}
+{"detail": "banner mode: notice · 소식 none", "flow": "notice", "result": "ok", "ts": "2026-12-03T15:07:20Z", "via": "ingest", "who": "bang_dream_on"}
