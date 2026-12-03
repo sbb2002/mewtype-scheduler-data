@@ -4658,6 +4658,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_512e053afe",
+      "input": {
+        "channel_key": "arale",
+        "raw": "ほ、ほんとにクリームパンできる人少ないんだ……",
+        "tag": "p#https://x.com/#1tweet-2128407720210715096"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 취소나 변경과 관련된 언급이 없고, 단순히 크림빵에 대한 감탄만을 표현하고 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-03T08:35:21Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
