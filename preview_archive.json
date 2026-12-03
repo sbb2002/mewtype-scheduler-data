@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:40:01Z",
+  "generated_at": "2026-12-03T00:20:00Z",
   "items": [
     {
       "actual_end": "2026-11-25T23:24:28Z",
@@ -538,6 +538,37 @@
       "title_ko": null,
       "url": null,
       "video_id": null
+    },
+    {
+      "actual_end": "2026-12-02T23:48:17Z",
+      "actual_start": "2026-12-02T22:44:33Z",
+      "api_start_seen": "2026-12-02T22:44:16Z",
+      "archived_at": "2026-12-03T00:20:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": 210,
+      "expires_at": "2026-12-03T01:44:16Z",
+      "first_seen": "2026-12-02T22:44:17Z",
+      "host": null,
+      "id": "pv_ba1e075d",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-03T00:20:00Z",
+      "membership": false,
+      "scheduled_start": "2026-12-02T22:44:16Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2128259477464092712",
+      "state": "out",
+      "state_since": "2026-12-03T00:20:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/xXMP1YCricM/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【🟡朝活】めちゃ寝坊しました.............ｺﾞﾒﾝﾝ #Shorts #Vtuber 【 仲町あられ / 夢限大みゅーたいぷ 】",
+      "title_ko": "【🟡아침 활동】완전 늦잠 잤어요.............미안해 #Shorts #Vtuber 【 나카마치 아라레 / 무겐다이 뮤타입 】",
+      "url": "https://www.youtube.com/watch?v=xXMP1YCricM",
+      "video_id": "xXMP1YCricM"
     }
   ]
 }
