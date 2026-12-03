@@ -4,20 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-03T15:35:26Z",
-        "handle": "arale_yumemita",
-        "id": "2127788672678527045",
-        "media": [],
-        "posted_at": "2026-12-01T15:35:26Z",
-        "quote": null,
-        "received_at": "2026-12-01T15:43:06Z",
-        "reply_to_id": null,
-        "text": "おなかすいた...\n歌ってお話しした後ってお腹すくなぁ...😗",
-        "text_ko": "배고파...\n노래하고 이야기하고 나면 배가 고프네...😗",
-        "url": "https://x.com/i/status/2127788672678527045"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-04T08:53:09Z",
         "handle": "arale_yumemita",
         "id": "2128049820539793651",
@@ -324,26 +310,6 @@
         "text": "#アニメスタいしかわ\nありがとうございました！！！\n公開生アフレコ！初めての経験で、ドキドキしましたがとっても楽しかったな…！\n盛りだくさんのトークショーでした…🌸\nお渡し会も、イベントも楽しすぎる！\n今日はドーナツヘアでした₍  .  ̫. ₎◞🪄",
         "text_ko": "#アニメスタいしか와\n감사합니다!!!\n공개 생아프레코! 처음 경험이라 설렜지만 정말 재밌었어요…!\n알찬 토크쇼였어요…🌸\n전달회도, 이벤트도 너무 재밌었어요!\n오늘은 도넛 머리였어요₍  .  ̫. ₎◞🪄",
         "url": "https://x.com/i/status/2127000835913912405"
-      },
-      {
-        "channel_key": "ritsu",
-        "expires_at": "2026-12-03T14:01:06Z",
-        "handle": "ritsu_yumemita",
-        "id": "2127764932737515618",
-        "media": [],
-        "posted_at": "2026-12-01T14:01:06Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HYcDaHHasAAZWbi.jpg"
-          ],
-          "text": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜23:00~ \n歌枠and雑談andグッズ紹介🧸\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/ehCNtofdioQ?si=7prig2j5vLn5bH_d\n\n🩵 ･･････････････････････ 🩵",
-          "text_ko": "【방송 예정】 \n🩵 ･･････････････････････ 🩵 \n\n오늘 밤 23:00~ \n노래 방송and잡담and굿즈 소개🧸\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/ehCNtofdioQ?si=7prig2j5vLn5bH_d\n\n🩵 ･･････････････････････ 🩵"
-        },
-        "received_at": "2026-12-01T14:01:09Z",
-        "reply_to_id": null,
-        "text": "ﾊｼﾞﾒﾏｽ！",
-        "text_ko": "시작합니다!",
-        "url": "https://x.com/i/status/2127764932737515618"
       },
       {
         "channel_key": "ritsu",
