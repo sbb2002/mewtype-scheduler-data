@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:12:11Z",
+  "generated_at": "2026-12-03T02:22:29Z",
   "tweets": {
     "arale": [
       {
@@ -265,6 +265,20 @@
         "text": "カリカリ梅ってほんとにおいしい‼️😍",
         "text_ko": "바삭한 매실 진짜 맛있다‼️😍",
         "url": "https://x.com/i/status/2128310542154821778"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-05T02:16:39Z",
+        "handle": "nonoka_yumemita",
+        "id": "2128312426156446203",
+        "media": [],
+        "posted_at": "2026-12-03T02:16:39Z",
+        "quote": null,
+        "received_at": "2026-12-03T02:22:29Z",
+        "reply_to_id": null,
+        "text": "あられちゃんのクリームパンみたいなあしも人気になって、いいねが700くらいふえてる",
+        "text_ko": "아라레짱의 크림빵 같은 발도 인기가 생겨서, 좋아요가 700 정도 늘었어",
+        "url": "https://x.com/i/status/2128312426156446203"
       }
     ],
     "ritsu": [
