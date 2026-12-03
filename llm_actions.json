@@ -4639,6 +4639,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_327f1e18a5",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜21:00~配信✩.*˚\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/ny5K3jBL4UM?si=zHTCa0c2wy8BsaDB\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2128392424682914230"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 21:00에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-03T07:34:54Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
