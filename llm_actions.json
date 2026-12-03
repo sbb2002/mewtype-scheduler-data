@@ -4581,6 +4581,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5ed4ac461e",
+      "input": {
+        "channel_key": "arale",
+        "raw": "乱視がとてもひどくなっていた……",
+        "tag": "p#https://x.com/#1tweet-2128361182906204574"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 시력 문제에 대한 언급만 포함하고 있어 방송 취소나 일정 변경과 관련된 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-03T05:33:33Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
