@@ -4734,6 +4734,26 @@
       },
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_48b18bb9be",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "＼バースデーグッズ 本日受付終了📢／\n\n💖千石ユノ バースデーグッズ2026💖\n\n描き下ろしイラストを使用した特製グッズが\nブシロード オンラインストアにて受注販売中✨\n\n⏰受付期間：本日23:59まで\n\n🛒ご購入はこちら\nhttps://bushiroad-store.com/collections/yuno-birthday2026\n\n#バンドリ #ゆめみた",
+        "raw": "【だいじ おしらせ】\nユノちゃんバースデーグッズ2026のご予約は今日まで！！！\n\n受注生産なので、予約を逃すと今年のBDゆのちゃんには二度と…😢\n\nみんなのお迎え、待ってます！",
+        "tag": "p#https://x.com/#1tweet-2128485112459538699"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 생일 굿즈 예약 종료 안내이며 방송 일정에 대한 언급이 없으므로 취소·변경이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-03T13:52:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
