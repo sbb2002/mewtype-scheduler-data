@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T00:20:00Z",
+  "generated_at": "2026-12-03T04:00:01Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-03T00:20:00Z",
+      "last_updated": "2026-12-03T04:00:01Z",
       "membership": false,
       "scheduled_start": "2026-12-05T12:30:00Z",
       "source": "api",
@@ -107,6 +107,7 @@
       "title": "【Refind Self: 性格診断ゲーム】3年ぶり再診断❕人は変わるものなのか❔【ゆめみた/藤都子】",
       "title_ko": "【Refind Self: 성격 진단 게임】3년 만에 재진단❕사람은 변하는 걸까❔【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=vVxrmkNpRP8",
+      "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "vVxrmkNpRP8"
     },
     {
@@ -124,7 +125,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-03T00:20:00Z",
+      "last_updated": "2026-12-03T04:00:01Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -136,6 +137,7 @@
       "title": "🌟ライブ開催🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026年12月24日(木)　@大手町三井ホール",
       "title_ko": "🌟라이브 개최🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026년 12월 24일(목)　@오오테마치 미쓰이 홀",
       "url": "https://www.youtube.com/watch?v=h31Mi6AS7a0",
+      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "h31Mi6AS7a0"
     },
     {
@@ -153,7 +155,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-03T00:20:00Z",
+      "last_updated": "2026-12-03T04:00:01Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -164,6 +166,7 @@
       "title": "🖤YUNO's free chat🩷",
       "title_ko": "🖤YUNO의 자유 채팅🩷",
       "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
+      "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "ZZMwYj6PM9o"
     }
   ]
