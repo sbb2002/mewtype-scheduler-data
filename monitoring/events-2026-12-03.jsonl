@@ -118,3 +118,4 @@
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_b08f5ba1", "result": "ok", "title": "【あい】おねだりパーティー開催中【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-03T14:32:39Z", "video_id": "lzvf4jSNK6w", "who": "yuno"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-03T14:32:47Z", "who": "【あい】おねだりパーティー開催中【 #千石ユノ / #バンドリ 】"}
 {"candidates": 64, "detail": "candidates=64 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-03T14:40:02Z", "who": ""}
+{"action": "notify", "count": 1, "detail": "알림 수신 · fJBmf9H-EGE · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:fJBmf9H-EGE", "result": "ok", "title": "💜メン限 雑談💜みやこの部屋#15 【ゆめみた/藤都子】", "ts": "2026-12-03T14:46:32Z", "video_id": "fJBmf9H-EGE", "who": "miyako"}
