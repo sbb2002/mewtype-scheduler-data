@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:13:12Z",
+  "generated_at": "2026-12-03T06:55:06Z",
   "tweets": {
     "arale": [
       {
@@ -305,6 +305,22 @@
     "ritsu": [
       {
         "channel_key": "ritsu",
+        "expires_at": "2026-12-05T06:54:30Z",
+        "handle": "ritsu_yumemita",
+        "id": "2127000835913912405",
+        "media": [
+          "https://pbs.twimg.com/media/HYSf-YxbsAE3GcT.jpg"
+        ],
+        "posted_at": "2026-11-29T11:24:51Z",
+        "quote": null,
+        "received_at": "2026-11-29T11:25:14Z",
+        "reply_to_id": null,
+        "text": "#アニメスタいしかわ\nありがとうございました！！！\n公開生アフレコ！初めての経験で、ドキドキしましたがとっても楽しかったな…！\n盛りだくさんのトークショーでした…🌸\nお渡し会も、イベントも楽しすぎる！\n今日はドーナツヘアでした₍  .  ̫. ₎◞🪄",
+        "text_ko": "#アニメスタいしか와\n감사합니다!!!\n공개 생아프레코! 처음 경험이라 설렜지만 정말 재밌었어요…!\n알찬 토크쇼였어요…🌸\n전달회도, 이벤트도 너무 재밌었어요!\n오늘은 도넛 머리였어요₍  .  ̫. ₎◞🪄",
+        "url": "https://x.com/i/status/2127000835913912405"
+      },
+      {
+        "channel_key": "ritsu",
         "expires_at": "2026-12-03T07:56:12Z",
         "handle": "ritsu_yumemita",
         "id": "2127673100229828622",
@@ -374,6 +390,23 @@
         "text": "#パルワールドカードゲーム\nありがとうございました！\n今回のイラストクイズ、画伯2人の力が発揮されました₍  .  ̫. ₎◞🪄\n今週末のイベントもたのしみです！！！\n遊びに来てくださいねっ！！！",
         "text_ko": "#パルワールドカードゲーム\n감사합니다!\n이번 일러스트 퀴즈, 화백 두 사람의 힘이 발휘되었습니다₍  .  ̫. ₎◞🪄\n이번 주말 이벤트도 기대됩니다!!!\n놀러 와 주세요!!!",
         "url": "https://x.com/i/status/2128139921445757143"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-05T06:54:30Z",
+        "handle": "ritsu_yumemita",
+        "id": "2128382350950289456",
+        "media": [
+          "https://pbs.twimg.com/media/HYmIdzUbkAA4iog.jpg",
+          "https://pbs.twimg.com/media/HYmIdz8b0AAk48I.jpg"
+        ],
+        "posted_at": "2026-12-03T06:54:30Z",
+        "quote": null,
+        "received_at": "2026-12-03T06:55:06Z",
+        "reply_to_id": "2127000835913912405",
+        "text": "お花ありがとうございます！！！！！\nとても嬉しい！！！！！",
+        "text_ko": "꽃 선물 고마워요!!!!!\n정말 기뻐요!!!!!",
+        "url": "https://x.com/i/status/2128382350950289456"
       }
     ],
     "yuno": [
