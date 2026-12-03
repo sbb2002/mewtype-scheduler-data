@@ -102,3 +102,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-03T13:05:40Z", "tweet_id": "2128475724910850386", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-03T13:05:52Z", "who": "宮永ののか🐰🩹"}
 {"detail": "gap-fill(자기 답글) · 2128476524118692298 · +0분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-03T13:09:06Z", "tweet_id": "2128476524118692298", "via": "ingest", "who": "nonoka"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-03T13:40:56Z", "tweet_id": "2128484372282298626", "via": "ingest", "who": "ritsu"}
