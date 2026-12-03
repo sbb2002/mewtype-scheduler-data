@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:34:54Z",
+  "generated_at": "2026-12-03T08:35:21Z",
   "tweets": {
     "arale": [
       {
@@ -144,6 +144,20 @@
         "text": "みんながみんな、こんな風に足の指畳めないらしい…？\nちなみに、ﾏﾏ町は同じように出来てたよ✊",
         "text_ko": "모두가 다, 이렇게 발가락을 접을 수 없대…? 참고로, 마마마치는 똑같이 할 수 있었어✊",
         "url": "https://x.com/i/status/2128370984474620394"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-05T08:35:19Z",
+        "handle": "arale_yumemita",
+        "id": "2128407720210715096",
+        "media": [],
+        "posted_at": "2026-12-03T08:35:19Z",
+        "quote": null,
+        "received_at": "2026-12-03T08:35:21Z",
+        "reply_to_id": null,
+        "text": "ほ、ほんとにクリームパンできる人少ないんだ……",
+        "text_ko": "흐, 진짜 크림빵 할 수 있는 사람 적다……",
+        "url": "https://x.com/i/status/2128407720210715096"
       }
     ],
     "miyako": [
