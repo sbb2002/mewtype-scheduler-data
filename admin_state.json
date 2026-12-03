@@ -30,11 +30,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 arale (xXMP1YCricM)",
-    "at": "2026-12-02T22:47:08Z",
+    "action": "URL 확정 예고 ritsu (ny5K3jBL4UM)",
+    "at": "2026-12-03T07:34:54Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "694fa4537090ebec510bf4780f7375a7676cd007",
+    "new_sha": "bc67fff9a8870e011c9abc81c1b03c07eb22ca9b",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -117,37 +117,37 @@
           ]
         }
       },
-      "generated_at": "2026-12-02T22:47:06Z",
+      "generated_at": "2026-12-03T04:50:01Z",
       "items": [
         {
-          "actual_start": "2026-12-02T22:44:33Z",
-          "api_start_seen": "2026-12-02T22:44:16Z",
+          "actual_start": null,
+          "api_start_seen": "2026-12-03T12:00:00Z",
           "assumed_live": false,
-          "channel_key": "arale",
+          "channel_key": "ritsu",
           "collab_with": null,
-          "concurrent_viewers": 210,
-          "expires_at": "2026-12-03T01:44:16Z",
-          "first_seen": "2026-12-02T22:44:17Z",
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-03T15:00:00Z",
+          "first_seen": "2026-12-03T04:43:46Z",
           "host": null,
-          "id": "pv_ba1e075d",
+          "id": "pv_236f6db1",
           "info_at": null,
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-02T22:47:06Z",
+          "last_updated": "2026-12-03T04:50:01Z",
           "membership": false,
-          "needs_tl": true,
-          "scheduled_start": "2026-12-02T22:44:16Z",
+          "platform": null,
+          "scheduled_start": "2026-12-03T12:00:00Z",
           "source": "api",
-          "src_url": "https://x.com/i/status/2128259477464092712",
-          "state": "live",
-          "state_since": "2026-12-02T22:44:47Z",
-          "thumbnail": "https://i.ytimg.com/vi/xXMP1YCricM/maxresdefault.jpg?v=6b109f42",
+          "state": "upcoming",
+          "state_since": "2026-12-03T04:43:46Z",
+          "thumbnail": "https://i.ytimg.com/vi/ny5K3jBL4UM/maxresdefault.jpg?v=6b10f37d",
           "time_tbd": false,
-          "title": "【🟡朝活】めちゃ寝坊しました.............ｺﾞﾒﾝﾝ #Shorts #Vtuber 【 仲町あられ / 夢限大みゅーたいぷ 】",
-          "title_ko": null,
-          "url": "https://www.youtube.com/watch?v=xXMP1YCricM",
-          "video_id": "xXMP1YCricM"
+          "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】",
+          "title_ko": "【쫀득쫀득】峰月 뷰티 클리닉【미네츠키 리츠/유메미타】",
+          "url": "https://www.youtube.com/watch?v=ny5K3jBL4UM",
+          "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+          "video_id": "ny5K3jBL4UM"
         },
         {
           "actual_start": null,
@@ -164,7 +164,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-02T22:44:47Z",
+          "last_updated": "2026-12-03T04:50:01Z",
           "membership": false,
           "scheduled_start": "2026-12-05T12:30:00Z",
           "source": "api",
@@ -175,6 +175,7 @@
           "title": "【Refind Self: 性格診断ゲーム】3年ぶり再診断❕人は変わるものなのか❔【ゆめみた/藤都子】",
           "title_ko": "【Refind Self: 성격 진단 게임】3년 만에 재진단❕사람은 변하는 걸까❔【유메미타/후지 미야코】",
           "url": "https://www.youtube.com/watch?v=vVxrmkNpRP8",
+          "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
           "video_id": "vVxrmkNpRP8"
         },
         {
@@ -192,7 +193,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-02T22:44:47Z",
+          "last_updated": "2026-12-03T04:50:01Z",
           "membership": false,
           "needs_tl": false,
           "scheduled_start": "2026-12-24T14:59:00Z",
@@ -204,6 +205,7 @@
           "title": "🌟ライブ開催🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026年12月24日(木)　@大手町三井ホール",
           "title_ko": "🌟라이브 개최🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026년 12월 24일(목)　@오오테마치 미쓰이 홀",
           "url": "https://www.youtube.com/watch?v=h31Mi6AS7a0",
+          "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
           "video_id": "h31Mi6AS7a0"
         },
         {
@@ -221,7 +223,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-02T22:44:47Z",
+          "last_updated": "2026-12-03T04:50:01Z",
           "membership": false,
           "scheduled_start": "2028-01-01T14:30:00Z",
           "source": "api",
@@ -232,6 +234,7 @@
           "title": "🖤YUNO's free chat🩷",
           "title_ko": "🖤YUNO의 자유 채팅🩷",
           "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
+          "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
           "video_id": "ZZMwYj6PM9o"
         }
       ]
