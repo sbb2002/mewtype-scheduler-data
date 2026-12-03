@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:13:24Z",
+  "generated_at": "2026-12-03T13:05:40Z",
   "tweets": {
     "arale": [
       {
@@ -314,6 +314,28 @@
         "text": "あられちゃんのクリームパンみたいなあしも人気になって、いいねが700くらいふえてる",
         "text_ko": "아라레짱의 크림빵 같은 발도 인기가 생겨서, 좋아요가 700 정도 늘었어",
         "url": "https://x.com/i/status/2128312426156446203"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-05T13:05:32Z",
+        "handle": "nonoka_yumemita",
+        "id": "2128475724910850386",
+        "media": [
+          "https://pbs.twimg.com/media/HYndY_-awAAr53b.jpg"
+        ],
+        "posted_at": "2026-12-03T13:05:32Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HYNhRXrbQAA_YR_.jpg"
+          ],
+          "text": "♡🐰動画投稿🩹♡\n\n君と夏のおわり\n将来の夢\n大きな希望\nわすれない\n\nやばい💦夏終わる💦たすけて💦\nhttps://youtu.be/7yQn4lMvQjQ",
+          "text_ko": "♡🐰동영상 업로드🩹♡\n\n너와 여름의 끝\n앞으로의 꿈\n큰 희망\n잊지 않을게\n\n대박💦여름 끝나💦도와줘💦\nhttps://youtu.be/7yQn4lMvQjQ"
+        },
+        "received_at": "2026-12-03T13:05:40Z",
+        "reply_to_id": null,
+        "text": "みなさんの夏は、どうでしたか？\n\nののちゃんと一緒に、夏の思い出を日記に書きましょう。\n\n#ののらー にて、みなさんの夏、待ってます🎶",
+        "text_ko": "여러분의 여름은 어땠나요?\n\n노노카와 함께 여름 추억을 일기에 써봐요.\n\n#ののらー 에서, 여러분의 여름 기다릴게요🎶",
+        "url": "https://x.com/i/status/2128475724910850386"
       }
     ],
     "ritsu": [
