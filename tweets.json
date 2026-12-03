@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:33:33Z",
+  "generated_at": "2026-12-03T06:13:12Z",
   "tweets": {
     "arale": [
       {
@@ -123,6 +123,27 @@
         "text": "乱視がとてもひどくなっていた……",
         "text_ko": "난시가 너무 심해졌어……",
         "url": "https://x.com/i/status/2128361182906204574"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-05T06:09:20Z",
+        "handle": "arale_yumemita",
+        "id": "2128370984474620394",
+        "media": [],
+        "posted_at": "2026-12-03T06:09:20Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/GPP6OcEbgAEKjpA.jpg",
+            "https://pbs.twimg.com/media/GPP6OcCa0AAhrM_.jpg"
+          ],
+          "text": "あられちゃんのクリームパンみたいなあしやばいしぬ",
+          "text_ko": "아라레짱의 크림빵 같은 발이 위험해서 죽겠어"
+        },
+        "received_at": "2026-12-03T06:13:12Z",
+        "reply_to_id": null,
+        "text": "みんながみんな、こんな風に足の指畳めないらしい…？\nちなみに、ﾏﾏ町は同じように出来てたよ✊",
+        "text_ko": "모두가 다, 이렇게 발가락을 접을 수 없대…? 참고로, 마마마치는 똑같이 할 수 있었어✊",
+        "url": "https://x.com/i/status/2128370984474620394"
       }
     ],
     "miyako": [
