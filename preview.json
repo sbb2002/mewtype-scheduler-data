@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T14:32:39Z",
+  "generated_at": "2026-12-03T14:40:02Z",
   "items": [
     {
       "actual_start": "2026-12-03T14:32:34Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-03T14:32:39Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-03T14:30:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/lzvf4jSNK6w/maxresdefault.jpg?v=6b117ccf",
       "time_tbd": false,
       "title": "【あい】おねだりパーティー開催中【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【아이】오네다리 파티 진행 중【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=lzvf4jSNK6w",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "lzvf4jSNK6w"
