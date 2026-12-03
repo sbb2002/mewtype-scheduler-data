@@ -30,11 +30,11 @@
     }
   ],
   "undo": {
-    "action": "ingest 夢限大みゅーたいぷ",
-    "at": "2026-12-03T09:32:57Z",
+    "action": "ritsu 방송 취소(LLM)",
+    "at": "2026-12-03T12:13:24Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "8a9458908ca2caa9a225c54b6b38090b433b8e07",
+    "new_sha": "ddac063b073101b9b62af87097074d9cf7961c2d",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -117,7 +117,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-03T07:34:54Z",
+      "generated_at": "2026-12-03T11:40:00Z",
       "items": [
         {
           "actual_start": null,
@@ -133,15 +133,15 @@
           "info_at": null,
           "info_source": "api",
           "is_premiere": false,
-          "kind": null,
-          "last_updated": "2026-12-03T07:34:54Z",
+          "kind": "unknown",
+          "last_updated": "2026-12-03T11:40:00Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-03T12:00:00Z",
           "source": "api",
           "src_url": "https://x.com/i/status/2128392424682914230",
-          "state": "upcoming",
-          "state_since": "2026-12-03T04:43:46Z",
+          "state": "watching",
+          "state_since": "2026-12-03T11:40:00Z",
           "thumbnail": "https://i.ytimg.com/vi/ny5K3jBL4UM/maxresdefault.jpg?v=6b10f37d",
           "time_tbd": false,
           "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】",
@@ -165,7 +165,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-03T04:50:01Z",
+          "last_updated": "2026-12-03T11:40:00Z",
           "membership": false,
           "scheduled_start": "2026-12-05T12:30:00Z",
           "source": "api",
@@ -194,7 +194,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-03T04:50:01Z",
+          "last_updated": "2026-12-03T11:40:00Z",
           "membership": false,
           "needs_tl": false,
           "scheduled_start": "2026-12-24T14:59:00Z",
@@ -224,7 +224,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-03T04:50:01Z",
+          "last_updated": "2026-12-03T11:40:00Z",
           "membership": false,
           "scheduled_start": "2028-01-01T14:30:00Z",
           "source": "api",
@@ -237,6 +237,37 @@
           "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
           "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
           "video_id": "ZZMwYj6PM9o"
+        },
+        {
+          "actual_start": null,
+          "api_start_seen": null,
+          "assumed_live": false,
+          "channel_key": "yuno",
+          "collab_with": null,
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-03T17:30:00Z",
+          "first_seen": "2026-12-03T09:32:57Z",
+          "host": null,
+          "id": "pv_0481a194",
+          "info_at": "2026-12-03T09:32:57Z",
+          "info_source": "x-relay",
+          "is_premiere": false,
+          "kind": "talk",
+          "last_updated": "2026-12-03T09:32:57Z",
+          "membership": false,
+          "needs_tl": false,
+          "platform": null,
+          "scheduled_start": "2026-12-03T14:30:00Z",
+          "source": "x-relay",
+          "src_url": "https://x.com/i/status/2128421487291867355",
+          "state": "announced",
+          "state_since": "2026-12-03T09:32:57Z",
+          "thumbnail": null,
+          "time_tbd": false,
+          "title": null,
+          "title_ko": null,
+          "url": null,
+          "video_id": null
         }
       ]
     }
