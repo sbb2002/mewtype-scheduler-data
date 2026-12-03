@@ -48,3 +48,4 @@
 {"detail": "broadcast-change none · 게시물은 2026년 12월 배포 일정과 해시태그를 알리는 내용이며, 기존에 알려진 방송(pv_2602679a)의 취소나 시간 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-03T02:46:06Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill · 2128318043583590408 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-03T02:46:06Z", "tweet_id": "2128318043583590408", "via": "ingest", "who": "yuno"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +9분 · 2128318043583590408", "flow": "tweet", "result": "ok", "ts": "2026-12-03T02:48:16Z", "tweet_id": "2128318043583590408", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-03T02:48:19Z", "who": "千石ユノ"}
