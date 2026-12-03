@@ -4754,6 +4754,60 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_68ed3f0cf4",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/3 23:30～ 雑談\n\n今日はみんなに『おねだり』しよっと\n\nところでみんなは音殺して歩くのが癖になってたりする？",
+        "tag": "p#https://x.com/#1tweet-2128486817804767619"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "‘配信のおしらせ’와 구체적인 날짜·시각이 포함되어 있어 향후 방송 예고임을 확인했습니다. (근거: 「12/3 23:30～ 雑談」)",
+      "summary": "본인 예고로 등록 — 23:30 JST · 〈配信のおしらせ〉\n12/3 23:30～ 雑談\n\n今日はみんなに『おねだり』し",
+      "ts": "2026-12-03T13:55:55Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "yuno",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-03T17:30:00Z",
+            "first_seen": "2026-12-03T09:32:57Z",
+            "host": null,
+            "id": "pv_0481a194",
+            "info_at": "2026-12-03T09:32:57Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "talk",
+            "last_updated": "2026-12-03T09:32:57Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-03T14:30:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2128421487291867355",
+            "state": "announced",
+            "state_since": "2026-12-03T09:32:57Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
