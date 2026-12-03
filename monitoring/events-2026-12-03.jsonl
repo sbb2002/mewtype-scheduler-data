@@ -107,3 +107,4 @@
 {"detail": "broadcast-change none · 게시물은 생일 굿즈 예약 종료 안내이며 방송 일정에 대한 언급이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-03T13:52:06Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill · 2128485112459538699 · +9분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-03T13:52:06Z", "tweet_id": "2128485112459538699", "via": "ingest", "who": "yuno"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +13분 · 2128485112459538699", "flow": "tweet", "result": "ok", "ts": "2026-12-03T13:55:55Z", "tweet_id": "2128485112459538699", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-03T13:55:58Z", "who": "千石ユノ"}
