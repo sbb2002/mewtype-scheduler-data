@@ -4562,6 +4562,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_af2341fa41",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "【2026年12月 配信スケジュール】   \n\n#バンドリ！ #夢限大みゅーたいぷ \nDJ & Mp. 千石ユノです🖤🩷  \n\nエゴサ▶︎ #みてユノ\n配信▶︎ #ユノの生存報告\nFA▶︎ #ユノ展\nVG▶︎ #ユノちとヴァンガード \n\nYouTube : https://youtube.com/@yuno_yumemita",
+        "tag": "p#https://x.com/#1tweet-2128318043583590408"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 2026년 12월 배포 일정과 해시태그를 알리는 내용이며, 기존에 알려진 방송(pv_2602679a)의 취소나 시간 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-03T02:46:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
