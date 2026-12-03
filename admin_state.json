@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "ritsu 방송 취소(LLM)",
-    "at": "2026-12-03T12:13:24Z",
+    "action": "본인 예고 센고쿠 유노 (〈配信のおしらせ〉\n12/3 23:30～ 雑談\n\n今日はみんなに『おねだり』し)",
+    "at": "2026-12-03T13:55:55Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "ddac063b073101b9b62af87097074d9cf7961c2d",
+    "new_sha": "e7f676afe894c563118db127d84299c0bbb4708c",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,12 +121,18 @@
           ]
         }
       },
-      "generated_at": "2026-12-03T11:40:00Z",
+      "generated_at": "2026-12-03T12:13:24Z",
       "items": [
         {
           "actual_start": null,
           "api_start_seen": "2026-12-03T12:00:00Z",
           "assumed_live": false,
+          "cancelled": {
+            "at": "2026-12-03T12:13:24Z",
+            "by": "tweet",
+            "tweet_id": "2128462227040776341",
+            "tweet_url": "https://x.com/i/status/2128462227040776341"
+          },
           "channel_key": "ritsu",
           "collab_with": null,
           "concurrent_viewers": null,
@@ -138,7 +144,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "unknown",
-          "last_updated": "2026-12-03T11:40:00Z",
+          "last_updated": "2026-12-03T12:13:24Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-03T12:00:00Z",
