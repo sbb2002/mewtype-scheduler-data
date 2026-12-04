@@ -5001,6 +5001,61 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9e646b3ddb",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "今日の配信、パソコンと格闘中になりましておやすみになりますごめんね( ; ; )！！！！！！！！！！！！！！！！！！！！！！！謎エラーすぎるためちょっと土日のあいだになんとかします！！！！！！！！！！！！！！！！！！！！！！！！！",
+        "tag": "p#https://x.com/#1tweet-2128840025718796375"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "‘오늘의配信…おやすみになります’이라는 표현으로 오늘(12/04) 방송을 취소한다고 알리고 있다.",
+      "summary": "방송 취소 1건(취소됨 표시) — 12/04 23:00 ",
+      "ts": "2026-12-04T13:18:57Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "ritsu",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-04T17:00:00Z",
+            "first_seen": "2026-12-04T09:31:26Z",
+            "host": null,
+            "id": "pv_0e478cc1",
+            "info_at": "2026-12-04T09:31:26Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "unknown",
+            "last_updated": "2026-12-04T12:53:07Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-04T14:00:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2128783870363308504",
+            "state": "announced",
+            "state_since": "2026-12-04T09:31:26Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "restore_items",
+        "unsuppress": []
+      },
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
