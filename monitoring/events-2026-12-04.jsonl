@@ -24,3 +24,4 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T02:26:03Z", "who": "仲町あられ"}
 {"detail": "retweet skip: 폰 원문이 @Ria_Yakushiji 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-04T02:25:57Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T02:26:07Z", "who": "千石ユノ"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T02:25:57Z", "tweet_id": "2128676630361182226", "via": "ingest", "who": "yuno"}
