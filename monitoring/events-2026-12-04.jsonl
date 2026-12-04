@@ -106,3 +106,4 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T14:02:02Z", "who": "仲町あられ"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +17분 · 2128847940584370558", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:01:58Z", "tweet_id": "2128847940584370558", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T14:02:10Z", "who": "宮永ののか🐰🩹"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:05:38Z", "tweet_id": "2128853229324955746", "via": "ingest", "who": "ritsu"}
