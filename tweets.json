@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:52:06Z",
+  "generated_at": "2026-12-04T13:54:07Z",
   "tweets": {
     "arale": [
       {
@@ -128,6 +128,22 @@
         "text": "おはようございます☀️ﾊｻﾞｽｯ\n新しいメガネ作った！！！👓✨️",
         "text_ko": "좋은 아침이에요☀️하자스 새 안경 만들었어요!!!👓✨️",
         "url": "https://x.com/i/status/2128673340902838417"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-06T13:46:46Z",
+        "handle": "arale_yumemita",
+        "id": "2128848489102925978",
+        "media": [
+          "https://pbs.twimg.com/media/HYswarkasAA_9CO.jpg"
+        ],
+        "posted_at": "2026-12-04T13:46:46Z",
+        "quote": null,
+        "received_at": "2026-12-04T13:54:07Z",
+        "reply_to_id": null,
+        "text": "❑ ━━━ 配信予定 ━━━ ❑\n\n┊ 12/4(金) 23:30〜┊#イ中田丁なう\n\n┊ すやバラ歌枠 ┊アコギでお届け安眠♬\n\n🔗 https://www.youtube.com/live/ubnk5-KkmwQ",
+        "text_ko": "❑ ━━━ 방송 예정 ━━━ ❑\n\n┊ 12/4(금) 23:30〜┊#イ中田丁なう\n\n┊ 수야바라 노래 방송 ┊어쿠스틱 기타로 전해드리는 숙면♬\n\n🔗 https://www.youtube.com/live/ubnk5-KkmwQ",
+        "url": "https://x.com/i/status/2128848489102925978"
       }
     ],
     "miyako": [
