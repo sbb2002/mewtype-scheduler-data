@@ -4862,7 +4862,13 @@
         "type": "restore_items",
         "unsuppress": []
       },
-      "undone": null,
+      "undone": {
+        "applied": [
+          "취소 표시 해제 ritsu  12/04 23:00"
+        ],
+        "at": "2026-12-04T12:53:07Z",
+        "skipped": []
+      },
       "who": "ritsu"
     },
     {
