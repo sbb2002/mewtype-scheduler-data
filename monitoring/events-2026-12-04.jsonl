@@ -118,3 +118,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_cbf39cfd", "result": "ok", "title": "【🟡すやバラ歌枠】アコギで安眠へいざなーう♬【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-04T14:36:17Z", "video_id": "ubnk5-KkmwQ", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:37:24Z", "tweet_id": "2128861225882976732", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물이 현재 방송 시작을 알리는 내용으로, 취소나 일정 변경을 언급하고 있지 않기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:37:24Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T14:37:50Z", "who": "仲町あられ"}
