@@ -5113,6 +5113,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1510cf23bd",
+      "input": {
+        "channel_key": "arale",
+        "raw": "はじまったよ～～！\n寝においでね♬\n\n【🟡すやバラ歌枠】アコギで安眠へいざなーう♬【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/ubnk5-KkmwQ?si=UALFsrv9kYK7CS46 @YouTubeより",
+        "tag": "p#https://x.com/#1tweet-2128861225882976732"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물이 현재 방송 시작을 알리는 내용으로, 취소나 일정 변경을 언급하고 있지 않기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-04T14:37:24Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
