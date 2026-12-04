@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-04T13:35:45Z",
+  "generated_at": "2026-12-04T13:40:01Z",
   "items": [
     {
       "actual_start": "2026-12-04T13:35:24Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-04T13:35:45Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-04T13:35:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/OZh2OPLXyXw/maxresdefault.jpg?v=6b12c090",
       "time_tbd": false,
       "title": "【 #ヴァンガード 】ランダムマスターデッキ開封！＆ #ゆのぱ3 グッズも紹介！【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #ヴァンガード 】랜덤 마스터 덱 개봉！＆ #유노파3 굿즈도 소개！【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=OZh2OPLXyXw",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "OZh2OPLXyXw"
