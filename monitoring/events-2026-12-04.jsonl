@@ -63,3 +63,4 @@
 {"collab_with": null, "detail": "ritsu 방송 취소(1회 판정) · announced→cancelled", "flow": "preview", "from_state": "announced", "id": "pv_0e478cc1", "result": "ok", "title": null, "to_state": "cancelled", "ts": "2026-12-04T09:31:26Z", "video_id": null, "who": "ritsu"}
 {"detail": "새 예고 재확인 12/04 23:00 · 2128462227040776341 · 트윗 판정: 취소 — 「취소됨」 표시", "flow": "tweet", "result": "ok", "ts": "2026-12-04T09:31:26Z", "via": "ingest", "who": "ritsu"}
 {"detail": "mode: added · 파싱 3건", "flow": "relay", "result": "ok", "ts": "2026-12-04T09:31:26Z", "via": "ingest", "who": ""}
+{"detail": "공식 스케줄 · 예고 3건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T09:32:07Z", "who": "夢限大みゅーたいぷ"}
