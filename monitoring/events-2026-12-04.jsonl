@@ -33,3 +33,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T04:18:01Z", "who": "宮永ののか🐰🩹"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T04:50:47Z", "tweet_id": "2128713592983953601", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T04:50:55Z", "who": "宮永ののか🐰🩹"}
+{"detail": "gap-fill · 2128713751172182455 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-04T04:59:06Z", "tweet_id": "2128713751172182455", "via": "ingest", "who": "nonoka"}
