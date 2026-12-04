@@ -111,3 +111,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T14:05:53Z", "who": "峰月律"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:29:06Z", "tweet_id": "2128858933133795732", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · ‘ちょとおまちを〜…！！’는 단순히 잠시 기다려 달라는 의미이며, 방송 취소나 일정 변경을 명시하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:29:06Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T14:29:24Z", "who": "仲町あられ"}
