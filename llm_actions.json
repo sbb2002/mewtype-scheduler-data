@@ -4883,6 +4883,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_58d2921cbf",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "🐶週間予定🐶\n来週のミヤコさんは～？\n\n・めんげんをしわすよ～♪\n・ぽえかきぽえかき！\n\n💜総合 #みるみやこ #藤都子\n🎨FA #かくみやこ\n✂切り抜きなど #オキニみやこ",
+        "tag": "p#https://x.com/#1tweet-2128821641123606633"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 다음 주 일정 소개이며 방송 취소나 시간 변경을 알리는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-04T12:00:42Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
