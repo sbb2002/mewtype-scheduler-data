@@ -130,3 +130,4 @@
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-04T16:13:58Z", "who": "ubnk5-KkmwQ"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_cbf39cfd", "result": "ok", "title": "【🟡すやバラ歌枠】アコギで安眠へいざなーう♬【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "end", "ts": "2026-12-04T16:13:58Z", "video_id": "ubnk5-KkmwQ", "who": "arale"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · ubnk5-KkmwQ · 예고 end", "flow": "websub", "merge_key": "websub-notify:ubnk5-KkmwQ", "result": "ok", "title": "【🟡すやバラ歌枠】アコギで安眠へいざなーう♬【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-04T16:13:58Z", "video_id": "ubnk5-KkmwQ", "who": "arale"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-04T16:20:00Z", "who": "ubnk5-KkmwQ"}
