@@ -87,3 +87,4 @@
 {"detail": "broadcast-change del · ‘오늘의配信…おやすみになります’이라는 표현으로 오늘(12/04) 방송을 취소한다고 알리고 있다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-04T13:18:57Z", "via": "ingest", "who": "ritsu"}
 {"collab_with": null, "detail": "ritsu 방송 취소(LLM) · announced→cancelled", "flow": "preview", "from_state": "announced", "id": "pv_0e478cc1", "result": "ok", "title": null, "to_state": "cancelled", "ts": "2026-12-04T13:18:57Z", "video_id": null, "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T13:19:20Z", "who": "峰月律"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · OZh2OPLXyXw · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:OZh2OPLXyXw", "result": "ok", "title": "【 #ヴァンガード 】ランダムマスターデッキ開封！＆ #ゆのぱ3 グッズも紹介！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-04T13:31:01Z", "video_id": "OZh2OPLXyXw", "who": "yuno"}
