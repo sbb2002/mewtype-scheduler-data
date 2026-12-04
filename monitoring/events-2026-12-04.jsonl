@@ -97,3 +97,4 @@
 {"candidates": 77, "detail": "candidates=77 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-04T13:40:01Z", "who": ""}
 {"detail": "gap-fill · 2128847940584370558 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-04T13:52:06Z", "tweet_id": "2128847940584370558", "via": "ingest", "who": "nonoka"}
 {"detail": "broadcast-change none · 게시물은 12/4(금) 23:30에 진행될 예정인 방송을 새롭게 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-04T13:54:07Z", "via": "ingest", "who": "arale"}
+{"detail": "gap-fill · 2128848489102925978 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-04T13:54:07Z", "tweet_id": "2128848489102925978", "via": "ingest", "who": "arale"}
