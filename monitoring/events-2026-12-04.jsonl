@@ -134,3 +134,5 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T16:24:47Z", "tweet_id": "2128887046513258648", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물 내용이 단순히 굿나잇 인사이며 방송 취소나 일정 변경을 알리는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-04T16:24:47Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T16:25:05Z", "who": "仲町あられ"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-04T16:45:00Z", "who": "ubnk5-KkmwQ"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_cbf39cfd", "result": "ok", "title": "【🟡すやバラ歌枠】アコギで安眠へいざなーう♬【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "out", "ts": "2026-12-04T16:45:00Z", "video_id": "ubnk5-KkmwQ", "who": "arale"}
