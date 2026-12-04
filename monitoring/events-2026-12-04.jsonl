@@ -116,3 +116,4 @@
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-04T14:36:17Z", "who": "仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-04T14:36:17Z", "who": "ubnk5-KkmwQ"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_cbf39cfd", "result": "ok", "title": "【🟡すやバラ歌枠】アコギで安眠へいざなーう♬【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-04T14:36:17Z", "video_id": "ubnk5-KkmwQ", "who": "arale"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:37:24Z", "tweet_id": "2128861225882976732", "via": "ingest", "who": "arale"}
