@@ -19,3 +19,4 @@
 {"detail": "broadcast-change none · 글에 방송 취소·변경 내용이 없고 안경 제작 소식만 언급됨", "flow": "tweet", "result": "ok", "ts": "2026-12-04T02:18:05Z", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill · 2128673340902838417 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-04T02:18:05Z", "tweet_id": "2128673340902838417", "via": "ingest", "who": "arale"}
 {"detail": "retweet skip: 폰 원문이 @kohinatamika 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-04T02:25:57Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T02:25:58Z", "who": "千石ユノ"}
