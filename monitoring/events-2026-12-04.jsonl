@@ -86,3 +86,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T13:18:57Z", "tweet_id": "2128840025718796375", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change del · ‘오늘의配信…おやすみになります’이라는 표현으로 오늘(12/04) 방송을 취소한다고 알리고 있다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-04T13:18:57Z", "via": "ingest", "who": "ritsu"}
 {"collab_with": null, "detail": "ritsu 방송 취소(LLM) · announced→cancelled", "flow": "preview", "from_state": "announced", "id": "pv_0e478cc1", "result": "ok", "title": null, "to_state": "cancelled", "ts": "2026-12-04T13:18:57Z", "video_id": null, "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T13:19:20Z", "who": "峰月律"}
