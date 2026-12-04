@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:25:57Z",
+  "generated_at": "2026-12-04T04:17:49Z",
   "tweets": {
     "arale": [
       {
@@ -306,6 +306,20 @@
         "text": "撮影 : ハカナイクリエイター NONO",
         "text_ko": "촬영 : 하카나이크리에이터 NONO",
         "url": "https://x.com/i/status/2128513477220475304"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-06T04:15:58Z",
+        "handle": "nonoka_yumemita",
+        "id": "2128704842642464780",
+        "media": [],
+        "posted_at": "2026-12-04T04:15:58Z",
+        "quote": null,
+        "received_at": "2026-12-04T04:17:49Z",
+        "reply_to_id": null,
+        "text": "かばんに、コンタクトの洗浄液をぶちまけたよ☆",
+        "text_ko": "가방에 콘택트 렌즈 세정액을 쏟아버렸어☆",
+        "url": "https://x.com/i/status/2128704842642464780"
       }
     ],
     "ritsu": [
