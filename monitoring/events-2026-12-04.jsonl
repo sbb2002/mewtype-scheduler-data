@@ -55,3 +55,4 @@
 {"detail": "banner mode: notice · 소식 none", "flow": "notice", "result": "ok", "ts": "2026-12-04T09:08:29Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T09:08:37Z", "who": "バンドリ！アワーノーツ"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_0348a7be", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-04T09:31:26Z", "video_id": null, "who": "yuno"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_0e478cc1", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-04T09:31:26Z", "video_id": null, "who": "ritsu"}
