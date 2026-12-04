@@ -4708,6 +4708,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b09702b365",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おはようございます☀️ﾊｻﾞｽｯ\n新しいメガネ作った！！！👓✨️",
+        "tag": "p#https://x.com/#1tweet-2128673340902838417"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "글에 방송 취소·변경 내용이 없고 안경 제작 소식만 언급됨",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-04T02:18:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
