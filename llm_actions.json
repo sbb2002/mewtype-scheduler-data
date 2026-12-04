@@ -5094,6 +5094,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_6e6eef56da",
+      "input": {
+        "channel_key": "arale",
+        "raw": "ちょとおまちを〜…！！",
+        "tag": "p#https://x.com/#1tweet-2128858933133795732"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "‘ちょとおまちを〜…！！’는 단순히 잠시 기다려 달라는 의미이며, 방송 취소나 일정 변경을 명시하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-04T14:29:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
