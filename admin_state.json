@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "본인 예고 센고쿠 유노 (〈配信のおしらせ〉\n12/4 22:30～ #ヴァンガード 開封＋α\n\n今日は待)",
-    "at": "2026-12-04T12:34:12Z",
+    "action": "LLM 판단 되돌리기 broadcast_change",
+    "at": "2026-12-04T12:53:07Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "364e3ce7d5723560221c66a7de9991e3686790c7",
+    "new_sha": null,
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-04T11:01:45Z",
+      "generated_at": "2026-12-04T12:34:12Z",
       "items": [
         {
           "actual_start": null,
@@ -284,11 +284,11 @@
           "first_seen": "2026-12-04T09:31:26Z",
           "host": null,
           "id": "pv_0348a7be",
-          "info_at": "2026-12-04T09:31:26Z",
-          "info_source": "x-relay",
+          "info_at": "2026-12-04T12:34:10Z",
+          "info_source": "personal",
           "is_premiere": false,
           "kind": "unknown",
-          "last_updated": "2026-12-04T09:31:26Z",
+          "last_updated": "2026-12-04T12:34:12Z",
           "membership": false,
           "needs_tl": false,
           "platform": null,
