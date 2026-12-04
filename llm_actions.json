@@ -4864,6 +4864,25 @@
       },
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8262a4ca6d",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n12/5(土)21:30～ゲーム配信🎮\nRefind Self: 性格診断ゲーム\n\n🔗https://youtube.com/live/vVxrmkNpRP8?feature=share\n\n三年前にプレイした性格診断！\n結果は変わるのか、はたして…❔\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2128806525103952113"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물이 12/5 21:30에 진행될 방송을 그대로 알리는 내용이며, 취소나 일정 변경을 나타내는 표현이 없기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-04T11:01:45Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
