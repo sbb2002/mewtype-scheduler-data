@@ -80,3 +80,4 @@
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T12:34:41Z", "who": "千石ユノ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T12:36:06Z", "tweet_id": "2128830691538550920", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 #ゆのぱ3 굿즈 판매 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-04T12:36:06Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T12:36:21Z", "who": "千石ユノ"}
