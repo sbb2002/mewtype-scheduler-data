@@ -4727,6 +4727,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_873e5962eb",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "／\nJR東海×『BanG Dream! Our Notes』\n#推し旅 コラボいよいよ本日からスタート✨\n＼\n\n新幹線車内で楽しもう🚅\n・オリジナルボイスドラマ\n・キャストクロストークムービー\n\n新幹線乗車特典もゲットしよう🎁\n・クリアファイル\n・オリジナルスマホ壁紙\n\n#バンドリ #アワーノーツ",
+        "raw": "JR東海×『BanG Dream! Our Notes』\n\n新幹線車内で聞くことができるキャストクロストークムービーに出演させて頂いております！\n\nぜひ新幹線で過ごす時間を楽しんでくださいね🙌🙌🙌\n#バンドリ #アワーノーツ #推し旅",
+        "tag": "p#https://x.com/#1tweet-2128676630361182226"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 JR동해와 BanG Dream! 콜라보 이벤트 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-04T02:25:57Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
