@@ -26,3 +26,4 @@
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T02:26:07Z", "who": "千石ユノ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T02:25:57Z", "tweet_id": "2128676630361182226", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 JR동해와 BanG Dream! 콜라보 이벤트 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-04T02:25:57Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T02:26:18Z", "who": "千石ユノ"}
