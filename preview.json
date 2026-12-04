@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-04T14:36:17Z",
+  "generated_at": "2026-12-04T14:37:24Z",
   "items": [
     {
       "actual_start": "2026-12-04T13:35:24Z",
@@ -118,7 +118,7 @@
       "assumed_live": false,
       "channel_key": "arale",
       "collab_with": null,
-      "concurrent_viewers": 321,
+      "concurrent_viewers": 398,
       "expires_at": "2026-12-04T17:30:00Z",
       "first_seen": "2026-12-03T17:29:59Z",
       "host": null,
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "song",
-      "last_updated": "2026-12-04T14:36:17Z",
+      "last_updated": "2026-12-04T14:37:24Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-04T14:30:00Z",
