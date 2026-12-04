@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "ritsu 방송 취소(1회 판정)",
-    "at": "2026-12-04T09:31:26Z",
+    "action": "URL 확정 예고 miyako (vVxrmkNpRP8)",
+    "at": "2026-12-04T11:01:45Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "73d34deaec385bf22d0a8067042b7e0d206fdbc7",
+    "new_sha": "7984a626295a84af41f367cf259f220382ecb896",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -307,6 +307,12 @@
           "actual_start": null,
           "api_start_seen": null,
           "assumed_live": false,
+          "cancelled": {
+            "at": "2026-12-04T09:31:26Z",
+            "by": "tweet",
+            "tweet_id": "2128462227040776341",
+            "tweet_url": "https://x.com/i/status/2128462227040776341"
+          },
           "channel_key": "ritsu",
           "collab_with": null,
           "concurrent_viewers": null,
