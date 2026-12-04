@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-04T13:54:07Z",
+  "generated_at": "2026-12-04T14:00:05Z",
   "items": [
     {
       "actual_start": "2026-12-04T13:35:24Z",
@@ -127,21 +127,22 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "song",
-      "last_updated": "2026-12-04T13:54:07Z",
+      "last_updated": "2026-12-04T14:00:05Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-04T14:30:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2128783870363308504",
-      "state": "upcoming",
-      "state_since": "2026-12-03T17:29:59Z",
+      "state": "watching",
+      "state_since": "2026-12-04T14:00:05Z",
       "thumbnail": "https://i.ytimg.com/vi/ubnk5-KkmwQ/maxresdefault.jpg?v=6b11a716",
       "time_tbd": false,
       "title": "【🟡すやバラ歌枠】アコギで安眠へいざなーう♬【 仲町あられ / 夢限大みゅーたいぷ 】",
       "title_ko": "【🟡수야바라 노래 방송】어쿠스틱 기타로 숙면 초대♬【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=ubnk5-KkmwQ",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
-      "video_id": "ubnk5-KkmwQ"
+      "video_id": "ubnk5-KkmwQ",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
