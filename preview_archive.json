@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:45:00Z",
+  "generated_at": "2026-12-04T19:00:00Z",
   "items": [
     {
       "actual_end": "2026-11-27T13:43:10Z",
@@ -642,6 +642,44 @@
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "ubnk5-KkmwQ",
       "yt_tunein": true
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": null,
+      "archived_at": "2026-12-04T19:00:00Z",
+      "assumed_live": false,
+      "cancelled": {
+        "at": "2026-12-04T13:18:57Z",
+        "by": "tweet",
+        "tweet_id": "2128840025718796375",
+        "tweet_url": "https://x.com/i/status/2128840025718796375"
+      },
+      "channel_key": "ritsu",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-04T17:00:00Z",
+      "first_seen": "2026-12-04T09:31:26Z",
+      "host": null,
+      "id": "pv_0e478cc1",
+      "info_at": "2026-12-04T09:31:26Z",
+      "info_source": "x-relay",
+      "is_premiere": false,
+      "kind": "unknown",
+      "last_updated": "2026-12-04T13:18:57Z",
+      "membership": false,
+      "needs_tl": false,
+      "platform": null,
+      "scheduled_start": "2026-12-04T14:00:00Z",
+      "source": "x-relay",
+      "src_url": "https://x.com/i/status/2128783870363308504",
+      "state": "announced",
+      "state_since": "2026-12-04T09:31:26Z",
+      "thumbnail": null,
+      "time_tbd": false,
+      "title": null,
+      "title_ko": null,
+      "url": null,
+      "video_id": null
     }
   ]
 }
