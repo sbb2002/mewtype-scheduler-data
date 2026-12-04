@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:03:51Z",
+  "generated_at": "2026-12-04T08:10:29Z",
   "notices": [
     {
       "anchor_a": null,
@@ -29,6 +29,36 @@
       "title_slug": "水発売",
       "tweet_url": "https://x.com/i/status/2098325225503158601",
       "url": null
+    },
+    {
+      "anchor_a": "ikka-dumb-rock_1st",
+      "anchor_b": "ピース＆グルーヴ",
+      "body_for_llm": "📢 (土)より開催！ 一家Dumb Rock! 1st GIG「ピース＆グルーヴ」 本ライブ開催時にはログインした方全員に「スター×50」と、#アワーノーツ のプロフィールカードで使用できる「ライブロゴステッカー」をプレゼント✨ またライブ会場にお越しくださった方限定で、特別仕様のライブロゴステッカーがGET出来るシリアルコードの配布も決定💫 ▼ライブ詳細 ※詳細はお知らせをご確認ください。 #バンドリ",
+      "body_ko": "📢12월 12일(토)부터 개최!\n一家Dumb Rock! 1st GIG「피스＆그루브」\n\n본 라이브 개최 시 로그인한 분 모두에게 “스타×50”와 #아워노츠 프로필 카드에 사용할 수 있는 “라이브 로고 스티커”를 선물✨\n\n또한 라이브 현장에 오신 분 한정으로, 특별 사양의 라이브 로고 스티커를 받을 수 있는 시리얼 코드 배포도 결정💫\n\n▼라이브 상세\nhttps://bang-dream.com/events/ikka-dumb-rock_1st/\n\n※상세는 공지를 확인해주세요.\n#뱅드림",
+      "body_raw": "📢12月12日(土)より開催！\n一家Dumb Rock! 1st GIG「ピース＆グルーヴ」\n\n本ライブ開催時にはログインした方全員に「スター×50」と、#アワーノーツ のプロフィールカードで使用できる「ライブロゴステッカー」をプレゼント✨\n\nまたライブ会場にお越しくださった方限定で、特別仕様のライブロゴステッカーがGET出来るシリアルコードの配布も決定💫\n\n▼ライブ詳細\nhttps://bang-dream.com/events/ikka-dumb-rock_1st/\n\n※詳細はお知らせをご確認ください。\n#バンドリ",
+      "categories": [
+        "game"
+      ],
+      "category": "etc",
+      "date": "2026-12-12",
+      "deadline": false,
+      "expires_at": "2026-12-12T15:00:00Z",
+      "first_seen": "2026-12-04T08:10:29Z",
+      "id": "2128761224036843610",
+      "last_updated": "2026-12-04T08:10:29Z",
+      "participants": null,
+      "seen_ids": [
+        "2128761224036843610"
+      ],
+      "site": "web",
+      "src_handle": "@bang_dream_on",
+      "time": null,
+      "title": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」開催",
+      "title_ko": "一家Dumb Rock! 1st GIG \"피스 & 그루브\" 개최",
+      "title_raw": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」",
+      "title_slug": "一家dumbrock1stgigピースグルーヴ",
+      "tweet_url": "https://x.com/i/status/2128761224036843610",
+      "url": "https://bang-dream.com/events/ikka-dumb-rock_1st/"
     },
     {
       "anchor_a": null,
