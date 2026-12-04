@@ -95,3 +95,4 @@
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-04T13:35:45Z", "who": "OZh2OPLXyXw"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_3e979256", "result": "ok", "title": "【 #ヴァンガード 】ランダムマスターデッキ開封！＆ #ゆのぱ3 グッズも紹介！【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-04T13:35:45Z", "video_id": "OZh2OPLXyXw", "who": "yuno"}
 {"candidates": 77, "detail": "candidates=77 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-04T13:40:01Z", "who": ""}
+{"detail": "gap-fill · 2128847940584370558 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-04T13:52:06Z", "tweet_id": "2128847940584370558", "via": "ingest", "who": "nonoka"}
