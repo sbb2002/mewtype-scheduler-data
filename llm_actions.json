@@ -4975,6 +4975,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_dc2c81c251",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "ˏˋ📢＜通販実施のお知らせ‼\n\n12/5(土)開催\n💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\n当日販売予定の新商品を\nブシロード オンラインストアで通販実施✨\n\n【通販日程】\n📅2026年12月5日11時00分～\n\n▼通販ページはコチラ！\nhttps://bushiroad-store.com/collections/yumemita_yunos_party_lv3\n\n#ゆのぱ3 #バンドリ",
+        "raw": "なんと #ゆのぱ3 グッズの通販が決定しました！\n\n現地に来てくれる方も、遠くで応援してくれる方も必見の超絶天才顔面グッズです！\n\nお迎えよろしくお願いします🫶🫶🫶",
+        "tag": "p#https://x.com/#1tweet-2128830691538550920"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 #ゆのぱ3 굿즈 판매 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-04T12:36:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
