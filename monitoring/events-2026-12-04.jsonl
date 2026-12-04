@@ -108,3 +108,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T14:02:10Z", "who": "宮永ののか🐰🩹"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:05:38Z", "tweet_id": "2128853229324955746", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경과 관련된 언급이 없고, 단순히 버튼에 대한 농담이므로", "flow": "tweet", "result": "ok", "ts": "2026-12-04T14:05:38Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-04T14:05:53Z", "who": "峰月律"}
