@@ -265,6 +265,12 @@
       "actual_start": null,
       "api_start_seen": null,
       "assumed_live": false,
+      "cancelled": {
+        "at": "2026-12-04T09:31:26Z",
+        "by": "tweet",
+        "tweet_id": "2128462227040776341",
+        "tweet_url": "https://x.com/i/status/2128462227040776341"
+      },
       "channel_key": "ritsu",
       "collab_with": null,
       "concurrent_viewers": null,
