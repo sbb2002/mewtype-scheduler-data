@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-04T13:40:01Z",
+  "generated_at": "2026-12-04T13:54:07Z",
   "items": [
     {
       "actual_start": "2026-12-04T13:35:24Z",
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "song",
-      "last_updated": "2026-12-04T13:35:45Z",
+      "last_updated": "2026-12-04T13:54:07Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-04T14:30:00Z",
