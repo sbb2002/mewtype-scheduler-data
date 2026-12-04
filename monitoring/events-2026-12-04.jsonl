@@ -57,3 +57,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_0348a7be", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-04T09:31:26Z", "video_id": null, "who": "yuno"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_0e478cc1", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-04T09:31:26Z", "video_id": null, "who": "ritsu"}
 {"detail": "새 예고 재확인 12/04 22:30 · 2128676630361182226 · 트윗 판정: 변경 없음 (게시물은 콜라보 이벤트 안내이며 방송 일정 변경이나 취소에 대한 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-04T09:31:26Z", "via": "ingest", "who": "yuno"}
+{"detail": "새 예고 재확인 12/04 22:30 · 2128486817804767619 · 트윗 판정: 변경 없음 (게시물은 12월 3일 23:30에 잡담 방송을 알리는 내용이며, 12월 4일 22:30에 예정된 방송과는 관)", "flow": "tweet", "result": "ok", "ts": "2026-12-04T09:31:26Z", "via": "ingest", "who": "yuno"}
