@@ -127,3 +127,4 @@
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_749f6619", "result": "ok", "title": "【🟡歌枠】土夜歌枠✨️いっぱい歌いたい！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2026-12-05T12:30:44Z", "video_id": "th_rN0jh77w", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-05T12:36:57Z", "tweet_id": "2129193294710415503", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 12/5 22:00에 진행될 노래 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-05T12:36:57Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T12:37:17Z", "who": "仲町あられ"}
