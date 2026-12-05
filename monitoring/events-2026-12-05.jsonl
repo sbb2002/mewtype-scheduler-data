@@ -49,3 +49,4 @@
 {"detail": "무시(반영 대상 아님) · 공식 글 아님 · 리트윗: 폰 원문이 @240y_k 의 글", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T03:13:31Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "live_info: 공연일 못 정함 — 「공연일 미정」 으로 올라감 · ゆのぱ3", "flow": "notice", "result": "warn", "ts": "2026-12-05T03:13:29Z", "via": "ingest", "who": ""}
 {"detail": "mode: recap", "flow": "notice", "notice_id": "2129048125482713599", "result": "ok", "ts": "2026-12-05T03:13:29Z", "via": "ingest", "who": ""}
+{"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-05T03:13:29Z", "via": "ingest", "who": ""}
