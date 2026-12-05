@@ -164,3 +164,4 @@
 {"detail": "gap-fill(자기 답글) · 2129215005308649641 · +1분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-05T14:05:07Z", "tweet_id": "2129215005308649641", "via": "ingest", "who": "miyako"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-05T14:25:00Z", "who": "th_rN0jh77w"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_1bd7b124", "result": "ok", "title": "【Refind Self: 性格診断ゲーム】3年ぶり再診断❕人は変わるものなのか❔【ゆめみた/藤都子】", "to_state": "out", "ts": "2026-12-05T14:25:00Z", "video_id": "vVxrmkNpRP8", "who": "miyako"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-05T14:37:19Z", "tweet_id": "2129223584040227125", "via": "ingest", "who": "nonoka"}
