@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:01:11Z",
+  "generated_at": "2026-12-05T14:05:07Z",
   "tweets": {
     "arale": [
       {
@@ -166,7 +166,7 @@
       },
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-07T14:00:50Z",
+        "expires_at": "2026-12-07T14:03:10Z",
         "handle": "miyako_yumemita",
         "id": "2129214415346229260",
         "media": [
@@ -185,6 +185,20 @@
         "text": "性格診断ゲーム❣\nみやこれくた〜になりましたぞ！\n\n3年前と結果が・・・・変わっておる！\n「希望の性格」、いい響きですね♪\n＃みるみやこ",
         "text_ko": "성격 진단 게임❣\n미야코레크타~가 되었습니다!\n\n3년 전과 결과가… 달라졌어요!\n“희망의 성격”, 좋은 울림이네요♪\n#みるみやこ",
         "url": "https://x.com/i/status/2129214415346229260"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-07T14:03:10Z",
+        "handle": "miyako_yumemita",
+        "id": "2129215005308649641",
+        "media": [],
+        "posted_at": "2026-12-05T14:03:10Z",
+        "quote": null,
+        "received_at": "2026-12-05T14:05:07Z",
+        "reply_to_id": "2129214415346229260",
+        "text": "一回目の診断（三年前の配信）⚡\nhttps://www.youtube.com/watch?v=4noeYfAI1Zw",
+        "text_ko": "첫 번째 진단(3년 전 방송)⚡\nhttps://www.youtube.com/watch?v=4noeYfAI1Zw",
+        "url": "https://x.com/i/status/2129215005308649641"
       }
     ],
     "nonoka": [
