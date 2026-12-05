@@ -116,3 +116,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · th_rN0jh77w · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:th_rN0jh77w", "result": "ok", "title": "【🟡歌枠】土夜歌枠✨️いっぱい歌いたい！【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-05T12:10:56Z", "video_id": "th_rN0jh77w", "who": "arale"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-05T12:18:00Z", "who": "vVxrmkNpRP8"}
 {"candidates": 63, "detail": "candidates=63 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-05T12:20:01Z", "who": ""}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-05T12:29:03Z", "tweet_id": "2129191306232844389", "via": "ingest", "who": "miyako"}
