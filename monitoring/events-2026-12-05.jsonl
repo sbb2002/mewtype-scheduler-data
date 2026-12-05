@@ -52,3 +52,4 @@
 {"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-05T03:13:29Z", "via": "ingest", "who": ""}
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T03:13:45Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-05T03:30:49Z", "tweet_id": "2129054028684571058", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 게시물 내용이 단순 인사와 감사 표현만 포함되어 있어 방송 취소나 일정 변경을 알리는 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-05T03:30:49Z", "via": "ingest", "who": "yuno"}
