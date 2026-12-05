@@ -121,3 +121,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_1bd7b124", "result": "ok", "title": "【Refind Self: 性格診断ゲーム】3年ぶり再診断❕人は変わるものなのか❔【ゆめみた/藤都子】", "to_state": "live", "ts": "2026-12-05T12:29:14Z", "video_id": "vVxrmkNpRP8", "who": "miyako"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · vVxrmkNpRP8 · 예고 live", "flow": "websub", "merge_key": "websub-notify:vVxrmkNpRP8", "result": "ok", "title": "【Refind Self: 性格診断ゲーム】3年ぶり再診断❕人は変わるものなのか❔【ゆめみた/藤都子】", "ts": "2026-12-05T12:29:14Z", "video_id": "vVxrmkNpRP8", "who": "miyako"}
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-05T12:29:20Z", "who": "藤都子 -Fuji Miyako- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
+{"detail": "broadcast-change none · 게시물에 기존 일정대로 12/5 21:30에 진행한다는 내용만 있어 취소나 변경이 아니라는 판단을 내렸습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-05T12:29:03Z", "via": "ingest", "who": "miyako"}
