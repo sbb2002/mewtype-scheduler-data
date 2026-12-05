@@ -123,3 +123,4 @@
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-05T12:29:20Z", "who": "藤都子 -Fuji Miyako- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
 {"detail": "broadcast-change none · 게시물에 기존 일정대로 12/5 21:30에 진행한다는 내용만 있어 취소나 변경이 아니라는 판단을 내렸습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-05T12:29:03Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T12:29:34Z", "who": "藤都子"}
+{"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-05T12:30:44Z", "who": "【🟡歌枠】土夜歌枠✨️いっぱい歌いたい！【 仲町あられ / 夢限大みゅーたいぷ 】"}
