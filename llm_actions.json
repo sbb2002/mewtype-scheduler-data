@@ -4872,6 +4872,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_bfeaad3b15",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "【💖#ゆのぱ3💖】\n\n会場へご来場の方は、公演に関する注意事項のご一読をお願いいたします😌\n\n周りの方へのご配慮など、素敵で心地よいイベント空間作りへのご協力をよろしくお願いいたします💡\n\n🔗https://bang-dream.com/events/yumemita_yunos_party_lv3/\n\n#バンドリ",
+        "raw": "ルールを！！！よく！！！よく！！！！\n5億回くらい！！！確認してください！！！！！\n\n全員楽しい気持ちで終わるぞ！！\n\nよろしくお願いします！！！",
+        "tag": "p#https://x.com/#1tweet-2129055970605342812"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 취소나 변경을 알리는 것이 아니라 이벤트 규칙과 안내에 관한 글이므로 취소·변경으로 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-05T03:39:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
