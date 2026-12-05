@@ -1,0 +1,145 @@
+{
+  "items": [
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ae5a5dd9de",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n今日 21:00~\n\n#WS 発売記念！ゆめみた3BOX、開封配信。優等生最強\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/S6goI8Oatd8?si=f3W0x7YS3tNkgJqw\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2121414854670270949"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 21:00에 방송 예정임을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-14T01:28:12Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_94b13ba16c",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nおはようごぁいます\n\n# 11【魔法少女ノ魔女裁判】第七話！(？)かわいい魔法少女ゲームをあそぶ【宮永ののか】【ゆめみた/夢限大みゅーたいぷ】#まのさば実況 #まのさばネタバレ https://www.youtube.com/live/Dg2JRU4ANks?si=_5K0lAQiKZ5cPE5X",
+        "tag": "p#https://x.com/#1tweet-2121424865156808897"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새로운 방송 시작을 알리는 내용이며, 기존에 예고된 방송을 취소하거나 일정 변경한다는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-14T02:15:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_08c0fabdb8",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HXDafK6akAAogbJ.jpg"
+        ],
+        "raw": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」\n- 神戸再景編 -開催記念 特別ログインボーナス🧭\n\nライブの開催を記念し「スター×50」「ライブロゴステッカー」をプレゼント✨\n\n※11月22日(日)20:59までにログインし、プレゼントボックスよりお受け取りください。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2121438943334019224"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내 로그인 보너스를 제공하는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「※11月22日(日)20:59までにログインし、プレゼントボックスよりお受け取り」 「ライブの開催を記念し「スター×50」「ライブロゴステッカー」をプレゼント✨」) / 본문과 이미지에 인게임 이벤트와 가챠 정보가 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-11-14T03:03:54Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_eee8ef5761",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HXDaji0bsAEWCzJ.jpg"
+        ],
+        "raw": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」\n- 神戸再景編 -開催記念 ミッションパス🧭\n\n開催期間中、パスミッションをクリアすることで、ライブKVを使用したMyGO!!!!!のEXスナップなどがGETできます✨\n\nまたプレミアムミッションパスを購入することで、EXスナップはMAX Lv.まで上限解放することが可能！\n\n※詳細はお知らせをご確認ください。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2121439400093790461"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 앱 안에서 미션을 수행하고 아이템을 얻는 내용이므로 in_game이다. (근거: 「開催期間中、パスミッションをクリアすることで、ライブKVを使用したMyGO!!!」 「またプレミアムミッションパスを購入することで、EXスナップはMAX Lv.まで上」) / 본문과 이미지에 인게임 이벤트나 가챠 이름이 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-11-14T03:05:44Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_11f63f7153",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n今日 21:00~\n\n#WS 発売記念！ゆめみた3BOX、開封配信。優等生最強\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/S6goI8Oatd8?si=f3W0x7YS3tNkgJqw\n🩵 ･･････････････････････ 🩵",
+        "raw": "配信はじめます！",
+        "tag": "p#https://x.com/#1tweet-2121574732424434065"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 \"配信はじめます！\" 라고 현재 방송 시작을 알리는 내용이며, 기존 예고된 방송을 취소하거나 일정 변경한다는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-14T12:11:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5d9df1887e",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "💜配信よてい💜\n11/14(土)21:30~👻ゲーム実況\n「零 ～濡鴉ノ巫女～」\n\n🔗https://youtube.com/live/y_cKqP1zp64?feature=share\n\n三年に渡って実況してきた本作、\n今回でいよいよ最終回の予感…！？\n悪霊退散❕悪霊退散❕\n＃みるみやこ",
+        "raw": "とうとう最終回！？\n悪霊退散！！！配信始まる❣👻✨",
+        "tag": "p#https://x.com/#1tweet-2121581549049217074"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 \"악령 퇴산!!!配信始まる\" 라며 현재 예정된 방송이 시작됨을 알리는 내용으로, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-14T12:38:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_12aec63734",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定 ━━━ ❑\n\n┊ 11/14(土) 22:00~┊#イ中田丁なう\n\n┊ 歌枠 ┊まったりきぶん♬\n\n🔗 https://youtube.com/live/HtpRmCo0xwk",
+        "tag": "p#https://x.com/#1tweet-2121587256486224336"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/14 22:00에 진행될 예정인 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-14T13:02:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
+    }
+  ]
+}
