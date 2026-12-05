@@ -4852,6 +4852,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_277f8465b8",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "＼本日開催🎉／\n\n💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\n<ゲスト>\n昼の部：西尾夕香、DJ Genki\n夜の部：DJ 小宮有紗、DJ WILDPARTY\n\n会場チケットSOLD OUT🎊\n\n🔗詳細はこちら\nhttps://bang-dream.com/events/yumemita_yunos_party_lv3/\n\n#ゆのぱ3 #バンドリ",
+        "raw": "本日ついに #ゆのぱ3 開催です！\n昼夜、一緒に楽しみましょー！！！\n\n今回はなんと物販もあ…\n\n……物販？\n\n嘘だろ…？\nだってお前、さっきまで…\n\n(訳:完売たくさんと聞きました！みんなありがとう！)",
+        "tag": "p#https://x.com/#1tweet-2129054662905213384"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 이벤트 개최 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-05T03:30:48Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
