@@ -4,70 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-04T22:46:15Z",
-        "handle": "arale_yumemita",
-        "id": "2128114519587389919",
-        "media": [
-          "https://pbs.twimg.com/media/HYiU4CFacAAQGoI.jpg"
-        ],
-        "posted_at": "2026-12-02T13:10:14Z",
-        "quote": null,
-        "received_at": "2026-12-02T13:18:06Z",
-        "reply_to_id": null,
-        "text": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/3(木) 6:30〜┊#イ中田丁なう\n\n┊ 朝活 ┊いってらっしゃいでお見送り☀️\n\n🔗 縦型の為、URLは直前！",
-        "text_ko": "❑ ━━━ 방송 예정━━━ ❑\n\n┊ 12/3(木) 6:30〜┊#イ中田丁なう\n\n┊ 아침 활동 ┊잘 다녀와~ 하고 배웅해요☀️\n\n🔗 세로형 때문에, URL은 직전!",
-        "url": "https://x.com/i/status/2128114519587389919"
-      },
-      {
-        "channel_key": "arale",
-        "expires_at": "2026-12-04T22:39:22Z",
-        "handle": "arale_yumemita",
-        "id": "2128257744805494806",
-        "media": [],
-        "posted_at": "2026-12-02T22:39:22Z",
-        "quote": null,
-        "received_at": "2026-12-02T22:40:13Z",
-        "reply_to_id": null,
-        "text": "アラームをかけずに寝てしまいました……おはようございます……ぐっすりでした…",
-        "text_ko": "알람 안 맞추고 잠들어버렸어요……좋은 아침이에요……푹 잤어요…",
-        "url": "https://x.com/i/status/2128257744805494806"
-      },
-      {
-        "channel_key": "arale",
-        "expires_at": "2026-12-04T22:46:15Z",
-        "handle": "arale_yumemita",
-        "id": "2128259477464092712",
-        "media": [],
-        "posted_at": "2026-12-02T22:46:15Z",
-        "quote": null,
-        "received_at": "2026-12-02T22:47:06Z",
-        "reply_to_id": "2128114519587389919",
-        "text": "https://youtube.com/live/xXMP1YCricM?feature=share",
-        "text_ko": "https://youtube.com/live/xXMP1YCricM?feature=share",
-        "url": "https://x.com/i/status/2128259477464092712"
-      },
-      {
-        "channel_key": "arale",
-        "expires_at": "2026-12-04T22:47:06Z",
-        "handle": "arale_yumemita",
-        "id": "2128259691864338545",
-        "media": [],
-        "posted_at": "2026-12-02T22:47:06Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HYiU4CFacAAQGoI.jpg"
-          ],
-          "text": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/3(木) 6:30~┊#イ中田丁なう\n\n┊ 朝活 ┊いってらっしゃいでお見送り☀️\n\n🔗 縦型の為、URLは直前！",
-          "text_ko": "❑ ━━━ 방송 예정━━━ ❑\n\n┊ 12/3(木) 6:30~┊#イ中田丁なう\n\n┊ 아침 활동 ┊잘 다녀와~ 하고 배웅해요☀️\n\n🔗 세로형이라, URL은 바로 앞에！"
-        },
-        "received_at": "2026-12-02T22:47:08Z",
-        "reply_to_id": null,
-        "text": "まっててくれた方ｽﾏﾝ...💦\nはじまりました！\nhttps://youtube.com/live/xXMP1YCricM?feature=share",
-        "text_ko": "기다려줬던 분 미안...💦\n시작했어요!\nhttps://youtube.com/live/xXMP1YCricM?feature=share",
-        "url": "https://x.com/i/status/2128259691864338545"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-05T05:30:23Z",
         "handle": "arale_yumemita",
         "id": "2128361182906204574",
@@ -223,34 +159,6 @@
       }
     ],
     "nonoka": [
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-05T02:09:10Z",
-        "handle": "nonoka_yumemita",
-        "id": "2128310542154821778",
-        "media": [],
-        "posted_at": "2026-12-03T02:09:10Z",
-        "quote": null,
-        "received_at": "2026-12-03T02:12:11Z",
-        "reply_to_id": null,
-        "text": "カリカリ梅ってほんとにおいしい‼️😍",
-        "text_ko": "바삭한 매실 진짜 맛있다‼️😍",
-        "url": "https://x.com/i/status/2128310542154821778"
-      },
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-05T02:16:39Z",
-        "handle": "nonoka_yumemita",
-        "id": "2128312426156446203",
-        "media": [],
-        "posted_at": "2026-12-03T02:16:39Z",
-        "quote": null,
-        "received_at": "2026-12-03T02:22:29Z",
-        "reply_to_id": null,
-        "text": "あられちゃんのクリームパンみたいなあしも人気になって、いいねが700くらいふえてる",
-        "text_ko": "아라레짱의 크림빵 같은 발도 인기가 생겨서, 좋아요가 700 정도 늘었어",
-        "url": "https://x.com/i/status/2128312426156446203"
-      },
       {
         "channel_key": "nonoka",
         "expires_at": "2026-12-05T13:08:43Z",
@@ -496,22 +404,6 @@
       }
     ],
     "yuno": [
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-05T02:38:58Z",
-        "handle": "yuno_yumemita",
-        "id": "2128318043583590408",
-        "media": [
-          "https://pbs.twimg.com/media/HYlN-vIbsAA7nbN.jpg"
-        ],
-        "posted_at": "2026-12-03T02:38:58Z",
-        "quote": null,
-        "received_at": "2026-12-03T02:46:06Z",
-        "reply_to_id": null,
-        "text": "【2026年12月 配信スケジュール】\n\n#バンドリ！ #夢限大みゅーたいぷ\nDJ & Mp. 千石ユノです🖤🩷\n\nエゴサ▶︎ #みてユノ\n配信▶︎ #ユノの生存報告\nFA▶︎ #ユノ展\nVG▶︎ #ユノちとヴァンガード\n\nYouTube : https://youtube.com/@yuno_yumemita",
-        "text_ko": "【2026년 12월 방송 일정】\n\n#뱅드림! #무겐다이 뮤타입\nDJ & Mp. 센고쿠 유노입니다🖤🩷\n\n에고사▶︎ #보는유노\n방송▶︎ #유노의 생존보고\nFA▶︎ #유노전\nVG▶︎ #유노와 뱅가드\n\nYouTube : https://youtube.com/@yuno_yumemita",
-        "url": "https://x.com/i/status/2128318043583590408"
-      },
       {
         "channel_key": "yuno",
         "expires_at": "2026-12-05T03:33:52Z",
