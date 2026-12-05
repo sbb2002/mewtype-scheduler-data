@@ -62,3 +62,4 @@
 {"detail": "폰 늦게 도착 · 보충 뒤 +15분 · 2129055970605342812", "flow": "tweet", "result": "ok", "ts": "2026-12-05T03:46:47Z", "tweet_id": "2129055970605342812", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T03:46:50Z", "who": "千石ユノ"}
 {"detail": "mode: recap", "flow": "notice", "notice_id": "2129059436019040264", "result": "ok", "ts": "2026-12-05T03:46:47Z", "via": "ingest", "who": ""}
+{"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-05T03:46:47Z", "via": "ingest", "who": ""}
