@@ -59,3 +59,4 @@
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T03:31:09Z", "who": "千石ユノ"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경을 알리는 것이 아니라 이벤트 규칙과 안내에 관한 글이므로 취소·변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-05T03:39:06Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill · 2129055970605342812 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-05T03:39:06Z", "tweet_id": "2129055970605342812", "via": "ingest", "who": "yuno"}
+{"detail": "폰 늦게 도착 · 보충 뒤 +15분 · 2129055970605342812", "flow": "tweet", "result": "ok", "ts": "2026-12-05T03:46:47Z", "tweet_id": "2129055970605342812", "via": "ingest", "who": "yuno"}
