@@ -149,3 +149,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-05T14:01:11Z", "tweet_id": "2129214415346229260", "via": "ingest", "who": "miyako"}
 {"detail": "url-schedule skip: 이미 끝난 방송 vVxrmkNpRP8", "flow": "tweet", "result": "ok", "ts": "2026-12-05T14:01:11Z", "via": "ingest", "who": "miyako"}
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_cdbfb9c8", "result": "ok", "title": "【主催DJイベ】#ゆのぱ3 ありがとうございました！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-12-05T14:01:11Z", "video_id": "XW0n45RP-LU", "who": "yuno"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T14:01:32Z", "who": "藤都子"}
