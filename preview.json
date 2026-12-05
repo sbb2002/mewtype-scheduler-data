@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-05T13:54:21Z",
+  "generated_at": "2026-12-05T14:01:11Z",
   "items": [
     {
       "actual_start": "2026-12-05T13:04:01Z",
@@ -204,37 +204,6 @@
       "video_id": "ZZMwYj6PM9o"
     },
     {
-      "actual_start": null,
-      "api_start_seen": null,
-      "assumed_live": false,
-      "channel_key": "yuno",
-      "collab_with": null,
-      "concurrent_viewers": null,
-      "expires_at": "2026-12-05T17:00:00Z",
-      "first_seen": "2026-12-05T02:30:02Z",
-      "host": null,
-      "id": "pv_d7a816fc",
-      "info_at": "2026-12-05T02:30:02Z",
-      "info_source": "x-relay",
-      "is_premiere": false,
-      "kind": "talk",
-      "last_updated": "2026-12-05T02:30:02Z",
-      "membership": false,
-      "needs_tl": false,
-      "platform": null,
-      "scheduled_start": "2026-12-05T14:00:00Z",
-      "source": "x-relay",
-      "src_url": "https://x.com/i/status/2129040561910747455",
-      "state": "announced",
-      "state_since": "2026-12-05T02:30:02Z",
-      "thumbnail": null,
-      "time_tbd": false,
-      "title": null,
-      "title_ko": null,
-      "url": null,
-      "video_id": null
-    },
-    {
       "actual_end": "2026-12-05T13:54:11Z",
       "actual_start": "2026-12-05T12:29:07Z",
       "api_start_seen": "2026-12-05T12:30:00Z",
@@ -265,6 +234,39 @@
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "vVxrmkNpRP8",
       "yt_tunein": true
+    },
+    {
+      "actual_start": null,
+      "announced_start": "2026-12-05T14:00:00Z",
+      "api_start_seen": "2026-12-05T14:00:00Z",
+      "assumed_live": false,
+      "channel_key": "yuno",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-05T17:00:00Z",
+      "first_seen": "2026-12-05T14:01:11Z",
+      "host": null,
+      "id": "pv_cdbfb9c8",
+      "info_at": "2026-12-05T14:01:11Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-05T14:01:11Z",
+      "membership": false,
+      "needs_tl": true,
+      "platform": null,
+      "scheduled_start": "2026-12-05T14:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2129214139285512563",
+      "state": "watching",
+      "state_since": "2026-12-05T14:01:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/XW0n45RP-LU/maxresdefault.jpg?v=6b14178b",
+      "time_tbd": false,
+      "title": "【主催DJイベ】#ゆのぱ3 ありがとうございました！【 #千石ユノ / #バンドリ 】",
+      "title_ko": null,
+      "url": "https://www.youtube.com/watch?v=XW0n45RP-LU",
+      "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
+      "video_id": "XW0n45RP-LU"
     }
   ]
 }
