@@ -172,3 +172,4 @@
 {"detail": "retweet skip: 폰 원문이 @arisakomiya 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-05T14:48:24Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T14:48:26Z", "who": "千石ユノ"}
 {"detail": "retweet skip: 폰 원문이 @DJWILDPARTY 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-05T14:48:29Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T14:48:31Z", "who": "千石ユノ"}
