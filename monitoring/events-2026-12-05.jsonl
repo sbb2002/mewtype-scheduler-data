@@ -34,3 +34,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_d7a816fc", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-05T02:30:02Z", "video_id": null, "who": "yuno"}
 {"detail": "새 예고 재확인 12/05 22:00 · 2128887046513258648 · 트윗 판정: 변경 없음 (글에 방송 취소·변경을 알리는 내용이 없고 단순 인사이므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-05T02:30:02Z", "via": "ingest", "who": "arale"}
 {"detail": "새 예고 재확인 12/05 22:00 · 2128861225882976732 · 트윗 판정: 변경 없음 (게시물은 현재 진행 중인 방송을 알리는 내용이며, 취소나 일정 변경에 대한 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-05T02:30:02Z", "via": "ingest", "who": "arale"}
+{"detail": "새 예고 재확인 12/05 22:00 · 2128858933133795732 · 트윗 판정: 변경 없음 (‘ちょとおまちを〜…！！’는 방송을 취소하거나 일정 변경한다는 내용이 아니라 잠시 기다려 달라는 의미이므로 취)", "flow": "tweet", "result": "ok", "ts": "2026-12-05T02:30:02Z", "via": "ingest", "who": "arale"}
