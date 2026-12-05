@@ -4912,6 +4912,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a82f3b9f86",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/5(土) 22:00~┊#イ中田丁なう\n\n┊ 歌枠 ┊いっぱい歌うぞぉ〜〜✊❤️‍🔥\n\n🔗 https://www.youtube.com/live/th_rN0jh77w?si=bBaN34naq5X3tO7P",
+        "tag": "p#https://x.com/#1tweet-2129193294710415503"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/5 22:00에 진행될 노래 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-05T12:36:57Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
