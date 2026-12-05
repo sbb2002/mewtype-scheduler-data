@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:16:47Z",
+  "generated_at": "2026-12-05T15:46:53Z",
   "items": [
     {
       "actual_end": "2026-11-28T11:06:12Z",
@@ -685,6 +685,41 @@
       "url": "https://www.youtube.com/watch?v=XW0n45RP-LU",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "XW0n45RP-LU"
+    },
+    {
+      "actual_end": "2026-12-05T15:16:15Z",
+      "actual_start": "2026-12-05T13:04:01Z",
+      "announced_start": "2026-12-05T13:00:00Z",
+      "api_start_seen": "2026-12-05T13:00:00Z",
+      "archived_at": "2026-12-05T15:46:53Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": 1622,
+      "expires_at": "2026-12-05T16:00:00Z",
+      "first_seen": "2026-12-05T12:10:56Z",
+      "host": null,
+      "id": "pv_749f6619",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-05T15:46:53Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-05T13:00:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2129193294710415503",
+      "state": "out",
+      "state_since": "2026-12-05T15:46:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/th_rN0jh77w/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【🟡歌枠】土夜歌枠✨️いっぱい歌いたい！【 仲町あられ / 夢限大みゅーたいぷ 】",
+      "title_ko": "【🟡노래 방송】토야 노래 방송✨️많이 부르고 싶어!【 나카마치 아라레 / 무겐다이 뮤타입 】",
+      "url": "https://www.youtube.com/watch?v=th_rN0jh77w",
+      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
+      "video_id": "th_rN0jh77w",
+      "yt_tunein": true
     }
   ]
 }
