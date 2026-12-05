@@ -79,10 +79,10 @@
       ]
     }
   },
-  "generated_at": "2026-12-05T15:16:47Z",
+  "generated_at": "2026-12-05T15:16:50Z",
   "items": [
     {
-      "actual_start": null,
+      "actual_start": "2026-12-05T15:16:50Z",
       "api_start_seen": "2026-12-05T15:15:00Z",
       "assumed_live": false,
       "channel_key": "arale",
@@ -96,14 +96,14 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-05T15:16:47Z",
-      "membership": false,
+      "last_updated": "2026-12-05T15:16:50Z",
+      "membership": true,
       "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-05T15:15:00Z",
       "source": "api",
-      "state": "watching",
-      "state_since": "2026-12-05T15:16:47Z",
+      "state": "live",
+      "state_since": "2026-12-05T15:16:50Z",
       "thumbnail": "https://i.ytimg.com/vi/K2dI9Dvb6BM/maxresdefault.jpg?v=6b142a7a",
       "time_tbd": false,
       "title": "【🟡歌枠】土夜歌枠✨️いっぱい歌いたい！【 仲町あられ / 夢限大みゅーたいぷ 】",
