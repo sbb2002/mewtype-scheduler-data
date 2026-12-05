@@ -4832,6 +4832,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d8d13cc27c",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "了解です。",
+        "raw": "ありがとうございます(*.ˬ.)\"",
+        "tag": "p#https://x.com/#1tweet-2129054028684571058"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 단순 인사와 감사 표현만 포함되어 있어 방송 취소나 일정 변경을 알리는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-05T03:30:49Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
