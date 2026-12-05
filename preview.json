@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-05T02:30:02Z",
+  "generated_at": "2026-12-05T12:01:14Z",
   "items": [
     {
       "actual_start": null,
@@ -96,20 +96,21 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "game",
-      "last_updated": "2026-12-05T02:30:02Z",
+      "last_updated": "2026-12-05T12:01:14Z",
       "membership": false,
       "scheduled_start": "2026-12-05T12:30:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2128806525103952113",
-      "state": "upcoming",
-      "state_since": "2026-11-28T09:23:13Z",
+      "state": "watching",
+      "state_since": "2026-12-05T12:01:14Z",
       "thumbnail": "https://i.ytimg.com/vi/vVxrmkNpRP8/maxresdefault.jpg?v=6b0a93bb",
       "time_tbd": false,
       "title": "【Refind Self: 性格診断ゲーム】3年ぶり再診断❕人は変わるものなのか❔【ゆめみた/藤都子】",
       "title_ko": "【Refind Self: 성격 진단 게임】3년 만에 재진단❕사람은 변하는 걸까❔【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=vVxrmkNpRP8",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-      "video_id": "vVxrmkNpRP8"
+      "video_id": "vVxrmkNpRP8",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
