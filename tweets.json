@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:04:36Z",
+  "generated_at": "2026-12-05T14:01:11Z",
   "tweets": {
     "arale": [
       {
@@ -513,6 +513,22 @@
         "text": "ルールを！！！よく！！！よく！！！！\n5億回くらい！！！確認してください！！！！！\n\n全員楽しい気持ちで終わるぞ！！\n\nよろしくお願いします！！！",
         "text_ko": "규칙을!!! 잘!!! 잘!!!\n5억 회 정도!!! 확인해주세요!!!\n\n전체가 즐거운 기분으로 끝내자!!\n\n잘 부탁합니다!!!",
         "url": "https://x.com/i/status/2129055970605342812"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-07T13:59:44Z",
+        "handle": "yuno_yumemita",
+        "id": "2129214139285512563",
+        "media": [
+          "https://pbs.twimg.com/media/HYx80F1bgAA_FEu.jpg"
+        ],
+        "posted_at": "2026-12-05T13:59:44Z",
+        "quote": null,
+        "received_at": "2026-12-05T14:01:11Z",
+        "reply_to_id": null,
+        "text": "〈配信のおしらせ〉\n12/5 23:00頃〜　#ゆのぱ3 振り返り\n\nゆのぱ、ありがとうございました！\nみんなで打ち上げだー！！！！\n\nhttps://youtube.com/live/XW0n45RP-LU?feature=share",
+        "text_ko": "〈방송 안내〉\n12/5 23:00頃〜　#유노파3 회고\n\n유노파, 감사합니다!\n다 같이 회식이다!!!!\n\nhttps://youtube.com/live/XW0n45RP-LU?feature=share",
+        "url": "https://x.com/i/status/2129214139285512563"
       }
     ]
   }
