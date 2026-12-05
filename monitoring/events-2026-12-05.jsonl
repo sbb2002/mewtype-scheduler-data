@@ -124,3 +124,4 @@
 {"detail": "broadcast-change none · 게시물에 기존 일정대로 12/5 21:30에 진행한다는 내용만 있어 취소나 변경이 아니라는 판단을 내렸습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-05T12:29:03Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-05T12:29:34Z", "who": "藤都子"}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-05T12:30:44Z", "who": "【🟡歌枠】土夜歌枠✨️いっぱい歌いたい！【 仲町あられ / 夢限大みゅーたいぷ 】"}
+{"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_749f6619", "result": "ok", "title": "【🟡歌枠】土夜歌枠✨️いっぱい歌いたい！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2026-12-05T12:30:44Z", "video_id": "th_rN0jh77w", "who": "arale"}
