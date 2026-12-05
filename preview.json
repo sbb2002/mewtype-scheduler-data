@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-05T12:18:00Z",
+  "generated_at": "2026-12-05T12:20:01Z",
   "items": [
     {
       "actual_start": null,
@@ -130,7 +130,6 @@
       "kind": null,
       "last_updated": "2026-12-05T12:18:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-05T13:00:00Z",
       "source": "api",
@@ -139,7 +138,7 @@
       "thumbnail": "https://i.ytimg.com/vi/th_rN0jh77w/maxresdefault.jpg?v=6b140046",
       "time_tbd": false,
       "title": "【🟡歌枠】土夜歌枠✨️いっぱい歌いたい！【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡노래 방송】토야 노래 방송✨️많이 부르고 싶어!【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=th_rN0jh77w",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "th_rN0jh77w"
