@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-06T15:25:00Z",
+  "generated_at": "2026-12-06T15:50:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-06T15:25:00Z",
+      "last_updated": "2026-12-06T15:50:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-07T14:00:00Z",
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-06T15:25:00Z",
+      "last_updated": "2026-12-06T15:50:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -156,7 +156,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-06T15:25:00Z",
+      "last_updated": "2026-12-06T15:50:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -206,39 +206,6 @@
       "title_ko": null,
       "url": null,
       "video_id": null
-    },
-    {
-      "actual_end": "2026-12-06T15:15:48Z",
-      "actual_start": "2026-12-06T13:01:25Z",
-      "api_start_seen": "2026-12-06T13:00:00Z",
-      "assumed_live": false,
-      "channel_key": "arale",
-      "collab_with": null,
-      "concurrent_viewers": 1459,
-      "expires_at": "2026-12-06T16:00:00Z",
-      "first_seen": "2026-12-05T16:00:02Z",
-      "host": null,
-      "id": "pv_7239e117",
-      "info_at": null,
-      "info_source": "api",
-      "is_premiere": false,
-      "kind": "song",
-      "last_updated": "2026-12-06T15:25:00Z",
-      "membership": false,
-      "platform": null,
-      "scheduled_start": "2026-12-06T13:00:00Z",
-      "source": "api",
-      "src_url": "https://x.com/i/status/2129410513725710807",
-      "state": "end",
-      "state_since": "2026-12-06T15:20:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/lQSWkNENr60/maxresdefault.jpg",
-      "time_tbd": false,
-      "title": "【🟡歌枠】蓄音機が開発された日！歌枠！【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": "【🟡노래 방송】축음기가 발명된 날! 노래 방송!【 나카마치 아라레 / 무겐다이 뮤타입 】",
-      "url": "https://www.youtube.com/watch?v=lQSWkNENr60",
-      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
-      "video_id": "lQSWkNENr60",
-      "yt_tunein": true
     }
   ]
 }
