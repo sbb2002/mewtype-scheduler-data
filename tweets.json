@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:14:14Z",
+  "generated_at": "2026-12-06T14:17:07Z",
   "tweets": {
     "arale": [
       {
@@ -268,7 +268,7 @@
       },
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-08T14:13:55Z",
+        "expires_at": "2026-12-08T14:16:41Z",
         "handle": "nonoka_yumemita",
         "id": "2129580098936557956",
         "media": [
@@ -282,6 +282,20 @@
         "text": "DIMOO活動\nでぃむかつ",
         "text_ko": "DIMOO 활동\n디무캣",
         "url": "https://x.com/i/status/2129580098936557956"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-08T14:16:41Z",
+        "handle": "nonoka_yumemita",
+        "id": "2129580791550406900",
+        "media": [],
+        "posted_at": "2026-12-06T14:16:41Z",
+        "quote": null,
+        "received_at": "2026-12-06T14:17:07Z",
+        "reply_to_id": "2129580098936557956",
+        "text": "かおみっつあるのくさ！",
+        "text_ko": "얼굴이 세 개 있네 ㅋㅋ!",
+        "url": "https://x.com/i/status/2129580791550406900"
       }
     ],
     "ritsu": [
