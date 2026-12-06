@@ -34,3 +34,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_1efbf991", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-06T03:00:07Z", "video_id": null, "who": "nonoka"}
 {"detail": "새 예고 재확인 12/06 21:00 · 2129410380111949830 · 트윗 판정: 변경 없음 (게시물은 Masters League 이벤트에 게스트 출연을 알리는 내용이며, 개인 채널 방송 일정에 대한 언)", "flow": "tweet", "result": "ok", "ts": "2026-12-06T03:00:07Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T03:00:34Z", "who": "千石ユノ"}
+{"detail": "새 예고 재확인 12/06 21:00 · 2129214139285512563 · 트윗 판정: 변경 없음 (게시물은 12/5에 있었던 방송에 대한 감사와 파티 안내이며, 12/6 21:00에 예정된 방송에 대한 취소)", "flow": "tweet", "result": "ok", "ts": "2026-12-06T03:00:07Z", "via": "ingest", "who": "yuno"}
