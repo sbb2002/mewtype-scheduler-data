@@ -58,3 +58,4 @@
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T09:05:53Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "broadcast-change del · ‘오늘의 방송을 쉬겠습니다’ 라는 문구로 오늘 예정된 개인 채널 방송을 취소한다고 밝힘 · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-06T09:29:06Z", "via": "ingest", "who": "nonoka"}
 {"collab_with": null, "detail": "nonoka 방송 취소(LLM) · announced→cancelled", "flow": "preview", "from_state": "announced", "id": "pv_1efbf991", "result": "ok", "title": null, "to_state": "cancelled", "ts": "2026-12-06T09:29:06Z", "video_id": null, "who": "nonoka"}
+{"detail": "gap-fill · 2129506592764920026 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-06T09:29:06Z", "tweet_id": "2129506592764920026", "via": "ingest", "who": "nonoka"}
