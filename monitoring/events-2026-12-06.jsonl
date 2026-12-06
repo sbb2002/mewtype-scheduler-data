@@ -83,3 +83,4 @@
 {"detail": "retweet skip: 폰 원문이 @802Palette 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-06T12:04:09Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T12:04:11Z", "who": "宮永ののか🐰🩹"}
 {"detail": "무시(반영 대상 아님)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-06T12:20:29Z", "who": "12월의 밤의 장발남..."}
+{"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-06T12:31:52Z", "who": "【🟡歌枠】蓄音機が開発された日！歌枠！【 仲町あられ / 夢限大みゅーたいぷ 】"}
