@@ -82,3 +82,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-06T12:02:34Z", "who": "【 #バイオ7 】気狂いの兄に呼び出されました【 #千石ユノ / #バンドリ 】"}
 {"detail": "retweet skip: 폰 원문이 @802Palette 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-06T12:04:09Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T12:04:11Z", "who": "宮永ののか🐰🩹"}
+{"detail": "무시(반영 대상 아님)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-06T12:20:29Z", "who": "12월의 밤의 장발남..."}
