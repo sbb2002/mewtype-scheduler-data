@@ -73,3 +73,4 @@
 {"detail": "새 예고 재확인 12/06 21:00 · 2129214139285512563 · 트윗 판정: 변경 없음 (게시물은 12/5에 있었던 방송의 회고를 알리는 내용이며, 일정 취소나 변경에 대한 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-06T11:56:56Z", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 12/6 21:00에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-06T11:56:56Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T11:57:29Z", "who": "千石ユノ"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-06T12:00:00Z", "who": "b57CRu7RjF0"}
