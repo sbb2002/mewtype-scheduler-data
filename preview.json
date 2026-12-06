@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-06T12:02:00Z",
+  "generated_at": "2026-12-06T12:31:52Z",
   "items": [
     {
       "actual_start": "2026-12-06T12:01:51Z",
@@ -128,21 +128,22 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "song",
-      "last_updated": "2026-12-06T12:02:00Z",
+      "last_updated": "2026-12-06T12:31:52Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-06T13:00:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2129410513725710807",
-      "state": "upcoming",
-      "state_since": "2026-12-05T16:00:02Z",
+      "state": "watching",
+      "state_since": "2026-12-06T12:31:52Z",
       "thumbnail": "https://i.ytimg.com/vi/lQSWkNENr60/maxresdefault.jpg?v=6b14327d",
       "time_tbd": false,
       "title": "【🟡歌枠】蓄音機が開発された日！歌枠！【 仲町あられ / 夢限大みゅーたいぷ 】",
       "title_ko": "【🟡노래 방송】축음기가 발명된 날! 노래 방송!【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=lQSWkNENr60",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
-      "video_id": "lQSWkNENr60"
+      "video_id": "lQSWkNENr60",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
