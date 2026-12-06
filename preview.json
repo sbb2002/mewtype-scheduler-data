@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-06T11:56:56Z",
+  "generated_at": "2026-12-06T12:00:10Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-06T11:56:56Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-06T12:00:00Z",
       "source": "personal",
@@ -109,7 +108,7 @@
       "thumbnail": "https://i.ytimg.com/vi/b57CRu7RjF0/maxresdefault.jpg?v=6b154cbf",
       "time_tbd": false,
       "title": "【 #バイオ7 】気狂いの兄に呼び出されました【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #バイオ7 】미친 형에게 불려 나왔어요【 #千石ユノ / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=b57CRu7RjF0",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "b57CRu7RjF0"
