@@ -24,3 +24,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T02:20:05Z", "who": "峰月律"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-06T02:21:54Z", "tweet_id": "2129400905653223713", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물은 이벤트 참석 안내이며, 12/07 23:00에 예정된 개인 채널 방송과는 관련이 없으므로 취소·변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-06T02:21:54Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T02:22:13Z", "who": "峰月律"}
