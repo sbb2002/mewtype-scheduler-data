@@ -81,3 +81,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_0d902c04", "result": "ok", "title": "【 #バイオ7 】気狂いの兄に呼び出されました【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-06T12:02:00Z", "video_id": "b57CRu7RjF0", "who": "yuno"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-06T12:02:34Z", "who": "【 #バイオ7 】気狂いの兄に呼び出されました【 #千石ユノ / #バンドリ 】"}
 {"detail": "retweet skip: 폰 원문이 @802Palette 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-06T12:04:09Z", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T12:04:11Z", "who": "宮永ののか🐰🩹"}
