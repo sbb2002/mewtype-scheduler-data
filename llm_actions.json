@@ -4944,6 +4944,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f6c4e13249",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/6 21:00～ #バイオハザード  7\n\nなんかハッシュタグにお薬箱ついて嬉しい\n\nhttps://www.youtube.com/live/b57CRu7RjF0?si=c2VG0wYG9Eh_1cdZ",
+        "tag": "p#https://x.com/#1tweet-2129545612622475330"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/6 21:00에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-06T11:56:56Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
