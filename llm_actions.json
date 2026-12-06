@@ -4849,6 +4849,26 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9aeed45d9c",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "◤ #パルワールドカードゲーム 大会情報 ◢ \n\n⚔️Masters League26-27 東京 Winter⚔️では、\n本戦以外にも様々なサイドイベントを実施！ \n\n🎤スペシャルステージ\n💡新商品先行体験\n📸カードを作ろうコーナー\n🎁開催記念スタンプラリー\n\n豪華な賞品もご用意しています🎁✨ \nぜひご参加ください！",
+        "raw": "本日 Masters League26-27 東京 Winter にゲスト出演させて頂きます！ \n\n筋肉痛のカードゲーマーユノちゃんが参戦！！！！\n\nパルカ単独の大きな大会！\nみんなで一緒に楽しもうね！\n\n#パルワールドカードゲーム",
+        "tag": "p#https://x.com/#1tweet-2129410380111949830"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 이벤트 게스트 출연 안내이며 방송 일정 취소·변경과 관련된 내용이 없기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-06T03:00:03Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
