@@ -110,3 +110,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T14:14:27Z", "who": "宮永ののか🐰🩹"}
 {"detail": "gap-fill(자기 답글) · 2129580791550406900 · +0분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-06T14:17:07Z", "tweet_id": "2129580791550406900", "via": "ingest", "who": "nonoka"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-06T14:28:37Z", "tweet_id": "2129583424239501328", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T14:28:49Z", "who": "宮永ののか🐰🩹"}
