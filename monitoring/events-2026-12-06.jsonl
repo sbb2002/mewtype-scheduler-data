@@ -84,3 +84,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T12:04:11Z", "who": "宮永ののか🐰🩹"}
 {"detail": "무시(반영 대상 아님)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-06T12:20:29Z", "who": "12월의 밤의 장발남..."}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-06T12:31:52Z", "who": "【🟡歌枠】蓄音機が開発された日！歌枠！【 仲町あられ / 夢限大みゅーたいぷ 】"}
+{"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_7239e117", "result": "ok", "title": "【🟡歌枠】蓄音機が開発された日！歌枠！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2026-12-06T12:31:52Z", "video_id": "lQSWkNENr60", "who": "arale"}
