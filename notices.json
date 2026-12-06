@@ -1,6 +1,37 @@
 {
-  "generated_at": "2026-12-04T08:10:29Z",
+  "generated_at": "2026-12-06T09:05:32Z",
   "notices": [
+    {
+      "anchor_a": "ymmt-tour2027",
+      "anchor_b": "ymmtriccounterpoint",
+      "body_for_llm": "＼プレイガイド先行 明日まで受付中📢／ 🛸夢限大みゅーたいぷ LIVE TOUR 2027 「YMMTric COUNTER POINT」🛸 福岡・宮城公演のプレイガイド先行は 明日 (月) まで⏰ 🎫受付はこちら #ゆめみた の単独ライブツアーをお見逃しなく✨ #バンドリ",
+      "body_ko": "＼플레이가이드 선예매 내일까지 접수 중📢／\n🛸무겐다이 뮤타입 LIVE TOUR 2027\n「YMMTric COUNTER POINT」🛸\n후쿠오카·미야기 공연의 플레이가이드 선예매는\n내일 12/7(월) 23:59까지⏰\n🎫접수는 여기\nhttps://eplus.jp/ymmt-tour2027/\n#유메미타 단독 라이브 투어 놓치지 마세요✨\n#뱅드림",
+      "body_raw": "＼プレイガイド先行 明日まで受付中📢／\n\n🛸夢限大みゅーたいぷ LIVE TOUR 2027\n「YMMTric COUNTER POINT」🛸\n\n福岡・宮城公演のプレイガイド先行は\n明日12/7(月) 23:59まで⏰\n\n🎫受付はこちら\nhttps://eplus.jp/ymmt-tour2027/\n\n#ゆめみた の単独ライブツアーをお見逃しなく✨\n\n#バンドリ",
+      "categories": [
+        "live"
+      ],
+      "category": "etc",
+      "date": "2026-12-07",
+      "deadline": false,
+      "expires_at": "2026-12-07T15:00:00Z",
+      "first_seen": "2026-12-06T09:05:32Z",
+      "id": "2129501101439271164",
+      "last_updated": "2026-12-06T09:05:32Z",
+      "live_name": "YMMTric COUNTER POINT",
+      "participants": null,
+      "seen_ids": [
+        "2129501101439271164"
+      ],
+      "site": "web",
+      "src_handle": "@BDP_yumemita",
+      "time": "23:59",
+      "title": "プレイガイド先行受付、明日まで！",
+      "title_ko": "플레이가이드 선공 접수, 내일까지!",
+      "title_raw": "夢限大みゅーたいぷ LIVE TOUR 2027 「YMMTric COUNTER POINT」",
+      "title_slug": "夢限大みゅーたいぷlivetour2027ymm",
+      "tweet_url": "https://x.com/i/status/2129501101439271164",
+      "url": "https://eplus.jp/ymmt-tour2027/"
+    },
     {
       "anchor_a": null,
       "anchor_b": "inthenameofbangdream!",
