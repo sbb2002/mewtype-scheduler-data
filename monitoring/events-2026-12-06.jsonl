@@ -100,3 +100,5 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-06T13:09:36Z", "tweet_id": "2129562486844342754", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 현재 진행 중인 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않기 때문에", "flow": "tweet", "result": "ok", "ts": "2026-12-06T13:09:36Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T13:09:59Z", "who": "仲町あられ"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-06T13:10:00Z", "who": "b57CRu7RjF0"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_0d902c04", "result": "ok", "title": "【 #バイオ7 】気狂いの兄に呼び出されました【 #千石ユノ / #バンドリ 】", "to_state": "end", "ts": "2026-12-06T13:10:00Z", "video_id": "b57CRu7RjF0", "who": "yuno"}
