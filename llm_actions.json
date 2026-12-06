@@ -4963,6 +4963,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_2b92f3d4bb",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/6(日) 22:00~┊#イ中田丁なう\n\n┊ 歌枠 ┊2夜連続歌枠！昨夜の配信でさ...\n\n🔗 https://youtube.com/live/lQSWkNENr60",
+        "tag": "p#https://x.com/#1tweet-2129559865555312778"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/6 22:00에 진행될 노래 방송을 예고하고 있을 뿐, 취소나 일정 변경을 알리는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-06T12:56:46Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
