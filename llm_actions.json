@@ -4829,6 +4829,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_650aa08bf6",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "⚔️Masters League26-27 東京 Winter⚔️\n📢 #パルワールドカードゲーム ステージ情報\n\nUDXスクエアホールにて、「Masters League 26-27東京 Winter」開催中！🎉\n\n14:00からは、峰月律さん、千石ユノさんをお迎えして「【出張版】パルカNEWS」をお届けします！\nトライアルデッキ「果てなき飛翔」を使用した最速ファイトや、新情報の公開など、盛りだくさんの内容でお届けします！\n\nぜひステージにもご注目ください！✨",
+        "raw": "本日は、\nMasters League26-27 東京 Winter\n#パルワールドカードゲーム 出演させていただきます！！！\nよろしくお願いいたします⸜(*'ᗜ'*)⸝\nぜひ会いに来てくださいね🌸\nあ〜きは〜ばら〜！",
+        "tag": "p#https://x.com/#1tweet-2129400905653223713"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 이벤트 참석 안내이며, 12/07 23:00에 예정된 개인 채널 방송과는 관련이 없으므로 취소·변경으로 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-06T02:21:54Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
