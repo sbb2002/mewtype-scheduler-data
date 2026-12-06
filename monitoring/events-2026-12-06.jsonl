@@ -102,3 +102,5 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-06T13:09:59Z", "who": "仲町あられ"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-06T13:10:00Z", "who": "b57CRu7RjF0"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_0d902c04", "result": "ok", "title": "【 #バイオ7 】気狂いの兄に呼び出されました【 #千石ユノ / #バンドリ 】", "to_state": "end", "ts": "2026-12-06T13:10:00Z", "video_id": "b57CRu7RjF0", "who": "yuno"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-06T13:40:00Z", "who": "b57CRu7RjF0"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_0d902c04", "result": "ok", "title": "【 #バイオ7 】気狂いの兄に呼び出されました【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-06T13:40:00Z", "video_id": "b57CRu7RjF0", "who": "yuno"}
