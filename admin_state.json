@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "본인 예고 센고쿠 유노 (〈配信のおしらせ〉\n12/7 21:00～ #アワーノーツ \n\nバイオの予定だっ)",
+    "action": "/edit preview pv_d5c2024c",
     "at": "2026-12-07T08:45:37Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "8db7098f875072a094cf8dff7ad83408d547bb3e",
+    "new_sha": "e9c67f7e7afab5ef524aad761269e37a8e427139",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-07T07:32:56Z",
+      "generated_at": "2026-12-07T08:45:37Z",
       "items": [
         {
           "actual_start": null,
@@ -212,6 +212,37 @@
           "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
           "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
           "video_id": "ZZMwYj6PM9o"
+        },
+        {
+          "actual_start": null,
+          "api_start_seen": null,
+          "assumed_live": false,
+          "channel_key": "yuno",
+          "collab_with": [],
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-07T15:00:00Z",
+          "first_seen": "2026-12-07T08:45:37Z",
+          "host": null,
+          "id": "pv_d5c2024c",
+          "info_at": "2026-12-07T08:45:35Z",
+          "info_source": "personal",
+          "is_premiere": false,
+          "kind": "unknown",
+          "last_updated": "2026-12-07T08:45:37Z",
+          "membership": false,
+          "needs_tl": false,
+          "platform": null,
+          "scheduled_start": "2026-12-07T12:00:00Z",
+          "source": "personal",
+          "src_url": "https://x.com/i/status/2129859857465663937",
+          "state": "announced",
+          "state_since": "2026-12-07T08:45:37Z",
+          "thumbnail": null,
+          "time_tbd": false,
+          "title": null,
+          "title_ko": null,
+          "url": "https://www.youtube.com/@yuno_yumemita",
+          "video_id": null
         }
       ]
     }
