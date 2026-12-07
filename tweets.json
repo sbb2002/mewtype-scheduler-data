@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:14:16Z",
+  "generated_at": "2026-12-07T06:17:45Z",
   "tweets": {
     "arale": [
       {
@@ -139,6 +139,22 @@
         "text": "一回目の診断（三年前の配信）⚡\nhttps://www.youtube.com/watch?v=4noeYfAI1Zw",
         "text_ko": "첫 번째 진단(3년 전 방송)⚡\nhttps://www.youtube.com/watch?v=4noeYfAI1Zw",
         "url": "https://x.com/i/status/2129215005308649641"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-09T06:16:37Z",
+        "handle": "miyako_yumemita",
+        "id": "2129822369741160877",
+        "media": [
+          "https://pbs.twimg.com/media/HY6mKBEa8AERnRO.jpg"
+        ],
+        "posted_at": "2026-12-07T06:16:37Z",
+        "quote": null,
+        "received_at": "2026-12-07T06:17:45Z",
+        "reply_to_id": null,
+        "text": "じー\n#ぬいみやこ",
+        "text_ko": "지~ #ぬいみやこ",
+        "url": "https://x.com/i/status/2129822369741160877"
       }
     ],
     "nonoka": [
