@@ -47,3 +47,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_d5c2024c", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-07T08:45:37Z", "video_id": null, "who": "yuno"}
 {"detail": "새 예고 재확인 12/07 21:00 · 2129545612622475330 · 트윗 판정: 변경 없음 (게시물은 12/6 21:00에 진행될 예정인 스트리밍을 알리는 내용이며, 12/7 21:00에 예정된 방송과)", "flow": "tweet", "result": "ok", "ts": "2026-12-07T08:45:37Z", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change edit · ‘바이오의 예정이었지만… 아워노츠로 변경합니다’ 라는 문구에서 기존 12/07 21:00 방송을 다른 내용으로 바꾸겠다고 밝히고 있다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-07T08:45:37Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T08:46:13Z", "who": "千石ユノ"}
