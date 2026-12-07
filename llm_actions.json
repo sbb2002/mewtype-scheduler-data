@@ -4771,6 +4771,65 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ca32b03caa",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "チャレンジライブイベント「光、ゆびのすきまから。」開催中！\n\nイベントptの累計報酬として、SRメンバー浜崎 まほろが登場！\nまた交換所ではイベントバッジを使用し、凪&まほろのSRスナップと交換できますよ💫\n\nイベントは明日の14:59まで！お見逃しなく✨\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2129772896746934711"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내 이벤트와 보상 교환에 관한 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「チャレンジライブイベント「光、ゆびのすきまから。」開催中！」 「イベントptの累計報酬として、SRメンバー浜崎 まほろが登場！」 「また交換所ではイベントバッジを使用し、凪&まほろのSRスナップと交換できますよ💫」) / 본문에 명시된 인게임 이벤트만 추출했습니다.",
+      "summary": "행사 배너 갱신 — 光、ゆびのすきまから。",
+      "ts": "2026-12-07T03:04:52Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": "2026-12-08T05:59:00Z",
+              "first_seen": "2026-11-29T06:20:41Z",
+              "gachas": [
+                {
+                  "end_at": "2026-12-09T05:59:00Z",
+                  "id": "gc_cbe30da8",
+                  "image_urls": [],
+                  "start_at": "2026-11-29T06:00:00Z",
+                  "title_ja": "誰が為のサクリファイスガチャ",
+                  "title_ko": "누구를 위한 희생 가챠"
+                }
+              ],
+              "hold": null,
+              "id": "bn_1f20d7fb",
+              "image_urls": [
+                "https://pbs.twimg.com/media/HYQu8CkbYAAr8Ga.jpg"
+              ],
+              "last_updated": "2026-11-29T06:20:41Z",
+              "match_keys": [
+                "光ゆびのすきまから",
+                "誰が為のサクリファイスガチャ"
+              ],
+              "name_ja": "光、ゆびのすきまから。",
+              "name_ko": "빛, 손가락 사이에서.",
+              "src_ids": [
+                "2126922960741212286",
+                "2126923361041166834"
+              ],
+              "start_at": "2026-11-29T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_1f20d7fb",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
