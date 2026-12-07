@@ -1434,6 +1434,64 @@
       "text": "はじまるまる❣",
       "text_ko": "시작한다 마루❣",
       "url": "https://x.com/i/status/2129191306232844389"
+    },
+    {
+      "archived_at": "2026-12-07T14:15:07Z",
+      "archived_reason": "expired",
+      "channel_key": "miyako",
+      "expires_at": "2026-12-07T14:03:10Z",
+      "handle": "miyako_yumemita",
+      "id": "2129214415346229260",
+      "media": [
+        "https://pbs.twimg.com/media/HYx89yUbkAAeboR.jpg"
+      ],
+      "posted_at": "2026-12-05T14:00:50Z",
+      "quote": {
+        "media": [
+          "https://pbs.twimg.com/media/HYnL8sXasAA3Wcy.jpg"
+        ],
+        "text": "💜配信よてい💜\n12/5(土)21:30～ゲーム配信🎮\nRefind Self: 性格診断ゲーム\n\n🔗https://youtube.com/live/vVxrmkNpRP8?feature=share\n\n三年前にプレイした性格診断！\n結果は変わるのか、はたして…❔\n＃みるみやこ",
+        "text_ko": "💜방송 예정💜\n12/5(土)21:30～게임 방송🎮\nRefind Self: 성격 진단 게임\n\n🔗https://youtube.com/live/vVxrmkNpRP8?feature=share\n\n3년 전에 했던 성격 진단!\n결과가 바뀔까, 과연…❔\n#みるみやこ"
+      },
+      "received_at": "2026-12-05T14:01:11Z",
+      "reply_to_id": null,
+      "text": "性格診断ゲーム❣\nみやこれくた〜になりましたぞ！\n\n3年前と結果が・・・・変わっておる！\n「希望の性格」、いい響きですね♪\n＃みるみやこ",
+      "text_ko": "성격 진단 게임❣\n미야코레크타~가 되었습니다!\n\n3년 전과 결과가… 달라졌어요!\n“희망의 성격”, 좋은 울림이네요♪\n#みるみやこ",
+      "url": "https://x.com/i/status/2129214415346229260"
+    },
+    {
+      "archived_at": "2026-12-07T14:15:07Z",
+      "archived_reason": "expired",
+      "channel_key": "miyako",
+      "expires_at": "2026-12-07T14:03:10Z",
+      "handle": "miyako_yumemita",
+      "id": "2129215005308649641",
+      "media": [],
+      "posted_at": "2026-12-05T14:03:10Z",
+      "quote": null,
+      "received_at": "2026-12-05T14:05:07Z",
+      "reply_to_id": "2129214415346229260",
+      "text": "一回目の診断（三年前の配信）⚡\nhttps://www.youtube.com/watch?v=4noeYfAI1Zw",
+      "text_ko": "첫 번째 진단(3년 전 방송)⚡\nhttps://www.youtube.com/watch?v=4noeYfAI1Zw",
+      "url": "https://x.com/i/status/2129215005308649641"
+    },
+    {
+      "archived_at": "2026-12-07T14:15:07Z",
+      "archived_reason": "expired",
+      "channel_key": "yuno",
+      "expires_at": "2026-12-07T13:59:44Z",
+      "handle": "yuno_yumemita",
+      "id": "2129214139285512563",
+      "media": [
+        "https://pbs.twimg.com/media/HYx80F1bgAA_FEu.jpg"
+      ],
+      "posted_at": "2026-12-05T13:59:44Z",
+      "quote": null,
+      "received_at": "2026-12-05T14:01:11Z",
+      "reply_to_id": null,
+      "text": "〈配信のおしらせ〉\n12/5 23:00頃〜　#ゆのぱ3 振り返り\n\nゆのぱ、ありがとうございました！\nみんなで打ち上げだー！！！！\n\nhttps://youtube.com/live/XW0n45RP-LU?feature=share",
+      "text_ko": "〈방송 안내〉\n12/5 23:00頃〜　#유노파3 회고\n\n유노파, 감사합니다!\n다 같이 회식이다!!!!\n\nhttps://youtube.com/live/XW0n45RP-LU?feature=share",
+      "url": "https://x.com/i/status/2129214139285512563"
     }
   ]
 }
