@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "/edit preview pv_d5c2024c",
-    "at": "2026-12-07T08:45:37Z",
+    "action": "/edit preview pv_8dfc895d",
+    "at": "2026-12-07T08:55:06Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "e9c67f7e7afab5ef524aad761269e37a8e427139",
+    "new_sha": "408828c93153fb32a96ad80fd6f3621934dd282d",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -224,7 +224,7 @@
           "first_seen": "2026-12-07T08:45:37Z",
           "host": null,
           "id": "pv_d5c2024c",
-          "info_at": "2026-12-07T08:45:35Z",
+          "info_at": "2026-12-07T08:45:37Z",
           "info_source": "personal",
           "is_premiere": false,
           "kind": "unknown",
