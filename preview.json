@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-07T11:57:00Z",
+  "generated_at": "2026-12-07T12:00:02Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-07T11:57:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-07T12:00:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/MPZXp_mMNt4/maxresdefault.jpg?v=6b169e43",
       "time_tbd": false,
       "title": "【 #アワーノーツ 】ランク１００耐久！一緒にアワーノーツしよー！【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #アワーノーツ 】랭크100 내구! 같이 아워노츠 하자!【 #千石ユノ / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=MPZXp_mMNt4",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "MPZXp_mMNt4"
