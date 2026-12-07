@@ -49,3 +49,4 @@
 {"detail": "broadcast-change edit · ‘바이오의 예정이었지만… 아워노츠로 변경합니다’ 라는 문구에서 기존 12/07 21:00 방송을 다른 내용으로 바꾸겠다고 밝히고 있다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-07T08:45:37Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T08:46:13Z", "who": "千石ユノ"}
 {"detail": "broadcast-change edit · 게시물에서 방송 시간이 기존 23:00에서 22:00으로 변경된다고 명시했기 때문에 일정 변경으로 판단했습니다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-07T08:55:06Z", "via": "ingest", "who": "ritsu"}
+{"detail": "gap-fill(자기 답글) · 2129862121982935406 · +0분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-07T08:55:06Z", "tweet_id": "2129862121982935406", "via": "ingest", "who": "ritsu"}
