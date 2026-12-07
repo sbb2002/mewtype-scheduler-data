@@ -69,3 +69,4 @@
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_a48620ac", "result": "ok", "title": "【 #アワーノーツ 】ランク１００耐久！一緒にアワーノーツしよー！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-12-07T11:53:40Z", "video_id": "MPZXp_mMNt4", "who": "yuno"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · MPZXp_mMNt4 · 예고 watching", "flow": "websub", "merge_key": "websub-notify:MPZXp_mMNt4", "result": "ok", "title": "【 #アワーノーツ 】ランク１００耐久！一緒にアワーノーツしよー！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-07T11:53:40Z", "video_id": "MPZXp_mMNt4", "who": "yuno"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-07T11:57:00Z", "who": "MPZXp_mMNt4"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-07T12:00:02Z", "who": "group"}
