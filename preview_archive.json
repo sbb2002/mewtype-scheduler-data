@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:55:00Z",
+  "generated_at": "2026-12-07T15:15:00Z",
   "items": [
     {
       "actual_end": "2026-11-29T22:33:37Z",
@@ -765,6 +765,39 @@
       "url": "https://www.youtube.com/watch?v=MPZXp_mMNt4",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "MPZXp_mMNt4"
+    },
+    {
+      "actual_end": "2026-12-07T14:40:20Z",
+      "actual_start": "2026-12-07T13:07:32Z",
+      "api_start_seen": "2026-12-07T13:00:00Z",
+      "archived_at": "2026-12-07T15:15:00Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": null,
+      "concurrent_viewers": 826,
+      "expires_at": "2026-12-07T17:00:00Z",
+      "first_seen": "2026-12-04T07:00:01Z",
+      "host": null,
+      "id": "pv_8dfc895d",
+      "info_at": "2026-12-07T13:00:00Z",
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "unknown",
+      "last_updated": "2026-12-07T15:15:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-07T13:00:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2129840906241294500",
+      "state": "out",
+      "state_since": "2026-12-07T15:15:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/ny5K3jBL4UM/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】",
+      "title_ko": "【쫀쫀】미네츠키 리츠 뷰티 클리닉【미네츠키 리츠/유메미타】",
+      "url": "https://www.youtube.com/watch?v=ny5K3jBL4UM",
+      "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+      "video_id": "ny5K3jBL4UM"
     }
   ]
 }
