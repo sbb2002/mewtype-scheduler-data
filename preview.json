@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-07T13:30:00Z",
+  "generated_at": "2026-12-07T13:55:00Z",
   "items": [
     {
       "actual_start": "2026-12-07T13:07:32Z",
@@ -87,7 +87,7 @@
       "assumed_live": false,
       "channel_key": "ritsu",
       "collab_with": null,
-      "concurrent_viewers": 781,
+      "concurrent_viewers": 826,
       "expires_at": "2026-12-07T17:00:00Z",
       "first_seen": "2026-12-04T07:00:01Z",
       "host": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-07T13:30:00Z",
+      "last_updated": "2026-12-07T13:55:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-07T13:00:00Z",
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-07T13:30:00Z",
+      "last_updated": "2026-12-07T13:55:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -157,7 +157,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-07T13:30:00Z",
+      "last_updated": "2026-12-07T13:55:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -170,38 +170,6 @@
       "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "ZZMwYj6PM9o"
-    },
-    {
-      "actual_end": "2026-12-07T13:21:50Z",
-      "actual_start": "2026-12-07T12:00:43Z",
-      "announced_start": "2026-12-07T12:00:00Z",
-      "api_start_seen": "2026-12-07T12:00:00Z",
-      "assumed_live": false,
-      "channel_key": "yuno",
-      "collab_with": null,
-      "concurrent_viewers": 1135,
-      "expires_at": "2026-12-07T15:00:00Z",
-      "first_seen": "2026-12-07T11:53:40Z",
-      "host": null,
-      "id": "pv_a48620ac",
-      "info_at": null,
-      "info_source": "api",
-      "is_premiere": false,
-      "kind": null,
-      "last_updated": "2026-12-07T13:30:00Z",
-      "membership": false,
-      "platform": null,
-      "scheduled_start": "2026-12-07T12:00:00Z",
-      "source": "api",
-      "state": "end",
-      "state_since": "2026-12-07T13:25:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/MPZXp_mMNt4/maxresdefault.jpg",
-      "time_tbd": false,
-      "title": "【 #アワーノーツ 】ランク１００耐久！一緒にアワーノーツしよー！【 #千石ユノ / #バンドリ 】",
-      "title_ko": "【 #アワーノーツ 】랭크100 내구! 같이 아워노츠 하자!【 #千石ユノ / #뱅드림 】",
-      "url": "https://www.youtube.com/watch?v=MPZXp_mMNt4",
-      "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
-      "video_id": "MPZXp_mMNt4"
     }
   ]
 }
