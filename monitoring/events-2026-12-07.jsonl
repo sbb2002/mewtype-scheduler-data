@@ -105,3 +105,4 @@
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-07T15:15:00Z", "who": "ny5K3jBL4UM"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_8dfc895d", "result": "ok", "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】", "to_state": "out", "ts": "2026-12-07T15:15:00Z", "video_id": "ny5K3jBL4UM", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-07T15:17:01Z", "tweet_id": "2129958356936954116", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T15:17:09Z", "who": "宮永ののか🐰🩹"}
