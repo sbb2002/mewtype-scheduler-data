@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:26:49Z",
+  "generated_at": "2026-12-07T07:32:56Z",
   "tweets": {
     "arale": [
       {
@@ -366,6 +366,26 @@
         "text": "12/12に、大阪！なんば！\n遊びに行きます⸜(*'ᗜ'*)⸝✨️✨️✨️\n会いにきてください！！！！！！！！！！！ぱる！！！",
         "text_ko": "12/12에, 오사카! 난바! 놀러 갑니다⸜(*'ᗜ'*)⸝✨️✨️✨️ 만나러 와 주세요!!! 파루!!!",
         "url": "https://x.com/i/status/2129824930166665561"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-09T07:30:17Z",
+        "handle": "ritsu_yumemita",
+        "id": "2129840906241294500",
+        "media": [],
+        "posted_at": "2026-12-07T07:30:17Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HYmRoNLb0AAv7kM.jpg"
+          ],
+          "text": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜21:00~配信✩.*˚\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/ny5K3jBL4UM?si=zHTCa0c2wy8BsaDB\n\n🩵 ･･････････････････････ 🩵",
+          "text_ko": "【방송 예정】 \n🩵 ･･････････････････････ 🩵 \n\n오늘 밤 21:00~방송✩.*˚\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/ny5K3jBL4UM?si=zHTCa0c2wy8BsaDB\n\n🩵 ･･････････････････････ 🩵"
+        },
+        "received_at": "2026-12-07T07:32:56Z",
+        "reply_to_id": null,
+        "text": "今日は、21:00からこちらの配信があります！！！！！！！！！！！\nお願い、配信をさせて、私は配信がないと、ダメなの\nということで、配信があります",
+        "text_ko": "오늘은 21:00부터 이쪽 방송이 있어요!!!!!!!!!!! 부탁해요, 방송을 해야 하는데 없으면 안돼서, 방송합니다.",
+        "url": "https://x.com/i/status/2129840906241294500"
       }
     ],
     "yuno": [
