@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 ritsu (ny5K3jBL4UM)",
-    "at": "2026-12-07T07:32:56Z",
+    "action": "본인 예고 센고쿠 유노 (〈配信のおしらせ〉\n12/7 21:00～ #アワーノーツ \n\nバイオの予定だっ)",
+    "at": "2026-12-07T08:45:37Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "4d35bec7b41491717eea96948036d2133eabdbea",
+    "new_sha": "8db7098f875072a094cf8dff7ad83408d547bb3e",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-06T19:00:00Z",
+      "generated_at": "2026-12-07T07:32:56Z",
       "items": [
         {
           "actual_start": null,
@@ -138,11 +138,12 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-06T19:00:00Z",
+          "last_updated": "2026-12-07T07:32:56Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-07T14:00:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2129840906241294500",
           "state": "upcoming",
           "state_since": "2026-12-04T07:00:01Z",
           "thumbnail": "https://i.ytimg.com/vi/ny5K3jBL4UM/maxresdefault.jpg?v=6b10f37d",
