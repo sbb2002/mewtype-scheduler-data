@@ -30,3 +30,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-07T06:00:02Z", "who": "group"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-07T06:17:45Z", "tweet_id": "2129822369741160877", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T06:17:56Z", "who": "藤都子"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-07T06:17:45Z", "tweet_id": "2129821941171392532", "via": "ingest", "who": "arale"}
