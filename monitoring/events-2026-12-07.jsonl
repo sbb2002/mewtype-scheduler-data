@@ -87,3 +87,5 @@
 {"detail": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경에 대한 언급이 없으며, 기존 22:00 방송과 관련된 취소·변경 의사를 나타내는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-07T13:08:51Z", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T13:09:09Z", "who": "峰月律"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · MPZXp_mMNt4 · 예고 live", "flow": "websub", "merge_key": "websub-notify:MPZXp_mMNt4", "result": "ok", "title": "【 #アワーノーツ 】ランク１００耐久！一緒にアワーノーツしよー！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-07T13:21:53Z", "video_id": "MPZXp_mMNt4", "who": "yuno"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-07T13:25:00Z", "who": "MPZXp_mMNt4"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_a48620ac", "result": "ok", "title": "【 #アワーノーツ 】ランク１００耐久！一緒にアワーノーツしよー！【 #千石ユノ / #バンドリ 】", "to_state": "end", "ts": "2026-12-07T13:25:00Z", "video_id": "MPZXp_mMNt4", "who": "yuno"}
