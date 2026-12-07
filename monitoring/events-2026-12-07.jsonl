@@ -55,3 +55,4 @@
 {"detail": "mode: updated", "flow": "notice", "notice_id": "2129863485756711072", "result": "ok", "ts": "2026-12-07T09:00:03Z", "via": "ingest", "who": ""}
 {"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-07T09:00:03Z", "via": "ingest", "who": ""}
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T09:00:27Z", "who": "夢限大みゅーたいぷ"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · ny5K3jBL4UM · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:ny5K3jBL4UM", "result": "ok", "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】", "ts": "2026-12-07T09:01:59Z", "video_id": "ny5K3jBL4UM", "who": "ritsu"}
