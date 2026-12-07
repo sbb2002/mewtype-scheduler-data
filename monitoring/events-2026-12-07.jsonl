@@ -83,3 +83,4 @@
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-07T13:07:45Z", "who": "峰月律-Minetsuki Ritsu- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-07T13:07:45Z", "who": "ny5K3jBL4UM"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_8dfc895d", "result": "ok", "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】", "to_state": "live", "ts": "2026-12-07T13:07:45Z", "video_id": "ny5K3jBL4UM", "who": "ritsu"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-07T13:08:51Z", "tweet_id": "2129926102328172734", "via": "ingest", "who": "ritsu"}
