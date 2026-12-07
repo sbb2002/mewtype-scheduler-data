@@ -100,3 +100,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · ny5K3jBL4UM · 예고 end", "flow": "websub", "merge_key": "websub-notify:ny5K3jBL4UM", "result": "ok", "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】", "ts": "2026-12-07T14:40:22Z", "video_id": "ny5K3jBL4UM", "who": "ritsu"}
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-07T14:50:00Z", "who": "ny5K3jBL4UM"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-07T14:58:50Z", "tweet_id": "2129953782536810737", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T14:59:03Z", "who": "峰月律"}
