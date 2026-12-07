@@ -77,3 +77,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-07T12:02:37Z", "who": "【 #アワーノーツ 】ランク１００耐久！一緒にアワーノーツしよー！【 #千石ユノ / #バンドリ 】"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-07T12:40:00Z", "who": "ny5K3jBL4UM"}
 {"assumed_live": false, "detail": "upcoming→watching", "flow": "preview", "from_state": "upcoming", "item_id": "pv_8dfc895d", "result": "ok", "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】", "to_state": "watching", "ts": "2026-12-07T12:40:00Z", "video_id": "ny5K3jBL4UM", "who": "ritsu"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-07T13:00:00Z", "who": "MPZXp_mMNt4"}
