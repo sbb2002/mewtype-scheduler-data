@@ -85,3 +85,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_8dfc895d", "result": "ok", "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】", "to_state": "live", "ts": "2026-12-07T13:07:45Z", "video_id": "ny5K3jBL4UM", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-07T13:08:51Z", "tweet_id": "2129926102328172734", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경에 대한 언급이 없으며, 기존 22:00 방송과 관련된 취소·변경 의사를 나타내는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-07T13:08:51Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T13:09:09Z", "who": "峰月律"}
