@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T09:05:32Z",
+  "generated_at": "2026-12-07T09:00:03Z",
   "notices": [
     {
       "anchor_a": "ymmt-tour2027",
       "anchor_b": "ymmtriccounterpoint",
-      "body_for_llm": "＼プレイガイド先行 明日まで受付中📢／ 🛸夢限大みゅーたいぷ LIVE TOUR 2027 「YMMTric COUNTER POINT」🛸 福岡・宮城公演のプレイガイド先行は 明日 (月) まで⏰ 🎫受付はこちら #ゆめみた の単独ライブツアーをお見逃しなく✨ #バンドリ",
-      "body_ko": "＼플레이가이드 선예매 내일까지 접수 중📢／\n🛸무겐다이 뮤타입 LIVE TOUR 2027\n「YMMTric COUNTER POINT」🛸\n후쿠오카·미야기 공연의 플레이가이드 선예매는\n내일 12/7(월) 23:59까지⏰\n🎫접수는 여기\nhttps://eplus.jp/ymmt-tour2027/\n#유메미타 단독 라이브 투어 놓치지 마세요✨\n#뱅드림",
-      "body_raw": "＼プレイガイド先行 明日まで受付中📢／\n\n🛸夢限大みゅーたいぷ LIVE TOUR 2027\n「YMMTric COUNTER POINT」🛸\n\n福岡・宮城公演のプレイガイド先行は\n明日12/7(月) 23:59まで⏰\n\n🎫受付はこちら\nhttps://eplus.jp/ymmt-tour2027/\n\n#ゆめみた の単独ライブツアーをお見逃しなく✨\n\n#バンドリ",
+      "body_for_llm": "＼プレイガイド先行 本日受付終了📢／ 🛸夢限大みゅーたいぷ LIVE TOUR 2027 「YMMTric COUNTER POINT」🛸 福岡・宮城公演のプレイガイド先行は 本日 まで⚠ 🎫お申し込みはこちら ご応募お忘れなく👀 #バンドリ #ゆめみた",
+      "body_ko": "＼플레이가이드 선예 오늘 마감📢／\n\n🛸무겐다이 뮤타입 LIVE TOUR 2027\n「YMMTric COUNTER POINT」🛸\n\n후쿠오카·미야기 공연의 플레이가이드 선예는\n오늘 23:59까지⚠\n\n🎫신청은 여기\nhttps://eplus.jp/ymmt-tour2027/\n\n지원 잊지 마세요👀\n\n#뱅드림 #유메미타",
+      "body_raw": "＼プレイガイド先行 本日受付終了📢／\n\n🛸夢限大みゅーたいぷ LIVE TOUR 2027\n「YMMTric COUNTER POINT」🛸\n\n福岡・宮城公演のプレイガイド先行は\n本日23:59まで⚠\n\n🎫お申し込みはこちら\nhttps://eplus.jp/ymmt-tour2027/\n\nご応募お忘れなく👀\n\n#バンドリ #ゆめみた",
       "categories": [
         "live"
       ],
@@ -16,20 +16,21 @@
       "expires_at": "2026-12-07T15:00:00Z",
       "first_seen": "2026-12-06T09:05:32Z",
       "id": "2129501101439271164",
-      "last_updated": "2026-12-06T09:05:32Z",
+      "last_updated": "2026-12-07T09:00:03Z",
       "live_name": "YMMTric COUNTER POINT",
       "participants": null,
       "seen_ids": [
-        "2129501101439271164"
+        "2129501101439271164",
+        "2129863485756711072"
       ],
       "site": "web",
       "src_handle": "@BDP_yumemita",
       "time": "23:59",
-      "title": "プレイガイド先行受付、明日まで！",
-      "title_ko": "플레이가이드 선공 접수, 내일까지!",
+      "title": "プレイガイド先行 本日受付終了",
+      "title_ko": "플레이가이드 선행 오늘 접수 종료",
       "title_raw": "夢限大みゅーたいぷ LIVE TOUR 2027 「YMMTric COUNTER POINT」",
       "title_slug": "夢限大みゅーたいぷlivetour2027ymm",
-      "tweet_url": "https://x.com/i/status/2129501101439271164",
+      "tweet_url": "https://x.com/i/status/2129863485756711072",
       "url": "https://eplus.jp/ymmt-tour2027/"
     },
     {
