@@ -58,3 +58,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · ny5K3jBL4UM · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:ny5K3jBL4UM", "result": "ok", "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】", "ts": "2026-12-07T09:01:59Z", "video_id": "ny5K3jBL4UM", "who": "ritsu"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_4d328b98", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-07T09:30:04Z", "video_id": null, "who": "yuno"}
 {"detail": "새 예고 재확인 12/07 21:00 · 2129545612622475330 · 트윗 판정: 변경 없음 (게시물은 12/6 21:00에 진행될 방송을 알리는 내용이며, 12/7 21:00에 예정된 방송과는 관련이 )", "flow": "tweet", "result": "ok", "ts": "2026-12-07T09:30:04Z", "via": "ingest", "who": "yuno"}
+{"detail": "mode: added · 파싱 2건", "flow": "relay", "result": "ok", "ts": "2026-12-07T09:30:04Z", "via": "ingest", "who": ""}
