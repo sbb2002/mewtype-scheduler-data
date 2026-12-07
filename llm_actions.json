@@ -4944,6 +4944,35 @@
       },
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9338650ad1",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "時間は、22:00からです🙇‍♂️🙇‍♂️🙇‍♂️🙇‍♂️🙇‍♂️🙇‍♂️！！！",
+        "tag": "p#https://x.com/#1tweet-2129862121982935406"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에서 방송 시간이 기존 23:00에서 22:00으로 변경된다고 명시했기 때문에 일정 변경으로 판단했습니다.",
+      "summary": "방송 시각 변경 1건 → 12/07 22:00",
+      "ts": "2026-12-07T08:55:06Z",
+      "undo": {
+        "changes": [
+          {
+            "field": "scheduled_start",
+            "from": "2026-12-07T14:00:00Z",
+            "id": "pv_8dfc895d",
+            "to": "2026-12-07T13:00:00Z"
+          }
+        ],
+        "type": "restore_fields"
+      },
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
