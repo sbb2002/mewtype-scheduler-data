@@ -4889,6 +4889,32 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_6e5bb82b40",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/7 21:00～ #アワーノーツ \n\nバイオの予定だったんですが、さすがにランク100達成の瞬間はみんなと迎えたいのでアワーノーツに変更します✋\n\n一緒にやってくれるかーー？？？",
+        "tag": "p#https://x.com/#1tweet-2129859857465663937"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "날짜와 시각이 명시된 \"配信のおしらせ\"이므로 앞으로 할 방송 일정의 예고이다. (근거: 「12/7 21:00～ #アワーノーツ」)",
+      "summary": "본인 예고로 등록 — 21:00 JST · 〈配信のおしらせ〉\n12/7 21:00～ #アワーノーツ \n\nバイオの予定だっ",
+      "ts": "2026-12-07T08:45:37Z",
+      "undo": {
+        "items": [
+          {
+            "id": "pv_d5c2024c"
+          }
+        ],
+        "type": "remove_items"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
