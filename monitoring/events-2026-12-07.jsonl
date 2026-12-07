@@ -37,3 +37,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T06:25:12Z", "who": "峰月律"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-07T06:26:49Z", "tweet_id": "2129824930166665561", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물은 12월 12일 오사카 방문과 이벤트 안내이며, 방송 일정 취소·변경과 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-07T06:26:49Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T06:27:04Z", "who": "峰月律"}
