@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:32:56Z",
+  "generated_at": "2026-12-07T08:45:37Z",
   "tweets": {
     "arale": [
       {
@@ -443,6 +443,22 @@
         "text": "〈配信のおしらせ〉\n12/6 21:00〜 #バイオハザード  7\n\nなんかハッシュタグにお薬箱ついて嬉しい\n\nhttps://www.youtube.com/live/b57CRu7RjF0?si=c2VG0wYG9Eh_1cdZ",
         "text_ko": "〈방송 안내〉\n12/6 21:00〜 #바이오하자드 7\n\n해시태그에 약상자가 붙어서 기뻐\n\nhttps://www.youtube.com/live/b57CRu7RjF0?si=c2VG0wYG9Eh_1cdZ",
         "url": "https://x.com/i/status/2129545612622475330"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-09T08:45:35Z",
+        "handle": "yuno_yumemita",
+        "id": "2129859857465663937",
+        "media": [
+          "https://pbs.twimg.com/media/HY7IQBtb0AADqgg.jpg"
+        ],
+        "posted_at": "2026-12-07T08:45:35Z",
+        "quote": null,
+        "received_at": "2026-12-07T08:45:37Z",
+        "reply_to_id": null,
+        "text": "〈配信のおしらせ〉\n12/7 21:00〜 #アワーノーツ\n\nバイオの予定だったんですが、さすがにランク100達成の瞬間はみんなと迎えたいのでアワーノーツに変更します✋\n\n一緒にやってくれるかーー？？？",
+        "text_ko": "〈방송 안내〉\n12/7 21:00〜 #아워노츠\n\n바이오 예정이었는데, 역시 랭크 100 달성 순간은 모두와 함께 맞이하고 싶어서 아워노츠로 바꿉니다✋\n\n같이 해줄래???",
+        "url": "https://x.com/i/status/2129859857465663937"
       }
     ]
   }
