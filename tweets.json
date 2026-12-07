@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:55:06Z",
+  "generated_at": "2026-12-07T10:08:11Z",
   "tweets": {
     "arale": [
       {
@@ -95,6 +95,20 @@
         "text": "お姉さんな、仲町あられ",
         "text_ko": "언니 같은 나카마치 아라레",
         "url": "https://x.com/i/status/2129821941171392532"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-09T10:01:19Z",
+        "handle": "arale_yumemita",
+        "id": "2129878914571153471",
+        "media": [],
+        "posted_at": "2026-12-07T10:01:19Z",
+        "quote": null,
+        "received_at": "2026-12-07T10:08:11Z",
+        "reply_to_id": null,
+        "text": "100万マイクで収録し、\n使いやすいように整音もこだわりました。\n\nこちらのシステムボイス……\n¥300 です……！！！\n\nhttps://bdpyumemita.booth.pm/items/5872132",
+        "text_ko": "100만 마이크로 녹음하고, 사용하기 쉽도록 음질도 신경썼습니다.\n\n이 시스템 보이스…… ¥300 입니다……!!!\n\nhttps://bdpyumemita.booth.pm/items/5872132",
+        "url": "https://x.com/i/status/2129878914571153471"
       }
     ],
     "miyako": [
