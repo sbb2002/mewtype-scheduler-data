@@ -34,3 +34,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 단순 인사 문구이며 방송 취소나 일정 변경을 언급하고 있지 않기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-07T06:17:45Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T06:18:07Z", "who": "仲町あられ"}
 {"detail": "retweet skip: 폰 원문이 @PalworldOCG 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-07T06:25:10Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-07T06:25:12Z", "who": "峰月律"}
