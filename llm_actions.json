@@ -5012,6 +5012,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a2bfacd06a",
+      "input": {
+        "channel_key": "arale",
+        "raw": "どうこだわったか✍️\n\n「システム」で使われることを前提に、\n↪︎音量差を目立たなく均一化寄りにする。\n↪︎主に携帯端末で聞き取りやすい帯域に。\n↪︎音の始まりの間を短めにして、通知音としてのレスポンスを良くする。\n↪︎収録解像度を自分の持ちゆる環境の最高音質で収録\n\nなど、こだわりまくりですよ…😎✨\n\n大事にしてくれてる子も、新たにお迎えしてくれた子もありがとう🫶✨",
+        "tag": "p#https://x.com/#1tweet-2129942680750735817"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 음향 설정에 대한 설명이며 방송 일정 변경이나 취소와 관련된 언급이 없기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-07T14:15:07Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
