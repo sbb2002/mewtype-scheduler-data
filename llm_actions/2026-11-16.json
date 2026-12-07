@@ -1,0 +1,147 @@
+{
+  "items": [
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_bea16cd7f0",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "はじまる❣\n\n【#WS 開封 】ﾍﾞﾘﾍﾞﾘ …ゆめみたブースターパック、開封❕❕かかってこい❕【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber https://www.youtube.com/live/fkhm1oQ6TD4?si=fh0rxwRjVGMuFFTh @YouTubeより",
+        "tag": "p#https://x.com/#1tweet-2122087575582351505"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 부스터 팩 개봉을 알리는 내용이며 방송 취소·변경과 관련된 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-15T22:09:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5859100e18",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今日 21:00~\nスライムコネコネモミモミフェスティバル\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/EJ1DNBxLjN4?si=gVMxewy3m12KdHLL\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2122273935723200713"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 21:00에 진행될 방송을 알리는 예고이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-16T10:29:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_319c03630d",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今日 21:00~\nスライムコネコネモミモミフェスティバル\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/EJ1DNBxLjN4?si=gVMxewy3m12KdHLL\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "はじめるぽよ〜",
+        "tag": "p#https://x.com/#1tweet-2122298905622974820"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 21:00에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-16T12:09:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_14946d5ff4",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸#ゆめみた\n11/16(月)の配信スケジュール🌟\n＼\n\n✨21:00～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n【メン限】22:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n【メン限】23:00～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
+        "raw": "♡🐰配信告知🩹♡\n\n今日このあと23:00-❤️‍🔥\n\nでかいぬメン限でつ🎶\n集合よろしくお願いします🎶",
+        "tag": "p#https://x.com/#1tweet-2122318888801329337"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "작성자가 \"配信告知\"와 오늘 23시 시작이라는 날짜·시각을 함께 적어 앞으로 할 방송을 알리는 예고이기 때문입니다. (근거: 「配信告知\n今日このあと23:00」)",
+      "summary": "본인 예고로 등록 — 23:00 JST · ♡🐰配信告知🩹♡\n\n今日このあと23:00-❤️‍🔥\n\nでかいぬメン限でつ🎶\n集",
+      "ts": "2026-11-16T13:29:06Z",
+      "undo": {
+        "items": [
+          {
+            "id": "pv_7e67377d"
+          }
+        ],
+        "type": "remove_items"
+      },
+      "undone": null,
+      "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f3940b8d6d",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸#ゆめみた\n11/16(月)の配信スケジュール🌟\n＼\n\n✨21:00～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n【メン限】22:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n【メン限】23:00～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
+        "raw": "♡🐰配信告知🩹♡\n\n今日このあと23:00-❤️‍🔥\n\nでかいぬメン限でつ🎶\n集合よろしくお願いします🎶",
+        "tag": "p#https://x.com/#1tweet-2122318888801329337"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23시 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않아",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-16T13:29:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_462a82b56f",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nでかいぬメン限、はじまり🎶\nおあつまりください😆\n\n【でかいぬしゅうかい】みんなにきいてみたいこともある# 26【宮永ののか/夢限大みゅーたいぷ】 https://www.youtube.com/live/UgpQ5l56f08?si=V5vAbTGAoFiuod2U",
+        "tag": "p#https://x.com/#1tweet-2122330289909412207"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새로운 방송 시작을 알리는 내용이며, 기존에 예고된 방송을 취소하거나 일정 변경한다는 표현이 없기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-16T14:13:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b974e86318",
+      "input": {
+        "channel_key": "arale",
+        "raw": "今日も若干ﾋﾟｷﾋﾟｷ頭痛でしたけど、昨日よりは快適に過ごせてましたよ…✨\n明日はだいぶ落ち着いてるといいなぁ…！おやすみなさい^-﹃ -^🌃",
+        "tag": "p#https://x.com/#1tweet-2122331526251876629"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 개인적인 안부와 수면 인사이며 방송 일정 취소나 변경에 대한 언급이 없기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-16T14:18:17Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
+    }
+  ]
+}
