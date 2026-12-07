@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-07T14:40:22Z",
+  "generated_at": "2026-12-07T14:50:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-07T14:40:22Z",
+      "last_updated": "2026-12-07T14:50:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-07T14:40:22Z",
+      "last_updated": "2026-12-07T14:50:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -156,7 +156,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-07T14:40:22Z",
+      "last_updated": "2026-12-07T14:50:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-07T13:00:00Z",
@@ -164,7 +164,7 @@
       "src_url": "https://x.com/i/status/2129840906241294500",
       "state": "end",
       "state_since": "2026-12-07T14:40:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/ny5K3jBL4UM/maxresdefault.jpg?v=6b10f37d",
+      "thumbnail": "https://i.ytimg.com/vi/ny5K3jBL4UM/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【もちもち】峰月ビューティークリニック【峰月律/ゆめみた】",
       "title_ko": "【쫀쫀】미네츠키 리츠 뷰티 클리닉【미네츠키 리츠/유메미타】",
