@@ -4910,6 +4910,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_457ac3856d",
+      "input": {
+        "channel_key": "arale",
+        "raw": "こんにちは、どら焼き美味しいです",
+        "tag": "p#https://x.com/#1tweet-2130218058195321294"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 도라야키가 맛있다는 인사말만 포함하고 있어 방송 취소나 일정 변경과 관련된 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-08T08:29:02Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
