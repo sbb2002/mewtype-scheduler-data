@@ -5436,6 +5436,73 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_6f91b0e59b",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HZARtZWacAEf0hi.jpg"
+        ],
+        "raw": "明日15:00より開催🎉\nライブトライイベント「聖なる灯の下、迷い子たちは」\n\nライブクリアで手に入る「イベントバッジ」と交換可能な、楽奈&立希のSRスナップイラストを紹介🧭\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2130234680305934821"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 안에서 진행되는 라이브 트라이 이벤트와 그 보상 교환 내용이므로 게임 앱 안의 활동이다. (근거: 「ライブトライイベント「聖なる灯の下、迷い子たちは」」 「ライブクリアで手に入る「イベントバッジ」と交換可能な、楽奈&立希のSRスナップイ」) / 본문에 명시된 인게임 이벤트만 추출했습니다.",
+      "summary": "행사 배너 갱신 — 聖なる灯の下、迷い子たちは",
+      "ts": "2026-12-08T09:35:02Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": "2026-12-18T05:59:00Z",
+              "first_seen": "2026-12-08T09:15:20Z",
+              "gachas": [
+                {
+                  "end_at": "2026-12-19T05:59:00Z",
+                  "id": "gc_9151ab5e",
+                  "image_urls": [],
+                  "start_at": "2026-12-09T06:00:00Z",
+                  "title_ja": "ルミエール・ド・ノエル",
+                  "title_ko": "루미에르·드·노엘"
+                }
+              ],
+              "hold": null,
+              "id": "bn_d64b40dd",
+              "image_urls": [
+                "https://pbs.twimg.com/media/HZAPs8faMAAPtYN.jpg"
+              ],
+              "last_updated": "2026-12-08T09:33:02Z",
+              "match_keys": [
+                "聖なる灯の下迷い子たちは",
+                "ルミエルドノエル"
+              ],
+              "name_ja": "聖なる灯の下、迷い子たちは",
+              "name_ko": "성스러운 등불 아래, 길잃은 아이들",
+              "src_ids": [
+                "2130229706935177231",
+                "2130231660222496842",
+                "2130232163568439555",
+                "2130232666712867119",
+                "2130233170112962627",
+                "2130233673698210008",
+                "2130234177190518957"
+              ],
+              "start_at": "2026-12-09T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_d64b40dd",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
