@@ -23,3 +23,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T02:40:25Z", "who": "宮永ののか🐰🩹"}
 {"detail": "gap-fill(자기 답글) · 2130131766551916789 · +0분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T02:46:09Z", "tweet_id": "2130131766551916789", "via": "ingest", "who": "nonoka"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T02:57:36Z", "tweet_id": "2130134010177433699", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T02:57:43Z", "who": "宮永ののか🐰🩹"}
