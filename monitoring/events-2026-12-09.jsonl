@@ -3,3 +3,4 @@
 {"detail": "보관함 정리 tweet · 9건 → tweet_archive/2026-12-01.json, tweet_archive/2026-12-02.json · 캐시 83KB", "flow": "archive", "result": "ok", "ts": "2026-12-08T21:10:00Z", "who": ""}
 {"detail": "보관함 정리 notice · 3건 → notice_archive/2026-09-29.json, notice_archive/2026-10-23.json, notice_archive/2026-10-26.json · 캐시 45KB", "flow": "archive", "result": "ok", "ts": "2026-12-08T21:10:00Z", "who": ""}
 {"detail": "보관함 정리 llm · 16건 → llm_actions/2026-11-17.json, llm_actions/2026-11-18.json · 캐시 256KB", "flow": "archive", "result": "ok", "ts": "2026-12-08T21:10:00Z", "who": ""}
+{"detail": "보관함 정리 preview · 3건 → preview_archive/2026-12-01.json, preview_archive/2026-12-02.json · 캐시 27KB", "flow": "archive", "result": "ok", "ts": "2026-12-08T21:10:00Z", "who": ""}
