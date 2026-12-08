@@ -4,36 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-08T12:53:31Z",
-        "handle": "arale_yumemita",
-        "id": "2129559865555312778",
-        "media": [
-          "https://pbs.twimg.com/media/HY23ZMWa4AAiIU1.jpg"
-        ],
-        "posted_at": "2026-12-06T12:53:31Z",
-        "quote": null,
-        "received_at": "2026-12-06T12:56:46Z",
-        "reply_to_id": null,
-        "text": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/6(日) 22:00〜┊#イ中田丁なう\n\n┊ 歌枠 ┊2夜連続歌枠！昨夜の配信でさ...\n\n🔗 https://youtube.com/live/lQSWkNENr60",
-        "text_ko": "❑ ━━━ 방송 예정━━━ ❑\n\n┊ 12/6(일) 22:00〜┊#イ中田丁なう\n\n┊ 노래 방송 ┊2밤 연속 노래 방송! 어제 방송에서...\n\n🔗 https://youtube.com/live/lQSWkNENr60",
-        "url": "https://x.com/i/status/2129559865555312778"
-      },
-      {
-        "channel_key": "arale",
-        "expires_at": "2026-12-08T13:03:56Z",
-        "handle": "arale_yumemita",
-        "id": "2129562486844342754",
-        "media": [],
-        "posted_at": "2026-12-06T13:03:56Z",
-        "quote": null,
-        "received_at": "2026-12-06T13:09:36Z",
-        "reply_to_id": null,
-        "text": "はじまったよ〜〜！！！✨️\n#イ中田丁なう\n\n【🟡歌枠】蓄音機が開発された日！歌枠！【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/lQSWkNENr60?si=ewfhlIFRyFamW5PG @YouTubeより",
-        "text_ko": "시작했어~!!!✨️\n#イ中田丁なう\n\n【🟡노래 방송】축음기가 개발된 날! 노래 방송!【 나카마치 아라레 / 무겐다이 뮤타입 】 https://www.youtube.com/live/lQSWkNENr60?si=ewfhlIFRyFamW5PG @YouTube보다",
-        "url": "https://x.com/i/status/2129562486844342754"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-09T01:05:05Z",
         "handle": "arale_yumemita",
         "id": "2129743970444222598",
@@ -407,22 +377,6 @@
       }
     ],
     "yuno": [
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-08T11:56:53Z",
-        "handle": "yuno_yumemita",
-        "id": "2129545612622475330",
-        "media": [
-          "https://pbs.twimg.com/media/HY2qcqYbIAIz9vI.jpg"
-        ],
-        "posted_at": "2026-12-06T11:56:53Z",
-        "quote": null,
-        "received_at": "2026-12-06T11:56:56Z",
-        "reply_to_id": null,
-        "text": "〈配信のおしらせ〉\n12/6 21:00〜 #バイオハザード  7\n\nなんかハッシュタグにお薬箱ついて嬉しい\n\nhttps://www.youtube.com/live/b57CRu7RjF0?si=c2VG0wYG9Eh_1cdZ",
-        "text_ko": "〈방송 안내〉\n12/6 21:00〜 #바이오하자드 7\n\n해시태그에 약상자가 붙어서 기뻐\n\nhttps://www.youtube.com/live/b57CRu7RjF0?si=c2VG0wYG9Eh_1cdZ",
-        "url": "https://x.com/i/status/2129545612622475330"
-      },
       {
         "channel_key": "yuno",
         "expires_at": "2026-12-09T08:45:35Z",
