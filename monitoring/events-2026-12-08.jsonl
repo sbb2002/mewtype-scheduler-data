@@ -155,3 +155,5 @@
 {"candidates": 77, "detail": "candidates=77 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-08T15:30:01Z", "who": ""}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-08T15:35:00Z", "who": "JCMQSUaT3kQ"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_d342fada", "result": "ok", "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】", "to_state": "out", "ts": "2026-12-08T15:35:00Z", "video_id": "VrubELMNteE", "who": "ritsu"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-08T15:55:00Z", "who": "8Sjdom7FCKc"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_57283721", "result": "ok", "title": "【 #リズム天国 】大好きなリズム天国！１からプレイします！【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-08T15:55:00Z", "video_id": "JCMQSUaT3kQ", "who": "yuno"}
