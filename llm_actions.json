@@ -5567,6 +5567,61 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_0b9748995c",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸#ゆめみた\n12/8(火)の配信スケジュール🌟\n＼\n\n🎮22:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n🎮23:00～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n🎸23:30～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
+        "raw": "♡🐰今日の配信🩹♡\n\n23:30- 弾き語り配信🎸\n\nよろしくね🎶\nネオチャイナグッズの紹介もしちゃうよ‼️😍",
+        "tag": "p#https://x.com/#1tweet-2130251881066987944"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "작성자가 오늘 23시 30분에 진행할 방송을 구체적인 시간과 함께 알리고 있으므로 예고이다. (근거: 「23:30- 弾き語り配信」)",
+      "summary": "본인 예고로 등록 — 23:30 JST · ♡🐰今日の配信🩹♡\n\n23:30- 弾き語り配信🎸\n\nよろしくね🎶\nネオチャイナ",
+      "ts": "2026-12-08T10:46:39Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "nonoka",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-08T17:30:00Z",
+            "first_seen": "2026-12-08T09:30:02Z",
+            "host": null,
+            "id": "pv_9fda103e",
+            "info_at": "2026-12-08T09:30:02Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "unknown",
+            "last_updated": "2026-12-08T09:30:02Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-08T14:30:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2130233421985153225",
+            "state": "announced",
+            "state_since": "2026-12-08T09:30:02Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
