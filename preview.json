@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-08T14:34:19Z",
+  "generated_at": "2026-12-08T14:40:03Z",
   "items": [
     {
       "actual_start": "2026-12-08T13:16:29Z",
@@ -162,7 +162,6 @@
       "kind": null,
       "last_updated": "2026-12-08T14:34:19Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-08T14:32:13Z",
       "source": "api",
@@ -172,7 +171,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8Sjdom7FCKc/maxresdefault.jpg?v=6b1814f2",
       "time_tbd": false,
       "title": "【弾き語り】まったり指弾きれんしゅう♪【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts",
-      "title_ko": null,
+      "title_ko": "【기타 치며 노래】느긋한 손가락 연습♪【유메미타/무겐다이 뮤타입】 #반반인간 #shorts",
       "url": "https://www.youtube.com/watch?v=8Sjdom7FCKc",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "8Sjdom7FCKc"
