@@ -113,3 +113,4 @@
 {"detail": "폰 늦게 도착 · 보충 뒤 +10분 · 2130290766031577418", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:28:22Z", "tweet_id": "2130290766031577418", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T13:28:27Z", "who": "千石ユノ"}
 {"detail": "retweet skip: 폰 원문이 @TOKYOMX 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:31:42Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T13:31:44Z", "who": "藤都子"}
