@@ -63,3 +63,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T09:24:02Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: updated · 가챠 「ルミエール・ド・ノエル」(2026-12-09 15:00 ~ 종료?) 「聖なる灯の下、迷い子たちは」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-08T09:25:02Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T09:25:13Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "banner mode: updated · 가챠 「ルミエール・ド・ノエル」(2026-12-09 15:00 ~ 종료?) 「聖なる灯の下、迷い子たちは」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-08T09:27:02Z", "via": "ingest", "who": "bang_dream_on"}
