@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 yuno (JCMQSUaT3kQ)",
+    "action": "/edit preview pv_57283721",
     "at": "2026-12-08T13:25:06Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "711fa3ce57efda8529cf84973c24ec4f9f675359",
+    "new_sha": "9c909043c5b157ef437e9387ce20d29a82f5342c",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-08T13:18:00Z",
+      "generated_at": "2026-12-08T13:25:06Z",
       "items": [
         {
           "actual_start": "2026-12-08T13:16:29Z",
@@ -130,7 +130,7 @@
           "assumed_live": false,
           "channel_key": "yuno",
           "collab_with": null,
-          "concurrent_viewers": 562,
+          "concurrent_viewers": 914,
           "expires_at": "2026-12-08T16:05:00Z",
           "first_seen": "2026-12-08T12:56:39Z",
           "host": null,
@@ -139,11 +139,12 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-08T13:18:00Z",
+          "last_updated": "2026-12-08T13:25:06Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-08T13:05:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2130290766031577418",
           "state": "live",
           "state_since": "2026-12-08T13:18:00Z",
           "thumbnail": "https://i.ytimg.com/vi/JCMQSUaT3kQ/maxresdefault.jpg?v=6b17fe81",
