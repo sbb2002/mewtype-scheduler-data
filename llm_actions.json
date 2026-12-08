@@ -5241,6 +5241,70 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b56644b0ae",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HZARh3xa0AErzT-.jpg"
+        ],
+        "raw": "明日15:00より開催🎉\n「ルミエール・ド・ノエルガチャ」\n\n新登場する高松 燈の期間限定SSRスナップイラストを紹介🧭\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2130233170112962627"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 가챠와 기간 한정 SSR 스냅 일러스트 소개는 게임 내에서 진행되는 이벤트이므로 in_game이다. (근거: 「明日15:00より開催🎉」 「「ルミエール・ド・ノエルガチャ」」 「新登場する高松 燈の期間限定SSRスナップイラストを紹介🧭」) / 본문에 명시된 가챠 이름과 시작 시각을 추출했습니다.",
+      "summary": "행사 배너 갱신 — ルミエール・ド・ノエルガチャ",
+      "ts": "2026-12-08T09:29:03Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": "2026-12-18T05:59:00Z",
+              "first_seen": "2026-12-08T09:15:20Z",
+              "gachas": [
+                {
+                  "end_at": "2026-12-19T05:59:00Z",
+                  "id": "gc_9151ab5e",
+                  "image_urls": [],
+                  "start_at": "2026-12-09T06:00:00Z",
+                  "title_ja": "ルミエール・ド・ノエル",
+                  "title_ko": "루미에르·드·노엘"
+                }
+              ],
+              "hold": null,
+              "id": "bn_d64b40dd",
+              "image_urls": [
+                "https://pbs.twimg.com/media/HZAPs8faMAAPtYN.jpg"
+              ],
+              "last_updated": "2026-12-08T09:27:02Z",
+              "match_keys": [
+                "聖なる灯の下迷い子たちは",
+                "ルミエルドノエル"
+              ],
+              "name_ja": "聖なる灯の下、迷い子たちは",
+              "name_ko": "성스러운 등불 아래, 길잃은 아이들",
+              "src_ids": [
+                "2130229706935177231",
+                "2130231660222496842",
+                "2130232163568439555",
+                "2130232666712867119"
+              ],
+              "start_at": "2026-12-09T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_d64b40dd",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
