@@ -32,7 +32,28 @@
       ],
       "start_at": "2026-11-29T06:00:00Z",
       "start_time_tbd": null
+    },
+    {
+      "end_at": "2026-12-18T05:59:00Z",
+      "first_seen": "2026-12-08T09:15:20Z",
+      "gachas": [],
+      "hold": null,
+      "id": "bn_d64b40dd",
+      "image_urls": [
+        "https://pbs.twimg.com/media/HZAPs8faMAAPtYN.jpg"
+      ],
+      "last_updated": "2026-12-08T09:15:20Z",
+      "match_keys": [
+        "聖なる灯の下迷い子たちは"
+      ],
+      "name_ja": "聖なる灯の下、迷い子たちは",
+      "name_ko": "성스러운 등불 아래, 길잃은 아이들",
+      "src_ids": [
+        "2130229706935177231"
+      ],
+      "start_at": "2026-12-09T06:00:00Z",
+      "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-12-07T03:04:52Z"
+  "generated_at": "2026-12-08T09:15:20Z"
 }
