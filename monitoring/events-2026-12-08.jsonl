@@ -125,3 +125,4 @@
 {"detail": "새 예고 재확인 12/22 17:00 · 2130295496153649607 · 트윗 판정: 변경 없음 (게시물에 일정 변경이나 취소를 나타내는 내용이 없으며 방송 목록과 관련된 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:40:00Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 12/22 17:00에 방송 예정임을 알리는 예고이며, 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:40:00Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T13:40:47Z", "who": "藤都子"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-08T14:00:03Z", "who": "group"}
