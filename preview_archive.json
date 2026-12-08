@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:15:00Z",
+  "generated_at": "2026-12-08T15:35:00Z",
   "items": [
     {
       "actual_end": "2026-12-01T13:15:02Z",
@@ -704,6 +704,39 @@
       "url": "https://www.youtube.com/watch?v=ny5K3jBL4UM",
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "ny5K3jBL4UM"
+    },
+    {
+      "actual_end": "2026-12-08T15:03:44Z",
+      "actual_start": "2026-12-08T14:00:12Z",
+      "api_start_seen": "2026-12-08T14:00:00Z",
+      "archived_at": "2026-12-08T15:35:00Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": null,
+      "concurrent_viewers": 609,
+      "expires_at": "2026-12-08T17:00:00Z",
+      "first_seen": "2026-12-08T08:27:57Z",
+      "host": null,
+      "id": "pv_d342fada",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "game",
+      "last_updated": "2026-12-08T15:35:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-08T14:00:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2130218338580336993",
+      "state": "out",
+      "state_since": "2026-12-08T15:35:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/VrubELMNteE/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】",
+      "title_ko": "네트 밈・・마치, 내 것처럼・・・・・・【테아카노 손때 난 말만 하는 그녀】【미네츠키 리츠/유메미타】",
+      "url": "https://www.youtube.com/watch?v=VrubELMNteE",
+      "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+      "video_id": "VrubELMNteE"
     }
   ]
 }
