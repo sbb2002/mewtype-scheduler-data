@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:46:39Z",
+  "generated_at": "2026-12-08T13:25:06Z",
   "tweets": {
     "arale": [
       {
@@ -456,6 +456,22 @@
         "text": "まじでこれすぎて神がとう",
         "text_ko": "진짜 이거 너무해서 신이…",
         "url": "https://x.com/i/status/2130237905109213578"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-10T13:17:52Z",
+        "handle": "yuno_yumemita",
+        "id": "2130290766031577418",
+        "media": [
+          "https://pbs.twimg.com/media/HZBP-1RbMAALoPX.jpg"
+        ],
+        "posted_at": "2026-12-08T13:17:52Z",
+        "quote": null,
+        "received_at": "2026-12-08T13:25:06Z",
+        "reply_to_id": null,
+        "text": "〈配信のおしらせ〉\n12/8 22:15頃〜 #リズム天国ミラクルスターズ\n\n大好きなリズム天国！\nどんなリズムゲームがあるのか楽しみだ！\n\nhttps://www.youtube.com/live/JCMQSUaT3kQ?si=10AOgGR0z7f9P52A",
+        "text_ko": "〈방송 안내〉\n12/8 22:15頃〜 #리ズム천국ミラクルスターズ\n\n너무 사랑하는 리듬천국!\n어떤 리듬 게임이 있을지 기대돼!\n\nhttps://www.youtube.com/live/JCMQSUaT3kQ?si=10AOgGR0z7f9P52A",
+        "url": "https://x.com/i/status/2130290766031577418"
       }
     ]
   }
