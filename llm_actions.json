@@ -4970,6 +4970,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a03b8c6400",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "https://x.com/i/article/2130127432372076544",
+        "tag": "p#https://x.com/#1tweet-2130229162787078566"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 트윗은 게임 외부에서 진행되는 콜라보 및 오프라인 행사에 대한 안내이므로 게임 앱 밖의 일이다. (근거: 「https://x.com/i/article/2130127432372076」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 none)",
+      "ts": "2026-12-08T09:13:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
