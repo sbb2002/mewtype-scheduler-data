@@ -164,3 +164,5 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T16:21:36Z", "tweet_id": "2130336996942127354", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T16:21:48Z", "who": "宮永ののか🐰🩹"}
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-08T16:30:00Z", "who": "8Sjdom7FCKc"}
+{"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-08T16:55:00Z", "who": "8Sjdom7FCKc"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_85310664", "result": "ok", "title": "【弾き語り】まったり指弾きれんしゅう♪【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts", "to_state": "out", "ts": "2026-12-08T16:55:00Z", "video_id": "8Sjdom7FCKc", "who": "nonoka"}
