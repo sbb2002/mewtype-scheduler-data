@@ -5671,6 +5671,33 @@
       },
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a5d05abeea",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "ヴァンガード・バンドリ！でおなじみ、\nブシロードに潜入🎥#木谷会長 \n\n＼元銀行員の経済系YouTuber／\n樋熊晃規(ぼくひぐま。)参戦🔥\n\n特番『会社考察バラエティ 田村淳の御社へGO！』\n〜ヒットを生み出す㊙現場と経営の極意に迫る〜\n\n📺12/22(火)17:00～ OA\nhttps://s.mxtv.jp/variety/onshahe-go/",
+        "raw": "⚡️ 12/22(火)17:00放送⚡️\n特番『会社考察バラエティ 田村淳の御社へGO！』\n\nブシロードを案内する者として\nあられみやこが現れます♪\n\n潜入❣️潜入❣️\nぜひご覧くださいね✨\n#TOKYOMX",
+        "tag": "p#https://x.com/#1tweet-2130295339592929335"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "날짜와 시각이 명시된 방송 일정이므로 작성자의 직접 방송 예고로 판단됩니다. (근거: 「12/22(火)17:00放送」)",
+      "summary": "본인 예고로 등록 — 17:00 JST · ⚡️ 12/22(火)17:00放送⚡️\n特番『会社考察バラエティ 田村淳の御社",
+      "ts": "2026-12-08T13:40:00Z",
+      "undo": {
+        "items": [
+          {
+            "id": "pv_d834be98"
+          }
+        ],
+        "type": "remove_items"
+      },
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
