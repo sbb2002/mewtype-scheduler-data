@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-08T23:20:37Z",
+  "generated_at": "2026-12-08T23:30:01Z",
   "items": [
     {
       "actual_start": null,
@@ -98,7 +98,6 @@
       "kind": null,
       "last_updated": "2026-12-08T23:20:37Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-09T12:30:00Z",
       "source": "api",
@@ -107,7 +106,7 @@
       "thumbnail": "https://i.ytimg.com/vi/fJBmf9H-EGE/maxresdefault.jpg?v=6b1180c7",
       "time_tbd": false,
       "title": "💜メン限 雑談💜みやこの部屋#15 【ゆめみた/藤都子】",
-      "title_ko": null,
+      "title_ko": "💜멤버십 한정 잡담💜노노카의 방#15 【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=fJBmf9H-EGE",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "fJBmf9H-EGE"
@@ -129,7 +128,6 @@
       "kind": null,
       "last_updated": "2026-12-08T23:20:37Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-12T12:30:00Z",
       "source": "api",
@@ -138,7 +136,7 @@
       "thumbnail": "https://i.ytimg.com/vi/nXlKxEzgdtE/maxresdefault.jpg?v=6b118064",
       "time_tbd": false,
       "title": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】",
-      "title_ko": null,
+      "title_ko": "【그림그리기】크리스마스 전이라 같이 보내고 싶은 귀여운 소녀를 만들어요【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=nXlKxEzgdtE",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "nXlKxEzgdtE"
