@@ -82,3 +82,4 @@
 {"detail": "banner mode: updated · 이벤트 「聖なる灯の下、迷い子たちは」(2026-12-09 15:00 ~ 종료?) 기존 배너 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-08T09:35:02Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T09:35:15Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-08T09:37:02Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T09:37:10Z", "who": "バンドリ！アワーノーツ"}
