@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:17:01Z",
+  "generated_at": "2026-12-08T02:22:18Z",
   "tweets": {
     "arale": [
       {
@@ -222,6 +222,20 @@
         "text": "く、くらい",
         "text_ko": "그 정도",
         "url": "https://x.com/i/status/2129958356936954116"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-10T02:20:43Z",
+        "handle": "nonoka_yumemita",
+        "id": "2130125391193104844",
+        "media": [],
+        "posted_at": "2026-12-08T02:20:43Z",
+        "quote": null,
+        "received_at": "2026-12-08T02:22:18Z",
+        "reply_to_id": null,
+        "text": "はぁーい",
+        "text_ko": "하이",
+        "url": "https://x.com/i/status/2130125391193104844"
       }
     ],
     "ritsu": [
