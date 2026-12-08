@@ -68,3 +68,4 @@
 {"detail": "banner mode: updated · 가챠 「ルミエール・ド・ノエルガチャ」(2026-12-09 15:00 ~ 종료?) 「聖なる灯の下、迷い子たちは」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-08T09:29:03Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T09:29:14Z", "who": "バンドリ！アワーノーツ"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_a2b22045", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-08T09:30:02Z", "video_id": null, "who": "yuno"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_9fda103e", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-08T09:30:02Z", "video_id": null, "who": "nonoka"}
