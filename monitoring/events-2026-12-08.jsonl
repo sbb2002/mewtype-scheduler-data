@@ -119,3 +119,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-08T13:40:00Z", "who": "JCMQSUaT3kQ"}
 {"assumed_live": false, "detail": "upcoming→watching", "flow": "preview", "from_state": "upcoming", "item_id": "pv_d342fada", "result": "ok", "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】", "to_state": "watching", "ts": "2026-12-08T13:40:00Z", "video_id": "VrubELMNteE", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:40:00Z", "tweet_id": "2130295496153649607", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T13:40:19Z", "who": "藤都子"}
