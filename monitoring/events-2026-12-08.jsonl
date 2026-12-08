@@ -144,3 +144,5 @@
 {"candidates": 63, "detail": "candidates=63 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-08T14:40:03Z", "who": ""}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-08T15:00:03Z", "who": "group"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · VrubELMNteE · 예고 live", "flow": "websub", "merge_key": "websub-notify:VrubELMNteE", "result": "ok", "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】", "ts": "2026-12-08T15:03:48Z", "video_id": "VrubELMNteE", "who": "ritsu"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-08T15:05:00Z", "who": "JCMQSUaT3kQ"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_d342fada", "result": "ok", "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】", "to_state": "end", "ts": "2026-12-08T15:05:00Z", "video_id": "VrubELMNteE", "who": "ritsu"}
