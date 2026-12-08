@@ -116,3 +116,5 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T13:31:44Z", "who": "藤都子"}
 {"detail": "mode: none · 공식 글 아님 · 리트윗: 폰 원문이 @bushi_PR 의 글", "flow": "relay", "result": "ok", "ts": "2026-12-08T13:40:00Z", "via": "ingest", "who": ""}
 {"detail": "무시(반영 대상 아님) · 공식 글 아님 · 리트윗: 폰 원문이 @bushi_PR 의 글", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T13:40:02Z", "who": "夢限大みゅーたいぷ"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-08T13:40:00Z", "who": "JCMQSUaT3kQ"}
+{"assumed_live": false, "detail": "upcoming→watching", "flow": "preview", "from_state": "upcoming", "item_id": "pv_d342fada", "result": "ok", "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】", "to_state": "watching", "ts": "2026-12-08T13:40:00Z", "video_id": "VrubELMNteE", "who": "ritsu"}
