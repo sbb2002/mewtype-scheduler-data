@@ -5718,6 +5718,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ffc798f4c5",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵\n\n　今夜𝗦𝗧𝗔𝗥𝗧 23:00～\n\nネットミーム彼女だってさ\n\n↻ ＵＲＬ\nhttps://youtube.com/live/VrubELMNteE?feature=share\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "はじめますわよ〜！",
+        "tag": "p#https://x.com/#1tweet-2130301437733437620"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23:00에 시작한다는 방송 예고이며, 취소나 일정 변경을 알리는 내용이 아니므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-08T14:08:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
