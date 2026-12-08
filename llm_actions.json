@@ -5642,6 +5642,35 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_900f6182b5",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/8 22:15頃～ #リズム天国ミラクルスターズ  \n\n大好きなリズム天国！\nどんなリズムゲームがあるのか楽しみだ！\n\nhttps://www.youtube.com/live/JCMQSUaT3kQ?si=10AOgGR0z7f9P52A",
+        "tag": "p#https://x.com/#1tweet-2130290766031577418"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 12/8 22:15에 방송한다고 적혀 있어 기존 22:05 방송과 시간 차이가 있어 일정 변경이라고 판단",
+      "summary": "방송 시각 변경 1건 → 12/08 22:15",
+      "ts": "2026-12-08T13:25:06Z",
+      "undo": {
+        "changes": [
+          {
+            "field": "scheduled_start",
+            "from": "2026-12-08T13:05:00Z",
+            "id": "pv_57283721",
+            "to": "2026-12-08T13:15:00Z"
+          }
+        ],
+        "type": "restore_fields"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
