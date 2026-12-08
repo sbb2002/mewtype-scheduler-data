@@ -121,3 +121,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:40:00Z", "tweet_id": "2130295496153649607", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T13:40:19Z", "who": "藤都子"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:40:00Z", "tweet_id": "2130295339592929335", "via": "ingest", "who": "miyako"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_d834be98", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-08T13:40:00Z", "video_id": null, "who": "miyako"}
