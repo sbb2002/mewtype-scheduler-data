@@ -131,3 +131,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_d342fada", "result": "ok", "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】", "to_state": "live", "ts": "2026-12-08T14:03:00Z", "video_id": "VrubELMNteE", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물은 오늘 23:00에 시작한다는 방송 예고이며, 취소나 일정 변경을 알리는 내용이 아니므로", "flow": "tweet", "result": "ok", "ts": "2026-12-08T14:08:06Z", "via": "ingest", "who": "ritsu"}
 {"detail": "gap-fill · 2130301437733437620 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-08T14:08:06Z", "tweet_id": "2130301437733437620", "via": "ingest", "who": "ritsu"}
+{"detail": "폰 늦게 도착 · 보충 뒤 +10분 · 2130301437733437620", "flow": "tweet", "result": "ok", "ts": "2026-12-08T14:10:50Z", "tweet_id": "2130301437733437620", "via": "ingest", "who": "ritsu"}
