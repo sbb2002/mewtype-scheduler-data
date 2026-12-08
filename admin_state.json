@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 ritsu (VrubELMNteE)",
-    "at": "2026-12-08T08:30:05Z",
+    "action": "ingest 夢限大みゅーたいぷ",
+    "at": "2026-12-08T09:30:02Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "5eecab4140745a5ebd9806c496818dd0bb045d8e",
+    "new_sha": "95f40f433596f4a6bfe0194664ddfe7e606571f5",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-08T08:30:01Z",
+      "generated_at": "2026-12-08T08:30:05Z",
       "items": [
         {
           "actual_start": null,
@@ -138,11 +138,12 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-08T08:27:57Z",
+          "last_updated": "2026-12-08T08:30:05Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-08T14:00:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2130218338580336993",
           "state": "upcoming",
           "state_since": "2026-12-08T08:27:57Z",
           "thumbnail": "https://i.ytimg.com/vi/VrubELMNteE/maxresdefault.jpg?v=6b17bf8b",
