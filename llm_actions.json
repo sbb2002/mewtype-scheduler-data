@@ -5622,6 +5622,26 @@
       },
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e49730f0e4",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸#ゆめみた\n12/8(火)の配信スケジュール🌟\n＼\n\n🎮22:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n🎮23:00～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n🎸23:30～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
+        "raw": "♡🐰今日の配信🩹♡\n\n23:30- 弾き語り配信🎸\n\nよろしくね🎶\nネオチャイナグッズの紹介もしちゃうよ‼️😍",
+        "tag": "p#https://x.com/#1tweet-2130251881066987944"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23:30에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-08T10:46:39Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
