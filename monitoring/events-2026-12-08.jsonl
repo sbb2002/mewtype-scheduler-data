@@ -42,3 +42,4 @@
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_d342fada", "result": "ok", "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】", "to_state": "upcoming", "ts": "2026-12-08T08:27:57Z", "video_id": "VrubELMNteE", "who": "ritsu"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · VrubELMNteE · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:VrubELMNteE", "result": "ok", "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】", "ts": "2026-12-08T08:27:57Z", "video_id": "VrubELMNteE", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T08:29:02Z", "tweet_id": "2130218058195321294", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 도라야키가 맛있다는 인사말만 포함하고 있어 방송 취소나 일정 변경과 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-08T08:29:02Z", "via": "ingest", "who": "arale"}
