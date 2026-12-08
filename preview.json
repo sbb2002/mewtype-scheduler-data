@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-08T12:56:39Z",
+  "generated_at": "2026-12-08T13:00:02Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-08T12:56:39Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-08T13:05:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/JCMQSUaT3kQ/maxresdefault.jpg?v=6b17fe81",
       "time_tbd": false,
       "title": "【 #リズム天国 】大好きなリズム天国！１からプレイします！【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #リズム天国 】너무 좋아하는 리듬천국! 1부터 플레이합니다!【 #千石ユノ / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=JCMQSUaT3kQ",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "JCMQSUaT3kQ"
