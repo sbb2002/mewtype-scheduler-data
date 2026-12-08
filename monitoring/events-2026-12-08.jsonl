@@ -59,3 +59,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T09:17:09Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-08T09:19:05Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T09:19:14Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "banner mode: updated · 가챠 「ルミエール・ド・ノエル」(2026-12-09 15:00 ~ 2026-12-19 14:59) 시작이 같은 이벤트 「聖なる灯の下、迷い子たちは」에 붙임 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-08T09:23:50Z", "via": "ingest", "who": "bang_dream_on"}
