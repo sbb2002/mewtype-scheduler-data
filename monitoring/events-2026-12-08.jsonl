@@ -141,3 +141,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T14:34:19Z", "tweet_id": "2130309997326405718", "via": "ingest", "who": "nonoka"}
 {"detail": "broadcast-change none · 게시물은 현재 진행 중인 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-08T14:34:19Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T14:34:45Z", "who": "宮永ののか🐰🩹"}
+{"candidates": 63, "detail": "candidates=63 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-08T14:40:03Z", "who": ""}
