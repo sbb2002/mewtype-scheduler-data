@@ -233,6 +233,37 @@
       "title_ko": null,
       "url": null,
       "video_id": null
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": null,
+      "assumed_live": false,
+      "channel_key": "miyako",
+      "collab_with": [],
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-22T11:00:00Z",
+      "first_seen": "2026-12-08T13:40:00Z",
+      "host": null,
+      "id": "pv_d834be98",
+      "info_at": "2026-12-08T13:36:02Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": "unknown",
+      "last_updated": "2026-12-08T13:40:00Z",
+      "membership": false,
+      "needs_tl": false,
+      "platform": null,
+      "scheduled_start": "2026-12-22T08:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2130295339592929335",
+      "state": "announced",
+      "state_since": "2026-12-08T13:40:00Z",
+      "thumbnail": null,
+      "time_tbd": false,
+      "title": null,
+      "title_ko": null,
+      "url": "https://www.youtube.com/@miyako_yumemita",
+      "video_id": null
     }
   ]
 }
