@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-08T08:27:57Z",
+  "generated_at": "2026-12-08T08:30:01Z",
   "items": [
     {
       "actual_start": null,
@@ -98,7 +98,6 @@
       "kind": null,
       "last_updated": "2026-12-08T08:27:57Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-08T14:00:00Z",
       "source": "api",
@@ -107,7 +106,7 @@
       "thumbnail": "https://i.ytimg.com/vi/VrubELMNteE/maxresdefault.jpg?v=6b17bf8b",
       "time_tbd": false,
       "title": "ネットミーム・・まるで、私のような・・・・・・【てあカノ 手垢のついたことしか言わない彼女】【峰月律/ゆめみた】",
-      "title_ko": null,
+      "title_ko": "네트 밈・・마치, 내 것처럼・・・・・・【테아카노 손때 난 말만 하는 그녀】【미네츠키 리츠/유메미타】",
       "url": "https://www.youtube.com/watch?v=VrubELMNteE",
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "VrubELMNteE"
