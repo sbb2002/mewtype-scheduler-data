@@ -122,3 +122,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T13:40:19Z", "who": "藤都子"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:40:00Z", "tweet_id": "2130295339592929335", "via": "ingest", "who": "miyako"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_d834be98", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-08T13:40:00Z", "video_id": null, "who": "miyako"}
+{"detail": "새 예고 재확인 12/22 17:00 · 2130295496153649607 · 트윗 판정: 변경 없음 (게시물에 일정 변경이나 취소를 나타내는 내용이 없으며 방송 목록과 관련된 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-08T13:40:00Z", "via": "ingest", "who": "miyako"}
