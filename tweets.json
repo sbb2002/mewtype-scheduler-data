@@ -132,51 +132,6 @@
     "nonoka": [
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-08T14:16:41Z",
-        "handle": "nonoka_yumemita",
-        "id": "2129580098936557956",
-        "media": [
-          "https://pbs.twimg.com/media/HY3JzqxasAAMOMj.jpg",
-          "https://pbs.twimg.com/media/HY3Jzq3bEAAoW4s.jpg"
-        ],
-        "posted_at": "2026-12-06T14:13:55Z",
-        "quote": null,
-        "received_at": "2026-12-06T14:14:14Z",
-        "reply_to_id": null,
-        "text": "DIMOO活動\nでぃむかつ",
-        "text_ko": "DIMOO 활동\n디무캣",
-        "url": "https://x.com/i/status/2129580098936557956"
-      },
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-08T14:16:41Z",
-        "handle": "nonoka_yumemita",
-        "id": "2129580791550406900",
-        "media": [],
-        "posted_at": "2026-12-06T14:16:41Z",
-        "quote": null,
-        "received_at": "2026-12-06T14:17:07Z",
-        "reply_to_id": "2129580098936557956",
-        "text": "かおみっつあるのくさ！",
-        "text_ko": "얼굴이 세 개 있네 ㅋㅋ!",
-        "url": "https://x.com/i/status/2129580791550406900"
-      },
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-08T14:27:08Z",
-        "handle": "nonoka_yumemita",
-        "id": "2129583424239501328",
-        "media": [],
-        "posted_at": "2026-12-06T14:27:08Z",
-        "quote": null,
-        "received_at": "2026-12-06T14:28:37Z",
-        "reply_to_id": null,
-        "text": "でぃーむーー",
-        "text_ko": "디무",
-        "url": "https://x.com/i/status/2129583424239501328"
-      },
-      {
-        "channel_key": "nonoka",
         "expires_at": "2026-12-09T02:08:56Z",
         "handle": "nonoka_yumemita",
         "id": "2129760036381667674",
