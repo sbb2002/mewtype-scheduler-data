@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:25:06Z",
+  "generated_at": "2026-12-08T13:40:00Z",
   "tweets": {
     "arale": [
       {
@@ -89,6 +89,20 @@
         "text": "じー\n#ぬいみやこ",
         "text_ko": "지~ #ぬいみやこ",
         "url": "https://x.com/i/status/2129822369741160877"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-10T13:36:39Z",
+        "handle": "miyako_yumemita",
+        "id": "2130295496153649607",
+        "media": [],
+        "posted_at": "2026-12-08T13:36:39Z",
+        "quote": null,
+        "received_at": "2026-12-08T13:40:00Z",
+        "reply_to_id": null,
+        "text": "ぽぽぽーぽ・ぽーぽぽ",
+        "text_ko": "포포포-포·포포포",
+        "url": "https://x.com/i/status/2130295496153649607"
       }
     ],
     "nonoka": [
