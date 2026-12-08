@@ -45,3 +45,4 @@
 {"detail": "broadcast-change none · 게시물은 도라야키가 맛있다는 인사말만 포함하고 있어 방송 취소나 일정 변경과 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-08T08:29:02Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T08:29:16Z", "who": "仲町あられ"}
 {"candidates": 78, "detail": "candidates=78 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-08T08:30:01Z", "who": ""}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T08:30:05Z", "tweet_id": "2130218338580336993", "via": "ingest", "who": "ritsu"}
