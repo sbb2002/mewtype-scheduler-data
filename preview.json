@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-08T16:21:34Z",
+  "generated_at": "2026-12-08T16:30:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-08T16:21:34Z",
+      "last_updated": "2026-12-08T16:30:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-08T16:21:34Z",
+      "last_updated": "2026-12-08T16:30:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -188,7 +188,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-08T16:21:34Z",
+      "last_updated": "2026-12-08T16:30:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-08T14:32:13Z",
@@ -196,7 +196,7 @@
       "src_url": "https://x.com/i/status/2130309997326405718",
       "state": "end",
       "state_since": "2026-12-08T16:21:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/8Sjdom7FCKc/maxresdefault.jpg?v=6b1814f2",
+      "thumbnail": "https://i.ytimg.com/vi/8Sjdom7FCKc/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【弾き語り】まったり指弾きれんしゅう♪【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts",
       "title_ko": "【기타 치며 노래】느긋한 손가락 연습♪【유메미타/무겐다이 뮤타입】 #반반인간 #shorts",
