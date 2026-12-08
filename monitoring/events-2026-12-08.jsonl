@@ -133,3 +133,4 @@
 {"detail": "gap-fill · 2130301437733437620 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-08T14:08:06Z", "tweet_id": "2130301437733437620", "via": "ingest", "who": "ritsu"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +10분 · 2130301437733437620", "flow": "tweet", "result": "ok", "ts": "2026-12-08T14:10:50Z", "tweet_id": "2130301437733437620", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T14:10:54Z", "who": "峰月律"}
+{"candidates": 47, "detail": "candidates=47 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 101, "result": "ok", "ts": "2026-12-08T14:32:00Z", "who": ""}
