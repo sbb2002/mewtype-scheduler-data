@@ -5738,6 +5738,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5f40ffc8b5",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\n今日はチルい🎶はじめます🎶\nかわいいグッズとどいています🎶\n\n【弾き語り】まったり指弾きれんしゅう♪【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts https://www.youtube.com/live/8Sjdom7FCKc?si=gwF9rmaa0SghDYEx",
+        "tag": "p#https://x.com/#1tweet-2130309997326405718"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 현재 진행 중인 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-08T14:34:19Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
