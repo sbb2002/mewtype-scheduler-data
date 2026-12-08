@@ -140,3 +140,4 @@
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_85310664", "result": "ok", "title": "【弾き語り】まったり指弾きれんしゅう♪【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts", "to_state": "live", "ts": "2026-12-08T14:33:11Z", "video_id": "8Sjdom7FCKc", "who": "nonoka"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-08T14:34:19Z", "tweet_id": "2130309997326405718", "via": "ingest", "who": "nonoka"}
 {"detail": "broadcast-change none · 게시물은 현재 진행 중인 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-08T14:34:19Z", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-08T14:34:45Z", "who": "宮永ののか🐰🩹"}
