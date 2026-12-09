@@ -18,3 +18,4 @@
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_f1623320", "result": "ok", "title": "【🟡朝活】冬の朝が暗すぎる...！！ #Shorts #Vtuber 【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-09T21:33:40Z", "video_id": "B126JPmPBEA", "who": "arale"}
 {"candidates": 19, "detail": "candidates=19 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-09T21:40:03Z", "who": ""}
 {"detail": "broadcast-change none · 게시물은 12/10 06:30에 시작하는 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-09T21:40:05Z", "via": "ingest", "who": "arale"}
+{"detail": "gap-fill · 2130777559407439929 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-09T21:40:05Z", "tweet_id": "2130777559407439929", "via": "ingest", "who": "arale"}
