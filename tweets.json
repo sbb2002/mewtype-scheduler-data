@@ -4,20 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-09T01:05:05Z",
-        "handle": "arale_yumemita",
-        "id": "2129743970444222598",
-        "media": [],
-        "posted_at": "2026-12-07T01:05:05Z",
-        "quote": null,
-        "received_at": "2026-12-07T01:05:07Z",
-        "reply_to_id": null,
-        "text": "おはようございます☀️ﾊｻﾞｽｯ\n\nお腹空いた……^-﹃ -^",
-        "text_ko": "좋은 아침이에요☀️하자스\n배가 고파……^-﹃ -^",
-        "url": "https://x.com/i/status/2129743970444222598"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-09T06:14:55Z",
         "handle": "arale_yumemita",
         "id": "2129821941171392532",
@@ -146,20 +132,6 @@
       }
     ],
     "nonoka": [
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-09T02:08:56Z",
-        "handle": "nonoka_yumemita",
-        "id": "2129760036381667674",
-        "media": [],
-        "posted_at": "2026-12-07T02:08:56Z",
-        "quote": null,
-        "received_at": "2026-12-07T02:14:16Z",
-        "reply_to_id": null,
-        "text": "こんにちくわ",
-        "text_ko": "안녕",
-        "url": "https://x.com/i/status/2129760036381667674"
-      },
       {
         "channel_key": "nonoka",
         "expires_at": "2026-12-09T15:16:59Z",
