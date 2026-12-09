@@ -66,3 +66,4 @@
 {"detail": "url-schedule skip: 이미 끝난 방송 XW0n45RP-LU", "flow": "tweet", "result": "ok", "ts": "2026-12-09T10:18:06Z", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 파티 종료 후 감사와 차기 파티 예고 내용이며, 일정 취소나 변경을 알리는 표현이 없기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-09T10:18:06Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill · 2130606043231391933 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-09T10:18:06Z", "tweet_id": "2130606043231391933", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 게시물은 12월 9일 20시에 진행될 'パルカNEWS' 방송을 알리는 내용이며, 사용자가 제공한 방송 목록에 있는 1월 1일 23시30분의 pv_2602679a와는 관련이 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-09T10:20:05Z", "via": "ingest", "who": "yuno"}
