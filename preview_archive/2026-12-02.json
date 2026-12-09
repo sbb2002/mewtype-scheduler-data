@@ -64,6 +64,38 @@
       "url": "https://www.youtube.com/watch?v=xqEHSSz9TPU",
       "video_id": "xqEHSSz9TPU",
       "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-02T14:11:52Z",
+      "actual_start": "2026-12-02T12:29:45Z",
+      "api_start_seen": "2026-12-02T12:30:00Z",
+      "archived_at": "2026-12-02T14:45:00Z",
+      "assumed_live": false,
+      "channel_key": "miyako",
+      "collab_with": null,
+      "concurrent_viewers": 711,
+      "expires_at": "2026-12-02T15:30:00Z",
+      "first_seen": "2026-11-28T09:23:18Z",
+      "host": null,
+      "id": "pv_205e14bc",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "game",
+      "last_updated": "2026-12-02T14:45:00Z",
+      "membership": false,
+      "scheduled_start": "2026-12-02T12:30:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2127969758842855540",
+      "state": "out",
+      "state_since": "2026-12-02T14:45:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/NplVpRdr73M/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【＃アワーノーツ】きみはまるくん！藤都子によるストーリー読み配信【ゆめみた/藤都子】",
+      "title_ko": "【#아워노트】키미는 마루쿤! 후지 미야코의 스토리 읽기 방송【유메미타/후지 미야코】",
+      "url": "https://www.youtube.com/watch?v=NplVpRdr73M",
+      "video_id": "NplVpRdr73M",
+      "yt_tunein": true
     }
   ]
 }
