@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:55:00Z",
+  "generated_at": "2026-12-09T12:30:00Z",
   "items": [
     {
       "actual_end": "2026-12-02T14:11:52Z",
@@ -708,6 +708,41 @@
       "url": "https://www.youtube.com/watch?v=8Sjdom7FCKc",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "8Sjdom7FCKc"
+    },
+    {
+      "actual_end": "2026-12-09T11:59:18Z",
+      "actual_start": "2026-12-09T10:55:18Z",
+      "api_start_seen": "2026-12-09T11:00:00Z",
+      "archived_at": "2026-12-09T12:30:00Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": [
+        "yuno"
+      ],
+      "concurrent_viewers": 61,
+      "expires_at": "2026-12-09T14:00:00Z",
+      "first_seen": "2026-12-09T10:08:07Z",
+      "host": null,
+      "id": "pv_f4af13e3",
+      "info_at": "2026-12-09T10:08:07Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": "collab",
+      "last_updated": "2026-12-09T12:30:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-09T11:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2130603417156608240",
+      "state": "out",
+      "state_since": "2026-12-09T12:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/eSFaUAX_jc0/maxresdefault.jpg?v=6b18bd3b",
+      "time_tbd": false,
+      "title": "パルカNEWS【DAY3】｜パルワールド オフィシャルカードゲーム",
+      "title_ko": "팔카뉴스【DAY3】｜팔월드 공식 카드 게임",
+      "url": "https://www.youtube.com/watch?v=eSFaUAX_jc0",
+      "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
+      "video_id": "eSFaUAX_jc0"
     }
   ]
 }
