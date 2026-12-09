@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:00:49Z",
+  "generated_at": "2026-12-09T04:20:58Z",
   "tweets": {
     "arale": [
       {
@@ -279,6 +279,20 @@
         "text": "はい🎶おやづみ🎶",
         "text_ko": "네🎶오야즈미🎶",
         "url": "https://x.com/i/status/2130336996942127354"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-11T04:20:56Z",
+        "handle": "nonoka_yumemita",
+        "id": "2130518030904156402",
+        "media": [],
+        "posted_at": "2026-12-09T04:20:56Z",
+        "quote": null,
+        "received_at": "2026-12-09T04:20:58Z",
+        "reply_to_id": null,
+        "text": "DIMOOにハマってからというもの、本当にブラインドドールが気になってしょうがない",
+        "text_ko": "DIMOO에 빠진 이후로, 정말 블라인드돌이 신경 쓰일 수가 없어",
+        "url": "https://x.com/i/status/2130518030904156402"
       }
     ],
     "ritsu": [
