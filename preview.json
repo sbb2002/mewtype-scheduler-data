@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-09T10:08:07Z",
+  "generated_at": "2026-12-09T10:10:01Z",
   "items": [
     {
       "actual_start": null,
@@ -100,7 +100,6 @@
       "kind": "collab",
       "last_updated": "2026-12-09T10:08:07Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-09T11:00:00Z",
       "source": "personal",
@@ -110,7 +109,7 @@
       "thumbnail": "https://i.ytimg.com/vi/eSFaUAX_jc0/maxresdefault.jpg?v=6b18bd3b",
       "time_tbd": false,
       "title": "パルカNEWS【DAY3】｜パルワールド オフィシャルカードゲーム",
-      "title_ko": null,
+      "title_ko": "팔카뉴스【DAY3】｜팔월드 공식 카드 게임",
       "url": "https://www.youtube.com/watch?v=eSFaUAX_jc0",
       "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
       "video_id": "eSFaUAX_jc0"
