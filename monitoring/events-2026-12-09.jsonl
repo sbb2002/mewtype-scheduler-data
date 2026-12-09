@@ -86,3 +86,4 @@
 {"detail": "방송 중 회원 전용 전환 감지 → membership=True · fJBmf9H-EGE", "flow": "preview", "result": "ok", "ts": "2026-12-09T12:30:13Z", "video_id": "fJBmf9H-EGE", "who": ""}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-09T12:30:13Z", "who": "fJBmf9H-EGE"}
 {"detail": "gap-fill · 2130645575737680214 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-09T12:55:06Z", "tweet_id": "2130645575737680214", "via": "ingest", "who": "ritsu"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-09T13:00:03Z", "who": "group"}
