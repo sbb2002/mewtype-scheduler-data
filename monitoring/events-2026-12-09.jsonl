@@ -64,3 +64,4 @@
 {"detail": "gap-fill · 2130603417156608240 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-09T10:08:07Z", "tweet_id": "2130603417156608240", "via": "ingest", "who": "ritsu"}
 {"candidates": 79, "detail": "candidates=79 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-09T10:10:01Z", "who": ""}
 {"detail": "url-schedule skip: 이미 끝난 방송 XW0n45RP-LU", "flow": "tweet", "result": "ok", "ts": "2026-12-09T10:18:06Z", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 게시물은 파티 종료 후 감사와 차기 파티 예고 내용이며, 일정 취소나 변경을 알리는 표현이 없기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-09T10:18:06Z", "via": "ingest", "who": "yuno"}
