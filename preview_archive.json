@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:30:00Z",
+  "generated_at": "2026-12-09T14:10:00Z",
   "items": [
     {
       "actual_end": "2026-12-02T14:11:52Z",
@@ -743,6 +743,39 @@
       "url": "https://www.youtube.com/watch?v=eSFaUAX_jc0",
       "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
       "video_id": "eSFaUAX_jc0"
+    },
+    {
+      "actual_end": "2026-12-09T13:36:39Z",
+      "actual_start": "2026-12-09T12:29:12Z",
+      "api_start_seen": "2026-12-09T12:30:00Z",
+      "archived_at": "2026-12-09T14:10:00Z",
+      "assumed_live": false,
+      "channel_key": "miyako",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-09T15:30:00Z",
+      "first_seen": "2026-12-08T23:20:30Z",
+      "host": null,
+      "id": "pv_985dc929",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-09T14:10:00Z",
+      "membership": true,
+      "platform": null,
+      "scheduled_start": "2026-12-09T12:30:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2130497673052426564",
+      "state": "out",
+      "state_since": "2026-12-09T14:10:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/fJBmf9H-EGE/maxresdefault.jpg?v=6b1180c7",
+      "time_tbd": false,
+      "title": "💜メン限 雑談💜みやこの部屋#15 【ゆめみた/藤都子】",
+      "title_ko": "💜멤버십 한정 잡담💜노노카의 방#15 【유메미타/후지 미야코】",
+      "url": "https://www.youtube.com/watch?v=fJBmf9H-EGE",
+      "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
+      "video_id": "fJBmf9H-EGE"
     }
   ]
 }
