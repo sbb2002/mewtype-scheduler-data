@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-09T10:10:01Z",
+  "generated_at": "2026-12-09T10:20:05Z",
   "items": [
     {
       "actual_start": null,
@@ -98,7 +98,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": "collab",
-      "last_updated": "2026-12-09T10:08:07Z",
+      "last_updated": "2026-12-09T10:20:05Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-09T11:00:00Z",
