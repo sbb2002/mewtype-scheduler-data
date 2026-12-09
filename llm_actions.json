@@ -5329,6 +5329,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8945721ffe",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n12/9(水)21:30~メン限配信🔒\n\n🔗https://youtube.com/live/fJBmf9H-EGE\n\nぽぽぽ♪みやこしっぷのじかんだよ！\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2130497673052426564"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/9 21:30에 예정된 멤버십 한정 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-09T03:00:49Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
