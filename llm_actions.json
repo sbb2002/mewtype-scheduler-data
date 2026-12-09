@@ -5523,6 +5523,36 @@
       },
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_20953ab578",
+      "input": {
+        "guest_keys": [
+          "ritsu"
+        ],
+        "host_key": "yuno",
+        "raw": "本日20時～ \n#パルワールドカードゲーム の情報番組\n『パルカNEWS』です！\n\n今週は一体なにをするのか…\nお楽しみに…🙌\n✨📺 本日20時より生配信！📺✨\n\n#パルワールドカードゲーム の情報番組『パルカNEWS』！\n\n公式インフルエンサーの峰月律さん＆千石ユノさんが、商品やイベントの最新情報はもちろん、楽しい企画コーナーなど、盛りだくさんの内容をお届けします❣️\n\n━━━━━━━━━━━━\n【DAY3 配信情報】\n🗓️ 12月9日（水）20:00～\n🎙️ 出演：峰月律さん、千石ユノさん\n\n🔗 配信URL\nhttps://www.youtube.com/watch?v=eSFaUAX_jc0\n━━━━━━━━━━━━\n🔔 ぜひ「通知を受け取る」を設定して、本日の配信をお楽しみに！\n\n『パルカNEWS』は毎週水曜日20時より生配信！✨",
+        "target": {
+          "video_id": "eSFaUAX_jc0"
+        }
+      },
+      "kind": "collab_guest",
+      "parent_id": null,
+      "reason": "",
+      "summary": "게스트 ritsu 합동으로 판정 · パルカNEWS【DAY3】｜パルワールド オフィシャルカード",
+      "ts": "2026-12-09T10:20:05Z",
+      "undo": {
+        "guests": [
+          "ritsu"
+        ],
+        "type": "remove_guests",
+        "video_id": "eSFaUAX_jc0"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
