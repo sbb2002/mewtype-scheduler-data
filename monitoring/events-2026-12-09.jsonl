@@ -85,3 +85,4 @@
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_f4af13e3", "result": "ok", "title": "パルカNEWS【DAY3】｜パルワールド オフィシャルカードゲーム", "to_state": "out", "ts": "2026-12-09T12:30:00Z", "video_id": "eSFaUAX_jc0", "who": "ritsu"}
 {"detail": "방송 중 회원 전용 전환 감지 → membership=True · fJBmf9H-EGE", "flow": "preview", "result": "ok", "ts": "2026-12-09T12:30:13Z", "video_id": "fJBmf9H-EGE", "who": ""}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-09T12:30:13Z", "who": "fJBmf9H-EGE"}
+{"detail": "gap-fill · 2130645575737680214 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-09T12:55:06Z", "tweet_id": "2130645575737680214", "via": "ingest", "who": "ritsu"}
