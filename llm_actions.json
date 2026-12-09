@@ -5445,6 +5445,26 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_3ab1accf54",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "〈配信のおしらせ〉\n12/5 23:00頃～　#ゆのぱ３ 振り返り\n\nゆのぱ、ありがとうございました！\nみんなで打ち上げだー！！！！\n\nhttps://youtube.com/live/XW0n45RP-LU?feature=share",
+        "raw": "おまたせしました！\nYUNO's PARTY Lv.3 のセトリです！\n\nゆのぱ3開催にあたりご協力頂いた皆様、応援してくださった皆様、本当にありがとうございました！\n\nLv.4が開催できるよう、これからも全力でDJと向き合っていきます🫡\n\nこれからもDJ千石ユノの応援をよろしくお願いします！\n#ゆのぱ3 #ユノちゃんは最強DJ #いいぞ千石もっとやれ #かわいいねユノちゃん #顔面とセトリが強い千石 #ユノちゃん落ち着いて",
+        "tag": "p#https://x.com/#1tweet-2130606043231391933"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 파티 종료 후 감사와 차기 파티 예고 내용이며, 일정 취소나 변경을 알리는 표현이 없기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-09T10:18:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
