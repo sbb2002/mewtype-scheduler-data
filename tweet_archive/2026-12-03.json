@@ -1,0 +1,38 @@
+{
+  "tweets": [
+    {
+      "archived_at": "2026-12-04T16:24:47Z",
+      "archived_reason": "expired",
+      "channel_key": "yuno",
+      "expires_at": "2026-12-04T15:27:12Z",
+      "handle": "yuno_yumemita",
+      "id": "2128148987052200043",
+      "media": [
+        "https://pbs.twimg.com/media/HYi0OZka8AA_iSP.jpg"
+      ],
+      "posted_at": "2026-12-02T15:27:12Z",
+      "quote": null,
+      "received_at": "2026-12-02T15:28:07Z",
+      "reply_to_id": null,
+      "text": "こちとら「絶望と愕然の中で」ですが",
+      "text_ko": "우린 ‘절망과 충격 속에서’인데",
+      "url": "https://x.com/i/status/2128148987052200043"
+    },
+    {
+      "archived_at": "2026-12-04T16:24:47Z",
+      "archived_reason": "expired",
+      "channel_key": "yuno",
+      "expires_at": "2026-12-04T15:27:12Z",
+      "handle": "yuno_yumemita",
+      "id": "2128148990084759925",
+      "media": [],
+      "posted_at": "2026-12-02T15:27:12Z",
+      "quote": null,
+      "received_at": "2026-12-02T15:28:07Z",
+      "reply_to_id": "2128148987052200043",
+      "text": "100連でなつめ先輩2枚でたよ！\n\n…それ以外？\n\n…それ以外ってなんですか？",
+      "text_ko": "100연속으로 나츠메 선배 2장 나왔어!\n…그 외?\n…그 외가 뭔가요?",
+      "url": "https://x.com/i/status/2128148990084759925"
+    }
+  ]
+}
