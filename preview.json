@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-09T03:00:49Z",
+  "generated_at": "2026-12-09T10:08:07Z",
   "items": [
     {
       "actual_start": null,
@@ -231,6 +231,40 @@
       "title_ko": null,
       "url": "https://www.youtube.com/@miyako_yumemita",
       "video_id": null
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": "2026-12-09T11:00:00Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": [
+        "yuno"
+      ],
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-09T14:00:00Z",
+      "first_seen": "2026-12-09T10:08:07Z",
+      "host": null,
+      "id": "pv_f4af13e3",
+      "info_at": "2026-12-09T10:08:07Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": "collab",
+      "last_updated": "2026-12-09T10:08:07Z",
+      "membership": false,
+      "needs_tl": true,
+      "platform": null,
+      "scheduled_start": "2026-12-09T11:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2130603417156608240",
+      "state": "upcoming",
+      "state_since": "2026-12-09T10:08:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/eSFaUAX_jc0/maxresdefault.jpg?v=6b18bd3b",
+      "time_tbd": false,
+      "title": "パルカNEWS【DAY3】｜パルワールド オフィシャルカードゲーム",
+      "title_ko": null,
+      "url": "https://www.youtube.com/watch?v=eSFaUAX_jc0",
+      "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
+      "video_id": "eSFaUAX_jc0"
     }
   ]
 }
