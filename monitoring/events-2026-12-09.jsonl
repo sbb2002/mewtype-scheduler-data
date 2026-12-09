@@ -62,3 +62,4 @@
 {"detail": "새 예고 재확인 12/09 20:00 · 2130301437733437620 · 트윗 판정: 변경 없음 (게시물은 12/08 23:00에 시작한다는 알림이며, 목록에 있는 12/09 20:00 방송과는 관련이 없어)", "flow": "tweet", "result": "ok", "ts": "2026-12-09T10:08:07Z", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물은 20시 방송에 출연한다는 예고이며, 취소나 일정 변경을 알리는 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-09T10:08:07Z", "via": "ingest", "who": "ritsu"}
 {"detail": "gap-fill · 2130603417156608240 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-09T10:08:07Z", "tweet_id": "2130603417156608240", "via": "ingest", "who": "ritsu"}
+{"candidates": 79, "detail": "candidates=79 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-09T10:10:01Z", "who": ""}
