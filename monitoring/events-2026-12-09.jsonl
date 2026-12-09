@@ -58,3 +58,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-09T08:00:01Z", "who": "group"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-09T09:00:01Z", "who": "group"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-09T10:00:01Z", "who": "group"}
+{"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_f4af13e3", "result": "ok", "title": "パルカNEWS【DAY3】｜パルワールド オフィシャルカードゲーム", "to_state": "upcoming", "ts": "2026-12-09T10:08:07Z", "video_id": "eSFaUAX_jc0", "who": "ritsu"}
