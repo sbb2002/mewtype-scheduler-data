@@ -16,3 +16,4 @@
 {"detail": "gap-fill · 2130775630119895457 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-09T21:32:06Z", "tweet_id": "2130775630119895457", "via": "ingest", "who": "arale"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-09T21:33:40Z", "who": "B126JPmPBEA"}
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_f1623320", "result": "ok", "title": "【🟡朝活】冬の朝が暗すぎる...！！ #Shorts #Vtuber 【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-09T21:33:40Z", "video_id": "B126JPmPBEA", "who": "arale"}
+{"candidates": 19, "detail": "candidates=19 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-09T21:40:03Z", "who": ""}
