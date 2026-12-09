@@ -5573,6 +5573,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_cb6218e2af",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "ぽぽぽ♪ありゃとうごぜえました❣\n腹話術師みやこが現れた♪\n\n🐶ｴｲﾖｳ ｷｭｳｼｭｳ ｻﾝｼﾞｹﾞﾝ…\n\nできることを増やしたいぜよ❕\nがんば～るぜよ❕\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2130661393972236527"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경을 나타내는 표현이 없고, 단순한 인사와 활동 의지만 언급되어 있어 방송 일정과 관련된 알림이 아닙니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-09T13:58:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
