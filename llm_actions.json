@@ -5307,6 +5307,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_237e8638fb",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HZD3Y_TakAAK1PJ.jpg"
+        ],
+        "raw": "【まもなくメンテナンス実施】\n本日12:00より、アップデートに伴うメンテナンスを実施いたします。\n\n▼メンテナンス予定期間\n12月9日(水)12:00～14:59\n\n※実施期間は予告なく変更する場合がございます。詳細はお知らせをご確認ください。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2130490113918750851"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 앱 내부의 업데이트 및 점검을 알리는 내용이므로 in_game에 해당한다. (근거: 「【まもなくメンテナンス実施】」 「本日12:00より、アップデートに伴うメンテナンスを実施いたします。」 「▼メンテナンス予定期間」) / 본문과 이미지에 인게임 이벤트와 가챠 정보가 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-12-09T02:31:00Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
