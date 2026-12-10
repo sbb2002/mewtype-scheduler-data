@@ -388,24 +388,6 @@
     "yuno": [
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-10T09:47:49Z",
-        "handle": "yuno_yumemita",
-        "id": "2130237905109213578",
-        "media": [],
-        "posted_at": "2026-12-08T09:47:49Z",
-        "quote": {
-          "media": [],
-          "text": "https://x.com/i/article/2130127432372076544",
-          "text_ko": "https://x.com/i/article/2130127432372076544"
-        },
-        "received_at": "2026-12-08T09:47:53Z",
-        "reply_to_id": null,
-        "text": "まじでこれすぎて神がとう",
-        "text_ko": "진짜 이거 너무해서 신이…",
-        "url": "https://x.com/i/status/2130237905109213578"
-      },
-      {
-        "channel_key": "yuno",
         "expires_at": "2026-12-10T13:17:52Z",
         "handle": "yuno_yumemita",
         "id": "2130290766031577418",
