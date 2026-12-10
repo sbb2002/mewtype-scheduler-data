@@ -41,3 +41,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-10T05:08:46Z", "tweet_id": "2130892390869389617", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 12/22 방송 안내이며, 목록에 있는 12/24 방송과는 관련이 없어 취소·변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-10T05:08:46Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T05:09:00Z", "who": "仲町あられ"}
+{"detail": "retweet skip: 폰 원문이 @wstcg 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-10T05:45:22Z", "via": "ingest", "who": "nonoka"}
