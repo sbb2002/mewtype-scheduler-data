@@ -5429,6 +5429,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_4006cb9b32",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "本日はmillsage Gt.\n琴平 凪の誕生日🎂🎉\n\n「琴平凪 Happy Birthday 26-27 ガチャ」開催中✨\n\n誕生日特別ストーリーの公開など、その他にも様々なバースデー施策を実施中！ぜひお見逃しなく🎶\n\n#アワーノーツ #琴平凪生誕祭2026",
+        "tag": "p#https://x.com/#1tweet-2130965760243581416"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 가챠와 스토리 등 이벤트를 진행한다는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「「琴平凪 Happy Birthday 26-27 ガチャ」開催中✨」 「誕生日特別ストーリーの公開など、その他にも様々なバースデー施策を実施中！」) / 본문에 가챠 이름만 있었고, 기간 정보가 없어서 가챠 하나만 추출했습니다.",
+      "summary": "행사 배너 — 해당 없음 — 琴平凪 Happy Birthday 26-27 ガチャ",
+      "ts": "2026-12-10T10:00:33Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
