@@ -66,3 +66,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_77c38f8e", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-10T09:05:24Z", "video_id": null, "who": "nonoka"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_fd747c84", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-10T09:05:24Z", "video_id": null, "who": "yuno"}
 {"detail": "새 예고 재확인 12/10 20:00 · 2130906604484927950 · 트윗 판정: 변경 없음 (게시물은 잡지 인터뷰 안내이며 방송 일정이나 취소·변경에 대한 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-10T09:05:24Z", "via": "ingest", "who": "nonoka"}
+{"detail": "새 예고 재확인 12/10 20:00 · 2130901553590767679 · 트윗 판정: 변경 없음 (게시물 내용이 유튜브 쇼츠와 커뮤니티 업데이트 안내이며 방송 일정 변경이나 취소에 대한 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-10T09:05:24Z", "via": "ingest", "who": "nonoka"}
