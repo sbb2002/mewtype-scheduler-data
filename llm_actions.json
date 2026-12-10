@@ -5352,6 +5352,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8db6a7f04e",
+      "input": {
+        "channel_key": "arale",
+        "quote": "ヴァンガード・バンドリ！でおなじみ、\nブシロードに潜入🎥#木谷会長 \n\n＼元銀行員の経済系YouTuber／\n樋熊晃規(ぼくひぐま。)参戦🔥\n\n特番『会社考察バラエティ 田村淳の御社へGO！』\n〜ヒットを生み出す㊙現場と経営の極意に迫る〜\n\n📺12/22(火)17:00～ OA\nhttps://s.mxtv.jp/variety/onshahe-go/",
+        "raw": "特番『会社考察バラエティ 田村淳の御社へGO！』にみゃーちゃんと出演させていただきました✨️\n\n📺12/22(火)17:00～ OAです！✨️\nぜひ見てね👀✨️",
+        "tag": "p#https://x.com/#1tweet-2130892390869389617"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/22 방송 안내이며, 목록에 있는 12/24 방송과는 관련이 없어 취소·변경으로 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-10T05:08:46Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
