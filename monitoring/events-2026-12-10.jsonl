@@ -120,3 +120,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-10T13:09:17Z", "tweet_id": "2131013326029365304", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T13:09:29Z", "who": "宮永ののか🐰🩹"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-10T13:13:15Z", "tweet_id": "2131014368930484407", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T13:13:23Z", "who": "宮永ののか🐰🩹"}
