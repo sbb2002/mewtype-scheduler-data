@@ -5580,6 +5580,25 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_155daaef40",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "せんしにも きゅうそくが ひつよう\nぽまえらも　ぽつかれさま\n#ぬいみやこ",
+        "tag": "p#https://x.com/#1tweet-2130985028205379966"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없으며, 단순 잡담으로 판단됩니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-10T11:25:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
