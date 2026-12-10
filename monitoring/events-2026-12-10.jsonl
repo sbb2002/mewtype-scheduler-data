@@ -54,3 +54,4 @@
 {"detail": "gap-fill · 2130906604484927950 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-10T06:12:06Z", "tweet_id": "2130906604484927950", "via": "ingest", "who": "nonoka"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +7분 · 2130906604484927950", "flow": "tweet", "result": "ok", "ts": "2026-12-10T06:12:32Z", "tweet_id": "2130906604484927950", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T06:12:35Z", "who": "宮永ののか🐰🩹"}
+{"detail": "retweet skip: 폰 원문이 @kuunerin 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-10T06:52:14Z", "via": "ingest", "who": "nonoka"}
