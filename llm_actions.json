@@ -5599,6 +5599,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_6dd90f865c",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/10 23:35頃～ #バイオハザード 7\n\n女たち～～～～～！！！\nまっててね、今行くからね～～！！！\n\nhttps://www.youtube.com/live/kVsvwvVeqCQ?si=o6ZNFWYzQyee6L5A",
+        "tag": "p#https://x.com/#1tweet-2131035073445347377"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/10 23:35에 시작한다는 안내이며, 기존에 예정된 방송을 취소하거나 일정 변경한다는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-10T14:35:31Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
