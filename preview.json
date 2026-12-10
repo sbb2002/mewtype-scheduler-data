@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-10T11:02:53Z",
+  "generated_at": "2026-12-10T11:34:16Z",
   "items": [
     {
       "actual_start": "2026-12-10T11:01:34Z",
@@ -128,21 +128,22 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-10T11:01:46Z",
+      "last_updated": "2026-12-10T11:34:16Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-10T12:00:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2130948454461616251",
-      "state": "upcoming",
-      "state_since": "2026-12-09T16:50:01Z",
+      "state": "watching",
+      "state_since": "2026-12-10T11:34:16Z",
       "thumbnail": "https://i.ytimg.com/vi/dXoyaCyW3cc/maxresdefault.jpg?v=6b198233",
       "time_tbd": false,
       "title": "【メン限】りっちゃんズ集会⛄12月",
       "title_ko": "【멤버십 한정】리츠짱즈 모임⛄12월",
       "url": "https://www.youtube.com/watch?v=dXoyaCyW3cc",
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
-      "video_id": "dXoyaCyW3cc"
+      "video_id": "dXoyaCyW3cc",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
