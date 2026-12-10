@@ -49,3 +49,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T05:45:32Z", "who": "宮永ののか🐰🩹"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-10T05:45:22Z", "tweet_id": "2130901553590767679", "via": "ingest", "who": "nonoka"}
 {"detail": "url-schedule skip: 일반 업로드 영상 ilOVel8thjM", "flow": "tweet", "result": "ok", "ts": "2026-12-10T05:45:22Z", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T05:45:42Z", "who": "宮永ののか🐰🩹"}
