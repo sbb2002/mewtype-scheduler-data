@@ -283,6 +283,41 @@
       ],
       "start_at": "2026-11-18T06:00:00Z",
       "start_time_tbd": null
+    },
+    {
+      "archived_at": "2026-12-10T10:00:33Z",
+      "archived_reason": "ended",
+      "end_at": "2026-12-08T05:59:00Z",
+      "first_seen": "2026-11-29T06:20:41Z",
+      "gachas": [
+        {
+          "end_at": "2026-12-09T05:59:00Z",
+          "id": "gc_cbe30da8",
+          "image_urls": [],
+          "start_at": "2026-11-29T06:00:00Z",
+          "title_ja": "誰が為のサクリファイスガチャ",
+          "title_ko": "누구를 위한 희생 가챠"
+        }
+      ],
+      "hold": null,
+      "id": "bn_1f20d7fb",
+      "image_urls": [
+        "https://pbs.twimg.com/media/HYQu8CkbYAAr8Ga.jpg"
+      ],
+      "last_updated": "2026-12-07T03:04:52Z",
+      "match_keys": [
+        "光ゆびのすきまから",
+        "誰が為のサクリファイスガチャ"
+      ],
+      "name_ja": "光、ゆびのすきまから。",
+      "name_ko": "빛, 손가락 사이에서.",
+      "src_ids": [
+        "2126922960741212286",
+        "2126923361041166834",
+        "2129772896746934711"
+      ],
+      "start_at": "2026-11-29T06:00:00Z",
+      "start_time_tbd": null
     }
   ]
 }
