@@ -101,3 +101,4 @@
 {"detail": "gap-fill · 2130985028205379966 · +8분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-10T11:25:06Z", "tweet_id": "2130985028205379966", "via": "ingest", "who": "miyako"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +10분 · 2130985028205379966", "flow": "tweet", "result": "ok", "ts": "2026-12-10T11:26:49Z", "tweet_id": "2130985028205379966", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T11:26:53Z", "who": "藤都子"}
+{"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-10T11:34:16Z", "who": "【メン限】りっちゃんズ集会⛄12月"}
