@@ -35,3 +35,4 @@
 {"detail": "retweet skip: 폰 원문이 @comptiq 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-10T04:47:56Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T04:47:58Z", "who": "仲町あられ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-10T04:47:51Z", "tweet_id": "2130886575810908328", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 잡지 발매와 인터뷰 안내이며 방송 일정 취소나 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-10T04:47:51Z", "via": "ingest", "who": "arale"}
