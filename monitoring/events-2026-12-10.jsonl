@@ -79,3 +79,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T10:00:44Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-10T10:32:55Z", "tweet_id": "2130973249920176468", "via": "ingest", "who": "nonoka"}
 {"detail": "broadcast-change none · 게시물은 20:00에 아코기 연습을 한다는 내용이며, 방송 취소나 일정 변경을 알리는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-10T10:32:55Z", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T10:33:28Z", "who": "宮永ののか🐰🩹"}
