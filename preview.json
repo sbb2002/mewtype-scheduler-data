@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-10T15:55:00Z",
+  "generated_at": "2026-12-10T16:20:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-10T15:55:00Z",
+      "last_updated": "2026-12-10T16:20:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-12T12:30:00Z",
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-10T15:55:00Z",
+      "last_updated": "2026-12-10T16:20:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -156,7 +156,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-10T15:55:00Z",
+      "last_updated": "2026-12-10T16:20:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -200,39 +200,6 @@
       "title_ko": null,
       "url": "https://www.youtube.com/@miyako_yumemita",
       "video_id": null
-    },
-    {
-      "actual_end": "2026-12-10T15:49:33Z",
-      "actual_start": "2026-12-10T14:33:04Z",
-      "announced_start": "2026-12-10T14:30:00Z",
-      "api_start_seen": "2026-12-10T14:30:00Z",
-      "assumed_live": false,
-      "channel_key": "yuno",
-      "collab_with": null,
-      "concurrent_viewers": 441,
-      "expires_at": "2026-12-10T17:30:00Z",
-      "first_seen": "2026-12-10T14:26:15Z",
-      "host": null,
-      "id": "pv_fa512e71",
-      "info_at": null,
-      "info_source": "api",
-      "is_premiere": false,
-      "kind": null,
-      "last_updated": "2026-12-10T15:55:00Z",
-      "membership": false,
-      "platform": null,
-      "scheduled_start": "2026-12-10T14:30:00Z",
-      "source": "api",
-      "src_url": "https://x.com/i/status/2131035073445347377",
-      "state": "end",
-      "state_since": "2026-12-10T15:50:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/kVsvwvVeqCQ/maxresdefault.jpg",
-      "time_tbd": false,
-      "title": "【 #バイオ7 】女たち～！今行くからね～！【 #千石ユノ / #バンドリ 】",
-      "title_ko": "【 #バイオ7 】여자들~! 지금 갈게~!【 #千石ユ노 / #뱅드림 】",
-      "url": "https://www.youtube.com/watch?v=kVsvwvVeqCQ",
-      "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
-      "video_id": "kVsvwvVeqCQ"
     }
   ]
 }
