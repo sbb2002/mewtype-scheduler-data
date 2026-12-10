@@ -187,6 +187,36 @@
     {
       "anchor_a": null,
       "anchor_b": null,
+      "body_for_llm": "※ (金) までにログインして、プレゼントボックスよりお受け取りください。",
+      "body_ko": "※12월 25일(금) 23:59까지 로그인해서 선물함에서 받아 주세요.",
+      "body_raw": "※12月25日(金)23:59までにログインして、プレゼントボックスよりお受け取りください。",
+      "categories": [
+        "game"
+      ],
+      "category": "etc",
+      "date": "2026-12-25",
+      "deadline": false,
+      "expires_at": "2026-12-25T15:00:00Z",
+      "first_seen": "2026-12-10T09:05:24Z",
+      "id": "2130950935723802774",
+      "last_updated": "2026-12-10T09:05:24Z",
+      "participants": null,
+      "seen_ids": [
+        "2130950935723802774"
+      ],
+      "site": "x",
+      "src_handle": "@BDP_yumemita",
+      "time": "23:59",
+      "title": "金曜日までにログインしてプレゼントを受け取ろう",
+      "title_ko": "금요일까지 로그인하고 선물함에서 받으세요",
+      "title_raw": "12月25日(金)23:59までにログインして、プレゼントボックスよりお受け取りください",
+      "title_slug": "金までにログインしてプレゼントボックスよりお受け",
+      "tweet_url": "https://x.com/i/status/2130950935723802774",
+      "url": null
+    },
+    {
+      "anchor_a": null,
+      "anchor_b": null,
       "body_for_llm": "次回は、 (月) animate hall BLACK様にて開催❕",
       "body_ko": "다음 방송은 12/28(월) animate hall BLACK에서 개최❕",
       "body_raw": "次回は、12/28(月) animate hall BLACK様にて開催❕",
