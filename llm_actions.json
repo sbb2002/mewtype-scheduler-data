@@ -5332,6 +5332,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e457f97dff",
+      "input": {
+        "channel_key": "arale",
+        "quote": "＼＼本日（12/10）発売／／\nコンプティーク１月号\n\nヴァイスシュヴァルツ\nブースターパック BanG Dream! [夢限大みゅーたいぷ]\n発売記念特集♪\n\n#仲町あられ さん ＆ #宮永ののか さん\nスペシャル対談もお見逃しなく👀✨\n\n▼ご購入はコチラ！\nhttps://www.kadokawa.co.jp/product/322512000963/\n#バンドリ #ゆめみた #WS",
+        "raw": "コンプティークさんでののちゃんと\n対談させてもらったよ〜🎶📢\n\nぜひ見てみてね👀✨️",
+        "tag": "p#https://x.com/#1tweet-2130886575810908328"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 잡지 발매와 인터뷰 안내이며 방송 일정 취소나 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-10T04:47:51Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
