@@ -129,3 +129,4 @@
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_fa512e71", "result": "ok", "title": "【 #バイオ7 】女たち～！今行くからね～！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-12-10T14:26:15Z", "video_id": "kVsvwvVeqCQ", "who": "yuno"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · kVsvwvVeqCQ · 예고 watching", "flow": "websub", "merge_key": "websub-notify:kVsvwvVeqCQ", "result": "ok", "title": "【 #バイオ7 】女たち～！今行くからね～！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-10T14:26:15Z", "video_id": "kVsvwvVeqCQ", "who": "yuno"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-10T14:30:00Z", "who": "kVsvwvVeqCQ"}
+{"candidates": 48, "detail": "candidates=48 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-10T14:30:05Z", "who": ""}
