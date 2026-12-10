@@ -97,3 +97,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T11:03:18Z", "who": "宮永ののか🐰🩹"}
 {"detail": "retweet skip: 폰 원문이 @kuunerin 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-10T11:04:41Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-10T11:04:43Z", "who": "宮永ののか🐰🩹"}
+{"detail": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없으며, 단순 잡담으로 판단됩니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-10T11:25:06Z", "via": "ingest", "who": "miyako"}
