@@ -4,20 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-10T08:28:57Z",
-        "handle": "arale_yumemita",
-        "id": "2130218058195321294",
-        "media": [],
-        "posted_at": "2026-12-08T08:28:57Z",
-        "quote": null,
-        "received_at": "2026-12-08T08:29:02Z",
-        "reply_to_id": null,
-        "text": "こんにちは、どら焼き美味しいです",
-        "text_ko": "안녕, 도라야키 맛있어요",
-        "url": "https://x.com/i/status/2130218058195321294"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-11T21:24:32Z",
         "handle": "arale_yumemita",
         "id": "2130775630119895457",
@@ -167,20 +153,6 @@
     "nonoka": [
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-10T06:24:44Z",
-        "handle": "nonoka_yumemita",
-        "id": "2130186798618017935",
-        "media": [],
-        "posted_at": "2026-12-08T06:24:44Z",
-        "quote": null,
-        "received_at": "2026-12-08T06:24:46Z",
-        "reply_to_id": null,
-        "text": "あと刀語でいうと、主人公のお姉ちゃん(趣味・草むしり)がたくさんのひとをぎゃくさつしたあとに、その人達の山のうえに立って\n「草が草が草が草が草が!!!!」\nと何度も踏みつけるシーンがやばすぎて、宮永家の間で長いことミーム化していました\n\n例:TRPG中、強い敵が「草がぁ!!」と言いながら攻撃してくる",
-        "text_ko": "그리고 토가라에서 말하자면, 주인공 언니(취미·잡초 뽑기)가 많은 사람들을 격살시킨 뒤 그 사람들 위에 산 위에 서서 “풀이다 풀이다 풀이다 풀이다 풀이다!!!!” 라며 여러 번 밟는 장면이 너무 과격해서 미야나가 가문 사이에서 오래도록 밈이 되었어요\n\n예: TRPG 중, 강한 적이 “풀이다!!” 라며 공격해 온다",
-        "url": "https://x.com/i/status/2130186798618017935"
-      },
-      {
-        "channel_key": "nonoka",
         "expires_at": "2026-12-10T10:43:21Z",
         "handle": "nonoka_yumemita",
         "id": "2130251881066987944",
@@ -318,22 +290,6 @@
       }
     ],
     "ritsu": [
-      {
-        "channel_key": "ritsu",
-        "expires_at": "2026-12-10T08:30:04Z",
-        "handle": "ritsu_yumemita",
-        "id": "2130218338580336993",
-        "media": [
-          "https://pbs.twimg.com/media/HZAOM9xaMAAoI56.jpg"
-        ],
-        "posted_at": "2026-12-08T08:30:04Z",
-        "quote": null,
-        "received_at": "2026-12-08T08:30:05Z",
-        "reply_to_id": null,
-        "text": "【配信予定】\n🩵 ･･････････････････････ 🩵\n\n　今夜𝗦𝗧𝗔𝗥𝗧 23:00〜\n\nネットミーム彼女だってさ\n\n↻ ＵＲＬ\nhttps://youtube.com/live/VrubELMNteE?feature=share\n\n🩵 ･･････････････････････ 🩵",
-        "text_ko": "【방송 예정】\n🩵 ･･････････････････････ 🩵\n\n　오늘 밤 START 23:00〜\n\n넷밈 그녀라고 하네\n\n↻ ＵＲＬ\nhttps://youtube.com/live/VrubELMNteE?feature=share\n\n🩵 ･･････････････････････ 🩵",
-        "url": "https://x.com/i/status/2130218338580336993"
-      },
       {
         "channel_key": "ritsu",
         "expires_at": "2026-12-10T14:00:16Z",
