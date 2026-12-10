@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-10T11:01:46Z",
+  "generated_at": "2026-12-10T11:02:00Z",
   "items": [
     {
       "actual_start": "2026-12-10T11:01:34Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-10T11:01:46Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-10T11:01:08Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/dBP-B5XqErc/maxresdefault.jpg?v=6b1a867a",
       "time_tbd": false,
       "title": "【アコギ】まったり指弾きれんしゅう！手がつめたいよ【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts",
-      "title_ko": null,
+      "title_ko": "【어쿠스틱 기타】느긋하게 손가락 연습! 손이 차가워요【유메미타/무겐다이 뮤타입】 #반반인간 #shorts",
       "url": "https://www.youtube.com/watch?v=dBP-B5XqErc",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "dBP-B5XqErc"
