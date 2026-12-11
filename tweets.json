@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:46:24Z",
+  "generated_at": "2026-12-11T04:54:05Z",
   "tweets": {
     "arale": [
       {
@@ -445,7 +445,7 @@
       },
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-13T04:39:45Z",
+        "expires_at": "2026-12-13T04:40:46Z",
         "handle": "yuno_yumemita",
         "id": "2131247540746232171",
         "media": [],
@@ -456,6 +456,20 @@
         "text": "世の中はクリスマスだなんだと騒いでいますが、あたしは既にバレンタインのチョコに狙いを定めています",
         "text_ko": "세상은 크리스마스다 뭐라며 떠들고 있지만, 나는 이미 발렌타인 초콜릿을 목표로 하고 있어요.",
         "url": "https://x.com/i/status/2131247540746232171"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-13T04:40:46Z",
+        "handle": "yuno_yumemita",
+        "id": "2131247799509651629",
+        "media": [],
+        "posted_at": "2026-12-11T04:40:46Z",
+        "quote": null,
+        "received_at": "2026-12-11T04:54:05Z",
+        "reply_to_id": "2131247540746232171",
+        "text": "もちろん貴様らの分はありません\n全部ユノちゃんのです",
+        "text_ko": "물론 너희 몫은 없어  \n전부 유노짱 거야",
+        "url": "https://x.com/i/status/2131247799509651629"
       },
       {
         "channel_key": "yuno",
