@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-10T16:20:00Z",
+  "generated_at": "2026-12-11T09:15:05Z",
   "items": [
     {
       "actual_start": null,
@@ -169,6 +169,37 @@
       "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "ZZMwYj6PM9o"
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": null,
+      "assumed_live": false,
+      "channel_key": "yuno",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-11T15:00:00Z",
+      "first_seen": "2026-12-11T09:15:05Z",
+      "host": null,
+      "id": "pv_ef71f58c",
+      "info_at": "2026-12-11T09:15:05Z",
+      "info_source": "x-relay",
+      "is_premiere": false,
+      "kind": "game",
+      "last_updated": "2026-12-11T09:15:05Z",
+      "membership": false,
+      "needs_tl": false,
+      "platform": null,
+      "scheduled_start": "2026-12-11T12:00:00Z",
+      "source": "x-relay",
+      "src_url": "https://x.com/i/status/2131316811983655340",
+      "state": "announced",
+      "state_since": "2026-12-11T09:15:05Z",
+      "thumbnail": null,
+      "time_tbd": false,
+      "title": null,
+      "title_ko": null,
+      "url": null,
+      "video_id": null
     },
     {
       "actual_start": null,
