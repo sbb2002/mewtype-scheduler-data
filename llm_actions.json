@@ -5198,6 +5198,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_81b82bcfdc",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "サロンデュショコラに行かせろ高校校歌\n\nサロンデュショコラに行かせろ\nサロンデュショコラに行かせろ\n毎年なんだかんだでいけてない\nスケジュールがつめつめ(ありがたい)\nオンラインも激戦すぎる\n美味しいチョコをたくさんたべたい\n\nあゝ、サロンデュショコラに行かせろ高校",
+        "tag": "p#https://x.com/#1tweet-2131248866435715277"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 취소나 변경에 대한 언급이 없고, 초콜릿 샐론에 가고 싶다는 내용만 포함되어 있어 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-11T04:46:24Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
