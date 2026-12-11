@@ -1,0 +1,20 @@
+{
+  "tweets": [
+    {
+      "archived_at": "2026-12-07T01:05:07Z",
+      "archived_reason": "expired",
+      "channel_key": "arale",
+      "expires_at": "2026-12-06T16:19:59Z",
+      "handle": "arale_yumemita",
+      "id": "2128887046513258648",
+      "media": [],
+      "posted_at": "2026-12-04T16:19:59Z",
+      "quote": null,
+      "received_at": "2026-12-04T16:24:47Z",
+      "reply_to_id": null,
+      "text": "良い夢見れますように…🌃✨️\nおやすみなさい〜！✨️",
+      "text_ko": "좋은 꿈 꿀 수 있길 바라요…🌃✨️  \n잘 자요~!✨️",
+      "url": "https://x.com/i/status/2128887046513258648"
+    }
+  ]
+}
