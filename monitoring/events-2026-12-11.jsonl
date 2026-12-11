@@ -227,3 +227,4 @@
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_4a2209d3", "result": "ok", "title": "【 #バイオ7 】ほぼ丸腰！旦那奪還大作戦【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-11T13:30:00Z", "video_id": "l7Kz2mrTpRw", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-11T13:38:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-11T13:43:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-11T13:53:02Z", "via": "ingest", "who": "gap-check"}
