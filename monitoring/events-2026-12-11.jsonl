@@ -163,3 +163,4 @@
 {"detail": "공식 스케줄 · 예고 1건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-11T09:15:29Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-11T09:23:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-11T09:28:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-11T09:37:51Z", "via": "ingest", "who": ""}
