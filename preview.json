@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-11T11:57:20Z",
+  "generated_at": "2026-12-11T12:00:02Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-11T11:57:20Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-11T12:00:00Z",
       "source": "api",
@@ -109,7 +108,7 @@
       "thumbnail": "https://i.ytimg.com/vi/l7Kz2mrTpRw/maxresdefault.jpg?v=6b1be442",
       "time_tbd": false,
       "title": "【 #バイオ7 】ほぼ丸腰！旦那奪還大作戦【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #바이오7 】거의 무장 해제! 남편 탈환 대작전【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=l7Kz2mrTpRw",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "l7Kz2mrTpRw"
