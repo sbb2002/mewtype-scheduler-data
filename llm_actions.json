@@ -5274,6 +5274,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9d0229b273",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/11 21:00～ #バイオハザード 7\n\n知らない女に旦那様をとられました\n許しちゃおけない\n\nhttps://www.youtube.com/live/l7Kz2mrTpRw?si=RLxopZKRn7ZBiGh1",
+        "tag": "p#https://x.com/#1tweet-2131357654060839282"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/11 21:00에 진행될 방송을 알리는 내용이며 취소·변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-11T11:57:20Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
