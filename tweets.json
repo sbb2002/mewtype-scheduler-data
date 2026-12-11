@@ -159,20 +159,6 @@
     "nonoka": [
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-10T16:21:34Z",
-        "handle": "nonoka_yumemita",
-        "id": "2130336996942127354",
-        "media": [],
-        "posted_at": "2026-12-08T16:21:34Z",
-        "quote": null,
-        "received_at": "2026-12-08T16:21:36Z",
-        "reply_to_id": null,
-        "text": "はい🎶おやづみ🎶",
-        "text_ko": "네🎶오야즈미🎶",
-        "url": "https://x.com/i/status/2130336996942127354"
-      },
-      {
-        "channel_key": "nonoka",
         "expires_at": "2026-12-11T04:20:56Z",
         "handle": "nonoka_yumemita",
         "id": "2130518030904156402",
