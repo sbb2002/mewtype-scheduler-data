@@ -5,3 +5,4 @@
 {"detail": "보관함 정리 llm · 4건 → llm_actions/2026-11-20.json · 캐시 253KB", "flow": "archive", "result": "ok", "ts": "2026-12-11T21:10:00Z", "who": ""}
 {"detail": "보관함 정리 preview · 3건 → preview_archive/2026-12-05.json · 캐시 25KB", "flow": "archive", "result": "ok", "ts": "2026-12-11T21:10:00Z", "who": ""}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-11T21:14:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-11T21:16:03Z", "via": "ingest", "who": "gap-check"}
