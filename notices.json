@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:05:24Z",
+  "generated_at": "2026-12-11T09:07:30Z",
   "notices": [
     {
       "anchor_a": "ikka-dumb-rock_1st",
@@ -371,6 +371,37 @@
       "title_slug": "水リリース",
       "tweet_url": "https://x.com/i/status/2125522380504113248",
       "url": "https://bang-dream.com/discographies/4259/"
+    },
+    {
+      "anchor_a": "23518",
+      "anchor_b": "it’sourchoice",
+      "body_for_llm": "【お知らせ📢】 (日) タワーレコード 錦糸町パルコ店にて開催予定の 夢限大みゅーたいぷ 2nd Album「It’s our choice」リリースイベントにつきまして、 タワーレコード オンラインのシステムメンテナンスに伴い トーク＆お渡し会の販売方法ならびに抽選申込期間を変更させていただきます。 詳細は公式HPをご確認ください。 ▼イベント詳細 #バンドリ #ゆめみた",
+      "body_ko": "【공지📢】\n\n2월 14일(일) 타워레코드 긴시치마치 파르코점에서 개최 예정인\n무겐다이 뮤타입 2nd Album「It’s our choice」리리스 이벤트와 관련하여,\n타워레코드 온라인 시스템 점검에 따라\n토크＆전달회 판매 방식 및 추첨 신청 기간을 변경합니다.\n\n자세한 내용은 공식 홈페이지를 확인해주세요.\n\n▼이벤트 상세\nhttps://bushiroad-music.com/topics/23518/\n\n#뱅드림 #유메미타",
+      "body_raw": "【お知らせ📢】\n\n2月14日(日) タワーレコード 錦糸町パルコ店にて開催予定の\n夢限大みゅーたいぷ 2nd Album「It’s our choice」リリースイベントにつきまして、\nタワーレコード オンラインのシステムメンテナンスに伴い\nトーク＆お渡し会の販売方法ならびに抽選申込期間を変更させていただきます。\n\n詳細は公式HPをご確認ください。\n\n▼イベント詳細\nhttps://bushiroad-music.com/topics/23518/\n\n#バンドリ #ゆめみた",
+      "categories": [
+        "event",
+        "goods"
+      ],
+      "category": "release",
+      "date": "2027-02-14",
+      "deadline": false,
+      "expires_at": "2027-02-14T15:00:00Z",
+      "first_seen": "2026-12-11T09:07:30Z",
+      "id": "2131313045351862445",
+      "last_updated": "2026-12-11T09:07:30Z",
+      "participants": null,
+      "seen_ids": [
+        "2131313045351862445"
+      ],
+      "site": "store",
+      "src_handle": "@BDP_yumemita",
+      "time": null,
+      "title": "タワーレコード錦糸町パルコ店で『It’s our choice』リリースイベント開催のお知らせ",
+      "title_ko": "타워레코드 긴시초 파르코점 ‘It’s our choice’ 발매 이벤트 안내",
+      "title_raw": "夢限大みゅーたいぷ 2nd Album「It’s our choice」リリースイベントにつきまして",
+      "title_slug": "夢限大みゅーたいぷ2ndalbumitsourc",
+      "tweet_url": "https://x.com/i/status/2131313045351862445",
+      "url": "https://bushiroad-music.com/topics/23518/"
     },
     {
       "anchor_a": "miyako_atelier",
