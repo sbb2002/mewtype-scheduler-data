@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:00:04Z",
+  "generated_at": "2026-12-11T03:00:44Z",
   "tweets": {
     "arale": [
       {
@@ -393,6 +393,22 @@
         "text": "自分へのクリスマスプレゼント、\nでかい肉とベイブレードでずっと悩んでる",
         "text_ko": "내게 주는 크리스마스 선물, 큰 고기와 베이블레이드 때문에 계속 고민 중",
         "url": "https://x.com/i/status/2130975558997815448"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-13T03:00:41Z",
+        "handle": "ritsu_yumemita",
+        "id": "2131222610050695637",
+        "media": [
+          "https://pbs.twimg.com/media/HZOfqxAbgAAFcRs.jpg"
+        ],
+        "posted_at": "2026-12-11T03:00:41Z",
+        "quote": null,
+        "received_at": "2026-12-11T03:00:44Z",
+        "reply_to_id": null,
+        "text": "🦊🐻️🍁",
+        "text_ko": "🦊🐻️🍁",
+        "url": "https://x.com/i/status/2131222610050695637"
       }
     ],
     "yuno": [
