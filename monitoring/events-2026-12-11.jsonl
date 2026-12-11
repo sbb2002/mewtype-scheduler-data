@@ -79,3 +79,4 @@
 {"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 나타내는 내용이 없으며, 단순 이모지만 포함되어 있다.", "flow": "tweet", "result": "ok", "ts": "2026-12-11T03:00:04Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-11T03:00:24Z", "who": "仲町あられ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-11T03:00:44Z", "tweet_id": "2131222610050695637", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-11T03:00:52Z", "who": "峰月律"}
