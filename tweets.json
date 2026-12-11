@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:59:17Z",
+  "generated_at": "2026-12-11T03:00:04Z",
   "tweets": {
     "arale": [
       {
@@ -118,6 +118,22 @@
         "text": "冬の寒さに負けず……！",
         "text_ko": "겨울 추위에 지지 않고……!",
         "url": "https://x.com/i/status/2131222238632595500"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-13T03:00:00Z",
+        "handle": "arale_yumemita",
+        "id": "2131222441842348062",
+        "media": [
+          "https://pbs.twimg.com/media/HZOfRlybQAAthsn.jpg"
+        ],
+        "posted_at": "2026-12-11T03:00:00Z",
+        "quote": null,
+        "received_at": "2026-12-11T03:00:04Z",
+        "reply_to_id": null,
+        "text": "🍁🍂🐻‍🫳🦊💤",
+        "text_ko": "🍁🍂🐻‍🫳🦊💤",
+        "url": "https://x.com/i/status/2131222441842348062"
       }
     ],
     "miyako": [
