@@ -176,3 +176,4 @@
 {"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-11T10:06:51Z", "via": "ingest", "who": ""}
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-11T10:07:21Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-11T10:07:20Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-11T10:09:02Z", "via": "ingest", "who": "gap-check"}
