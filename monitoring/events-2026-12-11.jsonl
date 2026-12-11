@@ -152,3 +152,4 @@
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-11T09:07:47Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-11T09:08:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-11T09:13:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: none · 공식 글 아님 · 리트윗: 폰 원문이 @TOWER_Events 의 글", "flow": "relay", "result": "ok", "ts": "2026-12-11T09:13:45Z", "via": "ingest", "who": ""}
