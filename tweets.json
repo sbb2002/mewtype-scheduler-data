@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:24:13Z",
+  "generated_at": "2026-12-11T08:39:08Z",
   "tweets": {
     "arale": [
       {
@@ -364,7 +364,7 @@
       },
       {
         "channel_key": "ritsu",
-        "expires_at": "2026-12-13T03:00:41Z",
+        "expires_at": "2026-12-13T08:32:18Z",
         "handle": "ritsu_yumemita",
         "id": "2131222610050695637",
         "media": [
@@ -377,6 +377,20 @@
         "text": "🦊🐻️🍁",
         "text_ko": "🦊🐻️🍁",
         "url": "https://x.com/i/status/2131222610050695637"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-13T08:32:18Z",
+        "handle": "ritsu_yumemita",
+        "id": "2131306065803538514",
+        "media": [],
+        "posted_at": "2026-12-11T08:32:18Z",
+        "quote": null,
+        "received_at": "2026-12-11T08:39:08Z",
+        "reply_to_id": "2131222610050695637",
+        "text": "インスタもたくさん載せてます……🩵💛\n\nhttps://www.instagram.com/p/DgzQBx3kgLc/?fqnt=MTg0dnpndnMzdTlnNw==",
+        "text_ko": "인스타도 많이 올리고 있어요……🩵💛",
+        "url": "https://x.com/i/status/2131306065803538514"
       }
     ],
     "yuno": [
