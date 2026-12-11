@@ -5179,6 +5179,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_2925f032a7",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "世の中はクリスマスだなんだと騒いでいますが、あたしは既にバレンタインのチョコに狙いを定めています",
+        "tag": "p#https://x.com/#1tweet-2131247540746232171"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 취소나 일정 변경과 관련된 언급이 없고, 단순히 크리스마스와 발렌타인 초콜릿에 대한 개인적인 생각을 표현하고 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-11T04:39:48Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
