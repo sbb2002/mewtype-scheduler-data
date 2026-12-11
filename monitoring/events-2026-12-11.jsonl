@@ -101,3 +101,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-11T04:43:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-11T04:46:24Z", "tweet_id": "2131248866435715277", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경에 대한 언급이 없고, 초콜릿 샐론에 가고 싶다는 내용만 포함되어 있어 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-11T04:46:24Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-11T04:46:37Z", "who": "千石ユノ"}
