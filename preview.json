@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-11T12:56:55Z",
+  "generated_at": "2026-12-11T13:05:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-11T12:56:55Z",
+      "last_updated": "2026-12-11T13:05:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-12T12:30:00Z",
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-11T12:56:55Z",
+      "last_updated": "2026-12-11T13:05:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -157,7 +157,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-11T12:56:55Z",
+      "last_updated": "2026-12-11T13:05:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -219,7 +219,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-11T12:56:55Z",
+      "last_updated": "2026-12-11T13:05:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-11T12:00:00Z",
@@ -227,7 +227,7 @@
       "src_url": "https://x.com/i/status/2131357654060839282",
       "state": "end",
       "state_since": "2026-12-11T12:56:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/l7Kz2mrTpRw/maxresdefault.jpg?v=6b1be442",
+      "thumbnail": "https://i.ytimg.com/vi/l7Kz2mrTpRw/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【 #バイオ7 】ほぼ丸腰！旦那奪還大作戦【 #千石ユノ / #バンドリ 】",
       "title_ko": "【 #바이오7 】거의 무장 해제! 남편 탈환 대작전【 #센고쿠 유노 / #뱅드림 】",
