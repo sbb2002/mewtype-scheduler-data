@@ -173,3 +173,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-11T10:06:52Z", "tweet_id": "2131328142820135323", "via": "ingest", "who": "miyako"}
 {"detail": "mode: added", "flow": "notice", "notice_id": "2131328140987490605", "result": "ok", "ts": "2026-12-11T10:06:51Z", "via": "ingest", "who": ""}
 {"detail": "broadcast-change none · 게시물은 12/12 21:30에 진행될 그림그리기 방송을 새로 알리는 내용이며, 기존 일정의 취소나 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-11T10:06:52Z", "via": "ingest", "who": "miyako"}
+{"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-11T10:06:51Z", "via": "ingest", "who": ""}
