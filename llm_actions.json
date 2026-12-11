@@ -5255,6 +5255,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_09f5049c71",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n12/12(土)21:30~おえかき配信🎨\n\n🔗https://youtube.com/live/nXlKxEzgdtE?feature=share\n\nひさしぶりのおえかき単独はいしん❣\nクリスマスに向けて女の子をつくりあげるぜよ♪",
+        "tag": "p#https://x.com/#1tweet-2131328142820135323"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/12 21:30에 진행될 그림그리기 방송을 새로 알리는 내용이며, 기존 일정의 취소나 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-11T10:06:52Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
