@@ -5217,6 +5217,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_299f875365",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "もちろん貴様らの分はありません\n全部ユノちゃんのです",
+        "tag": "p#https://x.com/#1tweet-2131247799509651629"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 취소나 일정 변경을 언급하지 않고 단순히 유노에게만 해당된다는 의미만 전달하고 있기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-11T04:54:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
