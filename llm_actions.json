@@ -5160,6 +5160,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c90ed56f3e",
+      "input": {
+        "channel_key": "arale",
+        "raw": "🍁🍂🐻‍🫳🦊💤",
+        "tag": "p#https://x.com/#1tweet-2131222441842348062"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 일정 변경이나 취소를 나타내는 내용이 없으며, 단순 이모지만 포함되어 있다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-11T03:00:04Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
