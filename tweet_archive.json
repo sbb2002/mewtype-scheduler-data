@@ -1251,6 +1251,24 @@
       "text": "はい🎶おやづみ🎶",
       "text_ko": "네🎶오야즈미🎶",
       "url": "https://x.com/i/status/2130336996942127354"
+    },
+    {
+      "archived_at": "2026-12-11T03:00:04Z",
+      "archived_reason": "expired",
+      "channel_key": "miyako",
+      "expires_at": "2026-12-11T03:00:02Z",
+      "handle": "miyako_yumemita",
+      "id": "2130497673052426564",
+      "media": [
+        "https://pbs.twimg.com/media/HZDaRVXaoAAhTGq.jpg"
+      ],
+      "posted_at": "2026-12-09T03:00:02Z",
+      "quote": null,
+      "received_at": "2026-12-09T03:00:49Z",
+      "reply_to_id": null,
+      "text": "💜配信よてい💜\n12/9(水)21:30〜メン限配信🔒\n\n🔗https://youtube.com/live/fJBmf9H-EGE\n\nぽぽぽ♪みやこしっぷのじかんだよ！\n＃みるみやこ",
+      "text_ko": "💜방송 예정💜\n12/9(수)21:30~멤버십 한정 방송🔒\n\n🔗https://youtube.com/live/fJBmf9H-EGE\n\n포포포♪미야코십의 시간이다!\n#미루미야코",
+      "url": "https://x.com/i/status/2130497673052426564"
     }
   ]
 }
