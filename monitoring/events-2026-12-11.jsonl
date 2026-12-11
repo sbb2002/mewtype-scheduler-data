@@ -99,3 +99,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 방송 취소나 일정 변경과 관련된 언급이 없고, 단순히 크리스마스와 발렌타인 초콜릿에 대한 개인적인 생각을 표현하고 있기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-11T04:39:48Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-11T04:40:09Z", "who": "千石ユノ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-11T04:43:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-11T04:46:24Z", "tweet_id": "2131248866435715277", "via": "ingest", "who": "yuno"}
