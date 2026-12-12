@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:31:43Z",
+  "generated_at": "2026-12-12T13:24:31Z",
   "tweets": {
     "arale": [
       {
@@ -333,6 +333,22 @@
         "text": "#ゆのぱ3 は 終わらない…",
         "text_ko": "#ゆのぱ3 은 끝나지 않아…",
         "url": "https://x.com/i/status/2131608900420169891"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-14T13:24:29Z",
+        "handle": "yuno_yumemita",
+        "id": "2131741983853178981",
+        "media": [
+          "https://pbs.twimg.com/media/HZV4CTMawAAfONm.jpg"
+        ],
+        "posted_at": "2026-12-12T13:24:29Z",
+        "quote": null,
+        "received_at": "2026-12-12T13:24:31Z",
+        "reply_to_id": null,
+        "text": "〈配信のおしらせ〉\n12/12 22:30〜 #アワーノーツ\n\n今日は、あたしが毎日やってるルーティンを紹介します！\n何やったらいいかわからないよ！って人はぜひ真似してみてね✌️\n\nhttps://www.youtube.com/live/A4EXPxuWjV8?si=zDHAI94s1sPn1CmT",
+        "text_ko": "〈방송 안내〉\n12/12 22:30〜 #아워노츠\n\n오늘은 내가 매일 하는 루틴을 소개할게!\n뭘 해야 할지 모르는 사람은 꼭 따라 해봐✌️\n\nhttps://www.youtube.com/live/A4EXPxuWjV8?si=zDHAI94s1sPn1CmT",
+        "url": "https://x.com/i/status/2131741983853178981"
       }
     ]
   }
