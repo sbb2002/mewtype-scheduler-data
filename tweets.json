@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:38:16Z",
+  "generated_at": "2026-12-12T04:41:08Z",
   "tweets": {
     "arale": [
       {
@@ -445,6 +445,26 @@
         "text": "〈配信のおしらせ〉\n12/11 21:00〜 #バイオハザード 7\n\n知らない女に旦那様をとられました\n許しちゃおけない\n\nhttps://www.youtube.com/live/l7Kz2mrTpRw?si=RLxopZKRn7ZBiGh1",
         "text_ko": "〈방송 안내〉\n12/11 21:00〜 #바이오하자드 7\n\n모르는 여자에게 남편을 빼앗겼어요\n용서할 수 없어요\n\nhttps://www.youtube.com/live/l7Kz2mrTpRw?si=RLxopZKRn7ZBiGh1",
         "url": "https://x.com/i/status/2131357654060839282"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-14T04:35:39Z",
+        "handle": "yuno_yumemita",
+        "id": "2131608900420169891",
+        "media": [],
+        "posted_at": "2026-12-12T04:35:39Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HZPoGmdaYAAAU4s.jpg"
+          ],
+          "text": "＼グッズ再販決定🎉／\n\n💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\nブシロード オンラインストアにて、\n#ゆのぱ3 のグッズ再販が決定🎊\n\n⏰販売期間：\n12月17日(木) 15:00～\n\nこの機会をお見逃しなく✨\n\n#バンドリ",
+          "text_ko": "＼굿즈 재판매 결정🎉／\n\n💖센고쿠 유노 주최 DJ 이벤트\n「YUNO’s PARTY Lv.3」💖\n\n부시로드 온라인스토어에서,\n#ゆのぱ3 의 굿즈 재판매가 결정🎊\n\n⏰판매 기간:\n12월 17일(목) 15:00～\n\n이 기회를 놓치지 마세요✨\n\n#뱅드림"
+        },
+        "received_at": "2026-12-12T04:41:08Z",
+        "reply_to_id": null,
+        "text": "#ゆのぱ3 は 終わらない…",
+        "text_ko": "#ゆのぱ3 은 끝나지 않아…",
+        "url": "https://x.com/i/status/2131608900420169891"
       }
     ]
   }
