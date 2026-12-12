@@ -5278,6 +5278,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_6a5a9985fd",
+      "input": {
+        "channel_key": "arale",
+        "raw": "こんにちは☀️ﾁﾊｯ\n昨日は左肩に変な力入れてしまって、ちょっと筋肉痛……(^т  ̫ т^)",
+        "tag": "p#https://x.com/#1tweet-2131619742951850442"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 어깨 통증에 대한 언급만 있고 방송 취소나 일정 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-12T05:21:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
