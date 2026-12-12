@@ -248,3 +248,4 @@
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_f115d710", "result": "ok", "title": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】", "to_state": "end", "ts": "2026-12-12T14:50:00Z", "video_id": "nXlKxEzgdtE", "who": "miyako"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T14:55:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-12T14:55:00Z", "who": "A4EXPxuWjV8"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-12T14:55:05Z", "tweet_id": "2131764776535822527", "via": "ingest", "who": "miyako"}
