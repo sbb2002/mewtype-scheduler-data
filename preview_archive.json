@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:20:00Z",
+  "generated_at": "2026-12-12T17:30:00Z",
   "items": [
     {
       "actual_end": "2026-12-05T13:54:11Z",
@@ -712,6 +712,39 @@
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "nXlKxEzgdtE",
       "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-12T16:56:05Z",
+      "actual_start": "2026-12-12T13:03:29Z",
+      "announced_start": "2026-12-12T13:00:00Z",
+      "api_start_seen": "2026-12-12T13:00:00Z",
+      "archived_at": "2026-12-12T17:30:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-12T16:00:00Z",
+      "first_seen": "2026-12-12T12:55:05Z",
+      "host": null,
+      "id": "pv_c96058fa",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-12T17:30:00Z",
+      "membership": true,
+      "platform": null,
+      "scheduled_start": "2026-12-12T13:00:00Z",
+      "source": "api",
+      "state": "out",
+      "state_since": "2026-12-12T17:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/5MgNprukk64/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【🟡メン限】またりおはなし☕️【 仲町あられ / 夢限大みゅーたいぷ 】",
+      "title_ko": "【🟡멤버십 한정】또 라리오 이야기☕️【 나카마치 아라레 / 무겐다이 뮤타입 】",
+      "url": "https://www.youtube.com/watch?v=5MgNprukk64",
+      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
+      "video_id": "5MgNprukk64"
     }
   ]
 }
