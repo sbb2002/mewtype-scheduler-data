@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:24:31Z",
+  "generated_at": "2026-12-12T14:55:05Z",
   "tweets": {
     "arale": [
       {
@@ -125,6 +125,22 @@
         "text": "はじまるでごわす❣️",
         "text_ko": "시작한다구요❣️",
         "url": "https://x.com/i/status/2131728694217724281"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-14T14:55:03Z",
+        "handle": "miyako_yumemita",
+        "id": "2131764776535822527",
+        "media": [
+          "https://pbs.twimg.com/media/HZWMubKbEAAtkvP.jpg"
+        ],
+        "posted_at": "2026-12-12T14:55:03Z",
+        "quote": null,
+        "received_at": "2026-12-12T14:55:05Z",
+        "reply_to_id": null,
+        "text": "⭐🎅⭐",
+        "text_ko": "⭐🎅⭐",
+        "url": "https://x.com/i/status/2131764776535822527"
       }
     ],
     "nonoka": [
