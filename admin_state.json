@@ -34,215 +34,476 @@
     }
   ],
   "undo": {
-    "action": "ingest 夢限大みゅーたいぷ",
-    "at": "2026-12-12T00:01:25Z",
+    "action": "소식 added (グッズ再販決定)",
+    "at": "2026-12-12T03:05:05Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "ea7d89175f8570b8dcc75ec11658d59c81e243ba",
-    "path": "preview.json",
+    "new_sha": "cac9e8de4bb53a805c2c8ab7723a74b5ee4c7fdd",
+    "path": "notices.json",
     "prev_content": {
-      "channel_order": [
-        "arale",
-        "yuno",
-        "nonoka",
-        "ritsu",
-        "miyako"
-      ],
-      "channels": {
-        "arale": {
-          "avatar": "https://yt3.ggpht.com/I0mwftAJiprbJyaBo_1UwcLlO1iWJvinlMdEQ3RlLQutvqZ0PRFH4Oyw1p1zHxRTp5QyAvLNkg8=s800-c-k-c0x00ffffff-no-rj",
-          "call_names": [
-            "あられ"
-          ],
-          "channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
-          "channel_url": "https://www.youtube.com/@arale_yumemita",
-          "handle": "arale_yumemita",
-          "name": "仲町あられ -Nakamachi Arale-",
-          "name_ko": "나카마치 아라레",
-          "x_names": [
-            "仲町あられ"
-          ]
-        },
-        "miyako": {
-          "avatar": "https://yt3.ggpht.com/qsuSTaNiWOw_ddYcMRiHbSawpbhfVpKrwGnffmXBpEikilgiBfxOlZmlBlUu5de0r9McYYLo=s800-c-k-c0x00ffffff-no-rj",
-          "call_names": [
-            "みやこ"
-          ],
-          "channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-          "channel_url": "https://www.youtube.com/@miyako_yumemita",
-          "handle": "miyako_yumemita",
-          "name": "藤都子 -Fuji Miyako-",
-          "name_ko": "후지 미야코",
-          "x_names": [
-            "藤都子"
-          ]
-        },
-        "nonoka": {
-          "avatar": "https://yt3.ggpht.com/nZ3SFdbhOcw4_GrJ3kUvQ98Oss8usOumquIRHOMrhdFWWAxiPkgRYXQA4TTnH8y6uUy6wLE0=s800-c-k-c0x00ffffff-no-rj",
-          "call_names": [
-            "ののか"
-          ],
-          "channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
-          "channel_url": "https://www.youtube.com/@nonoka_yumemita",
-          "handle": "nonoka_yumemita",
-          "name": "宮永ののか -Miyanaga Nonoka-",
-          "name_ko": "미야나가 노노카",
-          "x_names": [
-            "宮永ののか"
-          ]
-        },
-        "ritsu": {
-          "avatar": "https://yt3.ggpht.com/UD-po-IezRUMR-_k_Rgl9APp-W-CZfNEv1b3BJyztb4W_D6EJfeflpfEd9l3FekTbrEgg2Pi=s800-c-k-c0x00ffffff-no-rj",
-          "call_names": [
-            "りつ",
-            "りっちゃん"
-          ],
-          "channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
-          "channel_url": "https://www.youtube.com/@ritsu_yumemita",
-          "handle": "ritsu_yumemita",
-          "name": "峰月律 -Minetsuki Ritsu-",
-          "name_ko": "미네츠키 리츠",
-          "x_names": [
-            "峰月律"
-          ]
-        },
-        "yuno": {
-          "avatar": "https://yt3.ggpht.com/r9DwFMzCr4Df7o52ZpNgVvPlAdUD4wwsCbkhhyJTlGUCodEKQMH7axWtJf42bxo-5-M6HOwX0w=s800-c-k-c0x00ffffff-no-rj",
-          "call_names": [
-            "ユノ"
-          ],
-          "channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
-          "channel_url": "https://www.youtube.com/@yuno_yumemita",
-          "handle": "yuno_yumemita",
-          "name": "千石ユノ -Sengoku Yuno-",
-          "name_ko": "센고쿠 유노",
-          "x_names": [
-            "千石ユノ"
-          ]
-        }
-      },
-      "generated_at": "2026-12-11T13:30:00Z",
-      "items": [
+      "generated_at": "2026-12-11T10:06:51Z",
+      "notices": [
         {
-          "actual_start": null,
-          "api_start_seen": "2026-12-12T12:30:00Z",
-          "assumed_live": false,
-          "channel_key": "miyako",
-          "collab_with": null,
-          "concurrent_viewers": null,
-          "expires_at": "2026-12-12T15:30:00Z",
-          "first_seen": "2026-12-08T23:20:37Z",
-          "host": null,
-          "id": "pv_f115d710",
-          "info_at": null,
-          "info_source": "api",
-          "is_premiere": false,
-          "kind": null,
-          "last_updated": "2026-12-11T13:30:00Z",
-          "membership": false,
-          "platform": null,
-          "scheduled_start": "2026-12-12T12:30:00Z",
-          "source": "api",
-          "src_url": "https://x.com/i/status/2131328142820135323",
-          "state": "upcoming",
-          "state_since": "2026-12-08T23:20:37Z",
-          "thumbnail": "https://i.ytimg.com/vi/nXlKxEzgdtE/maxresdefault.jpg?v=6b118064",
-          "time_tbd": false,
-          "title": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】",
-          "title_ko": "【그림그리기】크리스마스 전이라 같이 보내고 싶은 귀여운 소녀를 만들어요【유메미타/후지 미야코】",
-          "url": "https://www.youtube.com/watch?v=nXlKxEzgdtE",
-          "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-          "video_id": "nXlKxEzgdtE"
+          "anchor_a": "ikka-dumb-rock_1st",
+          "anchor_b": "ピース＆グルーヴ",
+          "body_for_llm": "📢 (土)より開催！ 一家Dumb Rock! 1st GIG「ピース＆グルーヴ」 本ライブ開催時にはログインした方全員に「スター×50」と、#アワーノーツ のプロフィールカードで使用できる「ライブロゴステッカー」をプレゼント✨ またライブ会場にお越しくださった方限定で、特別仕様のライブロゴステッカーがGET出来るシリアルコードの配布も決定💫 ▼ライブ詳細 ※詳細はお知らせをご確認ください。 #バンドリ",
+          "body_ko": "📢12월 12일(토)부터 개최!\n一家Dumb Rock! 1st GIG「피스＆그루브」\n\n본 라이브 개최 시 로그인한 분 모두에게 “스타×50”와 #아워노츠 프로필 카드에 사용할 수 있는 “라이브 로고 스티커”를 선물✨\n\n또한 라이브 현장에 오신 분 한정으로, 특별 사양의 라이브 로고 스티커를 받을 수 있는 시리얼 코드 배포도 결정💫\n\n▼라이브 상세\nhttps://bang-dream.com/events/ikka-dumb-rock_1st/\n\n※상세는 공지를 확인해주세요.\n#뱅드림",
+          "body_raw": "📢12月12日(土)より開催！\n一家Dumb Rock! 1st GIG「ピース＆グルーヴ」\n\n本ライブ開催時にはログインした方全員に「スター×50」と、#アワーノーツ のプロフィールカードで使用できる「ライブロゴステッカー」をプレゼント✨\n\nまたライブ会場にお越しくださった方限定で、特別仕様のライブロゴステッカーがGET出来るシリアルコードの配布も決定💫\n\n▼ライブ詳細\nhttps://bang-dream.com/events/ikka-dumb-rock_1st/\n\n※詳細はお知らせをご確認ください。\n#バンドリ",
+          "categories": [
+            "game"
+          ],
+          "category": "etc",
+          "date": "2026-12-12",
+          "deadline": false,
+          "expires_at": "2026-12-12T15:00:00Z",
+          "first_seen": "2026-12-04T08:10:29Z",
+          "id": "2128761224036843610",
+          "last_updated": "2026-12-04T08:10:29Z",
+          "participants": null,
+          "seen_ids": [
+            "2128761224036843610"
+          ],
+          "site": "web",
+          "src_handle": "@bang_dream_on",
+          "time": null,
+          "title": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」開催",
+          "title_ko": "一家Dumb Rock! 1st GIG \"피스 & 그루브\" 개최",
+          "title_raw": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」",
+          "title_slug": "一家dumbrock1stgigピースグルーヴ",
+          "tweet_url": "https://x.com/i/status/2128761224036843610",
+          "url": "https://bang-dream.com/events/ikka-dumb-rock_1st/"
         },
         {
-          "actual_start": null,
-          "api_start_seen": "2026-12-24T14:59:00Z",
-          "assumed_live": false,
-          "channel_key": "arale",
-          "collab_with": null,
-          "concurrent_viewers": null,
-          "expires_at": "2026-12-24T17:59:00Z",
-          "first_seen": "2026-09-09T15:38:42Z",
-          "host": null,
-          "id": "pv_30fc42dc",
-          "info_at": null,
-          "info_source": "api",
-          "is_premiere": false,
-          "kind": null,
-          "last_updated": "2026-12-11T13:30:00Z",
-          "membership": false,
-          "needs_tl": false,
-          "scheduled_start": "2026-12-24T14:59:00Z",
-          "source": "api",
-          "state": "upcoming",
-          "state_since": "2026-09-09T15:38:42Z",
-          "thumbnail": "https://i.ytimg.com/vi/h31Mi6AS7a0/maxresdefault.jpg?v=6a93100f",
-          "time_tbd": false,
-          "title": "🌟ライブ開催🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026年12月24日(木)　@大手町三井ホール",
-          "title_ko": "🌟라이브 개최🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026년 12월 24일(목)　@오오테마치 미쓰이 홀",
-          "url": "https://www.youtube.com/watch?v=h31Mi6AS7a0",
-          "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
-          "video_id": "h31Mi6AS7a0"
+          "anchor_a": null,
+          "anchor_b": "いいね",
+          "body_for_llm": "🎄全世界SNS Xmasプレゼントキャンペーン🎉 全世界の対象投稿への「いいね」「リポスト」「コメント」の合計数が【5万件】を達成した場合、すべてのお客さまに「スター×1000」をプレゼント✨ 【参加方法】 本投稿への「いいね」「リポスト」「コメント」で参加完了！ ※すべて合算してカウントいたします。 📅開催期間 (火) まで たくさんのご参加をお待ちしております！ #バンドリ #アワーノーツ",
+          "body_ko": "🎄전 세계 SNS Xmas 선물 캠페인🎉\n\n전 세계 대상 게시물에 대한 “좋아요”“리포스트”“댓글” 총합이 5만 건을 달성하면 모든 고객에게 “스타×1000”을 선물✨\n\n【참여 방법】\n본 게시물에 “좋아요”“리포스트”“댓글”로 참여 완료!\n※모두 합산하여 카운트합니다.\n\n📅진행 기간\n12월 15일(화) 23:59까지\n\n많은 참여 기다립니다!\n\n#뱅드림 #아워노츠",
+          "body_raw": "🎄全世界SNS Xmasプレゼントキャンペーン🎉\n\n全世界の対象投稿への「いいね」「リポスト」「コメント」の合計数が【5万件】を達成した場合、すべてのお客さまに「スター×1000」をプレゼント✨\n\n【参加方法】\n本投稿への「いいね」「リポスト」「コメント」で参加完了！\n※すべて合算してカウントいたします。\n\n📅開催期間\n12月15日(火)23:59まで\n\nたくさんのご参加をお待ちしております！\n\n#バンドリ #アワーノーツ",
+          "categories": [
+            "game"
+          ],
+          "category": "etc",
+          "date": "2026-12-15",
+          "deadline": false,
+          "expires_at": "2026-12-15T15:00:00Z",
+          "first_seen": "2026-12-09T02:00:03Z",
+          "id": "2130482566277034211",
+          "last_updated": "2026-12-09T02:00:03Z",
+          "participants": null,
+          "seen_ids": [
+            "2130482566277034211"
+          ],
+          "site": "x",
+          "src_handle": "@bang_dream_on",
+          "time": "23:59",
+          "title": "全世界SNS Xmasプレゼントキャンペーン",
+          "title_ko": "전 세계 SNS Xmas 선물 캠페인",
+          "title_raw": "本投稿への「いいね」「リポスト」「コメント」で参加完了",
+          "title_slug": "本投稿へのいいねリポストコメントで参加完了",
+          "tweet_url": "https://x.com/i/status/2130482566277034211",
+          "url": null
         },
         {
-          "actual_start": null,
-          "api_start_seen": "2028-01-01T14:30:00Z",
-          "assumed_live": false,
-          "channel_key": "yuno",
-          "collab_with": null,
-          "concurrent_viewers": null,
-          "expires_at": "2028-01-01T17:30:00Z",
-          "first_seen": "2026-09-29T11:29:52Z",
-          "host": null,
-          "id": "pv_2602679a",
-          "info_at": null,
-          "info_source": "api",
-          "is_premiere": false,
-          "kind": null,
-          "last_updated": "2026-12-11T13:30:00Z",
-          "membership": false,
-          "scheduled_start": "2028-01-01T14:30:00Z",
-          "source": "api",
-          "state": "upcoming",
-          "state_since": "2026-09-29T11:29:52Z",
-          "thumbnail": "https://i.ytimg.com/vi/ZZMwYj6PM9o/maxresdefault.jpg?v=6ae73a57",
-          "time_tbd": false,
-          "title": "🖤YUNO's free chat🩷",
-          "title_ko": "🖤YUNO의 자유 채팅🩷",
-          "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
-          "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
-          "video_id": "ZZMwYj6PM9o"
+          "anchor_a": null,
+          "anchor_b": "バンドリ！ゆめ∞みた",
+          "body_for_llm": "@bang_dream_info: ＼🎊ジャケット公開🎊／ (水)発売 TVアニメ「バンドリ！ ゆめ∞みた」Blu-ray 下巻のジャケットデザインを公開🎉 💿収録内容の詳細はこちら bang-dream.com/discographies/… 収録内容も更新しておりますので、 ぜひチェックしてください✨ #アニメゆめみた #バンドリ pic.x.com/oXYNbGt76t",
+          "body_ko": "@bang_dream_info: ＼🎊자켓 공개🎊／\n\n12/16(수) 발매\nTV 애니메이션 「뱅드림! 꿈∞미타」 Blu-ray\n\n하권 자켓 디자인을 공개🎉\n\n💿수록 내용 상세는 여기\nbang-dream.com/discographies/…\n\n수록 내용도 업데이트 되었으니,\n꼭 확인해 주세요✨\n\n#애니꿈미타 #뱅드림 pic.x.com/oXYNbGt76t",
+          "body_raw": "@bang_dream_info: ＼🎊ジャケット公開🎊／\n\n12/16(水)発売\nTVアニメ「バンドリ！ ゆめ∞みた」Blu-ray\n\n下巻のジャケットデザインを公開🎉\n\n💿収録内容の詳細はこちら\nbang-dream.com/discographies/…\n\n収録内容も更新しておりますので、\nぜひチェックしてください✨\n\n#アニメゆめみた #バンドリ pic.x.com/oXYNbGt76t",
+          "categories": [
+            "etc"
+          ],
+          "category": "release",
+          "date": "2026-12-16",
+          "deadline": false,
+          "expires_at": "2026-12-16T15:00:00Z",
+          "first_seen": "2026-09-10T15:00:53Z",
+          "id": "2098059091252047961",
+          "last_updated": "2026-10-23T07:26:56Z",
+          "seen_ids": [
+            "2098059091252047961"
+          ],
+          "site": "x",
+          "src_handle": "RT @bang_dream_info",
+          "time": null,
+          "title": "バンドリ！ ゆめ∞みた Blu-ray 下巻 ジャケット公開",
+          "title_ko": "뱅드림! 유메∞미타 Blu-ray 하권 재킷 공개",
+          "title_raw": "12/16(水)発売",
+          "title_slug": "水発売",
+          "tweet_url": "https://x.com/i/status/2098059091252047961",
+          "url": null
         },
         {
-          "actual_start": null,
-          "api_start_seen": null,
-          "assumed_live": false,
-          "channel_key": "miyako",
-          "collab_with": [],
-          "concurrent_viewers": null,
-          "expires_at": "2026-12-22T11:00:00Z",
-          "first_seen": "2026-12-08T13:40:00Z",
-          "host": null,
-          "id": "pv_d834be98",
-          "info_at": "2026-12-08T13:36:02Z",
-          "info_source": "personal",
-          "is_premiere": false,
-          "kind": "unknown",
-          "last_updated": "2026-12-08T13:40:00Z",
-          "membership": false,
-          "needs_tl": false,
-          "platform": null,
-          "scheduled_start": "2026-12-22T08:00:00Z",
-          "source": "personal",
-          "src_url": "https://x.com/i/status/2130295339592929335",
-          "state": "announced",
-          "state_since": "2026-12-08T13:40:00Z",
-          "thumbnail": null,
-          "time_tbd": false,
-          "title": null,
-          "title_ko": null,
-          "url": "https://www.youtube.com/@miyako_yumemita",
-          "video_id": null
+          "anchor_a": "2362",
+          "anchor_b": "バンドリ！ゆめ∞みた",
+          "body_for_llm": "＼特典デザイン公開📢／ (水)発売 🛸TVアニメ「バンドリ！ ゆめ∞みた」 Blu-ray 上下巻🛸 法人別特典画像を公開🎉 💿詳細はこちら 同時購入キャンペーンも開催中✨ #バンドリ #ゆめみた",
+          "body_ko": "＼특전 디자인 공개📢／\n\n12/16(수) 발매\n🛸TV 애니메이션 「뱅드림! ゆめ∞みた」\n　Blu-ray 상·하권🛸\n\n법인별 특전 이미지 공개🎉\n\n💿상세 내용은 여기\nhttps://bang-dream.com/news/2362/\n\n동시 구매 캠페인도 진행 중✨\n\n#뱅드림 #ゆめみた",
+          "body_raw": "＼特典デザイン公開📢／\n\n12/16(水)発売\n🛸TVアニメ「バンドリ！ ゆめ∞みた」\n　Blu-ray 上下巻🛸\n\n法人別特典画像を公開🎉\n\n💿詳細はこちら\nhttps://bang-dream.com/news/2362/\n\n同時購入キャンペーンも開催中✨\n\n#バンドリ #ゆめみた",
+          "categories": [
+            "goods"
+          ],
+          "category": "release",
+          "date": "2026-12-16",
+          "deadline": false,
+          "expires_at": "2026-12-16T15:00:00Z",
+          "first_seen": "2026-09-10T15:00:59Z",
+          "id": "2098059265680515490",
+          "last_updated": "2026-10-23T07:26:56Z",
+          "seen_ids": [
+            "2098059265680515490",
+            "2103449856023093558",
+            "2104858735046799538"
+          ],
+          "site": "web",
+          "src_handle": "@BDP_yumemita",
+          "time": null,
+          "title": "12/16(水)発売",
+          "title_ko": "뱅드림! 유메∞미타 Blu-ray 발매 및 15초 CM 공개",
+          "title_raw": "12/16(水)発売",
+          "title_slug": "水発売",
+          "tweet_url": "https://x.com/i/status/2104858735046799538",
+          "url": "https://bang-dream.com/news/2362/"
+        },
+        {
+          "anchor_a": null,
+          "anchor_b": "synthesizerv2ai夢ノ結唱mew",
+          "body_for_llm": "RT @yumenokessho: ＼ 🎉発売日決定＆予約スタート！／ 『Synthesizer V 2 AI 夢ノ結唱 MEW』 発売日が【2026年 (水)】に決定！✨ 本日より、ブシロードオンラインストア限定で 【受注生産限定パッケージ】の予約がスタートして…",
+          "body_ko": "RT @yumenokessho: ＼ 🎉発売日決정＆예약 시작! ／\n\n『Synthesizer V 2 AI 夢ノ結唱 MEW』 발매일이 【2026년 12월 23일(수)】로 결정! ✨\n\n오늘부터, 부시로드 온라인 스토어 한정으로 【주문 생산 한정 패키지】의 예약이 시작됩니다…",
+          "body_raw": "RT @yumenokessho: ＼ 🎉発売日決定＆予約スタート！／\n\n『Synthesizer V 2 AI 夢ノ結唱 MEW』 発売日が【2026年12月23日(水)】に決定！✨\n\n本日より、ブシロードオンラインストア限定で 【受注生産限定パッケージ】の予約がスタートして…",
+          "categories": [
+            "etc"
+          ],
+          "category": "release",
+          "date": "2026-12-23",
+          "deadline": false,
+          "expires_at": "2026-12-23T15:00:00Z",
+          "first_seen": "2026-09-29T14:03:44Z",
+          "id": "2104934458461921388",
+          "last_updated": "2026-10-23T07:26:56Z",
+          "participants": null,
+          "seen_ids": [
+            "2104934458461921388"
+          ],
+          "site": "x",
+          "src_handle": "RT @yumenokessho",
+          "time": null,
+          "title": "発売日決定＆予約スタート！",
+          "title_ko": "발매일 결정 및 예약 시작!",
+          "title_raw": "『Synthesizer V 2 AI 夢ノ結唱 MEW』 発売日が【2026年12月23日(水)】に決定",
+          "title_slug": "synthesizerv2ai夢ノ結唱mew発売",
+          "tweet_url": "https://x.com/i/status/2104934458461921388",
+          "url": null
+        },
+        {
+          "anchor_a": "nakamachiarale_live2026",
+          "anchor_b": "resonext",
+          "body_for_llm": "＼チケット一般発売 明日開始📢／ (木)開催 🎤NAKAMACHI ARALE LIVE 2026 「RESONEXT」🎤 ⏰受付期間 明日 (土) 〜 ※先着順・上限数に達し次第終了 🔗詳細はこちら この機会をお見逃しなく✨ #バンドリ #ゆめみた",
+          "body_ko": "＼티켓 일반 판매 내일 시작📢／\n\n12/24(목) 개최\n🎤NAKAMACHI ARALE LIVE 2026\n「RESONEXT」🎤\n\n⏰접수 기간\n내일 10/3(토) 12:00〜\n※선착순·정원에 도달하는 즉시 종료\n\n🔗자세한 내용은 여기\nhttps://bang-dream.com/events/nakamachiarale_live2026/\n\n이 기회를 놓치지 마세요✨\n\n#뱅드림 #ゆめみた",
+          "body_raw": "＼チケット一般発売 明日開始📢／\n\n12/24(木)開催\n🎤NAKAMACHI ARALE LIVE 2026\n「RESONEXT」🎤\n\n⏰受付期間\n明日10/3(土) 12:00〜\n※先着順・上限数に達し次第終了\n\n🔗詳細はこちら\nhttps://bang-dream.com/events/nakamachiarale_live2026/\n\nこの機会をお見逃しなく✨\n\n#バンドリ #ゆめみた",
+          "categories": [
+            "live"
+          ],
+          "category": "release",
+          "date": "2026-12-24",
+          "deadline": false,
+          "expires_at": "2026-12-24T15:00:00Z",
+          "first_seen": "2026-09-30T10:30:08Z",
+          "id": "2105243763694244096",
+          "last_updated": "2026-10-23T07:26:56Z",
+          "live_date": "2026-12-24",
+          "live_name": "RESONEXT",
+          "participants": null,
+          "seen_ids": [
+            "2105243763694244096",
+            "2105960991897080077"
+          ],
+          "site": "web",
+          "src_handle": "@BDP_yumemita",
+          "time": "12:00",
+          "title": "チケット一般発売 明日開始",
+          "title_ko": "티켓 일반 판매 결정! NAKAMACHI ARALE LIVE 2026 「RESONEXT」",
+          "title_raw": "チケット一般発売 明日開始",
+          "title_slug": "チケット一般発売明日開始",
+          "tweet_url": "https://x.com/i/status/2105960991897080077",
+          "url": "https://bang-dream.com/events/nakamachiarale_live2026/"
+        },
+        {
+          "anchor_a": null,
+          "anchor_b": null,
+          "body_for_llm": "※ (金) までにログインして、プレゼントボックスよりお受け取りください。",
+          "body_ko": "※12월 25일(금) 23:59까지 로그인해서 선물함에서 받아 주세요.",
+          "body_raw": "※12月25日(金)23:59までにログインして、プレゼントボックスよりお受け取りください。",
+          "categories": [
+            "game"
+          ],
+          "category": "etc",
+          "date": "2026-12-25",
+          "deadline": false,
+          "expires_at": "2026-12-25T15:00:00Z",
+          "first_seen": "2026-12-10T09:05:24Z",
+          "id": "2130950935723802774",
+          "last_updated": "2026-12-10T09:05:24Z",
+          "participants": null,
+          "seen_ids": [
+            "2130950935723802774"
+          ],
+          "site": "x",
+          "src_handle": "@BDP_yumemita",
+          "time": "23:59",
+          "title": "金曜日までにログインしてプレゼントを受け取ろう",
+          "title_ko": "금요일까지 로그인하고 선물함에서 받으세요",
+          "title_raw": "12月25日(金)23:59までにログインして、プレゼントボックスよりお受け取りください",
+          "title_slug": "金までにログインしてプレゼントボックスよりお受け",
+          "tweet_url": "https://x.com/i/status/2130950935723802774",
+          "url": null
+        },
+        {
+          "anchor_a": null,
+          "anchor_b": null,
+          "body_for_llm": "次回は、 (月) animate hall BLACK様にて開催❕",
+          "body_ko": "다음 방송은 12/28(월) animate hall BLACK에서 개최❕",
+          "body_raw": "次回は、12/28(月) animate hall BLACK様にて開催❕",
+          "categories": [
+            "live"
+          ],
+          "category": "etc",
+          "date": "2026-12-28",
+          "deadline": false,
+          "expires_at": "2026-12-28T15:00:00Z",
+          "first_seen": "2026-10-31T10:30:27Z",
+          "id": "2116477783555633158",
+          "last_updated": "2026-10-31T10:30:27Z",
+          "live_date": "2026-12-28",
+          "participants": null,
+          "seen_ids": [
+            "2116477783555633158"
+          ],
+          "site": "x",
+          "src_handle": "@BDP_yumemita",
+          "time": null,
+          "title": "次回は、 (月) animate hall BLACK様にて開催",
+          "title_ko": "다음은 (월) animate hall BLACK에서 개최",
+          "title_raw": "次回は、12/28(月) animate hall BLACK様にて開催",
+          "title_slug": "次回は月animatehallblack様にて開",
+          "tweet_url": "https://x.com/i/status/2116477783555633158",
+          "url": null
+        },
+        {
+          "anchor_a": null,
+          "anchor_b": null,
+          "body_for_llm": "📢広告掲出中！ 下記店舗にて #アワーノーツ の広告を掲出中です✨ 【AKIHABARAゲーマーズ本店】 一家Dumb Rock! 【アニメイト池袋本店】 millsage 📅掲出期間 (木)まで ▼好評配信中",
+          "body_ko": "📢광고 게시 중!\n\n아래 매장에서 #아워노츠 광고를 게시 중입니다✨\n\n【아키하바라 게이머즈 본점】\n一家Dumb Rock!\n\n【아니메이트 이케부쿠로 본점】\nmillsage\n\n📅게시 기간\n12월 31일(목)까지\n\n▼호평 방송 중",
+          "body_raw": "📢広告掲出中！\n\n下記店舗にて #アワーノーツ の広告を掲出中です✨\n\n【AKIHABARAゲーマーズ本店】\n一家Dumb Rock!\n\n【アニメイト池袋本店】\nmillsage\n\n📅掲出期間\n12月31日(木)まで\n\n▼好評配信中",
+          "categories": [
+            "game"
+          ],
+          "category": "etc",
+          "date": "2026-12-31",
+          "deadline": true,
+          "expires_at": "2026-12-31T15:00:00Z",
+          "first_seen": "2026-12-02T09:04:19Z",
+          "id": "2128051629371105721",
+          "last_updated": "2026-12-02T09:04:19Z",
+          "participants": null,
+          "seen_ids": [
+            "2128051629371105721"
+          ],
+          "site": "x",
+          "src_handle": "@bang_dream_on",
+          "time": null,
+          "title": "広告掲出中！ #アワーノーツ",
+          "title_ko": "광고 게시 중! #아워노츠",
+          "title_raw": "下記店舗にて #アワーノーツ の広告を掲出中です",
+          "title_slug": "下記店舗にての広告を掲出中です",
+          "tweet_url": "https://x.com/i/status/2128051629371105721",
+          "url": null
+        },
+        {
+          "anchor_a": "24014",
+          "anchor_b": null,
+          "body_for_llm": "＼イベント情報📢／ 📅 (金)開催 🎍ブシロード新春大発表会2027🎍 夢限大みゅーたいぷによるお渡し会を開催🎉 🔗詳細はこちら #ゆめみた の年賀状を ぜひゲットしてくださいね🛸✨ #バンドリ",
+          "body_ko": "＼이벤트 안내📢／\n\n📅1/8(금) 개최\n🎍부시로드 새해 대발표회2027🎍\n\n무겐다이 뮤타입에 의한 전달회를 개최🎉\n\n🔗상세는 여기\nhttps://bushiroad-music.com/topics/24014/\n\n#유메미타 의 연하장을\n꼭 받아 주세요🛸✨\n\n#뱅드림",
+          "body_raw": "＼イベント情報📢／\n\n📅1/8(金)開催\n🎍ブシロード新春大発表会2027🎍\n\n夢限大みゅーたいぷによるお渡し会を開催🎉\n\n🔗詳細はこちら\nhttps://bushiroad-music.com/topics/24014/\n\n#ゆめみた の年賀状を\nぜひゲットしてくださいね🛸✨\n\n#バンドリ",
+          "categories": [
+            "event"
+          ],
+          "category": "etc",
+          "date": "2027-01-08",
+          "deadline": false,
+          "expires_at": "2027-01-08T15:00:00Z",
+          "first_seen": "2026-12-11T10:06:51Z",
+          "id": "2131328140987490605",
+          "last_updated": "2026-12-11T10:06:51Z",
+          "participants": null,
+          "seen_ids": [
+            "2131328140987490605"
+          ],
+          "site": "store",
+          "src_handle": "@BDP_yumemita",
+          "time": null,
+          "title": "ブシロード新春大発表会2027開催",
+          "title_ko": "부시로드 신춘 대발표회 2027 개최",
+          "title_raw": "夢限大みゅーたいぷによるお渡し会を開催",
+          "title_slug": "夢限大みゅーたいぷによるお渡し会を開催",
+          "tweet_url": "https://x.com/i/status/2131328140987490605",
+          "url": "https://bushiroad-music.com/topics/24014/"
+        },
+        {
+          "anchor_a": "kimchikura",
+          "anchor_b": null,
+          "body_for_llm": "＼📣出演決定❗／ 2027年 (土)・24日(日)開催 KIMCHIKURA×ANISAMA SEOUL 2027 に 夢限大みゅーたいぷの出演が決定🛸✨ 📍BLUESQUARE Woori WON Banking Hall #ゆめみた はDAY1に出演いたします🌟 イベント詳細は公式Xを✔ #キムチクラ #アニサマ",
+          "body_ko": "＼📣출연 결정❗／\n\n2027년 1월 23일(토)·24일(일) 개최  \nKIMCHIKURA×ANISAMA SEOUL 2027 에  \n무겐다이 뮤타입의 출연이 결정🛸✨\n\n📍BLUESQUARE Woori WON Banking Hall\n\n#유메미타 는 DAY1에 출연합니다🌟\n\n이벤트 상세는 공식 X를✔  \nhttps://x.com/kimchikura\n\n#키무치클라 #아니사마",
+          "body_raw": "＼📣出演決定❗／\n\n2027年1月23日(土)・24日(日)開催\nKIMCHIKURA×ANISAMA SEOUL 2027 に\n夢限大みゅーたいぷの出演が決定🛸✨\n\n📍BLUESQUARE Woori WON Banking Hall\n\n#ゆめみた はDAY1に出演いたします🌟\n\nイベント詳細は公式Xを✔\nhttps://x.com/kimchikura\n\n#キムチクラ #アニサマ",
+          "categories": [
+            "live",
+            "event"
+          ],
+          "category": "etc",
+          "date": "2027-01-23",
+          "deadline": false,
+          "expires_at": "2027-01-23T15:00:00Z",
+          "first_seen": "2026-10-23T11:18:41Z",
+          "id": "2113589627122761929",
+          "last_updated": "2026-10-24T04:35:45Z",
+          "live_date": "2027-01-23",
+          "live_name": "KIMCHIKURA×ANISAMA SEOUL 2027",
+          "participants": null,
+          "seen_ids": [
+            "2113589627122761929"
+          ],
+          "site": "web",
+          "src_handle": "@BDP_yumemita",
+          "time": null,
+          "title": "KIMCHIKURA×ANISAMA SEOUL 2027で夢限大みゅーたいぷが出演決定！",
+          "title_ko": "KIMCHIKURA×ANISAMA SEOUL 2027에서 무겐다이 뮤타입 출연 확정!",
+          "title_raw": "📍BLUESQUARE Woori WON Banking Hall",
+          "title_slug": "bluesquarewooriwonbankin",
+          "tweet_url": "https://x.com/i/status/2113589627122761929",
+          "url": "https://x.com/kimchikura"
+        },
+        {
+          "anchor_a": null,
+          "anchor_b": null,
+          "body_for_llm": "＼🎉韓国でのリリースイベントが決定🎉／ 夢限大みゅーたいぷ \"初”❗ 韓国・ソウルでの リリースイベントの開催が決定🛸✨ ⏰:2027年 (日) 📍:ソウル市内某所 参加方法やイベントの詳細は後日公開いたします💡 開催をおたのしみに🎶 #バンドリ #ゆめみた",
+          "body_ko": "＼🎉한국에서 릴리즈 이벤트가 결정🎉／\n\n무겐다이 뮤타입 \"초”❗\n한국·서울에서의\n릴리즈 이벤트 개최가 결정🛸✨\n\n⏰:2027년 1월 24일(일)\n📍:서울시내 어느 곳\n\n참가 방법과 이벤트 상세는 추후 공개합니다💡\n개최를 기대해 주세요🎶\n\n#뱅드림 #유메미타",
+          "body_raw": "＼🎉韓国でのリリースイベントが決定🎉／\n\n夢限大みゅーたいぷ \"初”❗\n韓国・ソウルでの\nリリースイベントの開催が決定🛸✨\n\n⏰:2027年1月24日(日)\n📍:ソウル市内某所\n\n参加方法やイベントの詳細は後日公開いたします💡\n開催をおたのしみに🎶\n\n#バンドリ #ゆめみた",
+          "categories": [
+            "event",
+            "goods"
+          ],
+          "category": "release",
+          "date": "2027-01-24",
+          "deadline": false,
+          "expires_at": "2027-01-24T15:00:00Z",
+          "first_seen": "2026-10-23T11:18:41Z",
+          "id": "2113590268029247835",
+          "last_updated": "2026-10-23T11:18:41Z",
+          "participants": null,
+          "seen_ids": [
+            "2113590268029247835"
+          ],
+          "site": "x",
+          "src_handle": "@BDP_yumemita",
+          "time": null,
+          "title": "韓国・ソウルでのリリースイベント開催決定",
+          "title_ko": "한국·서울 릴리스 이벤트 개최 확정",
+          "title_raw": "韓国でのリリースイベントが決定",
+          "title_slug": "韓国でのリリースイベントが決定",
+          "tweet_url": "https://x.com/i/status/2113590268029247835",
+          "url": null
+        },
+        {
+          "anchor_a": "4259",
+          "anchor_b": "it’sourchoice",
+          "body_for_llm": "＼特典デザイン公開🎉／ (水)リリース 夢限大みゅーたいぷ 2nd Album 「It’s our choice」🛸 🎁初回生産分限定封入特典 ミニブロマイド1枚(5種＋シークレット複製サイン入り5種) 法人別特典デザインも公開👇 #バンドリ #ゆめみた",
+          "body_ko": "＼특전 디자인 공개🎉／\n\n1/27(수) 발매\n무겐다이 뮤타입 2nd Album\n「It’s our choice」🛸\n\n🎁초회 생산분 한정 삽입 특전\n미니 브로마이드 1장(5종+시크릿 복제 사인 5종)\n\n법인별 특전 디자인도 공개👇\nhttps://bang-dream.com/discographies/4259/\n\n#뱅드림 #유메미타",
+          "body_raw": "＼特典デザイン公開🎉／\n\n1/27(水)リリース\n夢限大みゅーたいぷ 2nd Album\n「It’s our choice」🛸\n\n🎁初回生産分限定封入特典\nミニブロマイド1枚(5種＋シークレット複製サイン入り5種)\n\n法人別特典デザインも公開👇\nhttps://bang-dream.com/discographies/4259/\n\n#バンドリ #ゆめみた",
+          "categories": [
+            "goods"
+          ],
+          "category": "release",
+          "date": "2027-01-27",
+          "deadline": false,
+          "expires_at": "2027-01-27T15:00:00Z",
+          "first_seen": "2026-10-11T11:17:01Z",
+          "id": "2109241849189941510",
+          "last_updated": "2026-11-25T09:30:35Z",
+          "participants": null,
+          "seen_ids": [
+            "2109241849189941510",
+            "2109242416658346395",
+            "2109242232373215313",
+            "2125522380504113248"
+          ],
+          "site": "web",
+          "src_handle": "@BDP_yumemita",
+          "time": null,
+          "title": "特典デザイン公開 🎉 「It’s our choice」リリース",
+          "title_ko": "특전 디자인 공개 🎉 \"It’s our choice\" 릴리즈",
+          "title_raw": "1/27(水)リリース",
+          "title_slug": "水リリース",
+          "tweet_url": "https://x.com/i/status/2125522380504113248",
+          "url": "https://bang-dream.com/discographies/4259/"
+        },
+        {
+          "anchor_a": "23518",
+          "anchor_b": "it’sourchoice",
+          "body_for_llm": "【お知らせ📢】 (日) タワーレコード 錦糸町パルコ店にて開催予定の 夢限大みゅーたいぷ 2nd Album「It’s our choice」リリースイベントにつきまして、 タワーレコード オンラインのシステムメンテナンスに伴い トーク＆お渡し会の販売方法ならびに抽選申込期間を変更させていただきます。 詳細は公式HPをご確認ください。 ▼イベント詳細 #バンドリ #ゆめみた",
+          "body_ko": "【공지📢】\n\n2월 14일(일) 타워레코드 긴시치마치 파르코점에서 개최 예정인\n무겐다이 뮤타입 2nd Album「It’s our choice」리리스 이벤트와 관련하여,\n타워레코드 온라인 시스템 점검에 따라\n토크＆전달회 판매 방식 및 추첨 신청 기간을 변경합니다.\n\n자세한 내용은 공식 홈페이지를 확인해주세요.\n\n▼이벤트 상세\nhttps://bushiroad-music.com/topics/23518/\n\n#뱅드림 #유메미타",
+          "body_raw": "【お知らせ📢】\n\n2月14日(日) タワーレコード 錦糸町パルコ店にて開催予定の\n夢限大みゅーたいぷ 2nd Album「It’s our choice」リリースイベントにつきまして、\nタワーレコード オンラインのシステムメンテナンスに伴い\nトーク＆お渡し会の販売方法ならびに抽選申込期間を変更させていただきます。\n\n詳細は公式HPをご確認ください。\n\n▼イベント詳細\nhttps://bushiroad-music.com/topics/23518/\n\n#バンドリ #ゆめみた",
+          "categories": [
+            "event",
+            "goods"
+          ],
+          "category": "release",
+          "date": "2027-02-14",
+          "deadline": false,
+          "expires_at": "2027-02-14T15:00:00Z",
+          "first_seen": "2026-12-11T09:07:30Z",
+          "id": "2131313045351862445",
+          "last_updated": "2026-12-11T09:07:30Z",
+          "participants": null,
+          "seen_ids": [
+            "2131313045351862445"
+          ],
+          "site": "store",
+          "src_handle": "@BDP_yumemita",
+          "time": null,
+          "title": "タワーレコード錦糸町パルコ店で『It’s our choice』リリースイベント開催のお知らせ",
+          "title_ko": "타워레코드 긴시초 파르코점 ‘It’s our choice’ 발매 이벤트 안내",
+          "title_raw": "夢限大みゅーたいぷ 2nd Album「It’s our choice」リリースイベントにつきまして",
+          "title_slug": "夢限大みゅーたいぷ2ndalbumitsourc",
+          "tweet_url": "https://x.com/i/status/2131313045351862445",
+          "url": "https://bushiroad-music.com/topics/23518/"
+        },
+        {
+          "anchor_a": "miyako_atelier",
+          "anchor_b": null,
+          "body_for_llm": "／ 🎨みやこのアトリエ 開催決定！🎨 ＼ 日程:2027年 (土) 会場:学校法人片柳学園 日本工学院専門学校 片柳記念ホール 🔗詳細はこちら チケットなどの詳細は後日公開いたしますので、 お楽しみに✨ #バンドリ #ゆめみた",
+          "body_ko": "／\n🎨미야코의 아틀리에\n　개최 확정! 🎨\n＼\n\n일정: 2027년 3월 20일(토)\n장소: 학교법인 카타야나기 학원 일본공학전문학교 카타야나기 기념홀\n\n🔗자세한 내용은 여기\nhttps://bang-dream.com/events/miyako_atelier/\n\n티켓 등 상세 내용은 추후 공개될 예정이니,\n많이 기대해 주세요✨\n\n#뱅드림 #ゆめみた",
+          "body_raw": "／\n🎨みやこのアトリエ\n　開催決定！🎨\n＼\n\n日程:2027年3月20日(土)\n会場:学校法人片柳学園 日本工学院専門学校 片柳記念ホール\n\n🔗詳細はこちら\nhttps://bang-dream.com/events/miyako_atelier/\n\nチケットなどの詳細は後日公開いたしますので、\nお楽しみに✨\n\n#バンドリ #ゆめみた",
+          "categories": [
+            "event"
+          ],
+          "category": "etc",
+          "date": "2027-03-20",
+          "deadline": false,
+          "expires_at": "2027-03-20T15:00:00Z",
+          "first_seen": "2026-09-19T13:47:34Z",
+          "id": "2101307201470263636",
+          "last_updated": "2026-10-23T07:26:56Z",
+          "participants": null,
+          "seen_ids": [
+            "2101307201470263636"
+          ],
+          "site": "web",
+          "src_handle": "@BDP_yumemita",
+          "time": null,
+          "title": "みやこのアトリエ開催決定！",
+          "title_ko": "미야코의 아틀리에 개최 결정!",
+          "title_raw": "チケットなどの詳細は後日公開いたしますので",
+          "title_slug": "チケットなどの詳細は後日公開いたしますので",
+          "tweet_url": "https://x.com/i/status/2101307201470263636",
+          "url": "https://bang-dream.com/events/miyako_atelier/"
         }
       ]
     }
