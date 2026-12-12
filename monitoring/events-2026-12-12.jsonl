@@ -195,3 +195,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-12T12:31:30Z", "who": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】"}
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-12T12:31:30Z", "who": "nXlKxEzgdtE"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_f115d710", "result": "ok", "title": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】", "to_state": "live", "ts": "2026-12-12T12:31:30Z", "video_id": "nXlKxEzgdtE", "who": "miyako"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-12T12:31:43Z", "tweet_id": "2131728694217724281", "via": "ingest", "who": "miyako"}
