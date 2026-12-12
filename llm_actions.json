@@ -5258,6 +5258,26 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b0b98f8c6f",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "＼グッズ再販決定🎉／\n\n💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\nブシロード オンラインストアにて、\n#ゆのぱ3 のグッズ再販が決定🎊\n\n⏰販売期間：\n12月17日(木) 15:00～\n\nこの機会をお見逃しなく✨\n\n#バンドリ",
+        "raw": "#ゆのぱ3 は 終わらない…",
+        "tag": "p#https://x.com/#1tweet-2131608900420169891"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 굿즈 재판매 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-12T04:41:08Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
