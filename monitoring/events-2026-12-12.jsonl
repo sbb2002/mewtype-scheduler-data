@@ -197,3 +197,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_f115d710", "result": "ok", "title": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】", "to_state": "live", "ts": "2026-12-12T12:31:30Z", "video_id": "nXlKxEzgdtE", "who": "miyako"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-12T12:31:43Z", "tweet_id": "2131728694217724281", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 12/12 21:30에 시작하는 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-12T12:31:43Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T12:32:05Z", "who": "藤都子"}
