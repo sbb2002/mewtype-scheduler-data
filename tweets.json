@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:02:04Z",
+  "generated_at": "2026-12-12T16:06:46Z",
   "tweets": {
     "arale": [
       {
@@ -191,6 +191,20 @@
         "text": "きょうあさ11:00からはいしんしまつ\nおやしみ\nあこぎ",
         "text_ko": "오늘 아침 11:00부터 방송합니다\n잘 자\n아코기",
         "url": "https://x.com/i/status/2131781629412798578"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-14T16:06:43Z",
+        "handle": "nonoka_yumemita",
+        "id": "2131782809354379618",
+        "media": [],
+        "posted_at": "2026-12-12T16:06:43Z",
+        "quote": null,
+        "received_at": "2026-12-12T16:06:46Z",
+        "reply_to_id": null,
+        "text": "もうすぐあたらしいDIMOOが届くと思うと、\nいつも通りの毎日が、\nDIMOOが届く〇日前に変わる\n\nライブ前のやうだ",
+        "text_ko": "새로운 DIMOO가 곧 도착할 것 같다는 생각만으로도, 평소와 같은 일상이, DIMOO가 도착하기 〇일 전으로 변한다  \n라이브 전의 느낌이다",
+        "url": "https://x.com/i/status/2131782809354379618"
       }
     ],
     "ritsu": [
