@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:10:16Z",
+  "generated_at": "2026-12-12T16:16:00Z",
   "tweets": {
     "arale": [
       {
@@ -253,6 +253,20 @@
         "text": "びよん(コケッ)",
         "text_ko": "퐁(쿡)",
         "url": "https://x.com/i/status/2131783379196788804"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-14T16:15:54Z",
+        "handle": "nonoka_yumemita",
+        "id": "2131785121527451672",
+        "media": [],
+        "posted_at": "2026-12-12T16:15:54Z",
+        "quote": null,
+        "received_at": "2026-12-12T16:16:00Z",
+        "reply_to_id": null,
+        "text": "はむにぎり、インコもいるんだ....👀ギロ",
+        "text_ko": "함니기리, 앵무새도 있네....👀기로",
+        "url": "https://x.com/i/status/2131785121527451672"
       }
     ],
     "ritsu": [
