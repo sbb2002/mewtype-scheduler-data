@@ -214,3 +214,4 @@
 {"detail": "회원 방송 시작 · arale (updated)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-12T13:04:37Z", "who": "仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: 【🟡メン限】またりおは"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-12T13:06:00Z", "who": "5MgNprukk64"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T13:10:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-12T13:14:02Z", "via": "ingest", "who": "gap-check"}
