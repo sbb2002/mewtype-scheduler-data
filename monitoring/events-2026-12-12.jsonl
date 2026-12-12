@@ -91,3 +91,4 @@
 {"detail": "mode: added", "flow": "notice", "notice_id": "2131584852805693831", "result": "ok", "ts": "2026-12-12T03:05:05Z", "via": "ingest", "who": ""}
 {"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-12T03:05:05Z", "via": "ingest", "who": ""}
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T03:05:25Z", "who": "夢限大みゅーたいぷ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T03:09:03Z", "via": "ingest", "who": "gap-check"}
