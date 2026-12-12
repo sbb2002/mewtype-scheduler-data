@@ -226,22 +226,6 @@
     "yuno": [
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-12T14:35:28Z",
-        "handle": "yuno_yumemita",
-        "id": "2131035073445347377",
-        "media": [
-          "https://pbs.twimg.com/media/HZL1GtRakAE4hWk.jpg"
-        ],
-        "posted_at": "2026-12-10T14:35:28Z",
-        "quote": null,
-        "received_at": "2026-12-10T14:35:31Z",
-        "reply_to_id": null,
-        "text": "〈配信のおしらせ〉\n12/10 23:35頃〜 #バイオハザード 7\n\n女たち〜〜〜〜〜！！！\nまっててね、今行くからね〜〜！！！\n\nhttps://www.youtube.com/live/kVsvwvVeqCQ?si=o6ZNFWYzQyee6L5A",
-        "text_ko": "〈방송 안내〉\n12/10 23:35頃〜 #바이오하자드 7\n\n여자들~!!!\n기다려, 지금 갈게~!!!\n\nhttps://www.youtube.com/live/kVsvwvVeqCQ?si=o6ZNFWYzQyee6L5A",
-        "url": "https://x.com/i/status/2131035073445347377"
-      },
-      {
-        "channel_key": "yuno",
         "expires_at": "2026-12-13T04:40:46Z",
         "handle": "yuno_yumemita",
         "id": "2131247540746232171",
