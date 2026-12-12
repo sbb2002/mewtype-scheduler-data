@@ -277,3 +277,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-12T16:08:15Z", "tweet_id": "2131783181070405707", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T16:08:25Z", "who": "宮永ののか🐰🩹"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T16:10:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-fill(자기 답글) · 2131782038017769652 · +6분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-12T16:10:07Z", "tweet_id": "2131782038017769652", "via": "ingest", "who": "nonoka"}
