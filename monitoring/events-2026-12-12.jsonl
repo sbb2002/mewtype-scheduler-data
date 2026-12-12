@@ -261,3 +261,5 @@
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-12T15:10:00Z", "who": "5MgNprukk64"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_9d04ab2b", "result": "ok", "title": "【 #アワーノーツ 】アワーノーツの毎日ルーティンを紹介します【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-12T15:10:00Z", "video_id": "A4EXPxuWjV8", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-12T15:14:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-12T15:20:00Z", "who": "5MgNprukk64"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_f115d710", "result": "ok", "title": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】", "to_state": "out", "ts": "2026-12-12T15:20:00Z", "video_id": "nXlKxEzgdtE", "who": "miyako"}
