@@ -4,36 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-11T21:24:32Z",
-        "handle": "arale_yumemita",
-        "id": "2130775630119895457",
-        "media": [],
-        "posted_at": "2026-12-09T21:24:32Z",
-        "quote": null,
-        "received_at": "2026-12-09T21:32:06Z",
-        "reply_to_id": null,
-        "text": "おはよ〜…外が暗すぎる……",
-        "text_ko": "좋은 아침~…밖이 너무 어두워……",
-        "url": "https://x.com/i/status/2130775630119895457"
-      },
-      {
-        "channel_key": "arale",
-        "expires_at": "2026-12-11T21:32:12Z",
-        "handle": "arale_yumemita",
-        "id": "2130777559407439929",
-        "media": [
-          "https://pbs.twimg.com/media/HZIKs_cbEAAPtJF.jpg"
-        ],
-        "posted_at": "2026-12-09T21:32:12Z",
-        "quote": null,
-        "received_at": "2026-12-09T21:40:05Z",
-        "reply_to_id": null,
-        "text": "❑ ━━━ 配信開始！ ━━━ ❑\n\n┊ 12/10(木) 6:30〜┊#イ中田丁なう\n\n┊ 朝活 ┊いってらっしゃいでお見送り☀️ぽにゃ\n\n🔗https://youtube.com/live/B126JPmPBEA",
-        "text_ko": "❑ ━━━ 방송 시작! ━━━ ❑\n\n┊ 12/10(木) 6:30〜┊#イ中田丁なう\n\n┊ 아침 활동 ┊잘 다녀와~ 하고 배웅해요☀️포냐\n\n🔗https://youtube.com/live/B126JPmPBEA",
-        "url": "https://x.com/i/status/2130777559407439929"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-12T04:45:24Z",
         "handle": "arale_yumemita",
         "id": "2130886575810908328",
