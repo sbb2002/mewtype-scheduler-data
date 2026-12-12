@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:55:05Z",
+  "generated_at": "2026-12-12T14:57:31Z",
   "tweets": {
     "arale": [
       {
@@ -141,6 +141,26 @@
         "text": "⭐🎅⭐",
         "text_ko": "⭐🎅⭐",
         "url": "https://x.com/i/status/2131764776535822527"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-14T14:57:29Z",
+        "handle": "miyako_yumemita",
+        "id": "2131765387377439203",
+        "media": [],
+        "posted_at": "2026-12-12T14:57:29Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HZWMubKbEAAtkvP.jpg"
+          ],
+          "text": "⭐🎅⭐",
+          "text_ko": "⭐🎅⭐"
+        },
+        "received_at": "2026-12-12T14:57:31Z",
+        "reply_to_id": null,
+        "text": "クリスマス🎄おえかき配信ありゃとうございました❣\nクリスマスのかわいいおんなのこを描くつもりだったのに、最終的に自画像になりました🐶⁉\n\n🔗ｱｰｶｲﾌﾞ\nhttps://www.youtube.com/watch?v=nXlKxEzgdtE\n\nぽまえらもいい子に過ごして、カレーも食べなさい❣\n＃みるみやこ",
+        "text_ko": "크리스마스 🎄그림 그리기 방송 감사합니다❣\n크리스마스에 귀여운 여자아이를 그리려 했는데, 결국 자화상이 되었어요🐶⁉\n\n🔗아카이브\nhttps://www.youtube.com/watch?v=nXlKxEzgdtE\n\n포마에라도 좋은 아이처럼 지내고, 카레도 먹어라❣\n#みるみやこ",
+        "url": "https://x.com/i/status/2131765387377439203"
       }
     ],
     "nonoka": [
