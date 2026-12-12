@@ -199,3 +199,4 @@
 {"detail": "broadcast-change none · 게시물은 12/12 21:30에 시작하는 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-12T12:31:43Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T12:32:05Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T12:39:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-12T12:44:03Z", "via": "ingest", "who": "gap-check"}
