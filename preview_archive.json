@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:10:00Z",
+  "generated_at": "2026-12-12T15:20:00Z",
   "items": [
     {
       "actual_end": "2026-12-05T13:54:11Z",
@@ -678,6 +678,40 @@
       "url": "https://www.youtube.com/watch?v=A4EXPxuWjV8",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "A4EXPxuWjV8"
+    },
+    {
+      "actual_end": "2026-12-12T14:45:58Z",
+      "actual_start": "2026-12-12T12:31:11Z",
+      "api_start_seen": "2026-12-12T12:30:00Z",
+      "archived_at": "2026-12-12T15:20:00Z",
+      "assumed_live": false,
+      "channel_key": "miyako",
+      "collab_with": null,
+      "concurrent_viewers": 713,
+      "expires_at": "2026-12-12T15:30:00Z",
+      "first_seen": "2026-12-08T23:20:37Z",
+      "host": null,
+      "id": "pv_f115d710",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "unknown",
+      "last_updated": "2026-12-12T15:20:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-12T12:30:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2131328142820135323",
+      "state": "out",
+      "state_since": "2026-12-12T15:20:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/nXlKxEzgdtE/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】",
+      "title_ko": "【그림그리기】크리스마스 전이라 같이 보내고 싶은 귀여운 소녀를 만들어요【유메미타/후지 미야코】",
+      "url": "https://www.youtube.com/watch?v=nXlKxEzgdtE",
+      "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
+      "video_id": "nXlKxEzgdtE",
+      "yt_tunein": true
     }
   ]
 }
