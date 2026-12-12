@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:06:51Z",
+  "generated_at": "2026-12-12T03:05:05Z",
   "notices": [
     {
       "anchor_a": "ikka-dumb-rock_1st",
@@ -120,6 +120,37 @@
       "title_slug": "水発売",
       "tweet_url": "https://x.com/i/status/2104858735046799538",
       "url": "https://bang-dream.com/news/2362/"
+    },
+    {
+      "anchor_a": null,
+      "anchor_b": "yuno’spartylv.3",
+      "body_for_llm": "＼グッズ再販決定🎉／ 💖千石ユノ主催DJイベント 「YUNO’s PARTY Lv.3」💖 ブシロード オンラインストアにて、 #ゆのぱ3 のグッズ再販が決定🎊 ⏰販売期間: (木) 〜 この機会をお見逃しなく✨ #バンドリ",
+      "body_ko": "＼그ッズ 재판매 결정🎉／\n\n💖센고쿠 유노 주최 DJ 이벤트\n「YUNO’s PARTY Lv.3」💖\n\n부시로드 온라인스토어에서,\n#ゆのぱ3 의 그ッズ 재판매가 결정🎊\n\n⏰판매 기간:\n12월 17일(목) 15:00〜\n\n이 기회를 놓치지 마세요✨\n\n#뱅드림",
+      "body_raw": "＼グッズ再販決定🎉／\n\n💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\nブシロード オンラインストアにて、\n#ゆのぱ3 のグッズ再販が決定🎊\n\n⏰販売期間:\n12月17日(木) 15:00〜\n\nこの機会をお見逃しなく✨\n\n#バンドリ",
+      "categories": [
+        "event",
+        "goods"
+      ],
+      "category": "release",
+      "date": "2026-12-17",
+      "deadline": false,
+      "expires_at": "2026-12-17T15:00:00Z",
+      "first_seen": "2026-12-12T03:05:05Z",
+      "id": "2131584852805693831",
+      "last_updated": "2026-12-12T03:05:05Z",
+      "participants": null,
+      "seen_ids": [
+        "2131584852805693831"
+      ],
+      "site": "x",
+      "src_handle": "@BDP_yumemita",
+      "time": "15:00",
+      "title": "千石ユノ主催DJイベント『YUNO’s PARTY Lv.3』グッズ再販決定",
+      "title_ko": "천석 유노 주최 DJ 이벤트 ‘YUNO’s PARTY Lv.3’ 굿즈 재판매 결정",
+      "title_raw": "グッズ再販決定",
+      "title_slug": "グッズ再販決定",
+      "tweet_url": "https://x.com/i/status/2131584852805693831",
+      "url": null
     },
     {
       "anchor_a": null,
