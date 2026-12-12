@@ -226,3 +226,5 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T13:25:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T13:25:05Z", "who": "千石ユノ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-12T13:29:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 78, "detail": "candidates=78 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-12T13:32:00Z", "who": ""}
+{"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_9d04ab2b", "result": "ok", "title": "【 #アワーノーツ 】アワーノーツの毎日ルーティンを紹介します【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-12T13:32:00Z", "video_id": "A4EXPxuWjV8", "who": "yuno"}
