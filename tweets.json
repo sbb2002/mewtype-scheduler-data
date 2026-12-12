@@ -4,20 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-12T10:45:52Z",
-        "handle": "arale_yumemita",
-        "id": "2130977289081172251",
-        "media": [],
-        "posted_at": "2026-12-10T10:45:52Z",
-        "quote": null,
-        "received_at": "2026-12-10T10:53:06Z",
-        "reply_to_id": null,
-        "text": "アツアツなまま食べたいのに…猫舌……",
-        "text_ko": "뜨거운 그대로 먹고 싶은데… 고양이 혀……",
-        "url": "https://x.com/i/status/2130977289081172251"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-13T01:48:28Z",
         "handle": "arale_yumemita",
         "id": "2131204438736150543",
@@ -92,22 +78,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-12T11:16:37Z",
-        "handle": "miyako_yumemita",
-        "id": "2130985028205379966",
-        "media": [
-          "https://pbs.twimg.com/media/HZKI2bcb0AAw0oo.jpg"
-        ],
-        "posted_at": "2026-12-10T11:16:37Z",
-        "quote": null,
-        "received_at": "2026-12-10T11:25:06Z",
-        "reply_to_id": null,
-        "text": "せんしにも きゅうそくが ひつよう\nぽまえらも　ぽつかれさま\n#ぬいみやこ",
-        "text_ko": "전사에게도 휴식이 필요해 포마에라도 포츠카레사마 #ぬい미야코",
-        "url": "https://x.com/i/status/2130985028205379966"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-13T10:00:02Z",
         "handle": "miyako_yumemita",
         "id": "2131328142820135323",
@@ -138,42 +108,6 @@
       }
     ],
     "nonoka": [
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-12T10:29:49Z",
-        "handle": "nonoka_yumemita",
-        "id": "2130973249920176468",
-        "media": [],
-        "posted_at": "2026-12-10T10:29:49Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HZI5EDtbQAAciSL.jpg",
-            "https://pbs.twimg.com/media/HZI5Ez6bwAAtXC9.jpg",
-            "https://pbs.twimg.com/media/HZI5FxMbUAARsiK.jpg"
-          ],
-          "text": "／\n🛸#ゆめみた\n12/10(木)の配信スケジュール🌟\n＼\n\n✨20:00～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n✨21:00～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n🎮23:30～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
-          "text_ko": "🛸#유메미타  \n12/10(목) 방송 일정🌟  \n\n✨20:00~ 미야나가 노노카  \nhttps://www.youtube.com/@nonoka_yumemita  \n\n✨21:00~ 미네츠키 리츠  \nhttps://www.youtube.com/@ritsu_yumemita  \n\n🎮23:30~ 센고쿠 유노  \nhttps://www.youtube.com/@yuno_yumemita  \n\n※시간은 사전 예고 없이 변경될 수 있습니다.  \n#뱅드림"
-        },
-        "received_at": "2026-12-10T10:32:55Z",
-        "reply_to_id": null,
-        "text": "♡🐰今日の配信🩹♡\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n12/10 20:00- アコギ練習\n\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\nこのあと20:00から、まったり指弾きの特訓しまつ👍\n今日はコードチェンジもしながら指弾きになれるぞー\n指弾きできるひとってなんか上手そうだし。\nがんばるぞ🎶",
-        "text_ko": "♡🐰오늘 방송🩹♡\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n12/10 20:00- 어쿠스틱 기타 연습\n\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n이후 20:00부터, 느긋하게 손가락 뜨기 특훈 할게👍\n오늘은 코드 체인지도 하면서 손가락 뜨기에 익숙해질 거야\n손가락 뜨는 사람은 뭔가 잘하는 것 같고.\n화이팅🎶",
-        "url": "https://x.com/i/status/2130973249920176468"
-      },
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-12T11:02:51Z",
-        "handle": "nonoka_yumemita",
-        "id": "2130981565874499880",
-        "media": [],
-        "posted_at": "2026-12-10T11:02:51Z",
-        "quote": null,
-        "received_at": "2026-12-10T11:02:53Z",
-        "reply_to_id": null,
-        "text": "♡🐰配信開始🩹♡\n\nはじめます🎶\nまったりごらんください🎶\n\n【アコギ】まったり指弾きれんしゅう！手がつめたいよ【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts https://www.youtube.com/live/dBP-B5XqErc?si=SvHMXNdxChVQ6PcY",
-        "text_ko": "♡🐰방송 시작🩹♡\n시작합니다🎶\n느긋하게 봐 주세요🎶\n\n【어쿠스틱 기타】느긋하게 손가락 연습! 손이 차가워요【유메미타/무겐다이 뮤타입】 #반분인간 #shorts https://www.youtube.com/live/dBP-B5XqErc?si=SvHMXNdxChVQ6PcY",
-        "url": "https://x.com/i/status/2130981565874499880"
-      },
       {
         "channel_key": "nonoka",
         "expires_at": "2026-12-12T13:09:03Z",
@@ -222,20 +156,6 @@
       }
     ],
     "ritsu": [
-      {
-        "channel_key": "ritsu",
-        "expires_at": "2026-12-12T10:38:59Z",
-        "handle": "ritsu_yumemita",
-        "id": "2130975558997815448",
-        "media": [],
-        "posted_at": "2026-12-10T10:38:59Z",
-        "quote": null,
-        "received_at": "2026-12-10T10:43:09Z",
-        "reply_to_id": null,
-        "text": "自分へのクリスマスプレゼント、\nでかい肉とベイブレードでずっと悩んでる",
-        "text_ko": "내게 주는 크리스마스 선물, 큰 고기와 베이블레이드 때문에 계속 고민 중",
-        "url": "https://x.com/i/status/2130975558997815448"
-      },
       {
         "channel_key": "ritsu",
         "expires_at": "2026-12-13T08:32:18Z",
