@@ -287,3 +287,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T16:44:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-12T16:48:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 5MgNprukk64 · 예고 live", "flow": "websub", "merge_key": "websub-notify:5MgNprukk64", "result": "ok", "title": "【🟡メン限】またりおはなし☕️【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-12T16:56:07Z", "video_id": "5MgNprukk64", "who": "arale"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T16:58:02Z", "via": "ingest", "who": "gap-check"}
