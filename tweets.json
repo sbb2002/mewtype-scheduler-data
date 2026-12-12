@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:10:07Z",
+  "generated_at": "2026-12-12T16:10:16Z",
   "tweets": {
     "arale": [
       {
@@ -222,7 +222,7 @@
       },
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-14T16:08:11Z",
+        "expires_at": "2026-12-14T16:08:58Z",
         "handle": "nonoka_yumemita",
         "id": "2131783181070405707",
         "media": [],
@@ -239,6 +239,20 @@
         "text": "この、コケさせられてるDIMOOを無限リピート中",
         "text_ko": "이, 넘어지게 만든 DIMOO를 무한 반복 중",
         "url": "https://x.com/i/status/2131783181070405707"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-14T16:08:58Z",
+        "handle": "nonoka_yumemita",
+        "id": "2131783379196788804",
+        "media": [],
+        "posted_at": "2026-12-12T16:08:58Z",
+        "quote": null,
+        "received_at": "2026-12-12T16:10:16Z",
+        "reply_to_id": "2131783181070405707",
+        "text": "びよん(コケッ)",
+        "text_ko": "퐁(쿡)",
+        "url": "https://x.com/i/status/2131783379196788804"
       }
     ],
     "ritsu": [
