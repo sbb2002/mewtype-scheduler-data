@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T12:57:00Z",
+  "generated_at": "2026-12-12T13:00:02Z",
   "items": [
     {
       "actual_start": "2026-12-12T12:31:11Z",
@@ -131,7 +131,6 @@
       "kind": null,
       "last_updated": "2026-12-12T12:57:00Z",
       "membership": true,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-12T13:00:00Z",
       "source": "api",
@@ -140,7 +139,7 @@
       "thumbnail": "https://i.ytimg.com/vi/5MgNprukk64/maxresdefault.jpg?v=6b1d4427",
       "time_tbd": false,
       "title": "【🟡メン限】またりおはなし☕️【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡멤버십 한정】또 라리오 이야기☕️【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=5MgNprukk64",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "5MgNprukk64"
