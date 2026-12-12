@@ -1,0 +1,26 @@
+{
+  "tweets": [
+    {
+      "archived_at": "2026-12-08T02:22:18Z",
+      "archived_reason": "expired",
+      "channel_key": "nonoka",
+      "expires_at": "2026-12-07T16:01:54Z",
+      "handle": "nonoka_yumemita",
+      "id": "2129244883450012047",
+      "media": [],
+      "posted_at": "2026-12-05T16:01:54Z",
+      "quote": {
+        "media": [
+          "https://pbs.twimg.com/media/HYxYBO4aAAABi-Q.jpg"
+        ],
+        "text": "💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\n夜の部のゲストとして\nDJ 小宮有紗さん、DJ WILDPARTYさんに出演していただきました🎉\n\nご来場・ご声援ありがとうございました✨\n\n次回開催にもぜひご期待ください！\n\n#ゆのぱ3 #バンドリ",
+        "text_ko": "💖센고쿠 유노 주최 DJ 이벤트\n「YUNO’s PARTY Lv.3」💖\n\n야간 부 게스트로\nDJ 코미야 아리사 씨, DJ WILDPARTY 씨가 출연했습니다🎉\n\n방문과 응원 감사합니다✨\n\n다음 개최도 꼭 기대해주세요!\n\n#ゆのぱ3 #뱅드림"
+      },
+      "received_at": "2026-12-05T16:02:03Z",
+      "reply_to_id": null,
+      "text": "ユノちゃん、#ゆのぱ3 開催おめでとうございました🥳✨\n\nユノちゃんとののちゃんのシン・カバーが流れたとか....⁉️😍\nいえい🎶",
+      "text_ko": "유노짱, #유노파3 개최 축하했습니다🥳✨  \n유노짱과 노노카짱의 신·커버가 흘렀다던가....⁉️😍  \n이예🎶",
+      "url": "https://x.com/i/status/2129244883450012047"
+    }
+  ]
+}
