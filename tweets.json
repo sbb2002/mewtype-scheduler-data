@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:57:31Z",
+  "generated_at": "2026-12-12T16:02:04Z",
   "tweets": {
     "arale": [
       {
@@ -177,6 +177,20 @@
         "text": "やっふぉー‼️👋😍",
         "text_ko": "야호‼️👋😍",
         "url": "https://x.com/i/status/2131411008912753114"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-14T16:02:01Z",
+        "handle": "nonoka_yumemita",
+        "id": "2131781629412798578",
+        "media": [],
+        "posted_at": "2026-12-12T16:02:01Z",
+        "quote": null,
+        "received_at": "2026-12-12T16:02:04Z",
+        "reply_to_id": null,
+        "text": "きょうあさ11:00からはいしんしまつ\nおやしみ\nあこぎ",
+        "text_ko": "오늘 아침 11:00부터 방송합니다\n잘 자\n아코기",
+        "url": "https://x.com/i/status/2131781629412798578"
       }
     ],
     "ritsu": [
