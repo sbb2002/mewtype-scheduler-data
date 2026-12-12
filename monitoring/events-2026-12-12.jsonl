@@ -189,3 +189,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-12T12:10:12Z", "tweet_id": "2131723278691766381", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T12:10:23Z", "who": "峰月律"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-12T12:13:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T12:24:03Z", "via": "ingest", "who": "gap-check"}
