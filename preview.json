@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T00:01:25Z",
+  "generated_at": "2026-12-12T12:01:07Z",
   "items": [
     {
       "actual_start": null,
@@ -96,21 +96,22 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-12T00:01:25Z",
+      "last_updated": "2026-12-12T12:01:07Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-12T12:30:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2131328142820135323",
-      "state": "upcoming",
-      "state_since": "2026-12-08T23:20:37Z",
+      "state": "watching",
+      "state_since": "2026-12-12T12:01:07Z",
       "thumbnail": "https://i.ytimg.com/vi/nXlKxEzgdtE/maxresdefault.jpg?v=6b118064",
       "time_tbd": false,
       "title": "【お絵描き】クリスマス前なので一緒に過ごしたいかわいい女の子を生み出す【ゆめみた/藤都子】",
       "title_ko": "【그림그리기】크리스마스 전이라 같이 보내고 싶은 귀여운 소녀를 만들어요【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=nXlKxEzgdtE",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-      "video_id": "nXlKxEzgdtE"
+      "video_id": "nXlKxEzgdtE",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
