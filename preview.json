@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T17:00:00Z",
+  "generated_at": "2026-12-12T17:10:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-12T17:00:00Z",
+      "last_updated": "2026-12-12T17:10:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-12T17:00:00Z",
+      "last_updated": "2026-12-12T17:10:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -188,14 +188,14 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-12T17:00:00Z",
+      "last_updated": "2026-12-12T17:10:00Z",
       "membership": true,
       "platform": null,
       "scheduled_start": "2026-12-12T13:00:00Z",
       "source": "api",
       "state": "end",
       "state_since": "2026-12-12T17:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/5MgNprukk64/maxresdefault.jpg?v=6b1d4427",
+      "thumbnail": "https://i.ytimg.com/vi/5MgNprukk64/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【🟡メン限】またりおはなし☕️【 仲町あられ / 夢限大みゅーたいぷ 】",
       "title_ko": "【🟡멤버십 한정】또 라리오 이야기☕️【 나카마치 아라레 / 무겐다이 뮤타입 】",
