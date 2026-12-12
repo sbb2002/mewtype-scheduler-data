@@ -107,3 +107,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-12T04:41:08Z", "tweet_id": "2131608900420169891", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 굿즈 재판매 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-12T04:41:08Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T04:41:28Z", "who": "千石ユノ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T04:44:02Z", "via": "ingest", "who": "gap-check"}
