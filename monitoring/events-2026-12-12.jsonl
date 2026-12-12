@@ -225,3 +225,4 @@
 {"detail": "broadcast-change none · 게시물은 12/12 22:30에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-12T13:24:31Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-12T13:25:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T13:25:05Z", "who": "千石ユノ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-12T13:29:02Z", "via": "ingest", "who": "gap-check"}
