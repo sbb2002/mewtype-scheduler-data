@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T13:20:00Z",
+  "generated_at": "2026-12-12T13:20:05Z",
   "items": [
     {
       "actual_start": "2026-12-12T12:31:11Z",
@@ -162,7 +162,6 @@
       "kind": null,
       "last_updated": "2026-12-12T13:20:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-12T13:30:00Z",
       "source": "api",
@@ -171,7 +170,7 @@
       "thumbnail": "https://i.ytimg.com/vi/A4EXPxuWjV8/maxresdefault.jpg?v=6b1d4975",
       "time_tbd": false,
       "title": "【 #アワーノーツ 】アワーノーツの毎日ルーティンを紹介します【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #アワーノーツ 】아워노츠의 일상 루틴을 소개합니다【 #千石ユノ / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=A4EXPxuWjV8",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "A4EXPxuWjV8"
