@@ -57,3 +57,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-12T00:43:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "retweet skip: 폰 원문이 @san40192681 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-12T00:47:29Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-12T00:47:30Z", "who": "藤都子"}
+{"detail": "retweet skip: 폰 원문이 @Darklight0314 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-12T00:47:31Z", "via": "ingest", "who": "miyako"}
