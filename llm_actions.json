@@ -5336,6 +5336,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ac0a6325b8",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/12 22:30～ #アワーノーツ \n\n今日は、あたしが毎日やってるルーティンを紹介します！\n何やったらいいかわからないよ！って人はぜひ真似してみてね✌️\n\nhttps://www.youtube.com/live/A4EXPxuWjV8?si=zDHAI94s1sPn1CmT",
+        "tag": "p#https://x.com/#1tweet-2131741983853178981"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/12 22:30에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-12T13:24:31Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
