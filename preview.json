@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T13:00:02Z",
+  "generated_at": "2026-12-12T13:04:27Z",
   "items": [
     {
       "actual_start": "2026-12-12T12:31:11Z",
@@ -114,7 +114,7 @@
       "yt_tunein": true
     },
     {
-      "actual_start": null,
+      "actual_start": "2026-12-12T13:04:27Z",
       "announced_start": "2026-12-12T13:00:00Z",
       "api_start_seen": "2026-12-12T13:00:00Z",
       "assumed_live": false,
@@ -129,13 +129,13 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-12T12:57:00Z",
+      "last_updated": "2026-12-12T13:04:27Z",
       "membership": true,
       "platform": null,
       "scheduled_start": "2026-12-12T13:00:00Z",
       "source": "api",
-      "state": "watching",
-      "state_since": "2026-12-12T12:55:05Z",
+      "state": "live",
+      "state_since": "2026-12-12T13:04:27Z",
       "thumbnail": "https://i.ytimg.com/vi/5MgNprukk64/maxresdefault.jpg?v=6b1d4427",
       "time_tbd": false,
       "title": "【🟡メン限】またりおはなし☕️【 仲町あられ / 夢限大みゅーたいぷ 】",
