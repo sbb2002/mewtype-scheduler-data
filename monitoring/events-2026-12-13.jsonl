@@ -73,3 +73,4 @@
 {"candidates": 32, "detail": "candidates=32 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 101, "result": "ok", "ts": "2026-12-13T02:02:00Z", "who": ""}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-13T02:05:17Z", "tweet_id": "2131933431693279646", "via": "ingest", "who": "nonoka"}
 {"detail": "broadcast-change edit · ‘11:30부터 진행하겠습니다’라는 문구로 기존 11:00 방송을 30분 늦게 시작하도록 일정이 변경된 것으로 판단했습니다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-13T02:05:17Z", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-13T02:05:43Z", "who": "宮永ののか🐰🩹"}
