@@ -88,3 +88,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-13T02:52:17Z", "tweet_id": "2131943542050492781", "via": "ingest", "who": "nonoka"}
 {"detail": "broadcast-change none · 게시물은 \"배포 시작\"과 현재 진행 중인 스트리밍을 알리는 내용이며, 기존에 예고된 방송을 취소하거나 일정 변경한다는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-13T02:52:17Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-13T02:52:37Z", "who": "宮永ののか🐰🩹"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T02:54:03Z", "via": "ingest", "who": "gap-check"}
