@@ -5381,6 +5381,60 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_94e0f5755f",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n12/14(月)7:00~朝活☀\n\nぽまえらのぽふぽふぽふとんを狙う\nひとつの影・・・\nタテ型配信につきURLは直前にぽしらせ🔔\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2132100927440232815"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "‘配信よてい’와 구체적인 날짜·시각(12/14(月)7:00~)이 함께 있어 작성자의 향후 방송 예고임을 확인했습니다. (근거: 「💜配信よてい💜\n12/14(月)7:00~朝活☀」)",
+      "summary": "본인 예고로 등록 — 07:00 JST · 💜配信よてい💜\n12/14(月)7:00~朝活☀\n\nぽまえらのぽふぽふぽふとんを",
+      "ts": "2026-12-13T13:10:50Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "miyako",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-14T01:30:00Z",
+            "first_seen": "2026-12-13T00:38:43Z",
+            "host": null,
+            "id": "pv_6aeb68d2",
+            "info_at": "2026-12-13T00:38:43Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "morning",
+            "last_updated": "2026-12-13T00:38:43Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-13T22:30:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2131901923267580167",
+            "state": "announced",
+            "state_since": "2026-12-13T00:38:43Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
