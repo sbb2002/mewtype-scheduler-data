@@ -5286,6 +5286,25 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_6eb2240dcd",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "🐶週間予定🐶\n来週のミヤコさんは～？\n\n・ふっかつ！\n・🦊🐰🐶🐢💨💨💨\n・ぽっぽ～♪🚃💨🍑\n\n💜総合 #みるみやこ #藤都子\n🎨FA #かくみやこ\n✂切り抜きなど #オキニみやこ",
+        "tag": "p#https://x.com/#1tweet-2131947224179302431"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 방송 취소나 일정 변경을 나타내는 표현이 없고, 단순히 다음 주 일정과 해시태그만 언급하고 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-13T03:03:23Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
