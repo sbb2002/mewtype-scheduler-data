@@ -5267,6 +5267,25 @@
       },
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1ee0cab572",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nはじめます！やっほい！！\nおまたせしました！\nよい休日のはじまりだ‼️\n\n【重ね録り】アコギカバーつくるぞ！勉強ちゅ～【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts https://www.youtube.com/live/0Ad71vNjddI?si=tcuS-P6dFscx6j5K",
+        "tag": "p#https://x.com/#1tweet-2131943542050492781"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 \"배포 시작\"과 현재 진행 중인 스트리밍을 알리는 내용이며, 기존에 예고된 방송을 취소하거나 일정 변경한다는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-13T02:52:17Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
