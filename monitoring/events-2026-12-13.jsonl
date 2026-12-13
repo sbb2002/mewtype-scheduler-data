@@ -182,3 +182,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-13T10:03:14Z", "who": "0Ad71vNjddI"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T10:09:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 78, "detail": "candidates=78 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-13T10:10:02Z", "who": ""}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-13T10:11:37Z", "tweet_id": "2132053896893960662", "via": "ingest", "who": "ritsu"}
