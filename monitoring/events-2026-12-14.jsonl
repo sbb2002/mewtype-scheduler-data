@@ -34,3 +34,4 @@
 {"action": "notify", "count": 2, "detail": "알림 수신 · iw82CicEwmc · 예고 end", "flow": "websub", "last_ts": "2026-12-13T22:39:30Z", "merge_key": "websub-notify:iw82CicEwmc", "result": "ok", "title": "【朝活】あさはパソコンもごきげんななめ【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber", "ts": "2026-12-13T22:36:40Z", "video_id": "iw82CicEwmc", "who": "miyako"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-13T22:39:30Z", "who": "iw82CicEwmc"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_88fe45bc", "result": "ok", "title": "【朝活】毒【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber", "to_state": "end", "ts": "2026-12-13T22:39:30Z", "video_id": "iw82CicEwmc", "who": "miyako"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T22:40:02Z", "via": "ingest", "who": "gap-check"}
