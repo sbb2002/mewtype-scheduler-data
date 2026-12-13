@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 arale (D41j1GmYpTA)",
-    "at": "2026-12-13T13:05:19Z",
+    "action": "본인 예고 후지 미야코 (💜配信よてい💜\n12/14(月)7:00~朝活☀\n\nぽまえらのぽふぽふぽふとんを)",
+    "at": "2026-12-13T13:10:50Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "60c65c12519d91b0ee73efb2ffd132e0f916767b",
+    "new_sha": "fc643ca547f7a7f43830c61d1b3278bc3b663252",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-13T13:00:01Z",
+      "generated_at": "2026-12-13T13:05:19Z",
       "items": [
         {
           "actual_start": null,
@@ -139,11 +139,12 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-13T13:00:01Z",
+          "last_updated": "2026-12-13T13:05:19Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-13T13:15:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2132097859910820229",
           "state": "watching",
           "state_since": "2026-12-13T13:00:01Z",
           "thumbnail": "https://i.ytimg.com/vi/D41j1GmYpTA/maxresdefault.jpg?v=6b1e962d",
