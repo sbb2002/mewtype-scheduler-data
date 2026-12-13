@@ -5435,6 +5435,25 @@
       },
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_22b1b0e89c",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n12/14(月)7:00~朝活☀\n\nぽまえらのぽふぽふぽふとんを狙う\nひとつの影・・・\nタテ型配信につきURLは直前にぽしらせ🔔\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2132100927440232815"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/14 07:00 방송을 새로 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-13T13:10:50Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
