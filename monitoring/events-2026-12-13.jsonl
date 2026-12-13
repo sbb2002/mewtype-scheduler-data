@@ -81,3 +81,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T02:40:03Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 0Ad71vNjddI · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:0Ad71vNjddI", "result": "ok", "title": "【重ね録り】アコギカバーつくるぞ！勉強ちゅ～【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts", "ts": "2026-12-13T02:43:05Z", "video_id": "0Ad71vNjddI", "who": "nonoka"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-13T02:44:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-13T02:44:37Z", "who": "【重ね録り】アコギカバーつくるぞ！勉強ちゅ～【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts"}
