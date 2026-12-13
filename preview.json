@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T02:02:00Z",
+  "generated_at": "2026-12-13T02:05:17Z",
   "items": [
     {
       "actual_start": null,
@@ -147,19 +147,19 @@
       "channel_key": "nonoka",
       "collab_with": null,
       "concurrent_viewers": null,
-      "expires_at": "2026-12-13T05:00:00Z",
+      "expires_at": "2026-12-13T05:30:00Z",
       "first_seen": "2026-12-13T00:38:43Z",
       "host": null,
       "id": "pv_a91c183e",
-      "info_at": "2026-12-13T00:38:43Z",
-      "info_source": "x-relay",
+      "info_at": "2026-12-13T02:05:17Z",
+      "info_source": "personal",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-13T02:02:00Z",
+      "last_updated": "2026-12-13T02:05:17Z",
       "membership": false,
       "needs_tl": false,
       "platform": null,
-      "scheduled_start": "2026-12-13T02:00:00Z",
+      "scheduled_start": "2026-12-13T02:30:00Z",
       "search_checked": true,
       "source": "x-relay",
       "src_url": "https://x.com/i/status/2131901923267580167",
