@@ -43,3 +43,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-13T00:28:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T00:38:03Z", "via": "ingest", "who": "gap-check"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_a91c183e", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-13T00:38:43Z", "video_id": null, "who": "nonoka"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_1c5ffc59", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-13T00:38:43Z", "video_id": null, "who": "arale"}
