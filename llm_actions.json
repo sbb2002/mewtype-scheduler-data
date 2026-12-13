@@ -5362,6 +5362,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c8974dd070",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/13(日) 22:00~┊#イ中田丁なう\n\n┊ 歌枠 ┊ちょっと10分ほど遅れるかも🏃！！ｳｵｵ\n\n🔗 https://youtube.com/live/D41j1GmYpTA?feature=share",
+        "tag": "p#https://x.com/#1tweet-2132097859910820229"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/13 22:00 시작 예정인 방송이 10분 정도 늦을 수 있다고 알리는 내용으로, 취소나 일정 변경이 아니라 지연을 안내하고 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-13T13:05:19Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
