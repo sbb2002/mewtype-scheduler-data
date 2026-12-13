@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T02:52:17Z",
+  "generated_at": "2026-12-13T03:10:09Z",
   "items": [
     {
       "actual_start": "2026-12-13T02:43:22Z",
@@ -264,6 +264,38 @@
       "title_ko": null,
       "url": "https://www.youtube.com/@miyako_yumemita",
       "video_id": null
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": "2026-12-18T12:00:00Z",
+      "assumed_live": false,
+      "channel_key": "miyako",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-18T15:00:00Z",
+      "first_seen": "2026-12-13T03:10:09Z",
+      "host": null,
+      "id": "pv_3f48fc21",
+      "info_at": "2026-12-13T03:10:09Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-13T03:10:09Z",
+      "membership": false,
+      "needs_tl": true,
+      "platform": null,
+      "scheduled_start": "2026-12-18T12:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2131948473306210668",
+      "state": "upcoming",
+      "state_since": "2026-12-13T03:10:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/9HqaHJdo3MY/maxresdefault.jpg?v=6b1c9bf0",
+      "time_tbd": false,
+      "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】",
+      "title_ko": null,
+      "url": "https://www.youtube.com/watch?v=9HqaHJdo3MY",
+      "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
+      "video_id": "9HqaHJdo3MY"
     }
   ]
 }
