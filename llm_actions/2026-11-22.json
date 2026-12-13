@@ -40,6 +40,177 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_83a6d6c50f",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HXUQZvabwAA7pE5.jpg"
+        ],
+        "raw": "本日はMyGO!!!!! Vo.\n高松 燈の誕生日🎂🎉\n\nBDメンバー高松 燈のライブ衣装を紹介👗\nライブ衣装は「衣装変更」機能で設定し、ライブ中やスタジオ練習にて楽しむことができます✨\n\n#アワーノーツ #高松燈生誕祭2026",
+        "tag": "p#https://x.com/#1tweet-2124352177451721113"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 옷을 변경하고 라이브·연습에 활용하는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「BDメンバー高松 燈のライブ衣装を紹介👗」 「ライブ衣装は「衣装変更」機能で設定し、ライブ中やスタジオ練習にて楽しむことができ」) / 본문과 이미지에 인게임 이벤트나 가챠 정보가 없으므로 뽑을 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-11-22T04:00:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d9268a0ec0",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜23:00〜\n\n班長として、ガチャでSSRを手に入れます\n#アワーノーツ\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/4HoiOYfOkt4?si=Dv1jVZq9XdWi-o1D\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2124402143100826058"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23:00에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-22T07:26:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_bd3625a538",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n11/23(月)7:00～☀朝活\n祝日の朝からぽまえらをたたき起こす♪\n\n昨日の筋トレ部のぽもいでをしゃべしゃべ❣\n配信URLは直前につい～よ🔔\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2124428741560729636"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "‘配信よてい’와 구체적인 날짜·시간(11/23(月)7:00～)이 함께 있어 작성자가 앞으로 할 방송을 알리는 예고이다. (근거: 「配信よてい\n11/23(月)7:00～」)",
+      "summary": "본인 예고로 등록 — 07:00 JST · 💜配信よてい💜\n11/23(月)7:00～☀朝活\n祝日の朝からぽまえらをたたき起",
+      "ts": "2026-11-22T09:04:19Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "miyako",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-11-23T01:00:00Z",
+            "first_seen": "2026-11-22T03:00:04Z",
+            "host": null,
+            "id": "pv_65d0e86e",
+            "info_at": "2026-11-22T03:00:04Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "morning",
+            "last_updated": "2026-11-22T03:00:04Z",
+            "membership": false,
+            "needs_tl": false,
+            "scheduled_start": "2026-11-22T22:00:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2124337076875546952",
+            "state": "announced",
+            "state_since": "2026-11-22T03:00:04Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_06097e52ce",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n11/23(月)7:00～☀朝活\n祝日の朝からぽまえらをたたき起こす♪\n\n昨日の筋トレ部のぽもいでをしゃべしゃべ❣\n配信URLは直前につい～よ🔔\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2124428741560729636"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/23 07:00에 진행될 방송을 알리는 예고이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-22T09:04:19Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a26adfe8b7",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "本日はMyGO!!!!! Vo.\n高松 燈の誕生日🎂🎉\n\n「高松燈 Happy Birthday 26-27 ガチャ」開催中✨\n\n誕生日特別ストーリーの公開など、その他にも様々なバースデー施策を実施中！ぜひお見逃しなく🎶\n\n#アワーノーツ #高松燈生誕祭2026",
+        "tag": "p#https://x.com/#1tweet-2124442780315357540"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 가챠와 스토리 등 이벤트를 진행한다는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「「高松燈 Happy Birthday 26-27 ガチャ」開催中✨」 「誕生日特別ストーリーの公開など、その他にも様々なバースデー施策を実施中！」) / 본문에 가챠 이름만 있었으므로 해당 가챠를 추출했습니다.",
+      "summary": "행사 배너 — 해당 없음 — 高松燈 Happy Birthday 26-27 ガチャ",
+      "ts": "2026-11-22T10:00:15Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_6e10d47a31",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n11/22 22:00～ #アワーノーツ \n\nゆめみたイベント開催中！\nコンプ目指してガチャ引きます！！！\n\nhttps://www.youtube.com/live/xXASBwSHwZE?si=gxtH49Vo5QKEnXme",
+        "tag": "p#https://x.com/#1tweet-2124481812538032183"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/22 22:00에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-22T12:41:02Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5bdb158aa2",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜23:00〜\n\n班長として、ガチャでSSRを手に入れます\n#アワーノーツ\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/4HoiOYfOkt4?si=Dv1jVZq9XdWi-o1D\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "ハジメマス！ガチャ！",
+        "tag": "p#https://x.com/#1tweet-2124503605281763330"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23:00에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-22T14:06:23Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
