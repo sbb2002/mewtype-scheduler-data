@@ -5213,6 +5213,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f388adfdcb",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "あさかつ～毒～\nありゃと～ございました❣\n\n🔗https://www.youtube.com/watch?v=iw82CicEwmc\n\n朝から毒についてくわしくなりましたね♪\nシナモンでぽかぽかになるべし❣\n今週も元気にいてらしゃ～い🦆💨💨💨\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2132244474114035734"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 취소나 변경과 관련된 언급이 없고, 단순히 오늘의 상황과 인사만을 담고 있기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-13T22:41:14Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
