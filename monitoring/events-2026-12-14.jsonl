@@ -48,3 +48,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T23:10:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-13T23:10:00Z", "who": "iw82CicEwmc"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_88fe45bc", "result": "ok", "title": "【朝活】毒【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber", "to_state": "out", "ts": "2026-12-13T23:10:00Z", "video_id": "iw82CicEwmc", "who": "miyako"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-13T23:13:02Z", "via": "ingest", "who": "gap-check"}
