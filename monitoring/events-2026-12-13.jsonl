@@ -192,3 +192,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-13T10:25:00Z", "who": "0Ad71vNjddI"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-13T10:25:55Z", "tweet_id": "2132059416015081831", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-13T10:26:12Z", "who": "宮永ののか🐰🩹"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-13T10:29:03Z", "via": "ingest", "who": "gap-check"}
