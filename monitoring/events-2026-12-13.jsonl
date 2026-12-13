@@ -183,3 +183,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T10:09:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 78, "detail": "candidates=78 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-13T10:10:02Z", "who": ""}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-13T10:11:37Z", "tweet_id": "2132053896893960662", "via": "ingest", "who": "ritsu"}
+{"detail": "url-schedule skip: 일반 업로드 영상 kqmMKwe_DDk", "flow": "tweet", "result": "ok", "ts": "2026-12-13T10:11:37Z", "via": "ingest", "who": "ritsu"}
