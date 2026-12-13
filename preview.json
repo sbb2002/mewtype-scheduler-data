@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T03:10:09Z",
+  "generated_at": "2026-12-13T03:20:05Z",
   "items": [
     {
       "actual_start": "2026-12-13T02:43:22Z",
@@ -130,7 +130,6 @@
       "kind": null,
       "last_updated": "2026-12-13T03:10:09Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-18T12:00:00Z",
       "source": "personal",
@@ -140,7 +139,7 @@
       "thumbnail": "https://i.ytimg.com/vi/9HqaHJdo3MY/maxresdefault.jpg?v=6b1c9bf0",
       "time_tbd": false,
       "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】",
-      "title_ko": null,
+      "title_ko": "【🐢우미가메의 스프】 수평 사고를 단련해라🔥#유메미타의 우미가메의 스프 【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=9HqaHJdo3MY",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "9HqaHJdo3MY"
