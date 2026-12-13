@@ -5238,6 +5238,35 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_41d8fd4901",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "起床拒否を起こしてしまい11:30からでお願いします‼️‼️‼️‼️ごめんなさい‼️\nいまはもう、起きました、おはようございます",
+        "tag": "p#https://x.com/#1tweet-2131933431693279646"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "‘11:30부터 진행하겠습니다’라는 문구로 기존 11:00 방송을 30분 늦게 시작하도록 일정이 변경된 것으로 판단했습니다.",
+      "summary": "방송 시각 변경 1건 → 12/13 11:30",
+      "ts": "2026-12-13T02:05:17Z",
+      "undo": {
+        "changes": [
+          {
+            "field": "scheduled_start",
+            "from": "2026-12-13T02:00:00Z",
+            "id": "pv_a91c183e",
+            "to": "2026-12-13T02:30:00Z"
+          }
+        ],
+        "type": "restore_fields"
+      },
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
