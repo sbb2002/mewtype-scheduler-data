@@ -95,3 +95,4 @@
 {"detail": "broadcast-change none · 게시물에 방송 취소나 일정 변경을 나타내는 표현이 없고, 단순히 다음 주 일정과 해시태그만 언급하고 있기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:03:23Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-13T03:03:40Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T03:10:03Z", "via": "ingest", "who": "gap-check"}
+{"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_3f48fc21", "result": "ok", "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】", "to_state": "upcoming", "ts": "2026-12-13T03:10:09Z", "video_id": "9HqaHJdo3MY", "who": "miyako"}
