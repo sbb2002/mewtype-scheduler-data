@@ -79,14 +79,16 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T10:25:00Z",
+  "generated_at": "2026-12-13T10:25:55Z",
   "items": [
     {
       "actual_start": null,
       "api_start_seen": "2026-12-18T12:00:00Z",
       "assumed_live": false,
       "channel_key": "miyako",
-      "collab_with": null,
+      "collab_with": [
+        "nonoka"
+      ],
       "concurrent_viewers": null,
       "expires_at": "2026-12-18T15:00:00Z",
       "first_seen": "2026-12-13T03:10:09Z",
@@ -95,8 +97,8 @@
       "info_at": "2026-12-13T03:10:09Z",
       "info_source": "personal",
       "is_premiere": false,
-      "kind": null,
-      "last_updated": "2026-12-13T10:25:00Z",
+      "kind": "collab",
+      "last_updated": "2026-12-13T10:25:55Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T12:00:00Z",
