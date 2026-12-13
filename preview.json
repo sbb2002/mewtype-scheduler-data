@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T02:44:37Z",
+  "generated_at": "2026-12-13T02:50:02Z",
   "items": [
     {
       "actual_start": "2026-12-13T02:43:22Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-13T02:44:37Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-13T02:43:01Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/0Ad71vNjddI/maxresdefault.jpg?v=6b1e0639",
       "time_tbd": false,
       "title": "【重ね録り】アコギカバーつくるぞ！勉強ちゅ～【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts",
-      "title_ko": null,
+      "title_ko": "【중첩 녹음】어쿠스틱 기타 커버 만들거야! 공부 중~【유메미타/무겐다이 뮤타입】 #반반인간 #shorts",
       "url": "https://www.youtube.com/watch?v=0Ad71vNjddI",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "0Ad71vNjddI"
