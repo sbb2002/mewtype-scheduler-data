@@ -5454,6 +5454,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b4fcafc36c",
+      "input": {
+        "channel_key": "arale",
+        "raw": "はじまってるよ～！#イ中田丁なう\n\n【🟡歌枠】にちよるうたわく！！！【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/D41j1GmYpTA?si=NITVcrBTrHJokhbI @YouTubeより",
+        "tag": "p#https://x.com/#1tweet-2132104027064406327"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 현재 진행 중인 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-13T13:24:24Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
