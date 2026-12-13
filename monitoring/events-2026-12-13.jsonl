@@ -181,3 +181,4 @@
 {"action": "notify", "count": 2, "detail": "알림 수신 · 0Ad71vNjddI · 예고 end", "flow": "websub", "last_ts": "2026-12-13T10:03:14Z", "merge_key": "websub-notify:0Ad71vNjddI", "result": "ok", "title": "【重ね録り】アコギカバーつくるぞ！勉強ちゅ～【ゆめみた/夢限大みゅーたいぷ】 #半分人間 #shorts", "ts": "2026-12-13T10:01:52Z", "video_id": "0Ad71vNjddI", "who": "nonoka"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-13T10:03:14Z", "who": "0Ad71vNjddI"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T10:09:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 78, "detail": "candidates=78 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-13T10:10:02Z", "who": ""}
