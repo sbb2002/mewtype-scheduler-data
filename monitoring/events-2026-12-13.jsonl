@@ -106,3 +106,4 @@
 {"detail": "gap-fill(자기 답글) · 2131948473616662950 · +5분 · mode: added · 원글 함께", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:10:09Z", "tweet_id": "2131948473616662950", "via": "ingest", "who": "miyako"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-13T03:13:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-13T03:20:00Z", "who": "0Ad71vNjddI"}
+{"candidates": 63, "detail": "candidates=63 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-13T03:20:05Z", "who": ""}
