@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T22:40:00Z",
+  "generated_at": "2026-12-13T22:40:06Z",
   "items": [
     {
       "actual_start": null,
@@ -253,7 +253,6 @@
       "kind": null,
       "last_updated": "2026-12-13T22:40:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-13T22:03:59Z",
       "source": "api",
@@ -262,7 +261,7 @@
       "thumbnail": "https://i.ytimg.com/vi/iw82CicEwmc/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【朝活】毒【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber",
-      "title_ko": null,
+      "title_ko": "【아침 활동】독【무겐다이 뮤타입/후지 미야코】#shorts #縦型配信 #vtuber",
       "url": "https://www.youtube.com/watch?v=iw82CicEwmc",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "iw82CicEwmc"
