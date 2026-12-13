@@ -102,3 +102,4 @@
 {"detail": "새 예고 재확인 12/18 21:00 · 2131728694217724281 · 트윗 판정: 변경 없음 (게시물은 12/12에 예정된 그림 그리기 방송에 대한 안내이며, 12/18에 예정된 ‘ウミガメのスープ’ 방송)", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:10:09Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 12/18 21:00에 예정된 콜라보 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:10:09Z", "via": "ingest", "who": "miyako"}
 {"detail": "url-schedule skip: 이미 끝난 방송 0hG5OqRGlQo", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:10:09Z", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 과거 방송 링크를 공유하는 내용이며, 예정된 방송 일정에 대한 취소나 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:10:09Z", "via": "ingest", "who": "miyako"}
