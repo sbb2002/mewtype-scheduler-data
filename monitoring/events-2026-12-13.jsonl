@@ -216,3 +216,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T12:39:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-13T12:44:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-13T12:55:02Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · D41j1GmYpTA · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:D41j1GmYpTA", "result": "ok", "title": "【🟡歌枠】にちよるうたわく！！！【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-13T12:57:19Z", "video_id": "D41j1GmYpTA", "who": "arale"}
