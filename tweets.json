@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:25:55Z",
+  "generated_at": "2026-12-13T13:05:19Z",
   "tweets": {
     "arale": [
       {
@@ -29,6 +29,22 @@
         "text": "こんにちは☀️ﾁﾊｯ\n海苔、美味しい……( ˙ч˙ )✨️",
         "text_ko": "안녕☀️치하~ 김, 맛있어……( ˙ч˙ )✨️",
         "url": "https://x.com/i/status/2131974895546565113"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-15T12:58:36Z",
+        "handle": "arale_yumemita",
+        "id": "2132097859910820229",
+        "media": [
+          "https://pbs.twimg.com/media/HZa7sXMaYAAmsIz.jpg"
+        ],
+        "posted_at": "2026-12-13T12:58:36Z",
+        "quote": null,
+        "received_at": "2026-12-13T13:05:19Z",
+        "reply_to_id": null,
+        "text": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/13(日) 22:00〜┊#イ中田丁なう\n\n┊ 歌枠 ┊ちょっと10分ほど遅れるかも🏃！！ｳｵｵ\n\n🔗 https://youtube.com/live/D41j1GmYpTA?feature=share",
+        "text_ko": "❑ ━━━ 방송 예정━━━ ❑\n\n┊ 12/13(日) 22:00〜┊#イ中田丁なう\n\n┊ 노래 방송 ┊조금 10분 정도 늦을 수도 있어🏃！！우오오\n\n🔗 https://youtube.com/live/D41j1GmYpTA?feature=share",
+        "url": "https://x.com/i/status/2132097859910820229"
       }
     ],
     "miyako": [
