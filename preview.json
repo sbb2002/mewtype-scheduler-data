@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T22:40:06Z",
+  "generated_at": "2026-12-13T23:10:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-13T22:40:00Z",
+      "last_updated": "2026-12-13T23:10:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-14T13:30:00Z",
@@ -128,7 +128,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": "collab",
-      "last_updated": "2026-12-13T22:40:00Z",
+      "last_updated": "2026-12-13T23:10:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T12:00:00Z",
@@ -159,7 +159,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-13T22:40:00Z",
+      "last_updated": "2026-12-13T23:10:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -189,7 +189,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-13T22:40:00Z",
+      "last_updated": "2026-12-13T23:10:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -233,38 +233,6 @@
       "title_ko": null,
       "url": "https://www.youtube.com/@miyako_yumemita",
       "video_id": null
-    },
-    {
-      "actual_end": "2026-12-13T22:36:37Z",
-      "actual_start": "2026-12-13T22:04:15Z",
-      "announced_start": "2026-12-13T22:00:00Z",
-      "api_start_seen": "2026-12-13T22:03:59Z",
-      "assumed_live": false,
-      "channel_key": "miyako",
-      "collab_with": null,
-      "concurrent_viewers": 248,
-      "expires_at": "2026-12-14T01:03:59Z",
-      "first_seen": "2026-12-13T22:10:02Z",
-      "host": null,
-      "id": "pv_88fe45bc",
-      "info_at": null,
-      "info_source": "api",
-      "is_premiere": false,
-      "kind": null,
-      "last_updated": "2026-12-13T22:40:00Z",
-      "membership": false,
-      "platform": null,
-      "scheduled_start": "2026-12-13T22:03:59Z",
-      "source": "api",
-      "state": "end",
-      "state_since": "2026-12-13T22:39:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/iw82CicEwmc/maxresdefault.jpg",
-      "time_tbd": false,
-      "title": "【朝活】毒【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber",
-      "title_ko": "【아침 활동】독【무겐다이 뮤타입/후지 미야코】#shorts #縦型配信 #vtuber",
-      "url": "https://www.youtube.com/watch?v=iw82CicEwmc",
-      "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-      "video_id": "iw82CicEwmc"
     }
   ]
 }
