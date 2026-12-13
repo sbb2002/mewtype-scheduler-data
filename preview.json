@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T10:10:02Z",
+  "generated_at": "2026-12-13T10:25:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-13T10:03:14Z",
+      "last_updated": "2026-12-13T10:25:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T12:00:00Z",
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-13T10:03:14Z",
+      "last_updated": "2026-12-13T10:25:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -157,7 +157,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-13T10:03:14Z",
+      "last_updated": "2026-12-13T10:25:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -281,7 +281,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-13T10:03:14Z",
+      "last_updated": "2026-12-13T10:25:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-13T02:43:01Z",
@@ -289,7 +289,7 @@
       "src_url": "https://x.com/i/status/2131943542050492781",
       "state": "end",
       "state_since": "2026-12-13T10:01:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/0Ad71vNjddI/maxresdefault.jpg?v=6b1e0639",
+      "thumbnail": "https://i.ytimg.com/vi/0Ad71vNjddI/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【DTM】ETAの耳コピ打ち込み！勉強ちゅ～【ゆめみた/夢限大みゅーたいぷ】  #shorts",
       "title_ko": "【DTM】 ETA의 귀 복사 입력! 공부 중~【유메미타/무겐다이 뮤타입】 #shorts",
