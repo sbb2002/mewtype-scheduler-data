@@ -98,3 +98,4 @@
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_3f48fc21", "result": "ok", "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】", "to_state": "upcoming", "ts": "2026-12-13T03:10:09Z", "video_id": "9HqaHJdo3MY", "who": "miyako"}
 {"detail": "새 예고 재확인 12/18 21:00 · 2131947224179302431 · 트윗 판정: 변경 없음 (게시물은 다음 주 미야코님의 일정과 해시태그를 소개하는 내용이며, 방송 취소나 일정 변경을 알리는 표현이 없)", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:10:09Z", "via": "ingest", "who": "miyako"}
 {"detail": "새 예고 재확인 12/18 21:00 · 2131765387377439203 · 트윗 판정: 변경 없음 (게시물 내용이 크리스마스 그림 방송에 대한 후기이며, 일정 변경이나 취소를 알리는 표현이 없어서)", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:10:09Z", "via": "ingest", "who": "miyako"}
+{"detail": "새 예고 재확인 12/18 21:00 · 2131764776535822527 · 트윗 판정: 변경 없음 (게시물에 일정 변경이나 취소를 나타내는 내용이 없으며 단순 이모티콘만 포함되어 있다.)", "flow": "tweet", "result": "ok", "ts": "2026-12-13T03:10:09Z", "via": "ingest", "who": "miyako"}
