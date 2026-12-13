@@ -56,3 +56,4 @@
 {"detail": "새 예고 재확인 12/14 07:30 · 2131683425530859753 · 트윗 판정: 변경 없음 (게시물 내용에 일정 변경이나 취소를 알리는 문구가 없으며, 단순히 감정 표현과 잡담으로 보이기 때문입니다)", "flow": "tweet", "result": "ok", "ts": "2026-12-13T00:38:43Z", "via": "ingest", "who": "miyako"}
 {"detail": "mode: added · 파싱 3건", "flow": "relay", "result": "ok", "ts": "2026-12-13T00:38:43Z", "via": "ingest", "who": ""}
 {"detail": "공식 스케줄 · 예고 3건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-13T00:39:20Z", "who": "夢限大みゅーたいぷ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-13T00:43:02Z", "via": "ingest", "who": "gap-check"}
