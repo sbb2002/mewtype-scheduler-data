@@ -5315,6 +5315,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_12b0ec0fe4",
+      "input": {
+        "channel_key": "arale",
+        "raw": "からあげ🍗からあげ🍖おすし🍣",
+        "tag": "p#https://x.com/#1tweet-2132373589836087696"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 방송 일정 변경이나 취소에 대한 언급이 없고 단순히 음식 이모티콘만 포함되어 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-14T07:14:18Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
