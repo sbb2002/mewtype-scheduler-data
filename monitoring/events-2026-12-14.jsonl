@@ -303,3 +303,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-14T16:28:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-14T16:30:00Z", "who": "_KY-FY0tVrc"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T16:33:02Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · _KY-FY0tVrc · 예고 end", "flow": "websub", "merge_key": "websub-notify:_KY-FY0tVrc", "result": "ok", "title": "【BOMBANANA! 】見ざる聞かざる言わざる！爆弾解除で #フロントぐみ の絆をしょうめい。【ゆめみた/夢限大みゅーたいぷ】  #shorts", "ts": "2026-12-14T16:36:58Z", "video_id": "_KY-FY0tVrc", "who": "nonoka"}
