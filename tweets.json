@@ -4,20 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-14T05:18:44Z",
-        "handle": "arale_yumemita",
-        "id": "2131619742951850442",
-        "media": [],
-        "posted_at": "2026-12-12T05:18:44Z",
-        "quote": null,
-        "received_at": "2026-12-12T05:21:09Z",
-        "reply_to_id": null,
-        "text": "こんにちは☀️ﾁﾊｯ\n昨日は左肩に変な力入れてしまって、ちょっと筋肉痛……(^т  ̫ т^)",
-        "text_ko": "안녕☀️치하  \n어제 왼쪽 어깨에 이상한 힘을 줘서 좀 근육통……(^т  ̫ т^)",
-        "url": "https://x.com/i/status/2131619742951850442"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-15T04:49:59Z",
         "handle": "arale_yumemita",
         "id": "2131974895546565113",
@@ -482,26 +468,6 @@
       }
     ],
     "yuno": [
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-14T04:35:39Z",
-        "handle": "yuno_yumemita",
-        "id": "2131608900420169891",
-        "media": [],
-        "posted_at": "2026-12-12T04:35:39Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HZPoGmdaYAAAU4s.jpg"
-          ],
-          "text": "＼グッズ再販決定🎉／\n\n💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\nブシロード オンラインストアにて、\n#ゆのぱ3 のグッズ再販が決定🎊\n\n⏰販売期間：\n12月17日(木) 15:00～\n\nこの機会をお見逃しなく✨\n\n#バンドリ",
-          "text_ko": "＼굿즈 재판매 결정🎉／\n\n💖센고쿠 유노 주최 DJ 이벤트\n「YUNO’s PARTY Lv.3」💖\n\n부시로드 온라인스토어에서,\n#ゆのぱ3 의 굿즈 재판매가 결정🎊\n\n⏰판매 기간:\n12월 17일(목) 15:00～\n\n이 기회를 놓치지 마세요✨\n\n#뱅드림"
-        },
-        "received_at": "2026-12-12T04:41:08Z",
-        "reply_to_id": null,
-        "text": "#ゆのぱ3 は 終わらない…",
-        "text_ko": "#ゆのぱ3 은 끝나지 않아…",
-        "url": "https://x.com/i/status/2131608900420169891"
-      },
       {
         "channel_key": "yuno",
         "expires_at": "2026-12-14T13:24:29Z",
