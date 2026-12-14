@@ -5537,6 +5537,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f579a9828f",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nはじめまつ\n\n【BOMBANANA! 】見ざる聞かざる言わざる！爆弾解除で #フロントぐみ の絆をしょうめい。【ゆめみた/夢限大みゅーたいぷ】  #shorts https://www.youtube.com/live/_KY-FY0tVrc?si=hdUEUoMX0X5gIgRr",
+        "tag": "p#https://x.com/#1tweet-2132470665517404295"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 현재 방송 시작을 알리는 내용이며, 취소나 일정 변경을 언급하지 않으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-14T13:48:51Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
