@@ -238,3 +238,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T13:13:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 342mVC_gYo0 · 예고 watching", "flow": "websub", "merge_key": "websub-notify:342mVC_gYo0", "result": "ok", "title": "【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-14T13:19:33Z", "video_id": "342mVC_gYo0", "who": "arale"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-14T13:23:02Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · 2fIxJpEiUfM · 예고 watching", "flow": "websub", "merge_key": "websub-notify:2fIxJpEiUfM", "result": "ok", "title": "【BOMBANANA！］さんにんぐみ。いくぞ。やれるよね【仲町あられ/峰月律/宮永ののか】", "ts": "2026-12-14T13:30:23Z", "video_id": "2fIxJpEiUfM", "who": "ritsu"}
