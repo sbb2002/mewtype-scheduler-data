@@ -97,3 +97,4 @@
 {"detail": "url-schedule skip: 이미 끝난 방송 iw82CicEwmc", "flow": "tweet", "result": "ok", "ts": "2026-12-14T04:00:06Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없고, 단순히 영상 링크와 잡담만 포함되어 있어 판정 대상 방송과 관련이 없다고 판단했습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-14T04:00:06Z", "via": "ingest", "who": "miyako"}
 {"detail": "gap-fill · 2132235421614850310 · +354분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-14T04:00:06Z", "tweet_id": "2132235421614850310", "via": "ingest", "who": "miyako"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-14T05:00:02Z", "who": "group"}
