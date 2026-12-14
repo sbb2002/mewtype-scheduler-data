@@ -129,3 +129,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-14T07:14:18Z", "tweet_id": "2132373589836087696", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물에 방송 일정 변경이나 취소에 대한 언급이 없고 단순히 음식 이모티콘만 포함되어 있기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-14T07:14:18Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-14T07:14:30Z", "who": "仲町あられ"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-14T07:14:59Z", "tweet_id": "2132373764809879769", "via": "ingest", "who": "nonoka"}
