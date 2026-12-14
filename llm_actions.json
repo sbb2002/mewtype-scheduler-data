@@ -5296,6 +5296,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_7b693c4a3f",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n今夜22:30~\n\nフロントぐみでコラボ！！\n【BOMBANANA！】見ざる聞かざる言×わざるさんにんぐみ。やれるよね\n\n↻ ＵＲＬ(律視点)\nhttps://www.youtube.com/live/2fIxJpEiUfM?si=HXyufnlL7Z4IUaSA\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2132364015863280069"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 밤 22:30에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-14T06:42:37Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
