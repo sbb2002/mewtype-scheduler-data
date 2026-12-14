@@ -127,3 +127,4 @@
 {"candidates": 49, "detail": "candidates=49 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-14T07:10:02Z", "who": ""}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T07:13:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-14T07:14:18Z", "tweet_id": "2132373589836087696", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물에 방송 일정 변경이나 취소에 대한 언급이 없고 단순히 음식 이모티콘만 포함되어 있기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-14T07:14:18Z", "via": "ingest", "who": "arale"}
