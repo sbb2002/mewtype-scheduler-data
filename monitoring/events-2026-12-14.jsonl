@@ -314,3 +314,7 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-14T16:39:32Z", "who": "宮永ののか🐰🩹"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-14T16:43:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T16:49:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-14T16:50:00Z", "who": "2fIxJpEiUfM"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_36fa09fc", "result": "ok", "title": "【BOMBANANA！］さんにんぐみ。いくぞ。やれるよね【仲町あられ/峰月律/宮永ののか】", "to_state": "out", "ts": "2026-12-14T16:50:00Z", "video_id": "2fIxJpEiUfM", "who": "ritsu"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_1b9ee261", "result": "ok", "title": "【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "out", "ts": "2026-12-14T16:50:00Z", "video_id": "342mVC_gYo0", "who": "arale"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_6ffdfe61", "result": "ok", "title": "【BOMBANANA! 】見ざる聞かざる言わざる！爆弾解除で #フロントぐみ の絆をしょうめい。【ゆめみた/夢限大みゅーたいぷ】  #shorts", "to_state": "out", "ts": "2026-12-14T16:50:00Z", "video_id": "_KY-FY0tVrc", "who": "nonoka"}
