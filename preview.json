@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-14T06:40:01Z",
+  "generated_at": "2026-12-14T06:42:37Z",
   "items": [
     {
       "actual_start": null,
@@ -126,11 +126,12 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-14T06:40:01Z",
+      "last_updated": "2026-12-14T06:42:37Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-14T13:30:00Z",
       "source": "api",
+      "src_url": "https://x.com/i/status/2132364015863280069",
       "state": "upcoming",
       "state_since": "2026-12-14T06:40:01Z",
       "thumbnail": "https://i.ytimg.com/vi/2fIxJpEiUfM/maxresdefault.jpg?v=6b1f8b46",
