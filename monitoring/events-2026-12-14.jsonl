@@ -110,3 +110,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · 2fIxJpEiUfM · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:2fIxJpEiUfM", "result": "ok", "title": "【BOMBANANA！］見ざる聞かざる言わざるさんにんぐみ。やれるよね【仲町あられ/峰月律/宮永ののか】", "ts": "2026-12-14T06:13:31Z", "video_id": "2fIxJpEiUfM", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T06:14:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-14T06:24:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T06:29:03Z", "via": "ingest", "who": "gap-check"}
