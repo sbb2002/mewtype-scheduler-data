@@ -5473,6 +5473,31 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_0ab086c2d4",
+      "input": {
+        "guest_keys": [
+          "arale",
+          "nonoka"
+        ],
+        "host_key": "ritsu",
+        "raw": "はじめます！！！(」ﾟДﾟ)」オ────\n #フロントぐみ でよろしくお願いします！\n【配信予定】 \n🩵 ･･････････････････････ 🩵 \n今夜22:30~\n\nフロントぐみでコラボ！！\n【BOMBANANA！】見ざる聞かざる言×わざるさんにんぐみ。やれるよね\n\n↻ ＵＲＬ(律視点)\nhttps://www.youtube.com/live/2fIxJpEiUfM?si=HXyufnlL7Z4IUaSA\n\n🩵 ･･････････････････････ 🩵",
+        "target": {
+          "video_id": "2fIxJpEiUfM"
+        }
+      },
+      "kind": "collab_guest",
+      "parent_id": null,
+      "reason": "",
+      "summary": "게스트 아님 판정 — arale,nonoka · 【BOMBANANA！］さんにんぐみ。いくぞ。やれるよね【仲",
+      "ts": "2026-12-14T13:38:18Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
