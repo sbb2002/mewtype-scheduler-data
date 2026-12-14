@@ -5232,6 +5232,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_dac8c4438f",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おはようございます☀️ﾊｻﾞｽｯ\n午前中と午後の時間の速さの感じ方って、違う感じするよね……🕰💭",
+        "tag": "p#https://x.com/#1tweet-2132302469925601453"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 방송 일정에 대한 언급 없이 단순 인사와 시간 감각에 대한 감상만을 표현하고 있어 취소·변경으로 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-14T02:37:45Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
