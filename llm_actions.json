@@ -5251,6 +5251,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_2204347dbf",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "ぽは〜よ♪\n犬小屋ぱそこんくんがご機嫌ななめにつき再起動中‥\nしばしマテ❕",
+        "raw": "はじま～～る❣\nhttps://www.youtube.com/watch?v=iw82CicEwmc",
+        "tag": "p#https://x.com/#1tweet-2132235421614850310"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없고, 단순히 영상 링크와 잡담만 포함되어 있어 판정 대상 방송과 관련이 없다고 판단했습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-14T04:00:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
