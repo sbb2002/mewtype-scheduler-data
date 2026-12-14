@@ -296,3 +296,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-14T16:19:01Z", "tweet_id": "2132510654481449318", "via": "ingest", "who": "arale"}
 {"detail": "url-schedule skip: 이미 끝난 방송 342mVC_gYo0", "flow": "tweet", "result": "ok", "ts": "2026-12-14T16:19:01Z", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 콜라보 스트리밍 내용 소개이며 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-14T16:19:01Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-14T16:19:23Z", "who": "仲町あられ"}
