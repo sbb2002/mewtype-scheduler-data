@@ -229,3 +229,4 @@
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-14T13:00:10Z", "who": "【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】"}
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_1b9ee261", "result": "ok", "title": "【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2026-12-14T13:00:10Z", "video_id": "342mVC_gYo0", "who": "arale"}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-14T13:02:36Z", "who": "【BOMBANANA！］さんにんぐみ。いくぞ。やれるよね【仲町あられ/峰月律/宮永ののか】"}
+{"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_36fa09fc", "result": "ok", "title": "【BOMBANANA！］さんにんぐみ。いくぞ。やれるよね【仲町あられ/峰月律/宮永ののか】", "to_state": "watching", "ts": "2026-12-14T13:02:36Z", "video_id": "2fIxJpEiUfM", "who": "ritsu"}
