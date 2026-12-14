@@ -246,3 +246,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-14T13:30:47Z", "who": "【BOMBANANA！］さんにんぐみ。いくぞ。やれるよね【仲町あられ/峰月律/宮永ののか】"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-14T13:30:56Z", "who": "【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T13:31:02Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · _KY-FY0tVrc · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:_KY-FY0tVrc", "result": "ok", "title": "【BOMBANANA! 】見ざる聞かざる言わざる！爆弾解除で #フロントぐみ の絆をしょうめい。【ゆめみた/夢限大みゅーたいぷ】  #shorts", "ts": "2026-12-14T13:32:30Z", "video_id": "_KY-FY0tVrc", "who": "nonoka"}
