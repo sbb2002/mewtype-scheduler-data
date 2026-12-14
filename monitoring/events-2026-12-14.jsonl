@@ -79,3 +79,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-14T02:23:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T02:29:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-14T02:37:45Z", "tweet_id": "2132302469925601453", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 방송 일정에 대한 언급 없이 단순 인사와 시간 감각에 대한 감상만을 표현하고 있어 취소·변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-14T02:37:45Z", "via": "ingest", "who": "arale"}
