@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-14T11:48:00Z",
+  "generated_at": "2026-12-14T11:50:01Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-14T11:48:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-14T12:00:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NN-WYbkcoNw/maxresdefault.jpg?v=6b1fd662",
       "time_tbd": false,
       "title": "【 #バイオ7 】 ユノちゃんに武器を寄こしなさい【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #バイオ7 】 유노짱에게 무기를 건네라【 #千石ユ노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=NN-WYbkcoNw",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "NN-WYbkcoNw"
