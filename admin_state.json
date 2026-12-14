@@ -35,13 +35,13 @@
   ],
   "undo": {
     "action": "소식 added (「It’s our choice」リリース記念)",
-    "at": "2026-12-14T09:00:03Z",
+    "at": "2026-12-14T09:01:03Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "4682d3f7d0b5a081359a74543657b6163522f909",
+    "new_sha": "bdbd8e82cf0b9c984782a9f7a450b8a30f98c03a",
     "path": "notices.json",
     "prev_content": {
-      "generated_at": "2026-12-13T09:09:49Z",
+      "generated_at": "2026-12-14T09:00:03Z",
       "notices": [
         {
           "anchor_a": null,
@@ -72,6 +72,37 @@
           "title_slug": "本投稿へのいいねリポストコメントで参加完了",
           "tweet_url": "https://x.com/i/status/2130482566277034211",
           "url": null
+        },
+        {
+          "anchor_a": "24338",
+          "anchor_b": "it’sourchoice",
+          "body_for_llm": "＼イベント情報①🎉／ 夢限大みゅーたいぷ 2nd Album 「It’s our choice」リリース記念 インターネットサイン会開催📝 ⏰受付期間: (水) 〜 ※先着順・上限数に達し次第終了 🔗詳細はこちら 限定特典をお見逃しなく✨ #バンドリ #ゆめみた",
+          "body_ko": "＼이벤트 정보①🎉／\n\n무겐다이 뮤타입 2nd Album\n「It’s our choice」릴리스 기념\n인터넷 사인회 개최📝\n\n⏰접수 기간:\n12월 16일(수) 18:00〜\n※선착순·정원 초과 시 종료\n\n🔗자세한 내용은 여기\nhttps://bushiroad-music.com/topics/24338/\n\n한정 특전 놓치지 마세요✨\n\n#뱅드림 #유메미타",
+          "body_raw": "＼イベント情報①🎉／\n\n夢限大みゅーたいぷ 2nd Album\n「It’s our choice」リリース記念 \nインターネットサイン会開催📝\n\n⏰受付期間:\n12月16日(水) 18:00〜\n※先着順・上限数に達し次第終了\n\n🔗詳細はこちら\nhttps://bushiroad-music.com/topics/24338/\n\n限定特典をお見逃しなく✨\n\n#バンドリ #ゆめみた",
+          "categories": [
+            "event",
+            "goods"
+          ],
+          "category": "release",
+          "date": "2026-12-16",
+          "deadline": false,
+          "expires_at": "2026-12-16T15:00:00Z",
+          "first_seen": "2026-12-14T09:00:03Z",
+          "id": "2132400202145493039",
+          "last_updated": "2026-12-14T09:00:03Z",
+          "participants": null,
+          "seen_ids": [
+            "2132400202145493039"
+          ],
+          "site": "store",
+          "src_handle": "@BDP_yumemita",
+          "time": "18:00",
+          "title": "「It’s our choice」2ndアルバムリリース記念 インターネットサイン会開催",
+          "title_ko": "‘It’s our choice’ 2nd 앨범 발매 기념 인터넷 사인회 개최",
+          "title_raw": "「It’s our choice」リリース記念",
+          "title_slug": "itsourchoiceリリース記念",
+          "tweet_url": "https://x.com/i/status/2132400202145493039",
+          "url": "https://bushiroad-music.com/topics/24338/"
         },
         {
           "anchor_a": null,
