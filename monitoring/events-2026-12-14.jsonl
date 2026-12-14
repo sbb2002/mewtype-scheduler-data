@@ -288,3 +288,4 @@
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-14T16:16:41Z", "who": "342mVC_gYo0"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_1b9ee261", "result": "ok", "title": "【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "end", "ts": "2026-12-14T16:16:41Z", "video_id": "342mVC_gYo0", "who": "arale"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 342mVC_gYo0 · 예고 end", "flow": "websub", "merge_key": "websub-notify:342mVC_gYo0", "result": "ok", "title": "【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-14T16:16:41Z", "video_id": "342mVC_gYo0", "who": "arale"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T16:18:02Z", "via": "ingest", "who": "gap-check"}
