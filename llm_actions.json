@@ -5435,6 +5435,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e848196b25",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/14 21:00～ #バイオハザード 7\n\n年内に終わりたい怖い怖いやだやだ武器ください強いやつ\n\nhttps://www.youtube.com/live/NN-WYbkcoNw?si=exeUtG8A7u_xkkcd",
+        "tag": "p#https://x.com/#1tweet-2132443830054240539"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/14 21:00에 진행될 방송을 알리는 내용이며, 기존 일정과 내용이 동일해 취소나 변경으로 판단되지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-14T11:56:24Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
