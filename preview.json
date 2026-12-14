@@ -118,9 +118,7 @@
       "api_start_seen": "2026-12-14T13:30:00Z",
       "assumed_live": false,
       "channel_key": "ritsu",
-      "collab_with": [
-        "nonoka"
-      ],
+      "collab_with": null,
       "concurrent_viewers": 590,
       "expires_at": "2026-12-14T16:30:00Z",
       "first_seen": "2026-12-14T06:40:01Z",
@@ -129,7 +127,7 @@
       "info_at": null,
       "info_source": "api",
       "is_premiere": false,
-      "kind": "collab",
+      "kind": null,
       "last_updated": "2026-12-14T13:40:00Z",
       "membership": false,
       "platform": null,
