@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-14T13:40:00Z",
+  "generated_at": "2026-12-14T13:40:08Z",
   "items": [
     {
       "actual_start": "2026-12-14T13:30:34Z",
@@ -164,7 +164,6 @@
       "kind": null,
       "last_updated": "2026-12-14T13:40:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-14T13:30:00Z",
       "source": "api",
@@ -173,7 +172,7 @@
       "thumbnail": "https://i.ytimg.com/vi/_KY-FY0tVrc/maxresdefault.jpg?v=6b1fefec",
       "time_tbd": false,
       "title": "【BOMBANANA! 】見ざる聞かざる言わざる！爆弾解除で #フロントぐみ の絆をしょうめい。【ゆめみた/夢限大みゅーたいぷ】  #shorts",
-      "title_ko": null,
+      "title_ko": "보지 않고 듣지도 말하지도 않는다! 폭탄 해제로 #프론트구미 의 인연을 증명한다. 【유메미타/무겐다이 뮤타입】 #shorts",
       "url": "https://www.youtube.com/watch?v=_KY-FY0tVrc",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "_KY-FY0tVrc"
