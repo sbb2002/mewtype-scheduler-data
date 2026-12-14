@@ -121,3 +121,5 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-14T06:56:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T06:58:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-14T07:00:01Z", "who": "group"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-14T07:02:07Z", "who": "2fIxJpEiUfM"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · 2fIxJpEiUfM · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:2fIxJpEiUfM", "result": "ok", "title": "【BOMBANANA！］見ざる聞かざる言わざるさんにんぐみ。やれるよね【仲町あられ/峰月律/宮永ののか】", "ts": "2026-12-14T07:02:07Z", "video_id": "2fIxJpEiUfM", "who": "ritsu"}
