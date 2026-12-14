@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 arale (342mVC_gYo0)",
+    "action": "URL 확정 예고 ritsu (2fIxJpEiUfM)",
     "at": "2026-12-14T13:38:18Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "92055ce8dcf6f88f3fc18640417d69e0bb67abf8",
+    "new_sha": "ee863aa80ea5e988ca78ded419d6bc9d03480f1a",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-14T13:33:53Z",
+      "generated_at": "2026-12-14T13:38:18Z",
       "items": [
         {
           "actual_start": "2026-12-14T13:30:34Z",
@@ -129,7 +129,7 @@
           "assumed_live": false,
           "channel_key": "arale",
           "collab_with": null,
-          "concurrent_viewers": 734,
+          "concurrent_viewers": 895,
           "expires_at": "2026-12-14T16:30:00Z",
           "first_seen": "2026-12-13T15:19:19Z",
           "host": null,
@@ -138,7 +138,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-14T13:33:53Z",
+          "last_updated": "2026-12-14T13:38:18Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-14T13:30:00Z",
