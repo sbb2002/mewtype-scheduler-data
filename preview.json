@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-14T13:33:53Z",
+  "generated_at": "2026-12-14T13:38:18Z",
   "items": [
     {
       "actual_start": "2026-12-14T13:30:34Z",
@@ -87,7 +87,7 @@
       "assumed_live": false,
       "channel_key": "arale",
       "collab_with": null,
-      "concurrent_viewers": 734,
+      "concurrent_viewers": 895,
       "expires_at": "2026-12-14T16:30:00Z",
       "first_seen": "2026-12-13T15:19:19Z",
       "host": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-14T13:33:53Z",
+      "last_updated": "2026-12-14T13:38:18Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-14T13:30:00Z",
