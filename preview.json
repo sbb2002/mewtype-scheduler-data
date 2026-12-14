@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-14T07:10:02Z",
+  "generated_at": "2026-12-14T07:31:19Z",
   "items": [
     {
       "actual_start": null,
@@ -116,7 +116,9 @@
       "api_start_seen": "2026-12-14T13:30:00Z",
       "assumed_live": false,
       "channel_key": "ritsu",
-      "collab_with": null,
+      "collab_with": [
+        "nonoka"
+      ],
       "concurrent_viewers": null,
       "expires_at": "2026-12-14T16:30:00Z",
       "first_seen": "2026-12-14T06:40:01Z",
@@ -125,8 +127,8 @@
       "info_at": null,
       "info_source": "api",
       "is_premiere": false,
-      "kind": null,
-      "last_updated": "2026-12-14T07:02:07Z",
+      "kind": "collab",
+      "last_updated": "2026-12-14T07:31:19Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-14T13:30:00Z",
