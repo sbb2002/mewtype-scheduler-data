@@ -5498,6 +5498,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d6c1174d43",
+      "input": {
+        "channel_key": "arale",
+        "raw": "はじまったよ～～！！！#フロントぐみ ？\n\n【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/342mVC_gYo0?si=mUsqooe4xp7j85tw @YouTubeより",
+        "tag": "p#https://x.com/#1tweet-2132468753288044972"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 현재 진행 중인 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-14T13:38:18Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
