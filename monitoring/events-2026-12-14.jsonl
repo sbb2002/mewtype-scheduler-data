@@ -210,3 +210,6 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-14T12:00:02Z", "who": "group"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-14T12:02:00Z", "who": "group"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T12:03:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-14T12:03:31Z", "who": "NN-WYbkcoNw"}
+{"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_8ee45293", "result": "ok", "title": "【 #バイオ7 】 ユノちゃんに武器を寄こしなさい【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-14T12:03:31Z", "video_id": "NN-WYbkcoNw", "who": "yuno"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · NN-WYbkcoNw · 예고 live", "flow": "websub", "merge_key": "websub-notify:NN-WYbkcoNw", "result": "ok", "title": "【 #バイオ7 】 ユノちゃんに武器を寄こしなさい【 #千石ユノ / #バンドリ 】", "ts": "2026-12-14T12:03:31Z", "video_id": "NN-WYbkcoNw", "who": "yuno"}
