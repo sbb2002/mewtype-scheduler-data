@@ -295,3 +295,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · 2fIxJpEiUfM · 예고 live", "flow": "websub", "merge_key": "websub-notify:2fIxJpEiUfM", "result": "ok", "title": "【BOMBANANA！］さんにんぐみ。いくぞ。やれるよね【仲町あられ/峰月律/宮永ののか】", "ts": "2026-12-14T16:18:39Z", "video_id": "2fIxJpEiUfM", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-14T16:19:01Z", "tweet_id": "2132510654481449318", "via": "ingest", "who": "arale"}
 {"detail": "url-schedule skip: 이미 끝난 방송 342mVC_gYo0", "flow": "tweet", "result": "ok", "ts": "2026-12-14T16:19:01Z", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 콜라보 스트리밍 내용 소개이며 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-14T16:19:01Z", "via": "ingest", "who": "arale"}
