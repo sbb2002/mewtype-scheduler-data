@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:40:28Z",
+  "generated_at": "2026-12-14T10:28:31Z",
   "tweets": {
     "arale": [
       {
@@ -73,6 +73,20 @@
         "text": "からあげ🍗からあげ🍖おすし🍣",
         "text_ko": "치킨🍗치킨🍖초밥🍣",
         "url": "https://x.com/i/status/2132373589836087696"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-16T10:28:29Z",
+        "handle": "arale_yumemita",
+        "id": "2132422467717378293",
+        "media": [],
+        "posted_at": "2026-12-14T10:28:29Z",
+        "quote": null,
+        "received_at": "2026-12-14T10:28:31Z",
+        "reply_to_id": null,
+        "text": "ｳｧｱ…コーヒーはしばらく控えようかな……\nクラクラする…😵‍💫",
+        "text_ko": "으아… 커피는 당분간 끊어야 할까…… 어지러워…😵‍💫",
+        "url": "https://x.com/i/status/2132422467717378293"
       }
     ],
     "miyako": [
