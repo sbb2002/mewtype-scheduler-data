@@ -184,3 +184,4 @@
 {"detail": "broadcast-change none · 게시물 내용은 컨디션에 대한 언급만 있고 방송 일정 취소나 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-14T10:28:31Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-14T10:28:45Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-14T10:29:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-14T10:31:02Z", "via": "ingest", "who": "gap-check"}
