@@ -5556,6 +5556,25 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_4bf8ec8fac",
+      "input": {
+        "channel_key": "arale",
+        "raw": "なにげに #フロントぐみ でのコラボ配信は初？\n喧嘩して(？)涙あり笑いあり成長物語の映画でした(？)\n\n３視点あるから、全部見てみてね！\n\n【🟡BOMBANANA! 】🙈🙉🙊お猿さんになって、フロント組で爆弾解除！！【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/342mVC_gYo0?si=lUUrUMW8WhRrxGaa @YouTubeより",
+        "tag": "p#https://x.com/#1tweet-2132510654481449318"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 콜라보 스트리밍 내용 소개이며 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-14T16:19:01Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
