@@ -114,3 +114,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-14T06:39:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 78, "detail": "candidates=78 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-14T06:40:01Z", "who": ""}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_36fa09fc", "result": "ok", "title": "【BOMBANANA！］見ざる聞かざる言わざるさんにんぐみ。やれるよね【仲町あられ/峰月律/宮永ののか】", "to_state": "upcoming", "ts": "2026-12-14T06:40:01Z", "video_id": "2fIxJpEiUfM", "who": "ritsu"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-14T06:42:37Z", "tweet_id": "2132364015863280069", "via": "ingest", "who": "ritsu"}
