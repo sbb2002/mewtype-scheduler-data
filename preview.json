@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-15T12:30:22Z",
+  "generated_at": "2026-12-15T12:30:23Z",
   "items": [
     {
       "actual_start": "2026-12-15T12:00:49Z",
@@ -118,7 +118,7 @@
       "assumed_live": false,
       "channel_key": "ritsu",
       "collab_with": null,
-      "concurrent_viewers": 136,
+      "concurrent_viewers": 135,
       "expires_at": "2026-12-15T15:30:00Z",
       "first_seen": "2026-12-15T07:23:11Z",
       "host": null,
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "game",
-      "last_updated": "2026-12-15T12:30:22Z",
+      "last_updated": "2026-12-15T12:30:23Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-15T12:30:00Z",
