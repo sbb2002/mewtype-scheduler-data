@@ -198,3 +198,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-15T12:31:00Z", "who": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T12:32:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-15T12:36:41Z", "tweet_id": "2132816731362283728", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 12월 16일 온라인 토크 이벤트 안내이며, 제시된 12/18와 12/22의 방송 일정과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-15T12:36:41Z", "via": "ingest", "who": "miyako"}
