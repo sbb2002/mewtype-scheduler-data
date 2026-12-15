@@ -134,3 +134,4 @@
 {"detail": "retweet skip: 폰 원문이 @GGnn0529 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-15T09:42:10Z", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T09:42:12Z", "who": "峰月律"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_a70ac628", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-15T09:42:10Z", "video_id": null, "who": "yuno"}
+{"detail": "새 예고 재확인 12/15 21:00 · 2132753640192618721 · 트윗 판정: 변경 없음 (게시물 내용이 방 꾸미기에 관한 이야기이며 방송 일정 취소나 변경을 언급하고 있지 않다)", "flow": "tweet", "result": "ok", "ts": "2026-12-15T09:42:10Z", "via": "ingest", "who": "yuno"}
