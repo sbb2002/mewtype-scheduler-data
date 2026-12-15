@@ -114,3 +114,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T08:01:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-15T08:05:28Z", "tweet_id": "2132748847105638457", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물 내용이 인스타그램 사진에 대한 언급만 있고 방송 일정 취소나 변경을 알리는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-15T08:05:28Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T08:05:40Z", "who": "峰月律"}
