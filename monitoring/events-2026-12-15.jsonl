@@ -200,3 +200,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-15T12:36:41Z", "tweet_id": "2132816731362283728", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 12월 16일 온라인 토크 이벤트 안내이며, 제시된 12/18와 12/22의 방송 일정과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-15T12:36:41Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T12:36:56Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-15T12:43:02Z", "via": "ingest", "who": "gap-check"}
