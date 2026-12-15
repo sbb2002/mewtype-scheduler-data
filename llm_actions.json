@@ -5429,6 +5429,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f7872e419f",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "今日のインスタ投稿(⸝⸝ ᷇•⩊• ᷆⸝⸝)✌️\n近い 注意\n\nその日にしか撮れない写真たちを見るのが好きなんだ\n\nhttps://www.instagram.com/p/Dg9jNiIJc3K/?lqvp=c3ltcTBxZXQ0dG1v",
+        "tag": "p#https://x.com/#1tweet-2132748847105638457"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 인스타그램 사진에 대한 언급만 있고 방송 일정 취소나 변경을 알리는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-15T08:05:28Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
