@@ -216,3 +216,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-15T13:46:13Z", "tweet_id": "2132834141297418368", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 나타내는 내용이 없고 단순히 텍스트와 해시태그만 포함되어 있어 방송 일정과 관련된 판단 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-15T13:46:13Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T13:46:28Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T13:48:03Z", "via": "ingest", "who": "gap-check"}
