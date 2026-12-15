@@ -5526,6 +5526,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e1e9ffb256",
+      "input": {
+        "channel_key": "arale",
+        "raw": "こんばんは🌃ﾝﾊｯ\n\n本日は𝑴𝒖𝒔𝒊𝒄𝒟𝒜𝒴…でした✨️^.ˬ.^ و\"",
+        "tag": "p#https://x.com/#1tweet-2132855147869171861"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용은 인사와 감상일기이며 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-15T15:13:15Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
