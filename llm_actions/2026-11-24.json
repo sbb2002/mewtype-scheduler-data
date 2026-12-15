@@ -1,0 +1,213 @@
+{
+  "items": [
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_64703b7223",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜21:00~\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/CPrbmESp-Q8?si=aZ4gxU4Hmb4JqSOd\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2125169142047326311"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 21:00 방송을 알리는 내용이며 취소·변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-24T10:09:03Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c12399c29d",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸#ゆめみた\n11/24(火)の配信スケジュール🌟\n＼\n\n✨21:00～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n🎮21:30～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n💭22:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n🎤23:30～ 仲町あられ\nhttps://www.youtube.com/@arale_yumemita\n\n#バンドリ",
+        "raw": "♡🐰今日の配信🩹♡\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n11/24 21:30-\n\n魔法少女ノ魔女裁判‼️最終章‼️\n\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\nののちゃんのまのさば、きょうでついに最終回!!!\nほんとうに胸がアツい展開で、最終章楽しみすぎます....😭✨\n見届けましょう‼️\n\n #ののちゃんたいむ  #まのさばネタバレ",
+        "tag": "p#https://x.com/#1tweet-2125176893981032636"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "날짜와 시각이 명시된 \"11/24 21:30-\"와 \"配信\"이라는 표현이 함께 있어 앞으로 진행될 방송을 알리는 예고이므로 true이다. (근거: 「11/24 21:30-\n魔法少女ノ魔女裁判‼️最終章‼️」)",
+      "summary": "본인 예고로 등록 — 21:30 JST · ♡🐰今日の配信🩹♡\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n11/24 21:30",
+      "ts": "2026-11-24T10:37:25Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "nonoka",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-11-24T15:30:00Z",
+            "first_seen": "2026-11-24T09:30:27Z",
+            "host": null,
+            "id": "pv_e0ddd650",
+            "info_at": "2026-11-24T09:30:27Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "game",
+            "last_updated": "2026-11-24T09:30:27Z",
+            "membership": false,
+            "needs_tl": false,
+            "scheduled_start": "2026-11-24T12:30:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2125159993947095319",
+            "state": "announced",
+            "state_since": "2026-11-24T09:30:27Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ac91501b57",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸#ゆめみた\n11/24(火)の配信スケジュール🌟\n＼\n\n✨21:00～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n🎮21:30～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n💭22:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n🎤23:30～ 仲町あられ\nhttps://www.youtube.com/@arale_yumemita\n\n#バンドリ",
+        "raw": "♡🐰今日の配信🩹♡\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\n11/24 21:30-\n\n魔法少女ノ魔女裁判‼️最終章‼️\n\n୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧\n\nののちゃんのまのさば、きょうでついに最終回!!!\nほんとうに胸がアツい展開で、最終章楽しみすぎます....😭✨\n見届けましょう‼️\n\n #ののちゃんたいむ  #まのさばネタバレ",
+        "tag": "p#https://x.com/#1tweet-2125176893981032636"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 방송 내용 소개와 기대감 표현이며, 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-24T10:37:25Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e6cf1cd842",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "映画「BanG Dream! Ave Mujica prima aurora」🎥\n\n入場者プレゼントに同梱！アワーノーツで使用できるシリアルコードも、引き続き配布しています✨\n\n※特典はなくなり次第終了となります。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2125190191359184938"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 앱 안에서 사용할 수 있는 시리얼 코드를 배포한다는 내용이므로 in_game에 해당한다. (근거: 「入場者プレゼントに同梱！アワーノーツで使用できるシリアルコードも、引き続き配布し」 「※特典はなくなり次第終了となります。」) / 본문과 이미지에서 인게임 이벤트와 가챠 정보를 찾을 수 없었습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-11-24T11:31:27Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_850932d2e3",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜21:00~\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/CPrbmESp-Q8?si=aZ4gxU4Hmb4JqSOd\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "はじめます",
+        "tag": "p#https://x.com/#1tweet-2125198207240302957"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "‘はじめます’와 ‘今夜21:00~’는 새로운 방송을 알리는 내용이며 취소·변경을 나타내는 표현이 없기 때문",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-24T12:01:53Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1de04f5ebf",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nついに最終章‼️‼️‼️\nはじめます！！\n\n# 15 最終回【魔法少女ノ魔女裁判】最終章！かわいい魔法少女ゲームをあそぶ【宮永ののか】【ゆめみた/夢限大みゅーたいぷ】#まのさば実況 #まのさばネタバレ　https://www.youtube.com/live/tQy1jWeTLOI?si=IYoHXINQs2udfdNK",
+        "tag": "p#https://x.com/#1tweet-2125206322773889116"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새로운 최종 장 방송 시작을 알리는 내용이며, 기존에 예정된 방송을 취소하거나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-24T12:37:54Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f83f040ef5",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n11/24 22:00～ 生存報告\n\nユノちゃんは生存を報告しなくちゃいけない！\n\nｶｯﾃ…ｶｯﾃ…(ᐢ⩌-⩌ᐢ)\n\nおや？なにか聞こえてきますね？\n一体なんでしょう…？\n\nhttps://www.youtube.com/live/3sT1hm90tEQ?si=vhZaqPpoAHqu1y8L",
+        "tag": "p#https://x.com/#1tweet-2125206879823692060"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/24 22:00에 예정된 생존 보고 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-24T12:37:54Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_cfffdcae5e",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定 ━━━ ❑\n\n┊ 11/24(火) 23:30~┊#イ中田丁なう\n\n┊ すやバラ歌枠 ┊アコギでお届け安眠♬\n\n🔗 https://youtube.com/live/7ccVq2_XlYY",
+        "tag": "p#https://x.com/#1tweet-2125229755775750352"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/24 23:30에 예정된 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-24T14:07:15Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_06f7f91894",
+      "input": {
+        "channel_key": "arale",
+        "quote": "❑ ━━━ 配信予定 ━━━ ❑\n\n┊ 11/24(火) 23:30~┊#イ中田丁なう\n\n┊ すやバラ歌枠 ┊アコギでお届け安眠♬\n\n🔗 https://youtube.com/live/7ccVq2_XlYY",
+        "raw": "はじまたで～～～ﾜﾜﾜ",
+        "tag": "p#https://x.com/#1tweet-2125236800126058986"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/24 23:30 방송을 알리는 내용이며 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-24T14:35:15Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
+    }
+  ]
+}
