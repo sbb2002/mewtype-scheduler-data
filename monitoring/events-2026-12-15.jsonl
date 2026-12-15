@@ -188,3 +188,4 @@
 {"detail": "회원 방송 시작 · yuno (noop)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-15T12:04:43Z", "who": "千石ユノ -Sengoku Yuno- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: YUNO's+ 限定配信"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-15T12:10:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T12:18:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-15T12:29:03Z", "via": "ingest", "who": "gap-check"}
