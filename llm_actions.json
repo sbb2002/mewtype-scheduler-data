@@ -5410,6 +5410,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_dd6b1aafb4",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n\n🩵 ･･････････････････････ 🩵\n　今夜𝗦𝗧𝗔𝗥𝗧 21:30～\n\nホラゲー\n何買おうか悩んじゃうねーーーー！うｋｇｈ\n\n↻ ＵＲＬ\nhttps://youtube.com/live/mvDdqseayOU?feature=share\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2132742299910291938"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 21:30에 시작한다는 안내이며, 기존 일정 취소나 변경을 알리는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-15T07:40:51Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
