@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 ritsu (mvDdqseayOU)",
-    "at": "2026-12-15T07:40:51Z",
+    "action": "ingest 夢限大みゅーたいぷ",
+    "at": "2026-12-15T09:42:10Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "2684246ddf43bd52148f20ea825f16cf7b7abaa6",
+    "new_sha": "f307320f9c3e8e5303f070299cbd0d79a05585df",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-15T07:30:01Z",
+      "generated_at": "2026-12-15T07:40:51Z",
       "items": [
         {
           "actual_start": null,
@@ -138,11 +138,12 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-15T07:23:11Z",
+          "last_updated": "2026-12-15T07:40:51Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-15T12:30:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2132742299910291938",
           "state": "upcoming",
           "state_since": "2026-12-15T07:23:11Z",
           "thumbnail": "https://i.ytimg.com/vi/mvDdqseayOU/maxresdefault.jpg?v=6b20eadc",
