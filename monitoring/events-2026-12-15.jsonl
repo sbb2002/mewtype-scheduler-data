@@ -180,3 +180,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-15T12:00:01Z", "who": "group"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T12:00:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 79, "detail": "candidates=79 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-15T12:00:01Z", "who": ""}
+{"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-15T12:01:05Z", "who": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】"}
