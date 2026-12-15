@@ -133,15 +133,16 @@
       "scheduled_start": "2026-12-15T12:30:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2132742299910291938",
-      "state": "upcoming",
-      "state_since": "2026-12-15T07:23:11Z",
+      "state": "watching",
+      "state_since": "2026-12-15T12:01:05Z",
       "thumbnail": "https://i.ytimg.com/vi/mvDdqseayOU/maxresdefault.jpg?v=6b20eadc",
       "time_tbd": false,
       "title": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】",
       "title_ko": "【주 쇼핑】쇼핑을 정말 좋아해♡【미네츠키 리츠/유메미타】",
       "url": "https://www.youtube.com/watch?v=mvDdqseayOU",
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
-      "video_id": "mvDdqseayOU"
+      "video_id": "mvDdqseayOU",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
