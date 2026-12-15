@@ -214,3 +214,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · 42IlxYnA49Y · 예고 end", "flow": "websub", "merge_key": "websub-notify:42IlxYnA49Y", "result": "ok", "title": "YUNO's+ 限定配信", "ts": "2026-12-15T13:42:46Z", "video_id": "42IlxYnA49Y", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-15T13:43:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-15T13:46:13Z", "tweet_id": "2132834141297418368", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 나타내는 내용이 없고 단순히 텍스트와 해시태그만 포함되어 있어 방송 일정과 관련된 판단 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-15T13:46:13Z", "via": "ingest", "who": "miyako"}
