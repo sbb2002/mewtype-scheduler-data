@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-15T12:00:01Z",
       "membership": true,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-15T12:00:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/42IlxYnA49Y/maxresdefault.jpg?v=6b212b66",
       "time_tbd": false,
       "title": "YUNO's+ 限定配信",
-      "title_ko": null,
+      "title_ko": "유노's+ 제한 방송",
       "url": "https://www.youtube.com/watch?v=42IlxYnA49Y",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "42IlxYnA49Y"
