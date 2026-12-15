@@ -171,3 +171,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T11:56:15Z", "who": "峰月律"}
 {"detail": "retweet skip: 폰 원문이 @kdkr_02dB 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-15T11:56:14Z", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T11:56:20Z", "who": "峰月律"}
+{"detail": "retweet skip: 폰 원문이 @_ryuu_chan_ 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-15T11:56:19Z", "via": "ingest", "who": "ritsu"}
