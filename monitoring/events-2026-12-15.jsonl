@@ -119,3 +119,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T08:16:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-15T08:24:30Z", "tweet_id": "2132753640192618721", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물 내용이 방 꾸미기에 대한 이야기이며 방송 일정 취소나 변경에 관한 언급이 없기 때문입니다", "flow": "tweet", "result": "ok", "ts": "2026-12-15T08:24:30Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T08:24:43Z", "who": "千石ユノ"}
