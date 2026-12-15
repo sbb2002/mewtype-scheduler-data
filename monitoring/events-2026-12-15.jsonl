@@ -183,3 +183,4 @@
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-15T12:01:05Z", "who": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-15T12:01:05Z", "who": "mvDdqseayOU"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_d2e711db", "result": "ok", "title": "YUNO's+ 限定配信", "to_state": "live", "ts": "2026-12-15T12:01:05Z", "video_id": "42IlxYnA49Y", "who": "yuno"}
+{"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_6f32dd9d", "result": "ok", "title": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】", "to_state": "watching", "ts": "2026-12-15T12:01:05Z", "video_id": "mvDdqseayOU", "who": "ritsu"}
