@@ -5467,6 +5467,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ecc5e3f5af",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n\n🩵 ･･････････････････････ 🩵\n　今夜𝗦𝗧𝗔𝗥𝗧 21:30～\n\nホラゲー\n何買おうか悩んじゃうねーーーー！うｋｇｈ\n\n↻ ＵＲＬ\nhttps://youtube.com/live/mvDdqseayOU?feature=share\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "はじめるよほらげー",
+        "tag": "p#https://x.com/#1tweet-2132815511218241656"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 밤 21:30에 시작하는 호라게 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-15T12:30:23Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
