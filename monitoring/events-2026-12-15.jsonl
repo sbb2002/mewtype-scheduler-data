@@ -148,3 +148,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T10:16:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-15T10:26:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T10:28:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: updated", "flow": "notice", "notice_id": "2132785236316717451", "result": "ok", "ts": "2026-12-15T10:31:28Z", "via": "ingest", "who": ""}
