@@ -241,3 +241,5 @@
 {"detail": "broadcast-change none · 게시물 내용은 인사와 감상일기이며 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-15T15:13:15Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T15:13:34Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T15:18:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-15T15:25:00Z", "who": "mvDdqseayOU"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_6f32dd9d", "result": "ok", "title": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】", "to_state": "out", "ts": "2026-12-15T15:25:00Z", "video_id": "mvDdqseayOU", "who": "ritsu"}
