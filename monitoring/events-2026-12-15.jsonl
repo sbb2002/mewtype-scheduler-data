@@ -197,3 +197,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-15T12:30:52Z", "who": "峰月律"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-15T12:31:00Z", "who": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T12:32:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-15T12:36:41Z", "tweet_id": "2132816731362283728", "via": "ingest", "who": "miyako"}
