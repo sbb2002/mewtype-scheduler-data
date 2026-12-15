@@ -238,3 +238,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-15T15:01:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-15T15:11:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-15T15:13:15Z", "tweet_id": "2132855147869171861", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물 내용은 인사와 감상일기이며 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-15T15:13:15Z", "via": "ingest", "who": "arale"}
