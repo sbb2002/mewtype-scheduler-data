@@ -101,3 +101,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-15T07:23:11Z", "who": "mvDdqseayOU"}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_6f32dd9d", "result": "ok", "title": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】", "to_state": "upcoming", "ts": "2026-12-15T07:23:11Z", "video_id": "mvDdqseayOU", "who": "ritsu"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · mvDdqseayOU · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:mvDdqseayOU", "result": "ok", "title": "【呪ショッピング】お買い物だーーーいすき♡【峰月律/ゆめみた】", "ts": "2026-12-15T07:23:11Z", "video_id": "mvDdqseayOU", "who": "ritsu"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-15T07:29:03Z", "via": "ingest", "who": "gap-check"}
