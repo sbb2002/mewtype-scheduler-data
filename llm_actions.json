@@ -5711,6 +5711,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f9231b5180",
+      "input": {
+        "channel_key": "arale",
+        "raw": "よかった…😂",
+        "tag": "p#https://x.com/#1tweet-2133195883240096128"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 일정 취소나 변경을 나타내는 내용이 없고 단순히 감탄만 표현되어 있어 방송 일정에 대한 언급이 없으므로.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-16T13:42:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
