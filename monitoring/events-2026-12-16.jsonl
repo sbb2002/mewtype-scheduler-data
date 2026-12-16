@@ -350,3 +350,4 @@
 {"assumed_live": false, "detail": "live→out", "flow": "preview", "from_state": "live", "item_id": "pv_bd05c9f5", "result": "ok", "title": "【 #バイオ7 】 限界バンドマンのバイオVlog～☆(ちがいます)【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-16T19:00:01Z", "video_id": "pEQQTJvHqlI", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T19:03:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T19:13:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T19:16:03Z", "via": "ingest", "who": "gap-check"}
