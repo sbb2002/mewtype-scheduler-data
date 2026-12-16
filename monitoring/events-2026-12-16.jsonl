@@ -187,3 +187,4 @@
 {"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-16T10:03:42Z", "via": "ingest", "who": ""}
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T10:03:46Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T10:03:42Z", "tweet_id": "2133137110471491866", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 12/16의 사인회·토크 이벤트 안내이며, 12/18·12/22에 예정된 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T10:03:42Z", "via": "ingest", "who": "miyako"}
