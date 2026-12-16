@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T11:44:50Z",
+  "generated_at": "2026-12-16T11:50:03Z",
   "items": [
     {
       "actual_start": "2026-12-16T10:55:26Z",
@@ -132,7 +132,6 @@
       "kind": null,
       "last_updated": "2026-12-16T11:44:50Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-16T12:00:00Z",
       "source": "personal",
@@ -142,7 +141,7 @@
       "thumbnail": "https://i.ytimg.com/vi/C_uJz3JFNsk/maxresdefault.jpg?v=6b227847",
       "time_tbd": false,
       "title": "【🟡見て】#RESONEXT グッズ、発売するってよ🫰【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "[🟡보세요] #RESONEXT 굿즈, 출시한다네요🫰【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=C_uJz3JFNsk",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "C_uJz3JFNsk"
