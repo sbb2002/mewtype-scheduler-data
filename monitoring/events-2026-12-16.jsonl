@@ -167,3 +167,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T09:17:46Z", "tweet_id": "2133129422559723713", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물은 인터넷 사인회 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-16T09:17:46Z", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T09:18:01Z", "who": "峰月律"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T09:26:02Z", "via": "ingest", "who": "gap-check"}
