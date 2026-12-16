@@ -273,3 +273,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-16T13:32:37Z", "who": "C_uJz3JFNsk"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_c35d5503", "result": "ok", "title": "【🟡見て】#RESONEXT グッズ、発売するってよ🫰【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "end", "ts": "2026-12-16T13:32:37Z", "video_id": "C_uJz3JFNsk", "who": "arale"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · C_uJz3JFNsk · 예고 end", "flow": "websub", "merge_key": "websub-notify:C_uJz3JFNsk", "result": "ok", "title": "【🟡見て】#RESONEXT グッズ、発売するってよ🫰【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-16T13:32:37Z", "video_id": "C_uJz3JFNsk", "who": "arale"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T13:33:02Z", "via": "ingest", "who": "gap-check"}
