@@ -61,3 +61,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T01:43:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T01:48:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T01:49:14Z", "tweet_id": "2133016551150506163", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 12월 16일 스티커 전달 이벤트 안내이며, 12월 24일 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T01:49:14Z", "via": "ingest", "who": "arale"}
