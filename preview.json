@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T14:05:39Z",
+  "generated_at": "2026-12-16T14:10:01Z",
   "items": [
     {
       "actual_start": "2026-12-16T14:05:25Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-16T14:05:39Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-16T14:05:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/pEQQTJvHqlI/maxresdefault.jpg?v=6b229944",
       "time_tbd": false,
       "title": "【 #バイオ7 】 限界バンドマンのバイオVlog～☆(ちがいます)【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #바이오7 】 한계 밴드맨의 바이오 Vlog～☆(다릅니다)【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=pEQQTJvHqlI",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "pEQQTJvHqlI"
