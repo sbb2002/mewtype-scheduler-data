@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:15:42Z",
+  "generated_at": "2026-12-16T21:46:44Z",
   "tweets": {
     "arale": [
       {
@@ -198,6 +198,20 @@
         "text": "よかった…😂",
         "text_ko": "다행이다…😂",
         "url": "https://x.com/i/status/2133195883240096128"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-18T21:33:34Z",
+        "handle": "arale_yumemita",
+        "id": "2133314616986066973",
+        "media": [],
+        "posted_at": "2026-12-16T21:33:34Z",
+        "quote": null,
+        "received_at": "2026-12-16T21:46:44Z",
+        "reply_to_id": null,
+        "text": "おはようございます☀️ﾊｻﾞｽｯ\n昨夜は悪夢で飛び起きてから、そんなに寝れなかった…😖",
+        "text_ko": "좋은 아침입니다☀️하자스  \n어젯밤 악몽에 깨어난 뒤로, 그렇게 못 잤어…😖",
+        "url": "https://x.com/i/status/2133314616986066973"
       }
     ],
     "miyako": [
