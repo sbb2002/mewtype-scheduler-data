@@ -238,3 +238,4 @@
 {"detail": "새 예고 재확인 12/16 21:00 · 2133011322787041601 · 트윗 판정: 변경 없음 (게시물 내용에 방송 취소나 일정 변경에 대한 언급이 없으며, 단순히 아침 인사와 날씨 이야기를 하고 있다.)", "flow": "tweet", "result": "ok", "ts": "2026-12-16T11:44:50Z", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 12/17(수) 21:00에 예정된 새로운 방송을 알리는 내용이며, 기존 목록에 있는 방송과 일치하지 않아 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T11:44:50Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T11:45:27Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T11:46:02Z", "via": "ingest", "who": "gap-check"}
