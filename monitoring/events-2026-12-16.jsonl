@@ -251,3 +251,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · C_uJz3JFNsk · 예고 live", "flow": "websub", "merge_key": "websub-notify:C_uJz3JFNsk", "result": "ok", "title": "【🟡見て】#RESONEXT グッズ、発売するってよ🫰【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-16T12:03:14Z", "video_id": "C_uJz3JFNsk", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T12:08:30Z", "tweet_id": "2133172398744875261", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 굿즈 출시를 알리는 내용이며 방송 취소나 일정 변경을 언급하고 있지 않다", "flow": "tweet", "result": "ok", "ts": "2026-12-16T12:08:30Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T12:08:56Z", "who": "仲町あられ"}
