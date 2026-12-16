@@ -190,3 +190,4 @@
 {"detail": "broadcast-change none · 게시물은 12/16의 사인회·토크 이벤트 안내이며, 12/18·12/22에 예정된 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T10:03:42Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T10:04:01Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T10:13:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "broadcast-change none · 게시물은 트랙포트 이벤트 안내이며, 목록에 있는 방송(pv_7701090e)과 전혀 관련된 취소·변경 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-16T10:13:09Z", "via": "ingest", "who": "ritsu"}
