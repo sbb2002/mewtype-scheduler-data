@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 yuno (pEQQTJvHqlI)",
+    "action": "yuno 방송 취소(LLM)",
     "at": "2026-12-16T14:15:42Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "6c62f2d9e41ac0c00d24cbab68ba1413703b542d",
+    "new_sha": "fa74cfd7f4c6b2eaf53d1a59c2110e49a7d0aa0f",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,7 +121,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-16T14:10:01Z",
+      "generated_at": "2026-12-16T14:15:42Z",
       "items": [
         {
           "actual_start": "2026-12-16T14:05:25Z",
@@ -130,7 +130,7 @@
           "assumed_live": false,
           "channel_key": "yuno",
           "collab_with": null,
-          "concurrent_viewers": 196,
+          "concurrent_viewers": 604,
           "expires_at": "2026-12-16T17:05:00Z",
           "first_seen": "2026-12-16T14:05:39Z",
           "host": null,
@@ -139,11 +139,12 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-16T14:05:39Z",
+          "last_updated": "2026-12-16T14:15:42Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-16T14:05:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2133200781201608808",
           "state": "live",
           "state_since": "2026-12-16T14:05:39Z",
           "thumbnail": "https://i.ytimg.com/vi/pEQQTJvHqlI/maxresdefault.jpg?v=6b229944",
