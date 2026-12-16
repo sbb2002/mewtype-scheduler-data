@@ -5534,6 +5534,26 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8f2c7b4d95",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "＼📢ソウルでのリリースイベント情報📢／\n\n1/24(日)ソウル・POPCON D SQUAREにて\nステッカーお渡し会の開催が決定🛸✨\n\nアニメイトKoreaオンラインショップ・アニメイト通販により購入方法・受付期間が異なります💡\n\nアニメイトKoreaオンラインショップでの受付は\n12/16(水)12:00からスタート❕\n\n🔗詳細はこちら\nhttps://bushiroad-music.com/topics/24381/\n\n#バンドリ #ゆめみた",
+        "raw": "ソウルでのりり〜すイベント\n受付が本日より始まりました♪\nすてか〜、くばるよ❣️\nよろしゅうねฅ∬꒰⸝⸝⸝ ᴥ ⸝⸝⸝꙳꒱♡",
+        "tag": "p#https://x.com/#1tweet-2133136317437665425"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 서울 이벤트 안내이며 방송 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-16T09:47:59Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
