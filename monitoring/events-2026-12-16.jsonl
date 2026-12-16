@@ -201,3 +201,4 @@
 {"assumed_live": false, "detail": "upcoming→watching", "flow": "preview", "from_state": "upcoming", "item_id": "pv_7701090e", "result": "ok", "title": "パルカNEWS【DAY4】｜パルワールド オフィシャルカードゲーム", "to_state": "watching", "ts": "2026-12-16T10:40:00Z", "video_id": "cOXuG2LY9PE", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T10:43:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T10:48:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T10:51:37Z", "tweet_id": "2133152815069659379", "via": "ingest", "who": "yuno"}
