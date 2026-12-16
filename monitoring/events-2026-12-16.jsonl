@@ -239,3 +239,4 @@
 {"detail": "broadcast-change none · 게시물은 12/17(수) 21:00에 예정된 새로운 방송을 알리는 내용이며, 기존 목록에 있는 방송과 일치하지 않아 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T11:44:50Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T11:45:27Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T11:46:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-16T11:48:00Z", "who": "C_uJz3JFNsk"}
