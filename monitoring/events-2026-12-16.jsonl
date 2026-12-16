@@ -56,3 +56,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T01:27:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T01:33:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T01:39:15Z", "tweet_id": "2133011322787041601", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물 내용은 아침 인사와 개인 상황을 언급할 뿐이며, 예고된 방송 일정에 대한 취소나 변경을 알리는 표현이 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T01:39:15Z", "via": "ingest", "who": "arale"}
