@@ -303,3 +303,4 @@
 {"collab_with": null, "detail": "yuno 방송 취소(LLM) · live→cancelled", "flow": "preview", "from_state": "live", "id": "pv_bd05c9f5", "result": "ok", "title": "【 #バイオ7 】 限界バンドマンのバイオVlog～☆(ちがいます)【 #千石ユノ / #バンドリ 】", "to_state": "cancelled", "ts": "2026-12-16T14:15:42Z", "video_id": "pEQQTJvHqlI", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T14:16:30Z", "who": "千石ユノ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T14:18:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T14:28:02Z", "via": "ingest", "who": "gap-check"}
