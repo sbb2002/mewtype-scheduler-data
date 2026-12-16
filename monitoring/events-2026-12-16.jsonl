@@ -276,3 +276,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T13:33:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T13:38:41Z", "tweet_id": "2133195097659646383", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 RESONEXT 굿즈 판매 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없기 때문입니다", "flow": "tweet", "result": "ok", "ts": "2026-12-16T13:38:41Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T13:38:59Z", "who": "仲町あられ"}
