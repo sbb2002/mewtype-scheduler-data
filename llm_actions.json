@@ -5582,6 +5582,25 @@
       },
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_fc8fe269a1",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おはようございます☀️ﾊｻﾞｽｯ\n昨夜は悪夢で飛び起きてから、そんなに寝れなかった…😖",
+        "tag": "p#https://x.com/#1tweet-2133314616986066973"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 악몽과 수면 부족에 대한 개인적인 이야기이며 방송 일정 취소나 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-16T21:46:44Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
