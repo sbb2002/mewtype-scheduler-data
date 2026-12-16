@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:45:00Z",
+  "generated_at": "2026-12-16T14:05:00Z",
   "items": [
     {
       "actual_end": "2026-12-09T11:59:18Z",
@@ -676,6 +676,40 @@
       "url": "https://www.youtube.com/watch?v=cOXuG2LY9PE",
       "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
       "video_id": "cOXuG2LY9PE"
+    },
+    {
+      "actual_end": "2026-12-16T13:32:15Z",
+      "actual_start": "2026-12-16T12:02:56Z",
+      "announced_start": "2026-12-16T12:00:00Z",
+      "api_start_seen": "2026-12-16T12:00:00Z",
+      "archived_at": "2026-12-16T14:05:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": 879,
+      "expires_at": "2026-12-16T15:00:00Z",
+      "first_seen": "2026-12-16T11:44:50Z",
+      "host": null,
+      "id": "pv_c35d5503",
+      "info_at": "2026-12-16T11:44:50Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-16T14:05:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-16T12:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2133165744578019540",
+      "state": "out",
+      "state_since": "2026-12-16T14:05:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/C_uJz3JFNsk/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【🟡見て】#RESONEXT グッズ、発売するってよ🫰【 仲町あられ / 夢限大みゅーたいぷ 】",
+      "title_ko": "[🟡보세요] #RESONEXT 굿즈, 출시한다네요🫰【 나카마치 아라레 / 무겐다이 뮤타입 】",
+      "url": "https://www.youtube.com/watch?v=C_uJz3JFNsk",
+      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
+      "video_id": "C_uJz3JFNsk"
     }
   ]
 }
