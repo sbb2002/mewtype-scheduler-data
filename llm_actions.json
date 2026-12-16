@@ -5375,6 +5375,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_0c9191344e",
+      "input": {
+        "channel_key": "arale",
+        "quote": "＼明日受付開始📢／\n\n🛸夢限大みゅーたいぷ 2nd Album\n「It’s our choice」🛸\n\n⏰12/16(水) 18:00～\nインターネットサイン会 受付📝\nhttps://bushiroad-music.com/topics/24338/\n\n⏰12/16(水) 19:00～\n1on1 オンライントークイベント 受付🗣\nhttps://bushiroad-music.com/topics/24341/\n\nこの機会をお見逃しなく✨\n\n#バンドリ #ゆめみた",
+        "raw": "2ndALリリイベ🎉✨️受付本日！\n\n・インターネットサイン会(リミスタ)\n↪︎特典:チェキ/ブロマイド📷✨️\n\n・1on1オンライントーク(Talkport)\n↪︎オンラインだから世界どこからでも🌏✨️\n\n本日それぞれ18:00~と19:00~から受付！\nぜひよろしくね⸜🌷︎⸝‍",
+        "tag": "p#https://x.com/#1tweet-2133031761747882175"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12월 16일에 진행되는 인터넷 사인회와 1on1 온라인 토크 이벤트 안내이며, 12월 24일 라이브와는 관련이 없으므로 취소·변경이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-16T02:49:40Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
