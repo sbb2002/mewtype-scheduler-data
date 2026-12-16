@@ -174,3 +174,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T09:47:59Z", "tweet_id": "2133136317437665425", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 서울 이벤트 안내이며 방송 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-16T09:47:59Z", "via": "ingest", "who": "miyako"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_1e902f2b", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-16T09:48:00Z", "video_id": null, "who": "arale"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_2f3f2f4a", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-16T09:48:00Z", "video_id": null, "who": "yuno"}
