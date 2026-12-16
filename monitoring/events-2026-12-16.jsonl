@@ -295,3 +295,4 @@
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_bd05c9f5", "result": "ok", "title": "【 #バイオ7 】 限界バンドマンのバイオVlog～☆(ちがいます)【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-16T14:05:39Z", "video_id": "pEQQTJvHqlI", "who": "yuno"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-16T14:05:53Z", "who": "【 #バイオ7 】 限界バンドマンのバイオVlog～☆(ちがいます)【 #千石ユノ / #バンドリ 】"}
 {"candidates": 49, "detail": "candidates=49 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-16T14:10:01Z", "who": ""}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T14:14:03Z", "via": "ingest", "who": "gap-check"}
