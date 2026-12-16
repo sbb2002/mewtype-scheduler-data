@@ -232,3 +232,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T11:44:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T11:44:50Z", "tweet_id": "2133165744578019540", "via": "ingest", "who": "arale"}
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_c35d5503", "result": "ok", "title": "【🟡見て】#RESONEXT グッズ、発売するってよ🫰【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2026-12-16T11:44:50Z", "video_id": "C_uJz3JFNsk", "who": "arale"}
+{"detail": "새 예고 재확인 12/16 21:00 · 2133157513117982777 · 트윗 판정: 변경 없음 (게시물은 물품 판매 안내이며 방송 일정 취소나 변경을 언급하고 있지 않다.)", "flow": "tweet", "result": "ok", "ts": "2026-12-16T11:44:50Z", "via": "ingest", "who": "arale"}
