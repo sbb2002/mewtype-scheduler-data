@@ -77,3 +77,4 @@
 {"detail": "무시(반영 대상 아님) · 공식 글 아님 · 리트윗: 폰 원문이 @SANZIGEN_INC 의 글", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T02:45:19Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T02:46:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T02:49:40Z", "tweet_id": "2133031761747882175", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 12월 16일에 진행되는 인터넷 사인회와 1on1 온라인 토크 이벤트 안내이며, 12월 24일 라이브와는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T02:49:40Z", "via": "ingest", "who": "arale"}
