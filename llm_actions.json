@@ -5336,6 +5336,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_cf7d96fd08",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おはようございます☀️ﾊｻﾞｽｯ\n今日は一段と寒くて、1回布団に帰っちゃった(ちゃんと起きた)",
+        "tag": "p#https://x.com/#1tweet-2133011322787041601"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용은 아침 인사와 개인 상황을 언급할 뿐이며, 예고된 방송 일정에 대한 취소나 변경을 알리는 표현이 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-16T01:39:15Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
