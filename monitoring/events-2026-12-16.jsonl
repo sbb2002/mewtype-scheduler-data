@@ -80,3 +80,4 @@
 {"detail": "broadcast-change none · 게시물은 12월 16일에 진행되는 인터넷 사인회와 1on1 온라인 토크 이벤트 안내이며, 12월 24일 라이브와는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T02:49:40Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T02:50:00Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T02:56:03Z", "via": "ingest", "who": "gap-check"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-16T03:00:01Z", "who": "group"}
