@@ -255,3 +255,5 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T12:10:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물은 12/24에 열리는 이벤트의 굿즈 판매 정보를 알리는 내용이며, 방송 취소나 일정 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-16T12:13:08Z", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill(자기 답글) · 2133165886655905837 · +30분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T12:13:08Z", "tweet_id": "2133165886655905837", "via": "ingest", "who": "arale"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-16T12:15:00Z", "who": "cOXuG2LY9PE"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_7701090e", "result": "ok", "title": "パルカNEWS【DAY4】｜パルワールド オフィシャルカードゲーム", "to_state": "end", "ts": "2026-12-16T12:15:00Z", "video_id": "cOXuG2LY9PE", "who": "ritsu"}
