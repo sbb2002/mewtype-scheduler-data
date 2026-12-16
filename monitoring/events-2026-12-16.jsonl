@@ -194,3 +194,4 @@
 {"detail": "gap-fill · 2133141255647531441 · +8분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-16T10:13:09Z", "tweet_id": "2133141255647531441", "via": "ingest", "who": "ritsu"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +13분 · 2133141255647531441", "flow": "tweet", "result": "ok", "ts": "2026-12-16T10:17:42Z", "tweet_id": "2133141255647531441", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T10:17:46Z", "who": "峰月律"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T10:18:02Z", "via": "ingest", "who": "gap-check"}
