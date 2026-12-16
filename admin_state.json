@@ -34,11 +34,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 ritsu (cOXuG2LY9PE)",
-    "at": "2026-12-16T08:04:37Z",
+    "action": "ingest 夢限大みゅーたいぷ",
+    "at": "2026-12-16T09:48:00Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "3e3faf310a132dbea4bbe73a67f070a4c9f4bbca",
+    "new_sha": "4b7428f10d61d5947adca27b3d42d1a2d9cfccc7",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -121,8 +121,41 @@
           ]
         }
       },
-      "generated_at": "2026-12-15T15:25:00Z",
+      "generated_at": "2026-12-16T08:10:01Z",
       "items": [
+        {
+          "actual_start": null,
+          "api_start_seen": "2026-12-16T11:00:00Z",
+          "assumed_live": false,
+          "channel_key": "ritsu",
+          "collab_with": [
+            "yuno"
+          ],
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-16T14:00:00Z",
+          "first_seen": "2026-12-16T08:04:37Z",
+          "host": null,
+          "id": "pv_7701090e",
+          "info_at": "2026-12-16T08:04:37Z",
+          "info_source": "personal",
+          "is_premiere": false,
+          "kind": "collab",
+          "last_updated": "2026-12-16T08:04:37Z",
+          "membership": false,
+          "platform": null,
+          "scheduled_start": "2026-12-16T11:00:00Z",
+          "source": "personal",
+          "src_url": "https://x.com/i/status/2133108228070531309",
+          "state": "upcoming",
+          "state_since": "2026-12-16T08:04:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/cOXuG2LY9PE/maxresdefault.jpg?v=6b1916ca",
+          "time_tbd": false,
+          "title": "パルカNEWS【DAY4】｜パルワールド オフィシャルカードゲーム",
+          "title_ko": "팔카뉴스【DAY4】｜팔월드 공식 카드 게임",
+          "url": "https://www.youtube.com/watch?v=cOXuG2LY9PE",
+          "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
+          "video_id": "cOXuG2LY9PE"
+        },
         {
           "actual_start": null,
           "api_start_seen": "2026-12-18T12:00:00Z",
