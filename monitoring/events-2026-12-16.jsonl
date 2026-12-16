@@ -219,3 +219,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T11:12:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T11:14:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T11:24:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T11:24:09Z", "tweet_id": "2133159471069491390", "via": "ingest", "who": "nonoka"}
