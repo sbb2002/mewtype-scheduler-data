@@ -4,20 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-16T07:14:16Z",
-        "handle": "arale_yumemita",
-        "id": "2132373589836087696",
-        "media": [],
-        "posted_at": "2026-12-14T07:14:16Z",
-        "quote": null,
-        "received_at": "2026-12-14T07:14:18Z",
-        "reply_to_id": null,
-        "text": "からあげ🍗からあげ🍖おすし🍣",
-        "text_ko": "치킨🍗치킨🍖초밥🍣",
-        "url": "https://x.com/i/status/2132373589836087696"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-16T10:28:29Z",
         "handle": "arale_yumemita",
         "id": "2132422467717378293",
@@ -199,40 +185,6 @@
     "nonoka": [
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-16T07:14:57Z",
-        "handle": "nonoka_yumemita",
-        "id": "2132373764809879769",
-        "media": [],
-        "posted_at": "2026-12-14T07:14:57Z",
-        "quote": null,
-        "received_at": "2026-12-14T07:14:59Z",
-        "reply_to_id": null,
-        "text": "からあげ🐥からあげ🐥おすし🍣",
-        "text_ko": "치킨🐥치킨🐥초밥🍣",
-        "url": "https://x.com/i/status/2132373764809879769"
-      },
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-16T07:21:18Z",
-        "handle": "nonoka_yumemita",
-        "id": "2132375360629272836",
-        "media": [],
-        "posted_at": "2026-12-14T07:21:18Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HZetwzKbEAADIBN.jpg"
-          ],
-          "text": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n今夜22:30~\n\nフロントぐみでコラボ！！\n【BOMBANANA！】見ざる聞かざる言×わざるさんにんぐみ。やれるよね\n\n↻ ＵＲＬ(律視点)\nhttps://www.youtube.com/live/2fIxJpEiUfM?si=HXyufnlL7Z4IUaSA\n\n🩵 ･･････････････････････ 🩵",
-          "text_ko": "【방송 예정】 \n🩵 ･･････････････････････ 🩵 \n오늘 밤 22:30~\n\n프론트 그룹과 콜라보!! \n【BOMBANANA!】보지도 듣지도 말도 안 하는 삼인 그룹. 할 수 있지\n\n↻ URL(리츠 시점)\nhttps://www.youtube.com/live/2fIxJpEiUfM?si=HXyufnlL7Z4IUaSA\n\n🩵 ･･････････････････････ 🩵"
-        },
-        "received_at": "2026-12-14T07:31:19Z",
-        "reply_to_id": null,
-        "text": "これののちゃん枠取る予定(人のツイートで宣伝)\n\n今日よる22:30-フロント組コラボ🎶\nお楽しみに🎶",
-        "text_ko": "이거 노노카 방송 잡을 예정(다른 사람 트윗으로 홍보)\n\n오늘 밤 22:30-프론트팀 콜라보🎶\n많이 기대해요🎶",
-        "url": "https://x.com/i/status/2132375360629272836"
-      },
-      {
-        "channel_key": "nonoka",
         "expires_at": "2026-12-16T13:40:00Z",
         "handle": "nonoka_yumemita",
         "id": "2132470665517404295",
@@ -261,36 +213,6 @@
       }
     ],
     "ritsu": [
-      {
-        "channel_key": "ritsu",
-        "expires_at": "2026-12-16T06:36:13Z",
-        "handle": "ritsu_yumemita",
-        "id": "2132364015863280069",
-        "media": [
-          "https://pbs.twimg.com/media/HZetwzKbEAADIBN.jpg"
-        ],
-        "posted_at": "2026-12-14T06:36:13Z",
-        "quote": null,
-        "received_at": "2026-12-14T06:42:37Z",
-        "reply_to_id": null,
-        "text": "【配信予定】\n🩵 ･･････････････････････ 🩵\n今夜22:30〜\n\nフロントぐみでコラボ！！\n【BOMBANANA！】見ざる聞かざる言×わざるさんにんぐみ。やれるよね\n\n↻ ＵＲＬ(律視点)\nhttps://www.youtube.com/live/2fIxJpEiUfM?si=HXyufnlL7Z4IUaSA\n\n🩵 ･･････････････････････ 🩵",
-        "text_ko": "【방송 예정】\n🩵 ･･････････････････････ 🩵\n오늘 밤 22:30부터\n\n프론트팀과 콜라보!!\n【BOMBANANA！】보지도 듣지도 말도 안 하는 팀. 할 수 있지\n\n↻ URL(리츠 시점)\nhttps://www.youtube.com/live/2fIxJpEiUfM?si=HXyufnlL7Z4IUaSA\n\n🩵 ･･････････････････････ 🩵",
-        "url": "https://x.com/i/status/2132364015863280069"
-      },
-      {
-        "channel_key": "ritsu",
-        "expires_at": "2026-12-16T07:55:07Z",
-        "handle": "ritsu_yumemita",
-        "id": "2132383871450943740",
-        "media": [],
-        "posted_at": "2026-12-14T07:55:07Z",
-        "quote": null,
-        "received_at": "2026-12-14T07:59:45Z",
-        "reply_to_id": null,
-        "text": "からあげ🐥からあげ🐥おすし🍣",
-        "text_ko": "치킨🐥치킨🐥초밥🍣",
-        "url": "https://x.com/i/status/2132383871450943740"
-      },
       {
         "channel_key": "ritsu",
         "expires_at": "2026-12-16T09:39:34Z",
