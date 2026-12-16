@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T13:32:37Z",
+  "generated_at": "2026-12-16T13:40:00Z",
   "items": [
     {
       "actual_start": null,
@@ -98,7 +98,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": "collab",
-      "last_updated": "2026-12-16T13:32:37Z",
+      "last_updated": "2026-12-16T13:40:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T12:00:00Z",
@@ -129,7 +129,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-16T13:32:37Z",
+      "last_updated": "2026-12-16T13:40:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -159,7 +159,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-16T13:32:37Z",
+      "last_updated": "2026-12-16T13:40:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -252,7 +252,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-16T13:32:37Z",
+      "last_updated": "2026-12-16T13:40:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-16T12:00:00Z",
@@ -260,7 +260,7 @@
       "src_url": "https://x.com/i/status/2133165744578019540",
       "state": "end",
       "state_since": "2026-12-16T13:32:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/C_uJz3JFNsk/maxresdefault.jpg?v=6b227847",
+      "thumbnail": "https://i.ytimg.com/vi/C_uJz3JFNsk/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【🟡見て】#RESONEXT グッズ、発売するってよ🫰【 仲町あられ / 夢限大みゅーたいぷ 】",
       "title_ko": "[🟡보세요] #RESONEXT 굿즈, 출시한다네요🫰【 나카마치 아라레 / 무겐다이 뮤타입 】",
