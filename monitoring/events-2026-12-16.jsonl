@@ -259,3 +259,4 @@
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_7701090e", "result": "ok", "title": "パルカNEWS【DAY4】｜パルワールド オフィシャルカードゲーム", "to_state": "end", "ts": "2026-12-16T12:15:00Z", "video_id": "cOXuG2LY9PE", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T12:18:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T12:29:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T12:31:02Z", "via": "ingest", "who": "gap-check"}
