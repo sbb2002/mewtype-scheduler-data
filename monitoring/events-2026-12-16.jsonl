@@ -227,3 +227,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T11:24:10Z", "tweet_id": "2133157513117982777", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 12/24에 열리는 \"NAKAMACHI ARALE LIVE 2026 RE​SONEXT\" 이벤트의 물품 판매 정보를 알리는 내용이며, 방송 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T11:24:10Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-16T11:24:40Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T11:33:02Z", "via": "ingest", "who": "gap-check"}
