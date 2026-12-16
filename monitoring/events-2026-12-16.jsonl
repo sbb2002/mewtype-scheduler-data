@@ -165,3 +165,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T09:12:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T09:16:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T09:17:46Z", "tweet_id": "2133129422559723713", "via": "ingest", "who": "ritsu"}
+{"detail": "broadcast-change none · 게시물은 인터넷 사인회 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-16T09:17:46Z", "via": "ingest", "who": "ritsu"}
