@@ -145,3 +145,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T08:04:37Z", "tweet_id": "2133108228070531309", "via": "ingest", "who": "ritsu"}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_7701090e", "result": "ok", "title": "パルカNEWS【DAY4】｜パルワールド オフィシャルカードゲーム", "to_state": "upcoming", "ts": "2026-12-16T08:04:37Z", "video_id": "cOXuG2LY9PE", "who": "ritsu"}
 {"detail": "새 예고 재확인 12/16 20:00 · 2132815511218241656 · 트윗 판정: 변경 없음 (게시물은 새로운 호러게임 스트리밍 시작을 알리는 내용이며, 기존 12/16 20:00 파르카뉴스 방송 취소나)", "flow": "tweet", "result": "ok", "ts": "2026-12-16T08:04:37Z", "via": "ingest", "who": "ritsu"}
+{"detail": "새 예고 재확인 12/16 20:00 · 2132748847105638457 · 트윗 판정: 변경 없음 (게시물 내용이 인스타그램 사진에 대한 언급만 있고 방송 일정 변경이나 취소와 관련된 표현이 없기 때문입니다)", "flow": "tweet", "result": "ok", "ts": "2026-12-16T08:04:37Z", "via": "ingest", "who": "ritsu"}
