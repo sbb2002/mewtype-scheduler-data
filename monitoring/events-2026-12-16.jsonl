@@ -312,3 +312,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T15:01:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · pEQQTJvHqlI · 예고 live", "flow": "websub", "merge_key": "websub-notify:pEQQTJvHqlI", "result": "ok", "title": "【 #バイオ7 】 限界バンドマンのバイオVlog～☆(ちがいます)【 #千石ユノ / #バンドリ 】", "ts": "2026-12-16T15:06:12Z", "video_id": "pEQQTJvHqlI", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T15:11:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T15:16:02Z", "via": "ingest", "who": "gap-check"}
