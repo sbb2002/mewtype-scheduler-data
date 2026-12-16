@@ -5574,6 +5574,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a6a68a99ee",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "＼受付スタート📢／\n\n#ゆめみた 2nd Album\n「It’s our choice」リリース記念\n1on1 オンライントークイベント🗣\n\n💿受付はこちら\nhttps://talkport.com/a/2241/2758\n※先着順・上限数に達し次第終了\n\n🔗イベント詳細はこちら\nhttps://bushiroad-music.com/topics/24341/\n\nぜひチェックしてくださいね✨\n\n#バンドリ",
+        "raw": "トークポートも販売開始されました！！！\nいちたいいちの📞イベントです！！\nトークポート大好きマンなので嬉しい！\nこちらも先着順です……!!!!!!!!!!!",
+        "tag": "p#https://x.com/#1tweet-2133141255647531441"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 트랙포트 이벤트 안내이며, 목록에 있는 방송(pv_7701090e)과 전혀 관련된 취소·변경 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-16T10:13:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
