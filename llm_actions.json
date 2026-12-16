@@ -5730,6 +5730,64 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_360b0585e7",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/16 23:00～ #バイオハザード 7\n\n激多忙チャンネルすぎて何もかも間に合ってなくてまずい\n\nhttps://www.youtube.com/live/pEQQTJvHqlI?si=57nwR9CfiBeWffw5",
+        "tag": "p#https://x.com/#1tweet-2133200781201608808"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 12/16 23:00 시작을 알렸지만 현재 시각이 이미 지나고 새로운 일정이 제시되지 않아 해당 방송이 취소된 것으로 판단했습니다.",
+      "summary": "방송 취소 1건(취소됨 표시) — 12/16 23:05 【 #바이오7 】 한계 밴드맨의 바이오 Vl",
+      "ts": "2026-12-16T14:15:42Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": "2026-12-16T14:05:25Z",
+            "announced_start": "2026-12-16T14:00:00Z",
+            "api_start_seen": "2026-12-16T14:05:00Z",
+            "assumed_live": false,
+            "channel_key": "yuno",
+            "collab_with": null,
+            "concurrent_viewers": 604,
+            "expires_at": "2026-12-16T17:05:00Z",
+            "first_seen": "2026-12-16T14:05:39Z",
+            "host": null,
+            "id": "pv_bd05c9f5",
+            "info_at": null,
+            "info_source": "api",
+            "is_premiere": false,
+            "kind": null,
+            "last_updated": "2026-12-16T14:15:42Z",
+            "membership": false,
+            "platform": null,
+            "scheduled_start": "2026-12-16T14:05:00Z",
+            "source": "api",
+            "src_url": "https://x.com/i/status/2133200781201608808",
+            "state": "live",
+            "state_since": "2026-12-16T14:05:39Z",
+            "thumbnail": "https://i.ytimg.com/vi/pEQQTJvHqlI/maxresdefault.jpg?v=6b229944",
+            "time_tbd": false,
+            "title": "【 #バイオ7 】 限界バンドマンのバイオVlog～☆(ちがいます)【 #千石ユノ / #バンドリ 】",
+            "title_ko": "【 #바이오7 】 한계 밴드맨의 바이오 Vlog～☆(다릅니다)【 #센고쿠 유노 / #뱅드림 】",
+            "url": "https://www.youtube.com/watch?v=pEQQTJvHqlI",
+            "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
+            "video_id": "pEQQTJvHqlI"
+          }
+        ],
+        "type": "restore_items",
+        "unsuppress": [
+          "https://www.youtube.com/watch?v=pEQQTJvHqlI"
+        ]
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
