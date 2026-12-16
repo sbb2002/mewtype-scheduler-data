@@ -5614,6 +5614,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_67e50bbd2d",
+      "input": {
+        "channel_key": "arale",
+        "quote": "＼物販情報📢／\n\n12/24(木)開催\n🎤NAKAMACHI ARALE LIVE 2026\n「RESONEXT」🎤\n\n✨グッズ販売情報を公開✨\n\n💛詳細はこちら\nhttps://bang-dream.com/events/nakamachiarale_live2026/\n\nぜひチェックしてくださいね！\n\n#RESONEXT #バンドリ",
+        "raw": "#RESONEXT 物販あります…！✨️\n完全にﾁｮｹときました🫰",
+        "tag": "p#https://x.com/#1tweet-2133157513117982777"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/24에 열리는 \"NAKAMACHI ARALE LIVE 2026 RE​SONEXT\" 이벤트의 물품 판매 정보를 알리는 내용이며, 방송 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-16T11:24:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
