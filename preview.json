@@ -86,6 +86,12 @@
       "announced_start": "2026-12-16T14:00:00Z",
       "api_start_seen": "2026-12-16T14:05:00Z",
       "assumed_live": false,
+      "cancelled": {
+        "at": "2026-12-16T14:15:42Z",
+        "by": "tweet",
+        "tweet_id": "2133200781201608808",
+        "tweet_url": "https://x.com/i/status/2133200781201608808"
+      },
       "channel_key": "yuno",
       "collab_with": null,
       "concurrent_viewers": 604,
