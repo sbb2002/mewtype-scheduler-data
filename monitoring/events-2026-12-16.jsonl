@@ -202,3 +202,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-16T10:43:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-16T10:48:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-16T10:51:37Z", "tweet_id": "2133152815069659379", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 게시물은 12월 16일 20시에 진행될 ‘パルカNEWS DAY4’ 방송을 알리는 내용이며, 목록에 있는 pv_2f3f2f4a(23:00)와 pv_2602679a(1월 1일)와는 전혀 관련이 없으므로 취소나 일정 변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-16T10:51:37Z", "via": "ingest", "who": "yuno"}
