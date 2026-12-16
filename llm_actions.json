@@ -5554,6 +5554,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d0212b31b8",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "＼明日受付開始📢／\n\n🛸夢限大みゅーたいぷ 2nd Album\n「It’s our choice」🛸\n\n⏰12/16(水) 18:00～\nインターネットサイン会 受付📝\nhttps://bushiroad-music.com/topics/24338/\n\n⏰12/16(水) 19:00～\n1on1 オンライントークイベント 受付🗣\nhttps://bushiroad-music.com/topics/24341/\n\nこの機会をお見逃しなく✨\n\n#バンドリ #ゆめみた",
+        "raw": "❕本日受付開始祭❕\n\nいんた〜ねっつサイン会の受付がはじまっております♪\nそしてこのあと19:00からはいんた〜ねっつぽはなし会の受付開始♪\n\nいんた〜ねっつ漬け❣️\n✨🖥️🦆🖥️✨",
+        "tag": "p#https://x.com/#1tweet-2133137110471491866"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/16의 사인회·토크 이벤트 안내이며, 12/18·12/22에 예정된 방송과는 관련이 없으므로 취소·변경이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-16T10:03:42Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
