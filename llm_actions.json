@@ -5666,6 +5666,26 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9a169dea45",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "＼グッズ再販実施中🎉／\n\n💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\nブシロード オンラインストアにて、\n#ゆのぱ3 のグッズ再販を実施中🎊\n\nこの機会をお見逃しなく✨\n\n🛒ご注文はコチラから\nhttps://bushiroad-store.com/collections/yumemita_yunos_party_lv3\n\n#バンドリ",
+        "raw": "千石ユノさん激強顔面グッズの再販がスタートしました！\n\n特別に撮影の様子もお届け！\n\nぜひいっぱいお迎えしてください…！\nよろしくお願いします！\n\n#ゆのぱ3",
+        "tag": "p#https://x.com/#1tweet-2133483481518977203"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 상품 재판매와 촬영 소식을 알리는 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-17T08:44:40Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
