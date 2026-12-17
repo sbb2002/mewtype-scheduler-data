@@ -128,3 +128,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-17T08:44:40Z", "tweet_id": "2133483481518977203", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 상품 재판매와 촬영 소식을 알리는 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-17T08:44:40Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-17T08:44:59Z", "who": "千石ユノ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-17T08:48:03Z", "via": "ingest", "who": "gap-check"}
