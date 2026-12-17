@@ -71,3 +71,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-17T03:03:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "banner mode: updated · 이벤트 「聖なる灯の下、迷い子たちは」(시작? ~ 2026-12-18 14:59) 기존 배너 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-17T03:10:53Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-17T03:11:09Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-17T03:14:03Z", "via": "ingest", "who": "gap-check"}
