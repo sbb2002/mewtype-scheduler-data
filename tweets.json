@@ -189,22 +189,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-17T13:44:20Z",
-        "handle": "miyako_yumemita",
-        "id": "2132834141297418368",
-        "media": [
-          "https://pbs.twimg.com/media/HZlZWKibkAA3a_V.jpg"
-        ],
-        "posted_at": "2026-12-15T13:44:20Z",
-        "quote": null,
-        "received_at": "2026-12-15T13:46:13Z",
-        "reply_to_id": null,
-        "text": "ど\n#ぬいみやこ",
-        "text_ko": "#ぬいみやこ",
-        "url": "https://x.com/i/status/2132834141297418368"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-18T09:45:04Z",
         "handle": "miyako_yumemita",
         "id": "2133136317437665425",
