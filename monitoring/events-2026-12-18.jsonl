@@ -38,3 +38,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · 9HqaHJdo3MY · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:9HqaHJdo3MY", "result": "ok", "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】", "ts": "2026-12-17T23:26:11Z", "video_id": "9HqaHJdo3MY", "who": "miyako"}
 {"candidates": 79, "detail": "candidates=79 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-17T23:30:01Z", "who": ""}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-17T23:33:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-17T23:37:02Z", "via": "ingest", "who": "gap-check"}
