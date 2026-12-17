@@ -213,3 +213,5 @@
 {"action": "notify", "count": 2, "detail": "알림 수신 · 4EKAOjHENAw · 예고 watching", "flow": "websub", "last_ts": "2026-12-17T14:35:06Z", "merge_key": "websub-notify:4EKAOjHENAw", "result": "ok", "title": "【こんにちは】こんばんはだろうが【 #千石ユノ / #バンドリ 】", "ts": "2026-12-17T14:32:28Z", "video_id": "4EKAOjHENAw", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-17T14:33:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-17T14:35:06Z", "who": "4EKAOjHENAw"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-17T14:36:00Z", "who": "4EKAOjHENAw"}
+{"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_12c6866d", "result": "ok", "title": "【こんにちは】こんばんはだろうが【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-17T14:36:00Z", "video_id": "4EKAOjHENAw", "who": "yuno"}
