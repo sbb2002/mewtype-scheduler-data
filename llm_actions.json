@@ -5839,6 +5839,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e0c2d49703",
+      "input": {
+        "channel_key": "arale",
+        "raw": "仲町あられ、寝ます\nおやすみなさい…🌃",
+        "tag": "p#https://x.com/#1tweet-2133582952093348057"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 단순히 잠자는 인사와 안녕을 전하는 내용으로, 방송 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-17T15:19:53Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
