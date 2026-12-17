@@ -161,3 +161,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-17T11:01:02Z", "via": "ingest", "who": "gap-check"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_9e1d2ba2", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-17T11:01:12Z", "video_id": null, "who": "yuno"}
 {"detail": "새 예고 재확인 12/17 23:00 · 2133483481518977203 · 트윗 판정: 변경 없음 (게시물 내용이 굿즈 재판매와 촬영 안내이며 방송 일정 변경이나 취소와 관련된 언급이 없기 때문입니다.)", "flow": "tweet", "result": "ok", "ts": "2026-12-17T11:01:12Z", "via": "ingest", "who": "yuno"}
+{"detail": "mode: added · 파싱 1건", "flow": "relay", "result": "ok", "ts": "2026-12-17T11:01:12Z", "via": "ingest", "who": ""}
