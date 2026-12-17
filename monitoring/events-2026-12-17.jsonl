@@ -153,3 +153,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-17T10:29:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-17T10:33:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "retweet skip: 폰 원문이 @PalworldOCG 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-17T10:38:35Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-17T10:38:37Z", "who": "峰月律"}
