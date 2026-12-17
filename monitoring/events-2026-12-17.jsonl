@@ -126,3 +126,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-17T08:33:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-17T08:43:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-17T08:44:40Z", "tweet_id": "2133483481518977203", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 게시물은 상품 재판매와 촬영 소식을 알리는 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-17T08:44:40Z", "via": "ingest", "who": "yuno"}
