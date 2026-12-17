@@ -186,3 +186,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-17T13:12:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-17T13:18:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-17T13:25:21Z", "tweet_id": "2133552082544468189", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물 내용이 팬아트와 인사말이며 방송 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-17T13:25:21Z", "via": "ingest", "who": "miyako"}
