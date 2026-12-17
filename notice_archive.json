@@ -717,6 +717,163 @@
       "title_slug": "本投稿へのいいねリポストコメントで参加完了",
       "tweet_url": "https://x.com/i/status/2130482566277034211",
       "url": null
+    },
+    {
+      "anchor_a": "24381",
+      "anchor_b": null,
+      "archived_at": "2026-12-17T10:00:15Z",
+      "body_for_llm": "＼📢ソウルでのリリースイベント情報📢／ (日)ソウル・POPCON D SQUAREにて ステッカーお渡し会の開催が決定🛸✨ アニメイトKoreaオンラインショップ・アニメイト通販により購入方法・受付期間が異なります💡 アニメイトKoreaオンラインショップでの受付は (水) からスタート❕ 🔗詳細はこちら #バンドリ #ゆめみた",
+      "body_ko": "＼📢서울에서의 릴리스 이벤트 안내📢／\n\n1/24(일) 서울·POPCON D SQUARE에서\n스티커 전달회 개최가 확정🛸✨\n\n애니메이트코리아 온라인샵·애니메이트 통신으로 구매 방법·접수 기간이 다릅니다💡\n\n애니메이트코리아 온라인샵 접수는\n12/16(수) 12:00부터 시작❕\n\n🔗상세는 여기\nhttps://bushiroad-music.com/topics/24381/\n\n#뱅드림 #유메미타",
+      "body_raw": "＼📢ソウルでのリリースイベント情報📢／\n\n1/24(日)ソウル・POPCON D SQUAREにて\nステッカーお渡し会の開催が決定🛸✨\n\nアニメイトKoreaオンラインショップ・アニメイト通販により購入方法・受付期間が異なります💡\n\nアニメイトKoreaオンラインショップでの受付は\n12/16(水)12:00からスタート❕\n\n🔗詳細はこちら\nhttps://bushiroad-music.com/topics/24381/\n\n#バンドリ #ゆめみた",
+      "categories": [
+        "event",
+        "goods"
+      ],
+      "category": "release",
+      "date": "2026-12-16",
+      "deadline": false,
+      "expires_at": "2026-12-16T15:00:00Z",
+      "first_seen": "2026-12-15T11:04:53Z",
+      "id": "2132792789666603242",
+      "last_updated": "2026-12-15T11:04:53Z",
+      "participants": null,
+      "seen_ids": [
+        "2132792789666603242"
+      ],
+      "site": "store",
+      "src_handle": "@BDP_yumemita",
+      "time": "12:00",
+      "title": "ソウルでのリリースイベント情報",
+      "title_ko": "서울에서의 출시 이벤트 정보",
+      "title_raw": "ソウルでのリリースイベント情報",
+      "title_slug": "ソウルでのリリースイベント情報",
+      "tweet_url": "https://x.com/i/status/2132792789666603242",
+      "url": "https://bushiroad-music.com/topics/24381/"
+    },
+    {
+      "anchor_a": "24338",
+      "anchor_b": "it’sourchoice",
+      "archived_at": "2026-12-17T10:00:15Z",
+      "body_for_llm": "＼明日受付開始📢／ 🛸夢限大みゅーたいぷ 2nd Album 「It’s our choice」🛸 ⏰ (水) 〜 インターネットサイン会 受付📝 ⏰ (水) 〜 1on1 オンライントークイベント 受付🗣 この機会をお見逃しなく✨ #バンドリ #ゆめみた",
+      "body_ko": "＼내일 접수 시작📢／\n\n🛸무겐다이 뮤타입 2nd Album\n「It’s our choice」🛸\n\n⏰12/16(水) 18:00〜\n인터넷 사인회 접수📝\nhttps://bushiroad-music.com/topics/24338/\n\n⏰12/16(水) 19:00〜\n1on1 온라인 토크 이벤트 접수🗣\nhttps://bushiroad-music.com/topics/24341/\n\n이 기회를 놓치지 마세요✨\n\n#뱅드림 #유메미타",
+      "body_raw": "＼明日受付開始📢／\n\n🛸夢限大みゅーたいぷ 2nd Album\n「It’s our choice」🛸\n\n⏰12/16(水) 18:00〜\nインターネットサイン会 受付📝\nhttps://bushiroad-music.com/topics/24338/\n\n⏰12/16(水) 19:00〜\n1on1 オンライントークイベント 受付🗣\nhttps://bushiroad-music.com/topics/24341/\n\nこの機会をお見逃しなく✨\n\n#バンドリ #ゆめみた",
+      "categories": [
+        "event"
+      ],
+      "category": "etc",
+      "date": "2026-12-16",
+      "deadline": false,
+      "expires_at": "2026-12-16T15:00:00Z",
+      "first_seen": "2026-12-14T09:00:03Z",
+      "id": "2132400202145493039",
+      "last_updated": "2026-12-15T10:31:28Z",
+      "participants": null,
+      "seen_ids": [
+        "2132400202145493039",
+        "2132785236316717451"
+      ],
+      "site": "store",
+      "src_handle": "@BDP_yumemita",
+      "time": "18:00",
+      "title": "明日受付開始！2nd Album『It’s our choice』サイン会＆トークイベント",
+      "title_ko": "내일 접수 시작! 2nd Album ‘It’s our choice’ 사인회 및 1on1 온라인 토크 이벤트",
+      "title_raw": "夢限大みゅーたいぷ 2nd Album 「It’s our choice」",
+      "title_slug": "夢限大みゅーたいぷ2ndalbumitsourc",
+      "tweet_url": "https://x.com/i/status/2132785236316717451",
+      "url": "https://bushiroad-music.com/topics/24338/"
+    },
+    {
+      "anchor_a": "24341",
+      "anchor_b": "it’sourchoice",
+      "archived_at": "2026-12-17T10:00:15Z",
+      "body_for_llm": "＼イベント情報②🎉／ 夢限大みゅーたいぷ 2nd Album 「It’s our choice」リリース記念 1on1 オンライントークイベント開催🗣 ⏰受付期間: (水) 〜 ※先着順・上限数に達し次第終了 🔗詳細はこちら お楽しみに✨ #バンドリ #ゆめみた",
+      "body_ko": "＼이벤트 정보②🎉／\n\n무겐다이 뮤타입 2nd Album\n「It’s our choice」 릴리스 기념\n1on1 온라인 토크 이벤트 개최🗣\n\n⏰접수 기간:\n12월 16일(수) 19:00~\n※선착순·정원에 도달하는 즉시 종료\n\n🔗자세한 내용은 여기\nhttps://bushiroad-music.com/topics/24341/\n\n기대해 주세요✨\n\n#뱅드림 #유메미타",
+      "body_raw": "＼イベント情報②🎉／\n\n夢限大みゅーたいぷ 2nd Album\n「It’s our choice」リリース記念\n1on1 オンライントークイベント開催🗣\n\n⏰受付期間:\n12月16日(水) 19:00〜\n※先着順・上限数に達し次第終了\n\n🔗詳細はこちら\nhttps://bushiroad-music.com/topics/24341/\n\nお楽しみに✨\n\n#バンドリ #ゆめみた",
+      "categories": [
+        "event"
+      ],
+      "category": "release",
+      "date": "2026-12-16",
+      "deadline": false,
+      "expires_at": "2026-12-16T15:00:00Z",
+      "first_seen": "2026-12-14T09:01:03Z",
+      "id": "2132400451689521544",
+      "last_updated": "2026-12-14T09:01:03Z",
+      "participants": null,
+      "seen_ids": [
+        "2132400451689521544"
+      ],
+      "site": "store",
+      "src_handle": "@BDP_yumemita",
+      "time": "19:00",
+      "title": "2nd Album 「It’s our choice」リリース記念 1on1 オンライントークイベント開催",
+      "title_ko": "2nd Album 「It’s our choice」발매 기념 1on1 온라인 토크 이벤트 개최",
+      "title_raw": "「It’s our choice」リリース記念",
+      "title_slug": "itsourchoiceリリース記念",
+      "tweet_url": "https://x.com/i/status/2132400451689521544",
+      "url": "https://bushiroad-music.com/topics/24341/"
+    },
+    {
+      "anchor_a": null,
+      "anchor_b": "バンドリ！ゆめ∞みた",
+      "archived_at": "2026-12-17T10:00:15Z",
+      "body_for_llm": "@bang_dream_info: ＼🎊ジャケット公開🎊／ (水)発売 TVアニメ「バンドリ！ ゆめ∞みた」Blu-ray 下巻のジャケットデザインを公開🎉 💿収録内容の詳細はこちら bang-dream.com/discographies/… 収録内容も更新しておりますので、 ぜひチェックしてください✨ #アニメゆめみた #バンドリ pic.x.com/oXYNbGt76t",
+      "body_ko": "@bang_dream_info: ＼🎊자켓 공개🎊／\n\n12/16(수) 발매\nTV 애니메이션 「뱅드림! 꿈∞미타」 Blu-ray\n\n하권 자켓 디자인을 공개🎉\n\n💿수록 내용 상세는 여기\nbang-dream.com/discographies/…\n\n수록 내용도 업데이트 되었으니,\n꼭 확인해 주세요✨\n\n#애니꿈미타 #뱅드림 pic.x.com/oXYNbGt76t",
+      "body_raw": "@bang_dream_info: ＼🎊ジャケット公開🎊／\n\n12/16(水)発売\nTVアニメ「バンドリ！ ゆめ∞みた」Blu-ray\n\n下巻のジャケットデザインを公開🎉\n\n💿収録内容の詳細はこちら\nbang-dream.com/discographies/…\n\n収録内容も更新しておりますので、\nぜひチェックしてください✨\n\n#アニメゆめみた #バンドリ pic.x.com/oXYNbGt76t",
+      "categories": [
+        "etc"
+      ],
+      "category": "release",
+      "date": "2026-12-16",
+      "deadline": false,
+      "expires_at": "2026-12-16T15:00:00Z",
+      "first_seen": "2026-09-10T15:00:53Z",
+      "id": "2098059091252047961",
+      "last_updated": "2026-10-23T07:26:56Z",
+      "seen_ids": [
+        "2098059091252047961"
+      ],
+      "site": "x",
+      "src_handle": "RT @bang_dream_info",
+      "time": null,
+      "title": "バンドリ！ ゆめ∞みた Blu-ray 下巻 ジャケット公開",
+      "title_ko": "뱅드림! 유메∞미타 Blu-ray 하권 재킷 공개",
+      "title_raw": "12/16(水)発売",
+      "title_slug": "水発売",
+      "tweet_url": "https://x.com/i/status/2098059091252047961",
+      "url": null
+    },
+    {
+      "anchor_a": "2362",
+      "anchor_b": "バンドリ！ゆめ∞みた",
+      "archived_at": "2026-12-17T10:00:15Z",
+      "body_for_llm": "＼特典デザイン公開📢／ (水)発売 🛸TVアニメ「バンドリ！ ゆめ∞みた」 Blu-ray 上下巻🛸 法人別特典画像を公開🎉 💿詳細はこちら 同時購入キャンペーンも開催中✨ #バンドリ #ゆめみた",
+      "body_ko": "＼특전 디자인 공개📢／\n\n12/16(수) 발매\n🛸TV 애니메이션 「뱅드림! ゆめ∞みた」\n　Blu-ray 상·하권🛸\n\n법인별 특전 이미지 공개🎉\n\n💿상세 내용은 여기\nhttps://bang-dream.com/news/2362/\n\n동시 구매 캠페인도 진행 중✨\n\n#뱅드림 #ゆめみた",
+      "body_raw": "＼特典デザイン公開📢／\n\n12/16(水)発売\n🛸TVアニメ「バンドリ！ ゆめ∞みた」\n　Blu-ray 上下巻🛸\n\n法人別特典画像を公開🎉\n\n💿詳細はこちら\nhttps://bang-dream.com/news/2362/\n\n同時購入キャンペーンも開催中✨\n\n#バンドリ #ゆめみた",
+      "categories": [
+        "goods"
+      ],
+      "category": "release",
+      "date": "2026-12-16",
+      "deadline": false,
+      "expires_at": "2026-12-16T15:00:00Z",
+      "first_seen": "2026-09-10T15:00:59Z",
+      "id": "2098059265680515490",
+      "last_updated": "2026-10-23T07:26:56Z",
+      "seen_ids": [
+        "2098059265680515490",
+        "2103449856023093558",
+        "2104858735046799538"
+      ],
+      "site": "web",
+      "src_handle": "@BDP_yumemita",
+      "time": null,
+      "title": "12/16(水)発売",
+      "title_ko": "뱅드림! 유메∞미타 Blu-ray 발매 및 15초 CM 공개",
+      "title_raw": "12/16(水)発売",
+      "title_slug": "水発売",
+      "tweet_url": "https://x.com/i/status/2104858735046799538",
+      "url": "https://bang-dream.com/news/2362/"
     }
   ]
 }
