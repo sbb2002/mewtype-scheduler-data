@@ -5724,6 +5724,28 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c30343f18a",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HZviOOkbMAIEnPW.jpg"
+        ],
+        "raw": "📺️12月26日(土)20:00より生配信✌️\n「~BanG Dream! Our Notes~ だんらんTV！」\n\n年末年始のキャンペーン情報など、アワーノーツの新情報をYouTube Live・X Liveにてお届けいたします！お楽しみに✨\n\n【MC】\n橘 めいさん、遠野 ひかるさん\n\n【ゲスト】\n立石 凛さん、渡瀬 結月さん、峰月 律さん、薬師寺 李有さん、涼泉 桜花さん\n\n▼YouTube Live\nhttps://youtube.com/live/6TjIh-Ldc58\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2133562476294000940"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 앱 외부에서 유튜브 라이브 스트리밍으로 진행되는 행사이므로 outside이다. (근거: 「📺️12月26日(土)20:00より生配信✌️」 「「~BanG Dream! Our Notes~ だんらんTV！」」 「年末年始のキャンペーン情報など、アワーノーツの新情報をYouTube Live・」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 added)",
+      "ts": "2026-12-17T14:12:50Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
