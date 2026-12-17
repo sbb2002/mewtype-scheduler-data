@@ -205,3 +205,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-17T14:14:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물은 12/17 23:30에 진행될 잡담 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-17T14:14:10Z", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물에 방송 취소나 일정 변경에 대한 언급이 없고 썸네일 일러스트와 해시태그만 포함되어 있어 방송 일정과 관련된 내용이 아니라 판단했습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-17T14:14:10Z", "via": "ingest", "who": "yuno"}
+{"detail": "gap-fill(자기 답글) · 2133565973353689342 · +1분 · mode: added · 원글 함께", "flow": "tweet", "result": "ok", "ts": "2026-12-17T14:14:10Z", "tweet_id": "2133565973353689342", "via": "ingest", "who": "yuno"}
