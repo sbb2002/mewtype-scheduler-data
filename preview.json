@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-17T14:02:00Z",
+  "generated_at": "2026-12-17T14:14:10Z",
   "items": [
     {
       "actual_start": null,
@@ -184,15 +184,15 @@
       "first_seen": "2026-12-17T11:01:12Z",
       "host": null,
       "id": "pv_9e1d2ba2",
-      "info_at": "2026-12-17T11:01:12Z",
-      "info_source": "x-relay",
+      "info_at": "2026-12-17T14:12:21Z",
+      "info_source": "personal",
       "is_premiere": false,
       "kind": "game",
-      "last_updated": "2026-12-17T14:02:00Z",
+      "last_updated": "2026-12-17T14:14:10Z",
       "membership": false,
       "needs_tl": false,
       "platform": null,
-      "scheduled_start": "2026-12-17T14:00:00Z",
+      "scheduled_start": "2026-12-17T14:30:00Z",
       "search_checked": true,
       "source": "x-relay",
       "src_url": "https://x.com/i/status/2133517574990172392",
