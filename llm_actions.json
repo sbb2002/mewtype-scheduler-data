@@ -5746,6 +5746,61 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ad645fcf30",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/17 23:30～ 雑談\n\nバイオ7をクリアしたので本日はまったり雑談ですよ\n\nかわいいユノちゃんの話でもしましょう",
+        "tag": "p#https://x.com/#1tweet-2133565969167769768"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "날짜와 시각이 명시된 \"配信のおしらせ\" 로 앞으로 진행될 방송을 알리는 예고이기 때문입니다. (근거: 「12/17 23:30～」)",
+      "summary": "본인 예고로 등록 — 23:30 JST · 〈配信のおしらせ〉\n12/17 23:30～ 雑談\n\nバイオ7をクリアしたので本",
+      "ts": "2026-12-17T14:14:10Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "yuno",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-17T17:00:00Z",
+            "first_seen": "2026-12-17T11:01:12Z",
+            "host": null,
+            "id": "pv_9e1d2ba2",
+            "info_at": "2026-12-17T11:01:12Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "game",
+            "last_updated": "2026-12-17T14:02:00Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-17T14:00:00Z",
+            "search_checked": true,
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2133517574990172392",
+            "state": "announced",
+            "state_since": "2026-12-17T11:01:12Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
