@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-17T14:32:28Z",
+  "generated_at": "2026-12-17T14:35:06Z",
   "items": [
     {
       "actual_start": null,
@@ -97,7 +97,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-17T14:32:28Z",
+      "last_updated": "2026-12-17T14:35:06Z",
       "membership": false,
       "needs_tl": true,
       "platform": null,
@@ -105,7 +105,7 @@
       "source": "api",
       "state": "watching",
       "state_since": "2026-12-17T14:32:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/4EKAOjHENAw/maxresdefault.jpg?v=6b23f278",
+      "thumbnail": "https://i.ytimg.com/vi/4EKAOjHENAw/maxresdefault.jpg?v=6b23f27a",
       "time_tbd": false,
       "title": "【こんにちは】こんばんはだろうが【 #千石ユノ / #バンドリ 】",
       "title_ko": null,
@@ -130,7 +130,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": "collab",
-      "last_updated": "2026-12-17T14:32:28Z",
+      "last_updated": "2026-12-17T14:35:06Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T12:00:00Z",
@@ -161,7 +161,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-17T14:32:28Z",
+      "last_updated": "2026-12-17T14:35:06Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -191,7 +191,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-17T14:32:28Z",
+      "last_updated": "2026-12-17T14:35:06Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
