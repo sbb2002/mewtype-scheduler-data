@@ -436,7 +436,7 @@
       },
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-19T14:12:21Z",
+        "expires_at": "2026-12-19T14:12:22Z",
         "handle": "yuno_yumemita",
         "id": "2133565969167769768",
         "media": [
@@ -449,6 +449,20 @@
         "text": "〈配信のおしらせ〉\n12/17 23:30〜 雑談\n\nバイオ7をクリアしたので本日はまったり雑談ですよ\n\nかわいいユノちゃんの話でもしましょう",
         "text_ko": "〈방송 안내〉\n12/17 23:30〜 잡담\n\n바이오7을 클리어했으니 오늘은 편하게 잡담이에요\n\n귀여운 유노짱 이야기도 할까요",
         "url": "https://x.com/i/status/2133565969167769768"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-19T14:12:22Z",
+        "handle": "yuno_yumemita",
+        "id": "2133565973353689342",
+        "media": [],
+        "posted_at": "2026-12-17T14:12:22Z",
+        "quote": null,
+        "received_at": "2026-12-17T14:14:10Z",
+        "reply_to_id": "2133565969167769768",
+        "text": "サムネイルイラスト : 濁り茶様 #kattebiki",
+        "text_ko": "썸네일 일러스트 : 도쿠리차님 #kattebiki",
+        "url": "https://x.com/i/status/2133565973353689342"
       }
     ]
   }
