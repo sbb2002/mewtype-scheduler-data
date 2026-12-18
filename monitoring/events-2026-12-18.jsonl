@@ -114,3 +114,4 @@
 {"detail": "mode: updated", "flow": "notice", "notice_id": "2133759174135644309", "result": "ok", "ts": "2026-12-18T03:02:02Z", "via": "ingest", "who": ""}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:02:32Z", "who": "藤都子"}
 {"detail": "banner mode: notice · 소식 updated", "flow": "notice", "result": "ok", "ts": "2026-12-18T03:02:02Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:02:37Z", "who": "バンドリ！アワーノーツ"}
