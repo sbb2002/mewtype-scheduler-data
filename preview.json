@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T12:01:19Z",
+  "generated_at": "2026-12-18T12:01:39Z",
   "items": [
     {
       "actual_start": "2026-12-18T11:01:07Z",
@@ -123,7 +123,7 @@
         "nonoka",
         "miyako"
       ],
-      "concurrent_viewers": 250,
+      "concurrent_viewers": 307,
       "expires_at": "2026-12-18T15:00:00Z",
       "first_seen": "2026-12-18T00:01:02Z",
       "host": null,
@@ -132,7 +132,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "collab",
-      "last_updated": "2026-12-18T12:01:19Z",
+      "last_updated": "2026-12-18T12:01:39Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T12:00:00Z",
