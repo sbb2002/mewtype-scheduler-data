@@ -302,3 +302,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T11:42:32Z", "tweet_id": "2133890634826285263", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T11:42:52Z", "who": "宮永ののか🐰🩹"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T11:43:02Z", "tweet_id": "2133890763503317325", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 애니사마 후쿠오카 행사 참여 안내이며, 개인 방송 일정과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T11:43:02Z", "via": "ingest", "who": "miyako"}
