@@ -254,3 +254,4 @@
 {"detail": "mode: recap", "flow": "notice", "notice_id": "2133853527030259984", "result": "ok", "ts": "2026-12-18T09:15:04Z", "via": "ingest", "who": ""}
 {"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-18T09:15:04Z", "via": "ingest", "who": ""}
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T09:15:22Z", "who": "夢限大みゅーたいぷ"}
+{"detail": "banner mode: added · 이벤트 「Hangry 野心 Session!!」(2026-12-19 15:00 ~ 종료?) 새 배너 → added · 가챠 단독 배너 「限界を穿つAMBITIOUS ROCKガチャ」 → 이벤트 「Hangry 野心 Session!!」 밑으로", "flow": "notice", "result": "ok", "ts": "2026-12-18T09:16:03Z", "via": "ingest", "who": "bang_dream_on"}
