@@ -185,3 +185,5 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T05:33:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T05:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T05:47:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-18T05:50:00Z", "who": "5m8Ew7NR6Js"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_d9a56216", "result": "ok", "title": "【開封】#パルワールドカードゲーム トライアルデッキを開封！【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-18T05:50:00Z", "video_id": "5m8Ew7NR6Js", "who": "yuno"}
