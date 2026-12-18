@@ -140,3 +140,4 @@
 {"detail": "broadcast-change none · 게시물은 ANISAMA FUKUOKA 2027 행사 참여 안내이며 방송 일정 취소나 변경과 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:55:19Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:55:34Z", "who": "千石ユノ"}
 {"detail": "mode: none · 공식 글 아님 · 리트윗: 폰 원문이 @anisama 의 글", "flow": "relay", "result": "ok", "ts": "2026-12-18T03:55:52Z", "via": "ingest", "who": ""}
+{"detail": "무시(반영 대상 아님) · 공식 글 아님 · 리트윗: 폰 원문이 @anisama 의 글", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:55:54Z", "who": "夢限大みゅーたいぷ"}
