@@ -101,3 +101,4 @@
 {"candidates": 77, "detail": "candidates=77 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-18T02:30:02Z", "who": ""}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_d9a56216", "result": "ok", "title": "【開封】#パルワールドカードゲーム トライアルデッキを開封！【 #千石ユノ / #バンドリ 】", "to_state": "upcoming", "ts": "2026-12-18T02:30:02Z", "video_id": "5m8Ew7NR6Js", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T02:32:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-18T02:35:00Z", "who": "EA-OSK6k5QE"}
