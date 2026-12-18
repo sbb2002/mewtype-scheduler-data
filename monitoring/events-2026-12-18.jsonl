@@ -236,3 +236,4 @@
 {"detail": "banner mode: none · 이벤트 「Hangry 野心 Session!!」 버림 — 시작 일자가 적혀 있지 않고 같은 이벤트 배너도 없음", "flow": "notice", "result": "ok", "ts": "2026-12-18T09:02:04Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T09:02:12Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T09:03:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "banner mode: added · 가챠 「限界を穿つAMBITIOUS ROCKガチャ」(2026-12-19 15:00 ~ 2026-12-29 14:59) 붙을 이벤트 없음 → 가챠 단독 배너 → added", "flow": "notice", "result": "ok", "ts": "2026-12-18T09:06:04Z", "via": "ingest", "who": "bang_dream_on"}
