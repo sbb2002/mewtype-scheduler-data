@@ -38,7 +38,29 @@
       ],
       "start_at": "2026-12-09T06:00:00Z",
       "start_time_tbd": null
+    },
+    {
+      "end_at": "2026-12-29T05:59:00Z",
+      "first_seen": "2026-12-18T09:06:04Z",
+      "gacha_only": true,
+      "gachas": [],
+      "hold": null,
+      "id": "bn_6a868d81",
+      "image_urls": [
+        "https://pbs.twimg.com/media/HZzhJLdbYAA4da9.jpg"
+      ],
+      "last_updated": "2026-12-18T09:06:04Z",
+      "match_keys": [
+        "限界を穿つambitiousrockガチャ"
+      ],
+      "name_ja": "限界を穿つAMBITIOUS ROCKガチャ",
+      "name_ko": "한계를 뚫는 AMBITIOUS ROCK 가챠",
+      "src_ids": [
+        "2133851260893991267"
+      ],
+      "start_at": "2026-12-19T06:00:00Z",
+      "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-12-17T03:10:53Z"
+  "generated_at": "2026-12-18T09:06:04Z"
 }
