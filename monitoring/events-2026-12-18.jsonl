@@ -124,3 +124,4 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:16:05Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T03:18:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:21:32Z", "tweet_id": "2133764554106794369", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 ANISAMA FUKU오카 행사 참여 알림이며, 방송 목록에 있는 pv_400e417e와 pv_30fc42dc와는 내용이 전혀 관련 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:21:32Z", "via": "ingest", "who": "arale"}
