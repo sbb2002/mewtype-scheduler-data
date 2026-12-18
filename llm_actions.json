@@ -6637,6 +6637,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c7ced12b02",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "4Kみねつきりつ",
+        "tag": "p#https://x.com/#1tweet-2133903660715483286"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 일정 취소나 변경을 알리는 표현이 없고, 단순히 내용만 적힌 글이므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-18T14:17:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
