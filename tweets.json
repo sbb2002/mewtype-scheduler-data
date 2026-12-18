@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:33:54Z",
+  "generated_at": "2026-12-18T13:45:13Z",
   "tweets": {
     "arale": [
       {
@@ -235,6 +235,28 @@
         "text": "はじまる🐢💨",
         "text_ko": "시작🐢💨",
         "url": "https://x.com/i/status/2133895171817582600"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-20T13:45:08Z",
+        "handle": "miyako_yumemita",
+        "id": "2133921507818787021",
+        "media": [
+          "https://pbs.twimg.com/media/HZ01wh1bMAEBv74.jpg"
+        ],
+        "posted_at": "2026-12-18T13:45:08Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HZYCzDHbYAAIMs1.jpg"
+          ],
+          "text": "🦊コラボ配信よてい🐰\n\n12/18(金)21:00~\nあられののかみやこコラボ配信❣\n二年ぶりにウミガメのスープをやるぞ🐢💨\n\n🔗https://youtube.com/live/9HqaHJdo3MY?feature=share\n＃みるみやこ",
+          "text_ko": "🦊콜라보 방송 예정🐰\n\n12/18(金)21:00~\n아라레·노노카·미야코 콜라보 방송❣\n2년 만에 바다거북 수프를 할 거야🐢💨\n\n🔗https://youtube.com/live/9HqaHJdo3MY?feature=share\n＃みるみやこ"
+        },
+        "received_at": "2026-12-18T13:45:13Z",
+        "reply_to_id": null,
+        "text": "#ゆめみたのウミガメのスープ\nありゃとうございました❣\n\n🔗https://www.youtube.com/watch?v=9HqaHJdo3MY\nひさしぶりのこら〜ぼでした🦊🐰🐶\n🐢🐢🐢💨💨💨\n\nゆめみたハウスでおきる数々の事件……\nきみはその謎が解けたか❕",
+        "text_ko": "감사했습니다❣\n🔗https://www.youtube.com/watch?v=9HqaHJdo3MY\n오랜만에 코라~보였어요🦊🐰🐶\n🐢🐢🐢💨💨💨\n유메미타 하우스에서 일어나는 수많은 사건……\n너는 그 수수께끼를 풀었니❕",
+        "url": "https://x.com/i/status/2133921507818787021"
       }
     ],
     "nonoka": [
