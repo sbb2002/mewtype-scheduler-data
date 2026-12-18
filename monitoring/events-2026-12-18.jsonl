@@ -333,3 +333,4 @@
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_ef69ce45", "result": "ok", "title": "【開封と雑談】 #パルワールドカードゲーム 本日発売果てなき飛翔 トライアルデッキ開封！【峰月律/ゆめみた】", "to_state": "out", "ts": "2026-12-18T12:35:00Z", "video_id": "ZanRZkwy1WQ", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T12:38:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T12:49:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T12:53:03Z", "via": "ingest", "who": "gap-check"}
