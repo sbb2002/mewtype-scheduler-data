@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:02:05Z",
+  "generated_at": "2026-12-18T03:15:50Z",
   "tweets": {
     "arale": [
       {
@@ -129,6 +129,20 @@
         "text": "仲町あられ、寝ます\nおやすみなさい…🌃",
         "text_ko": "나카마치 아라레, 잘게\n잘 자요…🌃",
         "url": "https://x.com/i/status/2133582952093348057"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-20T03:15:46Z",
+        "handle": "arale_yumemita",
+        "id": "2133763121269612951",
+        "media": [],
+        "posted_at": "2026-12-18T03:15:46Z",
+        "quote": null,
+        "received_at": "2026-12-18T03:15:50Z",
+        "reply_to_id": null,
+        "text": "こんにちは☀️ﾁﾊｯ\n昨日は早め睡眠で長めに寝れた…✨️\nけど、また深夜に夢でうなされて起きた……\nRESONEXT緊張してるのかな……！！",
+        "text_ko": "안녕☀️치하\n어제는 일찍 자서 오래 잤어…✨️\n근데 또 새벽에 꿈에 시달려서 일어났어……\nRESONEXT 긴장하고 있는 걸까……！！",
+        "url": "https://x.com/i/status/2133763121269612951"
       }
     ],
     "miyako": [
