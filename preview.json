@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T11:01:25Z",
+  "generated_at": "2026-12-18T11:30:20Z",
   "items": [
     {
       "actual_start": "2026-12-18T11:01:07Z",
@@ -132,21 +132,22 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "collab",
-      "last_updated": "2026-12-18T11:01:20Z",
+      "last_updated": "2026-12-18T11:30:20Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T12:00:00Z",
       "source": "x-relay",
       "src_url": "https://x.com/i/status/2133713868065006007",
-      "state": "upcoming",
-      "state_since": "2026-12-18T00:01:02Z",
+      "state": "watching",
+      "state_since": "2026-12-18T11:30:20Z",
       "thumbnail": "https://i.ytimg.com/vi/9HqaHJdo3MY/maxresdefault.jpg?v=6b1c9bf0",
       "time_tbd": false,
       "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】",
       "title_ko": "【🐢우미가메의 스프】 수평 사고를 단련해라🔥#유메미타의 우미가메의 스프 【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=9HqaHJdo3MY",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-      "video_id": "9HqaHJdo3MY"
+      "video_id": "9HqaHJdo3MY",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
