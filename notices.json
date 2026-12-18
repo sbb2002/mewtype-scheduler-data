@@ -67,11 +67,11 @@
       "url": "https://bang-dream.com/events/nakamachiarale_live2026/"
     },
     {
-      "anchor_a": null,
-      "anchor_b": null,
-      "body_for_llm": "※ (金) までにログインして、プレゼントボックスよりお受け取りください。",
-      "body_ko": "※12월 25일(금) 23:59까지 로그인해서 선물함에서 받아 주세요.",
-      "body_raw": "※12月25日(金)23:59までにログインして、プレゼントボックスよりお受け取りください。",
+      "anchor_a": "millsage_1st",
+      "anchor_b": "極夜",
+      "body_for_llm": "📢 (金)より開催！ millsage LIVE 001「極夜」 本ライブ開催時にはログインした方全員に「スター×50」と、#アワーノーツ のプロフィールカードで使用できる「ライブロゴステッカー」をプレゼント✨ またライブ会場にお越しくださった方限定で、特別仕様のライブロゴステッカーがGET出来るシリアルコードの配布も決定💫 ▼ライブ詳細 ※詳細はお知らせをご確認ください。 #バンドリ",
+      "body_ko": "📢12월 25일(금)부터 개최!\nmillsage LIVE 001「극야」\n\n본 라이브 개최 시 로그인한 모든 분께 “스타×50”와 #아워노츠 프로필 카드에 사용할 수 있는 “라이브 로고 스티커”를 선물✨\n\n또한 라이브 현장에 오신 분 한정으로, 특별 디자인 라이브 로고 스티커를 받을 수 있는 시리얼 코드 배포도 결정💫\n\n▼라이브 상세\nhttps://bang-dream.com/events/millsage_1st/\n\n※상세는 공지를 확인해주세요.\n#뱅드림",
+      "body_raw": "📢12月25日(金)より開催！\nmillsage LIVE 001「極夜」\n\n本ライブ開催時にはログインした方全員に「スター×50」と、#アワーノーツ のプロフィールカードで使用できる「ライブロゴステッカー」をプレゼント✨\n\nまたライブ会場にお越しくださった方限定で、特別仕様のライブロゴステッカーがGET出来るシリアルコードの配布も決定💫\n\n▼ライブ詳細\nhttps://bang-dream.com/events/millsage_1st/\n\n※詳細はお知らせをご確認ください。\n#バンドリ",
       "categories": [
         "game"
       ],
@@ -81,20 +81,21 @@
       "expires_at": "2026-12-25T15:00:00Z",
       "first_seen": "2026-12-10T09:05:24Z",
       "id": "2130950935723802774",
-      "last_updated": "2026-12-10T09:05:24Z",
+      "last_updated": "2026-12-18T03:02:02Z",
       "participants": null,
       "seen_ids": [
-        "2130950935723802774"
+        "2130950935723802774",
+        "2133759174135644309"
       ],
-      "site": "x",
-      "src_handle": "@BDP_yumemita",
+      "site": "web",
+      "src_handle": "@bang_dream_on",
       "time": "23:59",
-      "title": "金曜日までにログインしてプレゼントを受け取ろう",
-      "title_ko": "금요일까지 로그인하고 선물함에서 받으세요",
-      "title_raw": "12月25日(金)23:59までにログインして、プレゼントボックスよりお受け取りください",
-      "title_slug": "金までにログインしてプレゼントボックスよりお受け",
-      "tweet_url": "https://x.com/i/status/2130950935723802774",
-      "url": null
+      "title": "millsage LIVE 001「極夜」開催",
+      "title_ko": "millsage LIVE 001「극야」 개최",
+      "title_raw": "millsage LIVE 001「極夜」",
+      "title_slug": "millsagelive001極夜",
+      "tweet_url": "https://x.com/i/status/2133759174135644309",
+      "url": "https://bang-dream.com/events/millsage_1st/"
     },
     {
       "anchor_a": "6TjIh-Ldc58",
