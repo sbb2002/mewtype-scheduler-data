@@ -115,3 +115,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:02:32Z", "who": "藤都子"}
 {"detail": "banner mode: notice · 소식 updated", "flow": "notice", "result": "ok", "ts": "2026-12-18T03:02:02Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:02:37Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T03:07:02Z", "via": "ingest", "who": "gap-check"}
