@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:02:06Z",
+  "generated_at": "2026-12-18T04:30:54Z",
   "tweets": {
     "arale": [
       {
@@ -562,6 +562,22 @@
         "text": "あああ😭😭😭😭😭😭😭😭",
         "text_ko": "아아아😭😭😭😭😭😭😭😭",
         "url": "https://x.com/i/status/2133773661475922141"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-20T04:29:24Z",
+        "handle": "yuno_yumemita",
+        "id": "2133781653973819532",
+        "media": [
+          "https://pbs.twimg.com/media/HZy3GvJbcAAxKWR.jpg"
+        ],
+        "posted_at": "2026-12-18T04:29:24Z",
+        "quote": null,
+        "received_at": "2026-12-18T04:30:54Z",
+        "reply_to_id": null,
+        "text": "〈配信のおしらせ〉\n12/18 13:30〜 #パルワールドカードゲーム 開封\n\n本日発売！\nトライアルデッキ2種を開封します！\n\n実は先行体験(？)で2度握ったことのあるデッキ！\nどんなキラキラカードと出会えるのか楽しみ🙌\n\nhttps://www.youtube.com/live/5m8Ew7NR6Js?si=d09Tp_OIKcNc--FM",
+        "text_ko": "〈방송 안내〉\n12/18 13:30〜 #파르월드카드게임 개봉\n\n오늘 발매!\n트라이얼 덱 2종을 개봉합니다!\n\n사실 사전 체험(?)으로 두 번 잡아본 적 있는 덱!\n어떤 반짝반짝 카드와 만날지 기대돼🙌\n\nhttps://www.youtube.com/live/5m8Ew7NR6Js?si=d09Tp_OIKcNc--FM",
+        "url": "https://x.com/i/status/2133781653973819532"
       }
     ]
   }
