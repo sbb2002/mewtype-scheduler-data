@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T03:02:05Z",
+  "generated_at": "2026-12-18T04:00:18Z",
   "items": [
     {
       "actual_start": null,
@@ -97,20 +97,21 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-18T02:55:00Z",
+      "last_updated": "2026-12-18T04:00:18Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T04:30:00Z",
       "source": "api",
-      "state": "upcoming",
-      "state_since": "2026-12-18T02:30:02Z",
+      "state": "watching",
+      "state_since": "2026-12-18T04:00:18Z",
       "thumbnail": "https://i.ytimg.com/vi/5m8Ew7NR6Js/maxresdefault.jpg?v=6b249a56",
       "time_tbd": false,
       "title": "【開封】#パルワールドカードゲーム トライアルデッキを開封！【 #千石ユノ / #バンドリ 】",
       "title_ko": "【개봉】#팔월드카드게임 트라이얼덱을 개봉!【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=5m8Ew7NR6Js",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
-      "video_id": "5m8Ew7NR6Js"
+      "video_id": "5m8Ew7NR6Js",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
