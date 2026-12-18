@@ -5799,6 +5799,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ba390b891b",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "＼出演決定🎉／\n\n3/13(土)・14(日)開催\n「ANISAMA FUKUOKA 2027」\n\n3/13(土) DAY1に\n夢限大みゅーたいぷの出演が決定🛸✨\n\n🎫チケットなどの詳細はこちら\nhttps://anisama.tv/2027/fukuoka/\n\n#アニサマ福岡\n#バンドリ #ゆめみた",
+        "raw": "ANISAMA FUKUOKA 2027\nDAY1の3/13(土)夢限大みゅーたいぷ出演させて頂きます！\nアニサマに出演することが夢の一つだったので、本当に嬉しいです……！\nゆめみたの音楽を全力で届けます！！\n\n #アニサマ福岡",
+        "tag": "p#https://x.com/#1tweet-2133771001112719599"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 ANISAMA FUKU오카 행사 참여에 대한 내용이며, 12/18 20:00에 예정된 개인 방송과는 관련이 없고 취소·변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-18T03:47:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
