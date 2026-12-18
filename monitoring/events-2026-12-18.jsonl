@@ -123,3 +123,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 개인의 컨디션과 감정에 대한 이야기일 뿐이며, 방송 일정 취소나 변경에 대한 언급이 없기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:15:50Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:16:05Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T03:18:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:21:32Z", "tweet_id": "2133764554106794369", "via": "ingest", "who": "arale"}
