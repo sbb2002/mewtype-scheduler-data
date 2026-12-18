@@ -210,3 +210,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T07:44:41Z", "tweet_id": "2133830776278192525", "via": "ingest", "who": "ritsu"}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_ef69ce45", "result": "ok", "title": "【開封と雑談】 #パルワールドカードゲーム 本日発売果てなき飛翔 トライアルデッキ開封！【峰月律/ゆめみた】", "to_state": "upcoming", "ts": "2026-12-18T07:44:41Z", "video_id": "ZanRZkwy1WQ", "who": "ritsu"}
 {"detail": "새 예고 재확인 12/18 20:00 · 2133788355574026296 · 트윗 판정: 변경 없음 (게시물은 12월 26일에 있을 이벤트를 알리는 내용이며, 12월 18일 20:00에 예정된 방송과는 관련이 )", "flow": "tweet", "result": "ok", "ts": "2026-12-18T07:44:41Z", "via": "ingest", "who": "ritsu"}
+{"detail": "새 예고 재확인 12/18 20:00 · 2133771001112719599 · 트윗 판정: 변경 없음 (게시물은 ANISAMA FUKUOKA 2027 행사 출연에 대한 내용이며, 방송 일정 변경이나 취소와 관련된)", "flow": "tweet", "result": "ok", "ts": "2026-12-18T07:44:41Z", "via": "ingest", "who": "ritsu"}
