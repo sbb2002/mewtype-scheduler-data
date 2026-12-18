@@ -5985,6 +5985,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_2d76bde88b",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "MyGO!!!!!のオリジナル楽曲『叶有灯』にMVを追加いたしました🧭\n\nぜひMVモードでプレイしてみてくださいね✨\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2133834659725488384"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 MV 모드를 통해 곡을 추가하고 플레이하도록 안내하고 있기 때문입니다. (근거: 「MyGO!!!!!のオリジナル楽曲『叶有灯』にMVを追加いたしました🧭」 「ぜひMVモードでプレイしてみてくださいね✨」) / 본문과 이미지에 인게임 이벤트나 가챠 정보가 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-12-18T08:00:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
