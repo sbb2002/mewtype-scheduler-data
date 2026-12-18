@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T00:10:01Z",
+  "generated_at": "2026-12-18T01:07:26Z",
   "items": [
     {
       "actual_start": null,
@@ -215,11 +215,11 @@
       "first_seen": "2026-12-18T00:01:02Z",
       "host": null,
       "id": "pv_cc8804e1",
-      "info_at": "2026-12-18T00:01:02Z",
-      "info_source": "x-relay",
+      "info_at": "2026-12-18T01:06:18Z",
+      "info_source": "personal",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-18T00:01:02Z",
+      "last_updated": "2026-12-18T01:07:26Z",
       "membership": false,
       "needs_tl": false,
       "platform": null,
