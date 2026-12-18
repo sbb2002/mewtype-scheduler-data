@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:55:00Z",
+  "generated_at": "2026-12-18T05:50:00Z",
   "items": [
     {
       "actual_end": "2026-12-11T12:56:53Z",
@@ -612,6 +612,41 @@
       "url": "https://www.youtube.com/watch?v=EA-OSK6k5QE",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "EA-OSK6k5QE"
+    },
+    {
+      "actual_end": "2026-12-18T05:17:39Z",
+      "actual_start": "2026-12-18T04:30:23Z",
+      "announced_start": "2026-12-18T04:30:00Z",
+      "api_start_seen": "2026-12-18T04:30:00Z",
+      "archived_at": "2026-12-18T05:50:00Z",
+      "assumed_live": false,
+      "channel_key": "yuno",
+      "collab_with": null,
+      "concurrent_viewers": 81,
+      "expires_at": "2026-12-18T07:30:00Z",
+      "first_seen": "2026-12-18T02:30:02Z",
+      "host": null,
+      "id": "pv_d9a56216",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-18T05:50:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-18T04:30:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2133781653973819532",
+      "state": "out",
+      "state_since": "2026-12-18T05:50:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/5m8Ew7NR6Js/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【開封】#パルワールドカードゲーム トライアルデッキを開封！【 #千石ユノ / #バンドリ 】",
+      "title_ko": "【개봉】#팔월드카드게임 트라이얼덱을 개봉!【 #센고쿠 유노 / #뱅드림 】",
+      "url": "https://www.youtube.com/watch?v=5m8Ew7NR6Js",
+      "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
+      "video_id": "5m8Ew7NR6Js",
+      "yt_tunein": true
     }
   ]
 }
