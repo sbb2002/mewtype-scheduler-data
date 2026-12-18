@@ -387,3 +387,5 @@
 {"detail": "broadcast-change none · 게시물은 12/20 21:00에 진행될 제4회 推し活グランプリ 방송을 알리는 안내이며, 기존에 제시된 방송 일정(pv_d30b0c79, pv_2602679a)을 취소하거나 변경한다는 내용이 없기 때문이다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T15:33:44Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T15:34:27Z", "who": "千石ユノ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T15:37:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-18T15:38:10Z", "who": "5m8Ew7NR6Js"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · 5m8Ew7NR6Js · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:5m8Ew7NR6Js", "result": "ok", "title": "【開封】#パルワールドカードゲーム トライアルデッキを開封！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-18T15:38:10Z", "video_id": "5m8Ew7NR6Js", "who": "yuno"}
