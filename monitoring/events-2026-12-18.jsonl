@@ -310,3 +310,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · 9HqaHJdo3MY · 예고 watching", "flow": "websub", "merge_key": "websub-notify:9HqaHJdo3MY", "result": "ok", "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】", "ts": "2026-12-18T12:00:33Z", "video_id": "9HqaHJdo3MY", "who": "miyako"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T12:00:35Z", "tweet_id": "2133895171817582600", "via": "ingest", "who": "miyako"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_400e417e", "result": "ok", "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】", "to_state": "live", "ts": "2026-12-18T12:00:35Z", "video_id": "9HqaHJdo3MY", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 12/18(금) 21:00에 진행될 콜라보 방송을 알리는 내용이며, 목록에 있는 12/19·12/22 방송과는 날짜·시간이 달라 취소·변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T12:00:35Z", "via": "ingest", "who": "miyako"}
