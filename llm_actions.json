@@ -5858,6 +5858,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1b61c8209f",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "あああ😭😭😭😭😭😭😭😭",
+        "tag": "p#https://x.com/#1tweet-2133773661475922141"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 일정 변경이나 취소를 나타내는 내용이 없고 단순히 감정 표현만 포함되어 있어 방송 일정에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-18T04:02:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
