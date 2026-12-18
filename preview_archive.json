@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:35:00Z",
+  "generated_at": "2026-12-18T13:50:00Z",
   "items": [
     {
       "actual_end": "2026-12-11T12:56:53Z",
@@ -681,6 +681,43 @@
       "url": "https://www.youtube.com/watch?v=ZanRZkwy1WQ",
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "ZanRZkwy1WQ",
+      "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-18T13:17:28Z",
+      "actual_start": "2026-12-18T12:00:28Z",
+      "api_start_seen": "2026-12-18T12:00:00Z",
+      "archived_at": "2026-12-18T13:50:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": [
+        "nonoka",
+        "miyako"
+      ],
+      "concurrent_viewers": 1180,
+      "expires_at": "2026-12-18T15:00:00Z",
+      "first_seen": "2026-12-18T00:01:02Z",
+      "host": null,
+      "id": "pv_400e417e",
+      "info_at": "2026-12-18T00:01:02Z",
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "collab",
+      "last_updated": "2026-12-18T13:50:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-18T12:00:00Z",
+      "source": "x-relay",
+      "src_url": "https://x.com/i/status/2133713868065006007",
+      "state": "out",
+      "state_since": "2026-12-18T13:50:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/9HqaHJdo3MY/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】",
+      "title_ko": "【🐢우미가메의 스프】 수평 사고를 단련해라🔥#유메미타의 우미가메의 스프 【유메미타/후지 미야코】",
+      "url": "https://www.youtube.com/watch?v=9HqaHJdo3MY",
+      "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
+      "video_id": "9HqaHJdo3MY",
       "yt_tunein": true
     }
   ]
