@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:00:35Z",
+  "generated_at": "2026-12-18T12:01:19Z",
   "tweets": {
     "arale": [
       {
@@ -143,6 +143,20 @@
         "text": "ぼくになる(途中)",
         "text_ko": "나가 되는 중 (途中)",
         "url": "https://x.com/i/status/2133851366871499200"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-20T12:01:15Z",
+        "handle": "arale_yumemita",
+        "id": "2133895364168310796",
+        "media": [],
+        "posted_at": "2026-12-18T12:01:15Z",
+        "quote": null,
+        "received_at": "2026-12-18T12:01:19Z",
+        "reply_to_id": null,
+        "text": "はじまったよ！！！！\n\n【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】 https://www.youtube.com/live/9HqaHJdo3MY?si=bk0IBMoMdw3p7-R8 @YouTubeより",
+        "text_ko": "시작했어!!!!\n\n【🐢바다거북 수프】 수평 사고를 길러라🔥#ゆめみたのウミガメのスープ 【유메미타/후지 미야코】 https://www.youtube.com/live/9HqaHJdo3MY?si=bk0IBMoMdw3p7-R8 @YouTube보다",
+        "url": "https://x.com/i/status/2133895364168310796"
       }
     ],
     "miyako": [
