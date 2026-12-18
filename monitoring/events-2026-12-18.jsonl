@@ -189,3 +189,4 @@
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_d9a56216", "result": "ok", "title": "【開封】#パルワールドカードゲーム トライアルデッキを開封！【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-18T05:50:00Z", "video_id": "5m8Ew7NR6Js", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T05:52:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-18T06:00:01Z", "who": "group"}
+{"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-18T06:00:42Z", "via": "ingest", "who": "bang_dream_on"}
