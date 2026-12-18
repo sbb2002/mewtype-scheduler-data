@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:45:13Z",
+  "generated_at": "2026-12-18T13:52:08Z",
   "tweets": {
     "arale": [
       {
@@ -269,6 +269,20 @@
         "text": "はーじまーるよー",
         "text_ko": "시작한다~",
         "url": "https://x.com/i/status/2133895452441690354"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-20T13:52:03Z",
+        "handle": "nonoka_yumemita",
+        "id": "2133923249033732190",
+        "media": [],
+        "posted_at": "2026-12-18T13:52:03Z",
+        "quote": null,
+        "received_at": "2026-12-18T13:52:08Z",
+        "reply_to_id": null,
+        "text": "#ゆめみたのウミガメのスープ\n\nたのしかったーー‼️‼️😍\nののちゃんかしこいです🎶\n\nまたあそんでください🎶",
+        "text_ko": "#ゆめ미타의우미가메스프\n재밌었어‼️‼️😍\n노노카 짱 똑똑해요🎶\n또 놀아 주세요🎶",
+        "url": "https://x.com/i/status/2133923249033732190"
       }
     ],
     "ritsu": [
