@@ -6118,6 +6118,58 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_094a74d95b",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HZzhsmBb0AE7XyL.jpg"
+        ],
+        "raw": "明日15:00より開催🎉\n「限界を穿つAMBITIOUS ROCKガチャ」\n\n新登場するSSRメンバー、梅里 ちえりを紹介✌️\n\nSSRメンバーには、リズムゲーム画面などで表示されるアニメーション演出がつきます💫\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2133851764051034296"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 가챠 이벤트와 신규 SSR 멤버 소개이므로 게임 앱 안에서 하는 일이다. (근거: 「明日15:00より開催🎉」 「「限界を穿つAMBITIOUS ROCKガチャ」」 「新登場するSSRメンバー、梅里 ちえりを紹介✌️」) / 본문에 명시된 가챠 이름을 추출했습니다.",
+      "summary": "행사 배너 갱신 — 限界を穿つAMBITIOUS ROCK",
+      "ts": "2026-12-18T09:08:04Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": "2026-12-29T05:59:00Z",
+              "first_seen": "2026-12-18T09:06:04Z",
+              "gacha_only": true,
+              "gachas": [],
+              "hold": null,
+              "id": "bn_6a868d81",
+              "image_urls": [
+                "https://pbs.twimg.com/media/HZzhJLdbYAA4da9.jpg"
+              ],
+              "last_updated": "2026-12-18T09:06:04Z",
+              "match_keys": [
+                "限界を穿つambitiousrockガチャ"
+              ],
+              "name_ja": "限界を穿つAMBITIOUS ROCKガチャ",
+              "name_ko": "한계를 뚫는 AMBITIOUS ROCK 가챠",
+              "src_ids": [
+                "2133851260893991267"
+              ],
+              "start_at": "2026-12-19T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_6a868d81",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
