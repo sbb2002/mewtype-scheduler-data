@@ -171,3 +171,4 @@
 {"detail": "새 예고 재확인 12/26 20:00 · 2133771001112719599 · 트윗 판정: 변경 없음 (게시물은 2027년 3월 13일 아니사마 후쿠오카 행사 참여에 대한 내용이며, 12/26에 예정된 방송과는 )", "flow": "tweet", "result": "ok", "ts": "2026-12-18T04:56:21Z", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물은 12월 26일 20:00 방송에 출연한다는 예고이며, 취소나 일정 변경을 알리는 내용이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T04:56:21Z", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T04:56:52Z", "who": "峰月律"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-18T05:00:00Z", "who": "5m8Ew7NR6Js"}
