@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:02:02Z",
+  "generated_at": "2026-12-18T03:11:34Z",
   "notices": [
     {
       "anchor_a": null,
@@ -377,6 +377,38 @@
       "title_slug": "夢限大みゅーたいぷ2ndalbumitsourc",
       "tweet_url": "https://x.com/i/status/2131313045351862445",
       "url": "https://bushiroad-music.com/topics/23518/"
+    },
+    {
+      "anchor_a": "fukuoka",
+      "anchor_b": "anisamafukuoka2027",
+      "body_for_llm": "＼出演決定🎉／ (土)・14(日)開催 「ANISAMA FUKUOKA 2027」 (土) DAY1に 夢限大みゅーたいぷの出演が決定🛸✨ 🎫チケットなどの詳細はこちら #アニサマ福岡 #バンドリ #ゆめみた",
+      "body_ko": "출연 확정🎉\n3/13(토)·14(일) 개최\n「ANISAMA FUKUOKA 2027」\n3/13(토) DAY1에\n무겐다이 뮤타입의 출연이 결정🛸✨\n🎫티켓 등 자세한 내용은 여기\nhttps://anisama.tv/2027/fukuoka/\n#アニサマ福岡\n#뱅드림 #유메미타",
+      "body_raw": "＼出演決定🎉／\n\n3/13(土)・14(日)開催\n「ANISAMA FUKUOKA 2027」\n\n3/13(土) DAY1に\n夢限大みゅーたいぷの出演が決定🛸✨\n\n🎫チケットなどの詳細はこちら\nhttps://anisama.tv/2027/fukuoka/\n\n#アニサマ福岡\n#バンドリ #ゆめみた",
+      "categories": [
+        "live"
+      ],
+      "category": "etc",
+      "date": "2027-03-13",
+      "deadline": false,
+      "expires_at": "2027-03-13T15:00:00Z",
+      "first_seen": "2026-12-18T03:11:34Z",
+      "id": "2133761673324618093",
+      "last_updated": "2026-12-18T03:11:34Z",
+      "live_date": "2027-03-13",
+      "live_name": "ANISAMA FUKUOKA 2027",
+      "participants": null,
+      "seen_ids": [
+        "2133761673324618093"
+      ],
+      "site": "web",
+      "src_handle": "@BDP_yumemita",
+      "time": null,
+      "title": "ANISAMA FUKUOKA 2027 DAY1に夢限大みゅーたいぷの出演が決定",
+      "title_ko": "ANISAMA FUKUOKA 2027 DAY1에 무겐다이 뮤타입 출연 확정",
+      "title_raw": "「ANISAMA FUKUOKA 2027」",
+      "title_slug": "anisamafukuoka2027",
+      "tweet_url": "https://x.com/i/status/2133761673324618093",
+      "url": "https://anisama.tv/2027/fukuoka/"
     },
     {
       "anchor_a": "miyako_atelier",
