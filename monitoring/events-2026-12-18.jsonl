@@ -260,3 +260,4 @@
 {"detail": "banner mode: updated · 이벤트 「Hangry 野心 Session!!」(2026-12-19 15:00 ~ 종료?) 기존 배너 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-18T09:18:04Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T09:18:16Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T09:22:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "live_info: 공연일 못 정함 — 「공연일 미정」 으로 올라감 · YMMTric COUNTER POINT", "flow": "notice", "result": "warn", "ts": "2026-12-18T09:30:41Z", "via": "ingest", "who": ""}
