@@ -6618,6 +6618,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_4bacd1a352",
+      "input": {
+        "channel_key": "arale",
+        "raw": "#ゆめみたのウミガメのスープ\nめちゃ楽しかった^ᴗ ·̫ ᴗ^✨️\n\n……壊れたギター、良い線いってると思ったのにな……………。そんな、簡単だったか………。\n\nまたやりたい！！！\nウミガメのスープ1回やると、しばらくハマっちゃうよね^- ·̫ -^",
+        "tag": "p#https://x.com/#1tweet-2133927678592069969"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 취소나 변경에 대한 언급이 없고, 단순히 활동 후기와 향후 방송 의지를 표현하고 있기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-18T14:09:42Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
