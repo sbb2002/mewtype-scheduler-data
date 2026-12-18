@@ -134,3 +134,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:47:25Z", "who": "峰月律"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T03:48:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T03:52:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: none · 공식 글 아님 · 리트윗: 폰 원문이 @anisama 의 글", "flow": "relay", "result": "ok", "ts": "2026-12-18T03:54:21Z", "via": "ingest", "who": ""}
