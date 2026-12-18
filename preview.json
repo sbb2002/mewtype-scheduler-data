@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T04:30:43Z",
+  "generated_at": "2026-12-18T04:30:54Z",
   "items": [
     {
       "actual_start": "2026-12-18T04:30:23Z",
@@ -88,7 +88,7 @@
       "assumed_live": false,
       "channel_key": "yuno",
       "collab_with": null,
-      "concurrent_viewers": 57,
+      "concurrent_viewers": 81,
       "expires_at": "2026-12-18T07:30:00Z",
       "first_seen": "2026-12-18T02:30:02Z",
       "host": null,
@@ -97,11 +97,12 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-18T04:30:43Z",
+      "last_updated": "2026-12-18T04:30:54Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T04:30:00Z",
       "source": "api",
+      "src_url": "https://x.com/i/status/2133781653973819532",
       "state": "live",
       "state_since": "2026-12-18T04:30:43Z",
       "thumbnail": "https://i.ytimg.com/vi/5m8Ew7NR6Js/maxresdefault.jpg?v=6b249a56",
