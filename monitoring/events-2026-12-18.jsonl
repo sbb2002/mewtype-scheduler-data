@@ -121,3 +121,4 @@
 {"detail": "공식 · 스케줄 아님(소식 등은 각 행 참고)", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:11:53Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:15:50Z", "tweet_id": "2133763121269612951", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물 내용이 개인의 컨디션과 감정에 대한 이야기일 뿐이며, 방송 일정 취소나 변경에 대한 언급이 없기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:15:50Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:16:05Z", "who": "仲町あられ"}
