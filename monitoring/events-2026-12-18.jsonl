@@ -299,3 +299,4 @@
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_400e417e", "result": "ok", "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】", "to_state": "watching", "ts": "2026-12-18T11:30:20Z", "video_id": "9HqaHJdo3MY", "who": "arale"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T11:32:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T11:37:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T11:42:32Z", "tweet_id": "2133890634826285263", "via": "ingest", "who": "nonoka"}
