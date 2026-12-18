@@ -44,3 +44,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-18T00:00:01Z", "who": "group"}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_400e417e", "result": "ok", "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】", "to_state": "upcoming", "ts": "2026-12-18T00:01:02Z", "video_id": "9HqaHJdo3MY", "who": "arale"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_cc8804e1", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-18T00:01:02Z", "video_id": null, "who": "yuno"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_bf0bc55d", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-18T00:01:02Z", "video_id": null, "who": "yuno"}
