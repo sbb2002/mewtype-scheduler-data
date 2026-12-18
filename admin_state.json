@@ -39,10 +39,10 @@
   ],
   "undo": {
     "action": "URL 확정 예고 miyako (9HqaHJdo3MY)",
-    "at": "2026-12-18T11:42:32Z",
+    "at": "2026-12-18T12:00:35Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "02cbc96e67a721a0295e6f49a8f8d0a11abc40dc",
+    "new_sha": "43c6e8f2cfc3e14ba00ef3b6ae500f4e48b5282b",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,7 +125,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-18T11:30:20Z",
+      "generated_at": "2026-12-18T11:42:32Z",
       "items": [
         {
           "actual_start": "2026-12-18T11:01:07Z",
@@ -178,7 +178,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "collab",
-          "last_updated": "2026-12-18T11:30:20Z",
+          "last_updated": "2026-12-18T11:42:32Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-18T12:00:00Z",
