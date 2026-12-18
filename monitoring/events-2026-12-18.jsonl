@@ -349,3 +349,4 @@
 {"detail": "url-schedule skip: 이미 끝난 방송 9HqaHJdo3MY", "flow": "tweet", "result": "ok", "ts": "2026-12-18T13:45:13Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 12/18(금) 21:00에 콜라보 방송을 예고하고 있으며, 목록에 있는 12/19·12/22 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T13:45:13Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T13:45:36Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T13:48:03Z", "via": "ingest", "who": "gap-check"}
