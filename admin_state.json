@@ -39,10 +39,10 @@
   ],
   "undo": {
     "action": "URL 확정 예고 miyako (9HqaHJdo3MY)",
-    "at": "2026-12-18T12:00:35Z",
+    "at": "2026-12-18T12:01:19Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "43c6e8f2cfc3e14ba00ef3b6ae500f4e48b5282b",
+    "new_sha": "7cebfd040de6b267c4210fceb8e8d4edbdb1ae72",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,7 +125,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-18T11:42:32Z",
+      "generated_at": "2026-12-18T12:00:35Z",
       "items": [
         {
           "actual_start": "2026-12-18T11:01:07Z",
@@ -161,7 +161,7 @@
           "yt_tunein": true
         },
         {
-          "actual_start": null,
+          "actual_start": "2026-12-18T12:00:28Z",
           "api_start_seen": "2026-12-18T12:00:00Z",
           "assumed_live": false,
           "channel_key": "arale",
@@ -169,7 +169,7 @@
             "nonoka",
             "miyako"
           ],
-          "concurrent_viewers": null,
+          "concurrent_viewers": 199,
           "expires_at": "2026-12-18T15:00:00Z",
           "first_seen": "2026-12-18T00:01:02Z",
           "host": null,
@@ -178,14 +178,14 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "collab",
-          "last_updated": "2026-12-18T11:42:32Z",
+          "last_updated": "2026-12-18T12:00:35Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-18T12:00:00Z",
           "source": "x-relay",
           "src_url": "https://x.com/i/status/2133713868065006007",
-          "state": "watching",
-          "state_since": "2026-12-18T11:30:20Z",
+          "state": "live",
+          "state_since": "2026-12-18T12:00:35Z",
           "thumbnail": "https://i.ytimg.com/vi/9HqaHJdo3MY/maxresdefault.jpg?v=6b1c9bf0",
           "time_tbd": false,
           "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】",
