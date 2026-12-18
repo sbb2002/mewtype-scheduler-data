@@ -49,3 +49,4 @@
 {"detail": "새 예고 재확인 12/18 21:00 · 2133582952093348057 · 트윗 판정: 변경 없음 (게시물은 단순히 인사와 잠자는 내용만 포함하고 있어 방송 취소나 일정 변경을 알리는 표현이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-18T00:01:02Z", "via": "ingest", "who": "arale"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-18T00:01:18Z", "who": "9HqaHJdo3MY"}
 {"detail": "새 예고 재확인 12/18 10:30 · 2133565973353689342 · 트윗 판정: 변경 없음 (게시물 내용이 썸네일 일러스트 안내이며 방송 일정에 대한 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-18T00:01:02Z", "via": "ingest", "who": "yuno"}
+{"detail": "새 예고 재확인 12/18 10:30 · 2133565969167769768 · 트윗 판정: 변경 없음 (게시물은 12/17 23:30에 진행될 잡담 방송을 알리는 내용이며, 12/18 10:30에 예정된 방송과는)", "flow": "tweet", "result": "ok", "ts": "2026-12-18T00:01:02Z", "via": "ingest", "who": "yuno"}
