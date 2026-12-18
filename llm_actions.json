@@ -5896,6 +5896,34 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f05172d3d5",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "📺️12月26日(土)20:00より生配信✌️\n「~BanG Dream! Our Notes~ だんらんTV！」\n\n年末年始のキャンペーン情報など、アワーノーツの新情報をYouTube Live・X Liveにてお届けいたします！お楽しみに✨\n\n【MC】\n橘 めいさん、遠野 ひかるさん\n\n【ゲスト】\n立石 凛さん、渡瀬 結月さん、峰月 律さん、薬師寺 李有さん、涼泉 桜花さん\n\n▼YouTube Live\nhttps://youtube.com/live/6TjIh-Ldc58\n\n#アワーノーツ #だんらんTV",
+        "raw": "12月26日(土)20:00〜\n「~BanG Dream! Our Notes~ だんらんTV！」に、峰月律！出演させて頂きます🏠🌱\n今からとてもたのしみ！！！！！！！！",
+        "tag": "p#https://x.com/#1tweet-2133788355574026296",
+        "video_id": "6TjIh-Ldc58"
+      },
+      "kind": "participation",
+      "parent_id": null,
+      "reason": "",
+      "summary": "외부 채널 영상에 참여로 판정 → 예고 등록 · ~BanG Dream! Our Notes~ だんらんTV！第2回",
+      "ts": "2026-12-18T04:56:21Z",
+      "undo": {
+        "items": [
+          {
+            "video_id": "6TjIh-Ldc58"
+          }
+        ],
+        "type": "remove_items"
+      },
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
