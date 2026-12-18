@@ -46,3 +46,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_cc8804e1", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-18T00:01:02Z", "video_id": null, "who": "yuno"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_bf0bc55d", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-18T00:01:02Z", "video_id": null, "who": "yuno"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_6305ba8f", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-18T00:01:02Z", "video_id": null, "who": "ritsu"}
+{"detail": "새 예고 재확인 12/18 21:00 · 2133582952093348057 · 트윗 판정: 변경 없음 (게시물은 단순히 인사와 잠자는 내용만 포함하고 있어 방송 취소나 일정 변경을 알리는 표현이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-18T00:01:02Z", "via": "ingest", "who": "arale"}
