@@ -6004,6 +6004,26 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9a86e76a7d",
+      "input": {
+        "channel_key": "arale",
+        "quote": "🦊コラボ配信よてい🐰\n\n12/18(金)21:00~\nあられののかみやこコラボ配信❣\n二年ぶりにウミガメのスープをやるぞ🐢💨\n\n🔗https://youtube.com/live/9HqaHJdo3MY?feature=share\n＃みるみやこ",
+        "raw": "本日！21:00~🐶✨️\nみやーちゃんの枠にて\n #ゆめみたのウミガメのスープ ！✨️\n\nののかみやこあられでコラボ^.ˬ.^♪\n楽しみ✨",
+        "tag": "p#https://x.com/#1tweet-2133849001422389354"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/18 21:00에 진행될 콜라보 방송을 알리는 내용이며, 취소나 일정 변경에 대한 언급이 없기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-18T08:57:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
