@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T11:01:20Z",
+  "generated_at": "2026-12-18T11:01:25Z",
   "items": [
     {
       "actual_start": "2026-12-18T11:01:07Z",
@@ -88,7 +88,7 @@
       "assumed_live": false,
       "channel_key": "ritsu",
       "collab_with": null,
-      "concurrent_viewers": 84,
+      "concurrent_viewers": 71,
       "expires_at": "2026-12-18T14:00:00Z",
       "first_seen": "2026-12-18T07:44:41Z",
       "host": null,
@@ -97,7 +97,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-18T11:01:20Z",
+      "last_updated": "2026-12-18T11:01:25Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-18T11:00:00Z",
