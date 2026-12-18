@@ -142,3 +142,4 @@
 {"detail": "mode: none · 공식 글 아님 · 리트윗: 폰 원문이 @anisama 의 글", "flow": "relay", "result": "ok", "ts": "2026-12-18T03:55:52Z", "via": "ingest", "who": ""}
 {"detail": "무시(반영 대상 아님) · 공식 글 아님 · 리트윗: 폰 원문이 @anisama 의 글", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:55:54Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:56:04Z", "tweet_id": "2133773250325033143", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 게시물 내용이 방송 취소나 일정 변경과 관련된 언급이 없고, 단순히 감정 표현만 포함되어 있어 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:56:04Z", "via": "ingest", "who": "yuno"}
