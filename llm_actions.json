@@ -6521,6 +6521,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5cea9ce8c6",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "🦊コラボ配信よてい🐰\n\n12/18(金)21:00~\nあられののかみやこコラボ配信❣\n二年ぶりにウミガメのスープをやるぞ🐢💨\n\n🔗https://youtube.com/live/9HqaHJdo3MY?feature=share\n＃みるみやこ",
+        "raw": "はじまる🐢💨",
+        "tag": "p#https://x.com/#1tweet-2133895171817582600"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/18(금) 21:00에 진행될 콜라보 방송을 알리는 내용이며, 목록에 있는 12/19·12/22 방송과는 날짜·시간이 달라 취소·변경으로 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-18T12:00:35Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
