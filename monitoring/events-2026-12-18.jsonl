@@ -57,3 +57,4 @@
 {"detail": "새 예고 재확인 12/18 20:00 · 2133354969034277066 · 트윗 판정: 변경 없음 (내용이 방송 일정 변경이나 취소와 관련된 언급이 없으며 단순 인사와 잡담이다.)", "flow": "tweet", "result": "ok", "ts": "2026-12-18T00:01:02Z", "via": "ingest", "who": "ritsu"}
 {"detail": "mode: added · 파싱 4건", "flow": "relay", "result": "ok", "ts": "2026-12-18T00:01:02Z", "via": "ingest", "who": ""}
 {"detail": "공식 스케줄 · 예고 4건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T00:01:48Z", "who": "夢限大みゅーたいぷ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T00:02:03Z", "via": "ingest", "who": "gap-check"}
