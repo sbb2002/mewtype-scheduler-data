@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:50:00Z",
+  "generated_at": "2026-12-18T12:35:00Z",
   "items": [
     {
       "actual_end": "2026-12-11T12:56:53Z",
@@ -646,6 +646,41 @@
       "url": "https://www.youtube.com/watch?v=5m8Ew7NR6Js",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "5m8Ew7NR6Js",
+      "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-18T12:02:27Z",
+      "actual_start": "2026-12-18T11:01:07Z",
+      "announced_start": "2026-12-18T11:00:00Z",
+      "api_start_seen": "2026-12-18T11:00:00Z",
+      "archived_at": "2026-12-18T12:35:00Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": null,
+      "concurrent_viewers": 71,
+      "expires_at": "2026-12-18T14:00:00Z",
+      "first_seen": "2026-12-18T07:44:41Z",
+      "host": null,
+      "id": "pv_ef69ce45",
+      "info_at": "2026-12-18T07:44:41Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-18T12:35:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-18T11:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2133830776278192525",
+      "state": "out",
+      "state_since": "2026-12-18T12:35:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZanRZkwy1WQ/maxresdefault.jpg?v=6b24e40f",
+      "time_tbd": false,
+      "title": "【開封と雑談】 #パルワールドカードゲーム 本日発売果てなき飛翔 トライアルデッキ開封！【峰月律/ゆめみた】",
+      "title_ko": "【개봉과 잡담】 #팔월드카드게임 오늘 출시 무한비상 트라이얼덱 개봉!【미네츠키 리츠/유메미타】",
+      "url": "https://www.youtube.com/watch?v=ZanRZkwy1WQ",
+      "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+      "video_id": "ZanRZkwy1WQ",
       "yt_tunein": true
     }
   ]
