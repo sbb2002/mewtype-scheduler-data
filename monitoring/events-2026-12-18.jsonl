@@ -245,3 +245,4 @@
 {"detail": "banner mode: updated · 가챠 「限界を穿つAMBITIOUS ROCK」(2026-12-19 15:00 ~ 종료?) 가챠 단독 배너 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-18T09:08:04Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T09:08:15Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: updated · 가챠 「限界を穿つAMBITIOUS ROCK」(2026-12-19 15:00 ~ 종료?) 가챠 단독 배너 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-18T09:10:02Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T09:10:16Z", "who": "バンドリ！アワーノーツ"}
