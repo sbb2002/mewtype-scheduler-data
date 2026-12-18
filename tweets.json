@@ -411,22 +411,6 @@
     "yuno": [
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-18T14:01:13Z",
-        "handle": "yuno_yumemita",
-        "id": "2133200781201608808",
-        "media": [
-          "https://pbs.twimg.com/media/HZqmzfTaMAAqA4h.jpg"
-        ],
-        "posted_at": "2026-12-16T14:01:13Z",
-        "quote": null,
-        "received_at": "2026-12-16T14:15:42Z",
-        "reply_to_id": null,
-        "text": "〈配信のおしらせ〉\n12/16 23:00〜 #バイオハザード 7\n\n激多忙チャンネルすぎて何もかも間に合ってなくてまずい\n\nhttps://www.youtube.com/live/pEQQTJvHqlI?si=57nwR9CfiBeWffw5",
-        "text_ko": "〈방송 안내〉\n12/16 23:00〜 #바이오하자드 7\n\n너무 바쁜 채널이라 모든 게 다 늦어서 상황이 안 좋다\n\nhttps://www.youtube.com/live/pEQQTJvHqlI?si=57nwR9CfiBeWffw5",
-        "url": "https://x.com/i/status/2133200781201608808"
-      },
-      {
-        "channel_key": "yuno",
         "expires_at": "2026-12-19T08:44:34Z",
         "handle": "yuno_yumemita",
         "id": "2133483481518977203",
