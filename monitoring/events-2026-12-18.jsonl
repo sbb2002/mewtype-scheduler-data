@@ -291,3 +291,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-18T11:01:47Z", "who": "【開封と雑談】 #パルワールドカードゲーム 本日発売果てなき飛翔 トライアルデッキ開封！【峰月律/ゆめみた】"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T11:01:53Z", "who": "峰月律"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T11:03:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T11:07:02Z", "via": "ingest", "who": "gap-check"}
