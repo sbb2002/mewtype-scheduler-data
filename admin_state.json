@@ -38,11 +38,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 ritsu (ZanRZkwy1WQ)",
-    "at": "2026-12-18T11:01:25Z",
+    "action": "URL 확정 예고 miyako (9HqaHJdo3MY)",
+    "at": "2026-12-18T11:42:32Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "bf4fc73b7da0f6a6924436908411ef16be1d1247",
+    "new_sha": "02cbc96e67a721a0295e6f49a8f8d0a11abc40dc",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,7 +125,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-18T11:01:20Z",
+      "generated_at": "2026-12-18T11:30:20Z",
       "items": [
         {
           "actual_start": "2026-12-18T11:01:07Z",
@@ -134,7 +134,7 @@
           "assumed_live": false,
           "channel_key": "ritsu",
           "collab_with": null,
-          "concurrent_viewers": 84,
+          "concurrent_viewers": 71,
           "expires_at": "2026-12-18T14:00:00Z",
           "first_seen": "2026-12-18T07:44:41Z",
           "host": null,
@@ -143,7 +143,7 @@
           "info_source": "personal",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-18T11:01:20Z",
+          "last_updated": "2026-12-18T11:01:25Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-18T11:00:00Z",
@@ -178,21 +178,22 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "collab",
-          "last_updated": "2026-12-18T11:01:20Z",
+          "last_updated": "2026-12-18T11:30:20Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-18T12:00:00Z",
           "source": "x-relay",
           "src_url": "https://x.com/i/status/2133713868065006007",
-          "state": "upcoming",
-          "state_since": "2026-12-18T00:01:02Z",
+          "state": "watching",
+          "state_since": "2026-12-18T11:30:20Z",
           "thumbnail": "https://i.ytimg.com/vi/9HqaHJdo3MY/maxresdefault.jpg?v=6b1c9bf0",
           "time_tbd": false,
           "title": "【🐢ウミガメのスープ 】 水平思考を鍛えろ🔥#ゆめみたのウミガメのスープ 【ゆめみた/藤都子】",
           "title_ko": "【🐢우미가메의 스프】 수평 사고를 단련해라🔥#유메미타의 우미가메의 스프 【유메미타/후지 미야코】",
           "url": "https://www.youtube.com/watch?v=9HqaHJdo3MY",
           "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-          "video_id": "9HqaHJdo3MY"
+          "video_id": "9HqaHJdo3MY",
+          "yt_tunein": true
         },
         {
           "actual_start": null,
