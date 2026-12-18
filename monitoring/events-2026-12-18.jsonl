@@ -113,3 +113,4 @@
 {"detail": "broadcast-change none · 게시물은 12/18(금) 21:00에 예정된 콜라보 방송을 알리는 내용이며, 제시된 방송 목록의 12/19와 12/22 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:02:05Z", "via": "ingest", "who": "miyako"}
 {"detail": "mode: updated", "flow": "notice", "notice_id": "2133759174135644309", "result": "ok", "ts": "2026-12-18T03:02:02Z", "via": "ingest", "who": ""}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T03:02:32Z", "who": "藤都子"}
+{"detail": "banner mode: notice · 소식 updated", "flow": "notice", "result": "ok", "ts": "2026-12-18T03:02:02Z", "via": "ingest", "who": "bang_dream_on"}
