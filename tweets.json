@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:01:39Z",
+  "generated_at": "2026-12-18T12:33:54Z",
   "tweets": {
     "arale": [
       {
@@ -383,6 +383,23 @@
         "text": "はじめるよーーー！",
         "text_ko": "시작할게!",
         "url": "https://x.com/i/status/2133880294143123643"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-20T12:33:49Z",
+        "handle": "ritsu_yumemita",
+        "id": "2133903561285419425",
+        "media": [
+          "https://pbs.twimg.com/media/HZ0l97dbMAAIOnv.jpg",
+          "https://pbs.twimg.com/media/HZ0l97OaYAEPCwu.jpg"
+        ],
+        "posted_at": "2026-12-18T12:33:49Z",
+        "quote": null,
+        "received_at": "2026-12-18T12:33:54Z",
+        "reply_to_id": null,
+        "text": "たこ焼き食べる？\n\nやっぱりあげない、私が全ていただきます",
+        "text_ko": "타코야키 먹을래?\n\n역시 안 줄게, 내가 전부 먹을게",
+        "url": "https://x.com/i/status/2133903561285419425"
       }
     ],
     "yuno": [
