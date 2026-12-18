@@ -6579,6 +6579,26 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c7ec13c4fa",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "🦊コラボ配信よてい🐰\n\n12/18(金)21:00~\nあられののかみやこコラボ配信❣\n二年ぶりにウミガメのスープをやるぞ🐢💨\n\n🔗https://youtube.com/live/9HqaHJdo3MY?feature=share\n＃みるみやこ",
+        "raw": "#ゆめみたのウミガメのスープ \nありゃとうございました❣\n\n🔗https://www.youtube.com/watch?v=9HqaHJdo3MY\nひさしぶりのこら～ぼでした🦊🐰🐶\n🐢🐢🐢💨💨💨\n\nゆめみたハウスでおきる数々の事件……\nきみはその謎が解けたか❕",
+        "tag": "p#https://x.com/#1tweet-2133921507818787021"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/18(금) 21:00에 콜라보 방송을 예고하고 있으며, 목록에 있는 12/19·12/22 방송과는 관련이 없으므로 취소·변경이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-18T13:45:13Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
