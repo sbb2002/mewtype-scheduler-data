@@ -111,3 +111,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T03:02:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:02:05Z", "tweet_id": "2133759176601989205", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 12/18(금) 21:00에 예정된 콜라보 방송을 알리는 내용이며, 제시된 방송 목록의 12/19와 12/22 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-18T03:02:05Z", "via": "ingest", "who": "miyako"}
+{"detail": "mode: updated", "flow": "notice", "notice_id": "2133759174135644309", "result": "ok", "ts": "2026-12-18T03:02:02Z", "via": "ingest", "who": ""}
