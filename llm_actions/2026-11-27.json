@@ -1,0 +1,62 @@
+{
+  "items": [
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b3651f95ec",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵\n\n　今夜𝗦𝗧𝗔𝗥𝗧 21:00～\n\nたんぽぽになったぽぽ～☆彡\n\n↻ ＵＲＬ\n\nhttps://youtube.com/live/rYsiN6KWjmU?feature=share\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2126264175320256960"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 21:00에 시작한다는 예정을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-27T10:45:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_63735306ef",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵\n\n　今夜𝗦𝗧𝗔𝗥𝗧 21:00～\n\nたんぽぽになったぽぽ～☆彡\n\n↻ ＵＲＬ\n\nhttps://youtube.com/live/rYsiN6KWjmU?feature=share\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "はじめます",
+        "tag": "p#https://x.com/#1tweet-2126285762996158549"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 기존 21:00 방송을 진행한다는 내용만 있어 취소·변경이 아님",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-27T12:11:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_376bf315be",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n11/28(土)21:30～歌枠🎤\n\n🔗https://youtube.com/live/O8w36mKQpTU?feature=share\n\nぼかろをうたうぼか～♪\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2126287685744767380"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 11/28 21:30에 진행될 방송을 안내하는 내용이며 일정 변경이나 취소를 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-27T12:19:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
+    }
+  ]
+}
