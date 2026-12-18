@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:09:42Z",
+  "generated_at": "2026-12-18T14:17:10Z",
   "tweets": {
     "arale": [
       {
@@ -392,7 +392,7 @@
       },
       {
         "channel_key": "ritsu",
-        "expires_at": "2026-12-20T12:33:49Z",
+        "expires_at": "2026-12-20T12:34:13Z",
         "handle": "ritsu_yumemita",
         "id": "2133903561285419425",
         "media": [
@@ -406,6 +406,20 @@
         "text": "たこ焼き食べる？\n\nやっぱりあげない、私が全ていただきます",
         "text_ko": "타코야키 먹을래?\n\n역시 안 줄게, 내가 전부 먹을게",
         "url": "https://x.com/i/status/2133903561285419425"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-20T12:34:13Z",
+        "handle": "ritsu_yumemita",
+        "id": "2133903660715483286",
+        "media": [],
+        "posted_at": "2026-12-18T12:34:13Z",
+        "quote": null,
+        "received_at": "2026-12-18T14:17:10Z",
+        "reply_to_id": "2133903561285419425",
+        "text": "4Kみねつきりつ",
+        "text_ko": "4K미네츠키 리츠",
+        "url": "https://x.com/i/status/2133903660715483286"
       },
       {
         "channel_key": "ritsu",
