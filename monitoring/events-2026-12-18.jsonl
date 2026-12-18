@@ -365,3 +365,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경에 대한 언급이 없고, 단순히 활동 후기와 향후 방송 의지를 표현하고 있기 때문입니다", "flow": "tweet", "result": "ok", "ts": "2026-12-18T14:09:42Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T14:09:56Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T14:17:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "broadcast-change none · 게시물에 일정 취소나 변경을 알리는 표현이 없고, 단순히 내용만 적힌 글이므로", "flow": "tweet", "result": "ok", "ts": "2026-12-18T14:17:10Z", "via": "ingest", "who": "ritsu"}
