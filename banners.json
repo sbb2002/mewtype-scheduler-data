@@ -40,22 +40,30 @@
       "start_time_tbd": null
     },
     {
-      "end_at": "2026-12-29T05:59:00Z",
-      "first_seen": "2026-12-18T09:06:04Z",
-      "gacha_only": true,
-      "gachas": [],
-      "hold": null,
-      "id": "bn_6a868d81",
-      "image_urls": [
-        "https://pbs.twimg.com/media/HZzhJLdbYAA4da9.jpg"
+      "end_at": null,
+      "first_seen": "2026-12-18T09:16:03Z",
+      "gachas": [
+        {
+          "end_at": "2026-12-29T05:59:00Z",
+          "id": "gc_6a868d81",
+          "image_urls": [],
+          "start_at": "2026-12-19T06:00:00Z",
+          "title_ja": "限界を穿つAMBITIOUS ROCKガチャ",
+          "title_ko": "한계를 뚫는 AMBITIOUS ROCK 가챠"
+        }
       ],
-      "last_updated": "2026-12-18T09:14:03Z",
+      "hold": null,
+      "id": "bn_9fc1ee27",
+      "image_urls": [],
+      "last_updated": "2026-12-18T09:16:03Z",
       "match_keys": [
+        "hangry野心session",
         "限界を穿つambitiousrockガチャ"
       ],
-      "name_ja": "限界を穿つAMBITIOUS ROCKガチャ",
-      "name_ko": "한계를 뚫는 AMBITIOUS ROCK 가챠",
+      "name_ja": "Hangry 野心 Session!!",
+      "name_ko": "헝그리 야심 세션!!",
       "src_ids": [
+        "2133853777358721380",
         "2133851260893991267",
         "2133851764051034296",
         "2133852267451433238",
@@ -66,5 +74,5 @@
       "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-12-18T09:14:03Z"
+  "generated_at": "2026-12-18T09:16:03Z"
 }
