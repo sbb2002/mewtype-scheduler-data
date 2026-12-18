@@ -367,3 +367,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T14:17:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물에 일정 취소나 변경을 알리는 표현이 없고, 단순히 내용만 적힌 글이므로", "flow": "tweet", "result": "ok", "ts": "2026-12-18T14:17:10Z", "via": "ingest", "who": "ritsu"}
 {"detail": "gap-fill(자기 답글) · 2133903660715483286 · +102분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T14:17:10Z", "tweet_id": "2133903660715483286", "via": "ingest", "who": "ritsu"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T14:23:03Z", "via": "ingest", "who": "gap-check"}
