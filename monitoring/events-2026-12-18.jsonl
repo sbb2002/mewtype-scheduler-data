@@ -360,3 +360,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T14:06:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T14:08:43Z", "tweet_id": "2133927394130133362", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물 내용이 상품 판매 완료와 감사 인사에 관한 것이며 방송 일정 취소·변경과 관련된 언급이 없기 때문입니다", "flow": "tweet", "result": "ok", "ts": "2026-12-18T14:08:43Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-18T14:09:02Z", "who": "峰月律"}
