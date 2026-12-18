@@ -166,3 +166,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T04:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T04:47:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T04:54:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T04:56:21Z", "tweet_id": "2133788355574026296", "via": "ingest", "who": "ritsu"}
