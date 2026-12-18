@@ -346,3 +346,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T13:34:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-18T13:38:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T13:45:13Z", "tweet_id": "2133921507818787021", "via": "ingest", "who": "miyako"}
+{"detail": "url-schedule skip: 이미 끝난 방송 9HqaHJdo3MY", "flow": "tweet", "result": "ok", "ts": "2026-12-18T13:45:13Z", "via": "ingest", "who": "miyako"}
