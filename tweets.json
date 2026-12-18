@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:56:04Z",
+  "generated_at": "2026-12-18T04:02:06Z",
   "tweets": {
     "arale": [
       {
@@ -537,7 +537,7 @@
       },
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-20T03:56:01Z",
+        "expires_at": "2026-12-20T03:57:39Z",
         "handle": "yuno_yumemita",
         "id": "2133773250325033143",
         "media": [],
@@ -548,6 +548,20 @@
         "text": "アニサマ😭😭😭😭あああ😭😭😭😭\n同じ日だ😭😭😭😭あああ😭😭😭😭\nあああああ😭😭😭😭",
         "text_ko": "아니사마😭😭😭😭 아아아😭😭😭😭 같은 날이야😭😭😭😭 아아아아😭😭😭😭",
         "url": "https://x.com/i/status/2133773250325033143"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-20T03:57:39Z",
+        "handle": "yuno_yumemita",
+        "id": "2133773661475922141",
+        "media": [],
+        "posted_at": "2026-12-18T03:57:39Z",
+        "quote": null,
+        "received_at": "2026-12-18T04:02:06Z",
+        "reply_to_id": "2133773250325033143",
+        "text": "あああ😭😭😭😭😭😭😭😭",
+        "text_ko": "아아아😭😭😭😭😭😭😭😭",
+        "url": "https://x.com/i/status/2133773661475922141"
       }
     ]
   }
