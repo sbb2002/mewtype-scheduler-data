@@ -381,3 +381,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T15:33:44Z", "tweet_id": "2133948821176717467", "via": "ingest", "who": "yuno"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_d30b0c79", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-18T15:33:44Z", "video_id": null, "who": "yuno"}
 {"detail": "새 예고 재확인 12/19 21:00 · 2133781653973819532 · 트윗 판정: 변경 없음 (게시물은 카드 게임 덱 개봉 안내이며 방송 일정 취소·변경과 관련된 내용이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-18T15:33:44Z", "via": "ingest", "who": "yuno"}
+{"detail": "새 예고 재확인 12/19 21:00 · 2133773661475922141 · 트윗 판정: 변경 없음 (게시물 내용이 방송 취소나 일정 변경을 언급하지 않아 판단할 근거가 없으며, 단순 감정 표현만 포함되어 있습)", "flow": "tweet", "result": "ok", "ts": "2026-12-18T15:33:44Z", "via": "ingest", "who": "yuno"}
