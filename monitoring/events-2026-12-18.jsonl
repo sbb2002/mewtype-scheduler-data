@@ -149,3 +149,4 @@
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_d9a56216", "result": "ok", "title": "【開封】#パルワールドカードゲーム トライアルデッキを開封！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-12-18T04:00:18Z", "video_id": "5m8Ew7NR6Js", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-18T04:02:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 나타내는 내용이 없고 단순히 감정 표현만 포함되어 있어 방송 일정에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-18T04:02:06Z", "via": "ingest", "who": "yuno"}
+{"detail": "gap-fill(자기 답글) · 2133773661475922141 · +4분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-18T04:02:06Z", "tweet_id": "2133773661475922141", "via": "ingest", "who": "yuno"}
