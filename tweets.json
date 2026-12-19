@@ -4,20 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-18T21:33:34Z",
-        "handle": "arale_yumemita",
-        "id": "2133314616986066973",
-        "media": [],
-        "posted_at": "2026-12-16T21:33:34Z",
-        "quote": null,
-        "received_at": "2026-12-16T21:46:44Z",
-        "reply_to_id": null,
-        "text": "おはようございます☀️ﾊｻﾞｽｯ\n昨夜は悪夢で飛び起きてから、そんなに寝れなかった…😖",
-        "text_ko": "좋은 아침입니다☀️하자스  \n어젯밤 악몽에 깨어난 뒤로, 그렇게 못 잤어…😖",
-        "url": "https://x.com/i/status/2133314616986066973"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-19T15:19:50Z",
         "handle": "arale_yumemita",
         "id": "2133582952093348057",
@@ -314,20 +300,6 @@
       }
     ],
     "ritsu": [
-      {
-        "channel_key": "ritsu",
-        "expires_at": "2026-12-19T00:13:55Z",
-        "handle": "ritsu_yumemita",
-        "id": "2133354969034277066",
-        "media": [],
-        "posted_at": "2026-12-17T00:13:55Z",
-        "quote": null,
-        "received_at": "2026-12-17T00:14:49Z",
-        "reply_to_id": null,
-        "text": "おはよ 朝ごはんからあげです\n無敵になっちゃうし昼になったらからあげになってるかもしれない、そんな力が、からあげにはあります\nおはようございますーーー",
-        "text_ko": "좋은 아침, 아침은 튀김이에요  \n무적이 될 수도 있고 점심이 되면 튀김이 되어 있을지도 몰라, 그런 힘이 튀김에는 있어요  \n좋은 아침입니다~",
-        "url": "https://x.com/i/status/2133354969034277066"
-      },
       {
         "channel_key": "ritsu",
         "expires_at": "2026-12-20T03:47:04Z",
