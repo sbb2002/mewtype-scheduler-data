@@ -208,3 +208,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-19T12:17:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-19T12:23:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · NU4dA79vgI4 · 예고 watching", "flow": "websub", "merge_key": "websub-notify:NU4dA79vgI4", "result": "ok", "title": "【桃鉄2】🍑やっぱり年末は桃鉄で接待プレイをされるべし🍑＃7【夢限大みゅーたいぷ/藤都子】", "ts": "2026-12-19T12:29:25Z", "video_id": "NU4dA79vgI4", "who": "miyako"}
+{"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-19T12:29:40Z", "who": "藤都子 -Fuji Miyako- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
