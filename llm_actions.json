@@ -6700,6 +6700,71 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_60d8cfd67d",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HZ4U-HQa8AEar8Z.jpg"
+        ],
+        "raw": "12月19日(土)15:00より開催中✨\n「限界を穿つAMBITIOUS ROCKガチャ」\n\n下記のメンバーとスナップが新登場！\n\n【メンバー】\n・SSR梅里 ちえり\n・SSR馬橋 心玖\n\n【スナップ】\n・SSR梅里 ちえり\n・SSR蕾叶&ちえり\n\n※詳細はお知らせをご確認ください。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2134171178722086970"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내 가챠와 신규 캐릭터·스냅 추가를 알리는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「「限界を穿つAMBITIOUS ROCKガチャ」」 「下記のメンバーとスナップが新登場！」 「【メンバー】」) / 본문과 이미지에서 가챠 정보를 추출했습니다.",
+      "summary": "행사 배너 갱신 — 限界を穿つAMBITIOUS ROCKガチャ",
+      "ts": "2026-12-19T06:18:57Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": null,
+              "first_seen": "2026-12-18T09:16:03Z",
+              "gachas": [
+                {
+                  "end_at": "2026-12-29T05:59:00Z",
+                  "id": "gc_6a868d81",
+                  "image_urls": [],
+                  "start_at": "2026-12-19T06:00:00Z",
+                  "title_ja": "限界を穿つAMBITIOUS ROCKガチャ",
+                  "title_ko": "한계를 뚫는 AMBITIOUS ROCK 가챠"
+                }
+              ],
+              "hold": null,
+              "id": "bn_9fc1ee27",
+              "image_urls": [],
+              "last_updated": "2026-12-18T09:18:04Z",
+              "match_keys": [
+                "hangry野心session",
+                "限界を穿つambitiousrockガチャ"
+              ],
+              "name_ja": "Hangry 野心 Session!!",
+              "name_ko": "헝그리 야심 세션!!",
+              "src_ids": [
+                "2133853777358721380",
+                "2133851260893991267",
+                "2133851764051034296",
+                "2133852267451433238",
+                "2133852770729963545",
+                "2133853273971109956",
+                "2133854280612483356"
+              ],
+              "start_at": "2026-12-19T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_9fc1ee27",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
