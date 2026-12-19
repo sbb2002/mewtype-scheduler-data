@@ -264,3 +264,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-19T14:23:29Z", "who": "宮永ののか🐰🩹"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-19T14:25:00Z", "who": "AEpgeoDac8Q"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_dc088593", "result": "ok", "title": "【最恐 -青鬼-】青鬼3D!やばそ～💖仲よくしよ💖（#^ω^）【峰月律/ゆめみた】", "to_state": "end", "ts": "2026-12-19T14:25:00Z", "video_id": "AEpgeoDac8Q", "who": "ritsu"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-19T14:25:32Z", "tweet_id": "2134294047057707211", "via": "ingest", "who": "ritsu"}
