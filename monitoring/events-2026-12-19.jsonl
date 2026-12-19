@@ -257,3 +257,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-19T14:08:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-19T14:15:00Z", "who": "NU4dA79vgI4"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_6a41d5d5", "result": "ok", "title": "【桃鉄2】🍑やっぱり年末は桃鉄で接待プレイをされるべし🍑＃7【夢限大みゅーたいぷ/藤都子】", "to_state": "out", "ts": "2026-12-19T14:15:00Z", "video_id": "NU4dA79vgI4", "who": "miyako"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-19T14:19:02Z", "via": "ingest", "who": "gap-check"}
