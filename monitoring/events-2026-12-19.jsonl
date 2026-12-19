@@ -109,3 +109,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-19T06:03:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-19T06:08:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-19T06:18:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "banner mode: updated · 가챠 「限界を穿つAMBITIOUS ROCKガチャ」(2026-12-19 15:00 ~ 2026-12-29 14:59) 「Hangry 野心 Session!!」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-19T06:18:57Z", "via": "ingest", "who": "bang_dream_on"}
