@@ -249,3 +249,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-19T13:48:31Z", "tweet_id": "2134284731089076548", "via": "ingest", "who": "miyako"}
 {"detail": "url-schedule skip: 이미 끝난 방송 NU4dA79vgI4", "flow": "tweet", "result": "ok", "ts": "2026-12-19T13:48:31Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 오늘(12/19) 밤 21:30에 예정된 스트림을 알리는 내용이며, 목록에 있는 12/22 17:00 방송과는 일치하지 않아 일정 변경이나 취소로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-19T13:48:31Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-19T13:48:52Z", "who": "藤都子"}
