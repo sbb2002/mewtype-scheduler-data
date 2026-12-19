@@ -132,22 +132,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-19T10:09:09Z",
-        "handle": "miyako_yumemita",
-        "id": "2133504765745299506",
-        "media": [
-          "https://pbs.twimg.com/media/HZu7RsPakAAN8bT.jpg"
-        ],
-        "posted_at": "2026-12-17T10:09:09Z",
-        "quote": null,
-        "received_at": "2026-12-17T10:09:12Z",
-        "reply_to_id": null,
-        "text": "ちょこまひん\nもとくれ\n#ぬいみやこ",
-        "text_ko": "초코마핸\n모토크레\n#ぬ이미야코",
-        "url": "https://x.com/i/status/2133504765745299506"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-19T13:17:10Z",
         "handle": "miyako_yumemita",
         "id": "2133552082544468189",
