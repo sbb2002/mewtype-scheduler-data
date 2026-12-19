@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:30:25Z",
+  "generated_at": "2026-12-19T12:50:58Z",
   "tweets": {
     "arale": [
       {
@@ -127,6 +127,22 @@
         "text": "こんにち…こんば………\nこんにちばんは🌇ﾆﾁﾊﾞｯ\n\nもうすぐ冬至だから、日の入りが早い…",
         "text_ko": "안녕…안…  \n안녕밤은🌇니치밧  \n곧 동짓날이라 해가 일찍 져요…",
         "url": "https://x.com/i/status/2134192736308019279"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-21T12:50:44Z",
+        "handle": "arale_yumemita",
+        "id": "2134270205560062228",
+        "media": [
+          "https://pbs.twimg.com/media/HZ5zcGwaQAATyK1.jpg"
+        ],
+        "posted_at": "2026-12-19T12:50:44Z",
+        "quote": null,
+        "received_at": "2026-12-19T12:50:58Z",
+        "reply_to_id": null,
+        "text": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/19(土) 22:00〜┊#イ中田丁なう\n\n┊ 歌枠 ┊ぽかぽかパワーで歌う歌枠🎤\n\n🔗 https://www.youtube.com/live/tOssO6vtH3I",
+        "text_ko": "❑ ━━━ 방송 예정━━━ ❑\n\n┊ 12/19(土) 22:00〜┊#イ中田丁なう\n\n┊ 노래 방송 ┊포카포카 파워로 노래하는 노래 방송🎤\n\n🔗 https://www.youtube.com/live/tOssO6vtH3I",
+        "url": "https://x.com/i/status/2134270205560062228"
       }
     ],
     "miyako": [
