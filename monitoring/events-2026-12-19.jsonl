@@ -195,3 +195,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-19T12:00:02Z", "who": "group"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · AEpgeoDac8Q · 예고 watching", "flow": "websub", "merge_key": "websub-notify:AEpgeoDac8Q", "result": "ok", "title": "【最恐 -青鬼-】青鬼3D!やばそ～💖仲よくしよ💖（#^ω^）【峰月律/ゆめみた】", "ts": "2026-12-19T12:01:07Z", "video_id": "AEpgeoDac8Q", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-19T12:01:23Z", "tweet_id": "2134257767456395484", "via": "ingest", "who": "ritsu"}
+{"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_dc088593", "result": "ok", "title": "【最恐 -青鬼-】青鬼3D!やばそ～💖仲よくしよ💖（#^ω^）【峰月律/ゆめみた】", "to_state": "live", "ts": "2026-12-19T12:01:23Z", "video_id": "AEpgeoDac8Q", "who": "ritsu"}
