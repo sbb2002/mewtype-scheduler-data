@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-19T12:01:23Z",
+  "generated_at": "2026-12-19T12:01:39Z",
   "items": [
     {
       "actual_start": "2026-12-19T12:01:03Z",
@@ -128,21 +128,22 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "game",
-      "last_updated": "2026-12-19T08:01:44Z",
+      "last_updated": "2026-12-19T12:01:39Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-19T12:30:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2134128767908090144",
-      "state": "upcoming",
-      "state_since": "2026-12-17T23:26:06Z",
+      "state": "watching",
+      "state_since": "2026-12-19T12:01:39Z",
       "thumbnail": "https://i.ytimg.com/vi/NU4dA79vgI4/maxresdefault.jpg?v=6b1c9cd7",
       "time_tbd": false,
       "title": "【桃鉄2】🍑やっぱり年末は桃鉄で接待プレイをされるべし🍑＃7【夢限大みゅーたいぷ/藤都子】",
       "title_ko": "【桃鉄2】🍑역시 연말엔 모모테쓰로 접대 플레이 해야지🍑#7【무겐다이 뮤타입/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=NU4dA79vgI4",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-      "video_id": "NU4dA79vgI4"
+      "video_id": "NU4dA79vgI4",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
