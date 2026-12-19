@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:15:00Z",
+  "generated_at": "2026-12-19T14:55:00Z",
   "items": [
     {
       "actual_end": "2026-12-12T14:35:23Z",
@@ -718,6 +718,40 @@
       "url": "https://www.youtube.com/watch?v=NU4dA79vgI4",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "NU4dA79vgI4",
+      "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-19T14:22:53Z",
+      "actual_start": "2026-12-19T12:01:03Z",
+      "api_start_seen": "2026-12-19T12:00:00Z",
+      "archived_at": "2026-12-19T14:55:00Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": null,
+      "concurrent_viewers": 553,
+      "expires_at": "2026-12-19T15:00:00Z",
+      "first_seen": "2026-12-19T06:45:13Z",
+      "host": null,
+      "id": "pv_dc088593",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "game",
+      "last_updated": "2026-12-19T14:55:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-19T12:00:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2134178515990024461",
+      "state": "out",
+      "state_since": "2026-12-19T14:55:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/AEpgeoDac8Q/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【最恐 -青鬼-】青鬼3D!やばそ～💖仲よくしよ💖（#^ω^）【峰月律/ゆめみた】",
+      "title_ko": "【최恐 -청귀-】청귀 3D! 대박이야~💖친해지자💖（#^ω^）【미네츠키 리츠/유메미타】",
+      "url": "https://www.youtube.com/watch?v=AEpgeoDac8Q",
+      "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+      "video_id": "AEpgeoDac8Q",
       "yt_tunein": true
     }
   ]
