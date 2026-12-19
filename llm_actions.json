@@ -6910,6 +6910,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c25a4c8d8e",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "配信者･ゲーム実況者 りっちゃん\nライブ 峰月律\nカードゲーム 峰月律選手\nインスタグラマー 峰月律\nカメラマン 峰月律\n普段 みねつき☆律\nイベント ♡りっちゃん😙✌️♡🎶\n\nいやはや、いっぱいいて困ったな",
+        "tag": "p#https://x.com/#1tweet-2134242523166216238"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 일정 취소나 변경을 알리는 내용이 없고, 단순히 멤버의 활동 소개와 감탄 표현만 포함되어 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-19T11:02:04Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
