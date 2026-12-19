@@ -40,7 +40,7 @@
       "start_time_tbd": null
     },
     {
-      "end_at": null,
+      "end_at": "2026-12-28T05:59:00Z",
       "first_seen": "2026-12-18T09:16:03Z",
       "gachas": [
         {
@@ -54,8 +54,10 @@
       ],
       "hold": null,
       "id": "bn_9fc1ee27",
-      "image_urls": [],
-      "last_updated": "2026-12-19T06:18:57Z",
+      "image_urls": [
+        "https://pbs.twimg.com/media/HZ4UudFaIAIWqSJ.jpg"
+      ],
+      "last_updated": "2026-12-19T06:19:00Z",
       "match_keys": [
         "hangry野心session",
         "限界を穿つambitiousrockガチャ"
@@ -70,11 +72,12 @@
         "2133852770729963545",
         "2133853273971109956",
         "2133854280612483356",
-        "2134171178722086970"
+        "2134171178722086970",
+        "2134170615640993886"
       ],
       "start_at": "2026-12-19T06:00:00Z",
       "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-12-19T06:18:57Z"
+  "generated_at": "2026-12-19T06:19:00Z"
 }
