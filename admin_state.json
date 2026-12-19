@@ -38,11 +38,11 @@
     }
   ],
   "undo": {
-    "action": "ingest 夢限大みゅーたいぷ",
-    "at": "2026-12-19T08:01:44Z",
+    "action": "URL 확정 예고 ritsu (AEpgeoDac8Q)",
+    "at": "2026-12-19T12:01:23Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "6c86cbfbfd3a51ce8cf974b68a19deab1daeff1e",
+    "new_sha": "c0c2f4a792fc8f291072a9adbb7804623323649a",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,7 +125,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-19T06:51:15Z",
+      "generated_at": "2026-12-19T11:32:32Z",
       "items": [
         {
           "actual_start": null,
@@ -141,22 +141,23 @@
           "info_at": null,
           "info_source": "api",
           "is_premiere": false,
-          "kind": null,
-          "last_updated": "2026-12-19T06:51:15Z",
+          "kind": "game",
+          "last_updated": "2026-12-19T11:32:32Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-19T12:00:00Z",
           "source": "api",
           "src_url": "https://x.com/i/status/2134178515990024461",
-          "state": "upcoming",
-          "state_since": "2026-12-19T06:45:13Z",
+          "state": "watching",
+          "state_since": "2026-12-19T11:32:32Z",
           "thumbnail": "https://i.ytimg.com/vi/AEpgeoDac8Q/maxresdefault.jpg?v=6b2627f6",
           "time_tbd": false,
           "title": "【最恐 -青鬼-】青鬼3D!やばそ～💖仲よくしよ💖（#^ω^）【峰月律/ゆめみた】",
           "title_ko": "【최恐 -청귀-】청귀 3D! 대박이야~💖친해지자💖（#^ω^）【미네츠키 리츠/유메미타】",
           "url": "https://www.youtube.com/watch?v=AEpgeoDac8Q",
           "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
-          "video_id": "AEpgeoDac8Q"
+          "video_id": "AEpgeoDac8Q",
+          "yt_tunein": true
         },
         {
           "actual_start": null,
@@ -172,8 +173,8 @@
           "info_at": null,
           "info_source": "api",
           "is_premiere": false,
-          "kind": null,
-          "last_updated": "2026-12-19T06:45:13Z",
+          "kind": "game",
+          "last_updated": "2026-12-19T08:01:44Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-19T12:30:00Z",
@@ -308,6 +309,37 @@
           "title": null,
           "title_ko": null,
           "url": "https://www.youtube.com/@yuno_yumemita",
+          "video_id": null
+        },
+        {
+          "actual_start": null,
+          "api_start_seen": null,
+          "assumed_live": false,
+          "channel_key": "arale",
+          "collab_with": null,
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-19T16:00:00Z",
+          "first_seen": "2026-12-19T08:01:44Z",
+          "host": null,
+          "id": "pv_8ce51e74",
+          "info_at": "2026-12-19T08:01:44Z",
+          "info_source": "x-relay",
+          "is_premiere": false,
+          "kind": "song",
+          "last_updated": "2026-12-19T08:01:44Z",
+          "membership": false,
+          "needs_tl": false,
+          "platform": null,
+          "scheduled_start": "2026-12-19T13:00:00Z",
+          "source": "x-relay",
+          "src_url": "https://x.com/i/status/2134197043295846460",
+          "state": "announced",
+          "state_since": "2026-12-19T08:01:44Z",
+          "thumbnail": null,
+          "time_tbd": false,
+          "title": null,
+          "title_ko": null,
+          "url": null,
           "video_id": null
         },
         {
