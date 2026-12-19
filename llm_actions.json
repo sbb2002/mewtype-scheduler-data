@@ -6929,6 +6929,26 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_23f0228014",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "🎨発売中🎨\n藤都子展～16歳～\n\nイベント新商品が\nブシロード オンラインストアで購入できる🛸\n\nご予約いただいた皆様には順次発送中です✨\n楽しみにお待ちください💨\n\n「藤都子画集 16歳」も📚\nhttps://bushiroad-store.com/pages/fujimiyako_exhibition-16\n\n#藤都子16歳 #バンドリ #ゆめみた",
+        "raw": "＃藤都子16歳\nブシロードオンラインストアで購入された方のおうちにとどきはじめているといううわさ✨\n\n現在も好評発売ちゅ❣\nみやこイチオシは「藤都子画集16歳」✨\n\nゆめみたデビュー前に描いたイラストや、\nまんが家デビュー（当時16歳）の時に描いた絵も収録されておりますぞ♪",
+        "tag": "p#https://x.com/#1tweet-2134242344480235534"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 전시와 상품 판매 안내이며 방송 일정에 대한 언급이 없으므로 취소나 변경으로 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-19T11:02:04Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
