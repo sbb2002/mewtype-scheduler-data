@@ -6681,6 +6681,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_59ca6b0376",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n今夜21:30〜🍑#桃鉄 🍑\n社長のみなさ〜ん♪12月ですよ〜♪\n\n🔗 https://youtube.com/live/NU4dA79vgI4?feature=share\n\n年末は桃鉄なんだよな♪\n47都道府県周ったみやこに\nこわいものなし❣️\n#みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2134128767908090144"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 밤 21:30에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-19T03:40:48Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
