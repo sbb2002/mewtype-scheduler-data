@@ -7008,6 +7008,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a67fda45d3",
+      "input": {
+        "channel_key": "arale",
+        "raw": "はじまりました～！\n\n【🟡歌枠】どようび、うたうわ〜く！【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/tOssO6vtH3I?si=RIysBhKCa8Bxq0F7 @YouTubeより",
+        "tag": "p#https://x.com/#1tweet-2134274158951633196"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 토요일에 예정된 노래 방송이 시작됐다고 알리는 내용으로, 취소나 일정 변경이 아니라 진행 중임을 알리는 글이다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-19T13:06:30Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
