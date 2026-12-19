@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:55:00Z",
+  "generated_at": "2026-12-19T16:05:00Z",
   "items": [
     {
       "actual_end": "2026-12-12T14:35:23Z",
@@ -753,6 +753,40 @@
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "AEpgeoDac8Q",
       "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-19T15:34:12Z",
+      "actual_start": "2026-12-19T13:04:01Z",
+      "announced_start": "2026-12-19T13:00:00Z",
+      "api_start_seen": "2026-12-19T13:00:00Z",
+      "archived_at": "2026-12-19T16:05:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": 831,
+      "expires_at": "2026-12-19T16:00:00Z",
+      "first_seen": "2026-12-19T12:50:58Z",
+      "host": null,
+      "id": "pv_8939a1a7",
+      "info_at": "2026-12-19T12:50:58Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-19T16:05:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-19T13:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2134270205560062228",
+      "state": "out",
+      "state_since": "2026-12-19T16:05:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/tOssO6vtH3I/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【🟡歌枠】どようび、うたうわ〜く！【 仲町あられ / 夢限大みゅーたいぷ 】",
+      "title_ko": "【🟡노래 방송】토요일, 노래할게요!【 나카마치 아라레 / 무겐다이 뮤타입 】",
+      "url": "https://www.youtube.com/watch?v=tOssO6vtH3I",
+      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
+      "video_id": "tOssO6vtH3I"
     }
   ]
 }
