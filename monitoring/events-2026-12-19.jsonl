@@ -121,3 +121,4 @@
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-19T06:45:13Z", "who": "AEpgeoDac8Q"}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_dc088593", "result": "ok", "title": "【最恐 -青鬼-】青鬼3D!やばそ～💖仲よくしよ💖（#^ω^）【峰月律/ゆめみた】", "to_state": "upcoming", "ts": "2026-12-19T06:45:13Z", "video_id": "AEpgeoDac8Q", "who": "ritsu"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · AEpgeoDac8Q · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:AEpgeoDac8Q", "result": "ok", "title": "【最恐 -青鬼-】青鬼3D!やばそ～💖仲よくしよ💖（#^ω^）【峰月律/ゆめみた】", "ts": "2026-12-19T06:45:13Z", "video_id": "AEpgeoDac8Q", "who": "ritsu"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-19T06:47:02Z", "via": "ingest", "who": "gap-check"}
