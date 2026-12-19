@@ -200,3 +200,4 @@
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_6a41d5d5", "result": "ok", "title": "【桃鉄2】🍑やっぱり年末は桃鉄で接待プレイをされるべし🍑＃7【夢限大みゅーたいぷ/藤都子】", "to_state": "watching", "ts": "2026-12-19T12:01:39Z", "video_id": "NU4dA79vgI4", "who": "miyako"}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-19T12:01:39Z", "who": "【桃鉄2】🍑やっぱり年末は桃鉄で接待プレイをされるべし🍑＃7【夢限大みゅーたいぷ/藤都子】"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-19T12:01:50Z", "who": "峰月律"}
+{"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-19T12:02:00Z", "who": "【最恐 -青鬼-】青鬼3D!やばそ～💖仲よくしよ💖（#^ω^）【峰月律/ゆめみた】"}
