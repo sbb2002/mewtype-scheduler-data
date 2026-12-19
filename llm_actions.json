@@ -6765,6 +6765,72 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_fef9f81373",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HZ4UudFaIAIWqSJ.jpg"
+        ],
+        "raw": "チャレンジライブイベント「Hangry 野心 Session!!」開催！\n\n本イベントは12月28日(月)14:59まで✨\n\n一家Dumb Rock!の新楽曲『ライド・オン・プライド！』もチャレンジライブでプレイ可能です✌️ぜひチェックしてくださいね！\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2134170615640993886"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 챌린지 라이브 이벤트와 신규 곡 플레이가 안내된 글이므로 게임 앱 안에서 하는 일이다. (근거: 「チャレンジライブイベント「Hangry 野心 Session!!」開催！」 「本イベントは12月28日(月)14:59まで✨」 「一家Dumb Rock!の新楽曲『ライド・オン・プライド！』もチャレンジライブで」) / 본문과 이미지에서 인게임 이벤트 ‘Hangry 野心 Session!!’를 추출함",
+      "summary": "행사 배너 갱신 — Hangry 野心 Session!!",
+      "ts": "2026-12-19T06:19:00Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": null,
+              "first_seen": "2026-12-18T09:16:03Z",
+              "gachas": [
+                {
+                  "end_at": "2026-12-29T05:59:00Z",
+                  "id": "gc_6a868d81",
+                  "image_urls": [],
+                  "start_at": "2026-12-19T06:00:00Z",
+                  "title_ja": "限界を穿つAMBITIOUS ROCKガチャ",
+                  "title_ko": "한계를 뚫는 AMBITIOUS ROCK 가챠"
+                }
+              ],
+              "hold": null,
+              "id": "bn_9fc1ee27",
+              "image_urls": [],
+              "last_updated": "2026-12-19T06:18:57Z",
+              "match_keys": [
+                "hangry野心session",
+                "限界を穿つambitiousrockガチャ"
+              ],
+              "name_ja": "Hangry 野心 Session!!",
+              "name_ko": "헝그리 야심 세션!!",
+              "src_ids": [
+                "2133853777358721380",
+                "2133851260893991267",
+                "2133851764051034296",
+                "2133852267451433238",
+                "2133852770729963545",
+                "2133853273971109956",
+                "2133854280612483356",
+                "2134171178722086970"
+              ],
+              "start_at": "2026-12-19T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_9fc1ee27",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
