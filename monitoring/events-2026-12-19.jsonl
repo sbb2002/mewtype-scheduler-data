@@ -179,3 +179,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-19T11:02:04Z", "tweet_id": "2134242523166216238", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물에 일정 취소나 변경을 알리는 내용이 없고, 단순히 멤버의 활동 소개와 감탄 표현만 포함되어 있기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-19T11:02:04Z", "via": "ingest", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-19T11:02:04Z", "tweet_id": "2134242344480235534", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 전시와 상품 판매 안내이며 방송 일정에 대한 언급이 없으므로 취소나 변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-19T11:02:04Z", "via": "ingest", "who": "miyako"}
