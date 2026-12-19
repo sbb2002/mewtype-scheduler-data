@@ -38,11 +38,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 miyako (NU4dA79vgI4)",
-    "at": "2026-12-19T12:30:25Z",
+    "action": "URL 확정 예고 arale (tOssO6vtH3I)",
+    "at": "2026-12-19T12:50:58Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "3bd2cfb3d7d0beb63a8726e8da1d4a225ec76dde",
+    "new_sha": "d9c172cf9d3e4310fd9b910e93a935fae2f67929",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,7 +125,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-19T12:29:40Z",
+      "generated_at": "2026-12-19T12:30:25Z",
       "items": [
         {
           "actual_start": "2026-12-19T12:01:03Z",
@@ -165,7 +165,7 @@
           "assumed_live": false,
           "channel_key": "miyako",
           "collab_with": null,
-          "concurrent_viewers": 88,
+          "concurrent_viewers": 126,
           "expires_at": "2026-12-19T15:30:00Z",
           "first_seen": "2026-12-17T23:26:06Z",
           "host": null,
@@ -174,7 +174,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "game",
-          "last_updated": "2026-12-19T12:29:40Z",
+          "last_updated": "2026-12-19T12:30:25Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-19T12:30:00Z",
