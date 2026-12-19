@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_32dab29835",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "millsageの新楽曲『反照は背理』\n各音楽配信サービスで配信開始💐\n\nぜひお聴きください✨\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2126693685056401728"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 내 콘텐츠가 아니라 음악 스트리밍 서비스에서 곡을 배포한다는 내용이므로 게임 앱 밖의 활동이다. (근거: 「millsageの新楽曲『反照は背理』」 「各音楽配信サービスで配信開始💐」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 none)",
+      "ts": "2026-11-28T15:04:25Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_3726091bcd",
+      "input": {
+        "channel_key": "arale",
+        "raw": "歯磨いて〜…おやすみ！\n𝐺𝑜𝑜𝑑 𝑛𝑖𝑔ℎ𝑡🌃✨️",
+        "tag": "p#https://x.com/#1tweet-2126693965676392686"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 인사와 굿나잇 인사만 포함하고 있어 방송 취소나 일정 변경을 알리는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-11-28T15:05:29Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
+    }
+  ]
+}
