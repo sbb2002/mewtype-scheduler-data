@@ -295,3 +295,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-19T16:02:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-19T16:05:00Z", "who": "tOssO6vtH3I"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_8939a1a7", "result": "ok", "title": "【🟡歌枠】どようび、うたうわ〜く！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "out", "ts": "2026-12-19T16:05:00Z", "video_id": "tOssO6vtH3I", "who": "arale"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-19T16:07:02Z", "via": "ingest", "who": "gap-check"}
