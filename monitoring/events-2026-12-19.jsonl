@@ -219,3 +219,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · tOssO6vtH3I · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:tOssO6vtH3I", "result": "ok", "title": "【🟡歌枠】どようび、うたうわ〜く！【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-19T12:48:10Z", "video_id": "tOssO6vtH3I", "who": "arale"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-19T12:49:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-19T12:50:58Z", "tweet_id": "2134270205560062228", "via": "ingest", "who": "arale"}
+{"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_8939a1a7", "result": "ok", "title": "【🟡歌枠】どようび、うたうわ〜く！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2026-12-19T12:50:58Z", "video_id": "tOssO6vtH3I", "who": "arale"}
