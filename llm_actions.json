@@ -7161,6 +7161,60 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_32b0804af3",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n12/21（月）7:00〜朝活☀️\n\n運営さんに提出した配信予定には\nまちがえて7:30と書いてしもうた❕🐶\n\n7️⃣7:007️⃣に集合〜♪🦆💨💨💨\n#みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2134646737335992599"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "작성자가 \"配信よてい\" 라고 명시하고 12/21 7:00에 진행될 방송 일정을 적었으므로 예고이다. (근거: 「💜配信よてい💜\n12/21（月）7:00〜朝活☀️」)",
+      "summary": "본인 예고로 등록 — 07:00 JST · 💜配信よてい💜\n12/21（月）7:00〜朝活☀️\n\n運営さんに提出した配信予定",
+      "ts": "2026-12-20T13:52:45Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "miyako",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-21T01:30:00Z",
+            "first_seen": "2026-12-20T03:06:45Z",
+            "host": null,
+            "id": "pv_b648a027",
+            "info_at": "2026-12-20T03:06:45Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "morning",
+            "last_updated": "2026-12-20T03:06:45Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-20T22:30:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2134483939276280115",
+            "state": "announced",
+            "state_since": "2026-12-20T03:06:45Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
