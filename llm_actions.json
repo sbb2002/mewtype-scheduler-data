@@ -7047,6 +7047,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9a71b2022f",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おはようございます☀️ﾊｻﾞｽｯ\n温かいおそば美味しい✨七味はﾏｼﾏｼで✊",
+        "tag": "p#https://x.com/#1tweet-2134472437534433708"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 아침 인사와 음식에 대한 언급만 포함하고 있어 방송 취소나 일정 변경과 관련된 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-20T02:27:50Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
