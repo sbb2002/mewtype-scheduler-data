@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-18T03:11:34Z",
+  "generated_at": "2026-12-20T02:10:11Z",
   "notices": [
+    {
+      "anchor_a": "post-18",
+      "anchor_b": null,
+      "body_for_llm": "📢CM放映決定📺 すかいらーくグループ一部店舗のデジタルメニューブックにて、#アワーノーツ のCMを放映いたします✨ 📅放映期間 (月) 日(日) ▼実施店舗はこちら ご来店の際はぜひチェックしてみてください💫 ※店舗へのお問い合わせはご遠慮ください。 #バンドリ",
+      "body_ko": "📢CM방영결정📺\n\n스카이라크 그룹 일부 매장의 디지털 메뉴북에 #아워노츠 CM을 방영합니다✨\n\n📅방영 기간\n12월 21일(월)~1월 17일(일)\n\n▼실시 매장은 여기\nhttps://bang-dream-on.bushimo.jp/news/post-18\n\n방문하실 때 꼭 확인해 주세요💫\n\n※매장 문의는 삼가해 주세요.\n#뱅드림",
+      "body_raw": "📢CM放映決定📺\n\nすかいらーくグループ一部店舗のデジタルメニューブックにて、#アワーノーツ のCMを放映いたします✨\n\n📅放映期間\n12月21日(月)〜1月17日(日)\n\n▼実施店舗はこちら\nhttps://bang-dream-on.bushimo.jp/news/post-18\n\nご来店の際はぜひチェックしてみてください💫\n\n※店舗へのお問い合わせはご遠慮ください。\n#バンドリ",
+      "categories": [
+        "game"
+      ],
+      "category": "etc",
+      "date": "2026-12-21",
+      "deadline": false,
+      "expires_at": "2026-12-21T15:00:00Z",
+      "first_seen": "2026-12-20T02:10:11Z",
+      "id": "2134469976165867869",
+      "last_updated": "2026-12-20T02:10:11Z",
+      "participants": null,
+      "seen_ids": [
+        "2134469976165867869"
+      ],
+      "site": "web",
+      "src_handle": "@bang_dream_on",
+      "time": null,
+      "title": "CM放映決定！アワーノーツがデジタルメニューブックで流れます",
+      "title_ko": "CM 방영 결정! 아워노츠가 디지털 메뉴북에서 방송됩니다",
+      "title_raw": "CM放映決定",
+      "title_slug": "cm放映決定",
+      "tweet_url": "https://x.com/i/status/2134469976165867869",
+      "url": "https://bang-dream-on.bushimo.jp/news/post-18"
+    },
     {
       "anchor_a": null,
       "anchor_b": "synthesizerv2ai夢ノ結唱mew",
