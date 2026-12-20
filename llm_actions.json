@@ -7028,6 +7028,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_3ca3c6db98",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "📢CM放映決定📺\n\nすかいらーくグループ一部店舗のデジタルメニューブックにて、#アワーノーツ のCMを放映いたします✨\n\n📅放映期間\n12月21日(月)～1月17日(日)\n\n▼実施店舗はこちら\nhttps://bang-dream-on.bushimo.jp/news/post-18\n\nご来店の際はぜひチェックしてみてください💫\n\n※店舗へのお問い合わせはご遠慮ください。\n#バンドリ",
+        "tag": "p#https://x.com/#1tweet-2134469976165867869"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 앱 외부의 레스토랑 디지털 메뉴에서 CM을 방송하는 내용이므로 outside이다. (근거: 「📢CM放映決定📺」 「すかいらーくグループ一部店舗のデジタルメニューブックにて、#アワーノーツ のCM」 「📅放映期間」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 added)",
+      "ts": "2026-12-20T02:10:11Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
