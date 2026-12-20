@@ -192,3 +192,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 빙수와 샤베트에 대한 취향을 이야기하고 있을 뿐, 예고된 방송 일정과 관련된 취소나 변경을 언급하고 있지 않기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-20T11:49:04Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-20T11:49:21Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-20T11:53:02Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · ABtMU6w-nYU · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:ABtMU6w-nYU", "result": "ok", "title": "【 #千石ユノ推し活 】第４回 推し活グランプリ！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-20T11:59:16Z", "video_id": "ABtMU6w-nYU", "who": "yuno"}
