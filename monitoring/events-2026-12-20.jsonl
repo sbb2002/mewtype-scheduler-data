@@ -232,3 +232,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-20T13:52:45Z", "tweet_id": "2134646737335992599", "via": "ingest", "who": "miyako"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-20T13:53:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물은 7:30이라고 적은 것을 정정해 7:00에 모이겠다고 알리는 내용으로, 기존에 예정된 12/21 07:00 방송을 취소하거나 시간 변경하는 것이 아니라 단순히 오기념을 바로잡은 것이므로", "flow": "tweet", "result": "ok", "ts": "2026-12-20T13:52:45Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-20T13:53:15Z", "who": "藤都子"}
