@@ -238,3 +238,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_b19e83ab", "result": "ok", "title": "【アニソン歌枠】もりもりの！ごりごり平成☆彡アニソンだ！！(;^ω^)☆彡【峰月律/ゆめみた】", "to_state": "live", "ts": "2026-12-20T14:01:18Z", "video_id": "9MIMWcZC7M4", "who": "ritsu"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 9MIMWcZC7M4 · 예고 live", "flow": "websub", "merge_key": "websub-notify:9MIMWcZC7M4", "result": "ok", "title": "【アニソン歌枠】もりもりの！ごりごり平成☆彡アニソンだ！！(;^ω^)☆彡【峰月律/ゆめみた】", "ts": "2026-12-20T14:01:18Z", "video_id": "9MIMWcZC7M4", "who": "ritsu"}
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-20T14:02:15Z", "who": "峰月律-Minetsuki Ritsu- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-20T14:02:17Z", "tweet_id": "2134650496216613215", "via": "ingest", "who": "ritsu"}
