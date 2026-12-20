@@ -201,3 +201,4 @@
 {"candidates": 79, "detail": "candidates=79 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-20T12:02:00Z", "who": ""}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_435d51bf", "result": "ok", "title": "【 #千石ユノ推し活 】第４回 推し活グランプリ！【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-20T12:02:00Z", "video_id": "ABtMU6w-nYU", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-20T12:03:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "broadcast-change none · 게시물은 방송 기간을 주의하라는 알림일 뿐이며, 취소나 일정 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-20T12:03:09Z", "via": "ingest", "who": "yuno"}
