@@ -6847,6 +6847,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_fb581da659",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "朝活ありゃとうございました☀\nくりすます準備ばんたん🎄✨\nLIVE用耳栓はいいぞ❣\n\n今週仕事納めのひとも、そうじゃないひとも\nいそがしｼﾜｽを駆け抜けろ🦆💨💨\n今週もいてらしゃ～い♪\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2134781049192522212"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없고, 단순히 인사와 일상 이야기를 하고 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-20T22:40:57Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
