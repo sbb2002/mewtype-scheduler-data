@@ -224,3 +224,4 @@
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_b19e83ab", "result": "ok", "title": "【アニソン歌枠】もりもりの！ごりごり平成☆彡アニソンだ！！(;^ω^)☆彡【峰月律/ゆめみた】", "to_state": "watching", "ts": "2026-12-20T13:30:14Z", "video_id": "9MIMWcZC7M4", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-20T13:32:03Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · ABtMU6w-nYU · 예고 live", "flow": "websub", "merge_key": "websub-notify:ABtMU6w-nYU", "result": "ok", "title": "【 #千石ユノ推し活 】第４回 推し活グランプリ！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-20T13:37:44Z", "video_id": "ABtMU6w-nYU", "who": "yuno"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-20T13:38:03Z", "via": "ingest", "who": "gap-check"}
