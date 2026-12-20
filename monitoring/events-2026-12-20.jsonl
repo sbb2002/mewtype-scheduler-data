@@ -196,3 +196,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-20T12:00:01Z", "who": "group"}
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-20T12:00:28Z", "who": "ABtMU6w-nYU"}
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_435d51bf", "result": "ok", "title": "【 #千石ユノ推し活 】第４回 推し活グランプリ！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-12-20T12:00:28Z", "video_id": "ABtMU6w-nYU", "who": "yuno"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-20T12:02:00Z", "who": "group"}
