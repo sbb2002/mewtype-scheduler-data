@@ -7234,6 +7234,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_74f227f58c",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵\n\n　今夜𝗦𝗧𝗔𝗥𝗧 23:00～\nもりもりの！アニソン歌枠\n\n↻ ＵＲＬ\nhttps://youtube.com/live/9MIMWcZC7M4?feature=share\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "平成アニソン老人会です\n泡セトリにしました\nはじめるよ",
+        "tag": "p#https://x.com/#1tweet-2134650496216613215"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23:00에 시작하는 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-20T14:02:17Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
