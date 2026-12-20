@@ -3,6 +3,16 @@
     {
       "action": "ingest_tweet",
       "error": null,
+      "id": "60d2ac2067",
+      "job_id": null,
+      "ok": true,
+      "summary": "tweet-2134770801329295602",
+      "target": "miyako",
+      "ts": "2026-12-20T22:39:00Z"
+    },
+    {
+      "action": "ingest_tweet",
+      "error": null,
       "id": "82054588f3",
       "job_id": null,
       "ok": true,
