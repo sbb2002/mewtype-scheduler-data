@@ -217,3 +217,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-20T13:07:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-20T13:17:12Z", "who": "9MIMWcZC7M4"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 9MIMWcZC7M4 · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:9MIMWcZC7M4", "result": "ok", "title": "【アニソン歌枠】もりもりの！アニソンだ！！【峰月律/ゆめみた】", "ts": "2026-12-20T13:17:12Z", "video_id": "9MIMWcZC7M4", "who": "ritsu"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-20T13:18:03Z", "via": "ingest", "who": "gap-check"}
