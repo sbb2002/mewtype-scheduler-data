@@ -35,3 +35,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-20T22:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "/help", "flow": "cmd", "reply": "📱 mewtype v4", "result": "ok", "ts": "2026-12-20T22:37:12Z", "who": "/help"}
 {"detail": "/admin", "flow": "cmd", "reply": "🔐 관리 페이지 로그인 링크 (5분 · 1회용 — 열고 「로그인」 버튼)", "result": "ok", "ts": "2026-12-20T22:37:33Z", "who": "/admin"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-20T22:38:00Z", "tweet_id": "2134771699874926657", "via": "ops", "who": "arale"}
