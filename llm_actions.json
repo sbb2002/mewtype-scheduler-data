@@ -7104,6 +7104,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_fe6ee0cd9e",
+      "input": {
+        "channel_key": "arale",
+        "raw": "かき氷を作って牛乳をひたひたにした、謎のシャーベット的な物が好きです🥛✨️\n\n同じ人はいますか？",
+        "tag": "p#https://x.com/#1tweet-2134615490559606790"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 빙수와 샤베트에 대한 취향을 이야기하고 있을 뿐, 예고된 방송 일정과 관련된 취소나 변경을 언급하고 있지 않기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-20T11:49:04Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
