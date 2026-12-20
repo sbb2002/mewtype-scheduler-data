@@ -45,3 +45,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-20T22:47:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "url-schedule skip: 이미 끝난 방송 69q_h0G0oD0", "flow": "tweet", "result": "ok", "ts": "2026-12-20T22:47:09Z", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물 내용에 일정 취소나 변경에 대한 언급이 없으며, 단순한 알림이나 잡담으로 판단됩니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-20T22:47:09Z", "via": "ingest", "who": "miyako"}
+{"detail": "gap-fill(자기 답글) · 2134781120646729791 · +6분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-20T22:47:09Z", "tweet_id": "2134781120646729791", "via": "ingest", "who": "miyako"}
