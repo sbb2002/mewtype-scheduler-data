@@ -204,3 +204,4 @@
 {"detail": "broadcast-change none · 게시물은 방송 기간을 주의하라는 알림일 뿐이며, 취소나 일정 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-20T12:03:09Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill(자기 답글) · 2133948953402200442 · +2668분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-20T12:03:09Z", "tweet_id": "2133948953402200442", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없으며, 단순한 예고·잡담·후기 등으로 판단됩니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-20T12:03:29Z", "via": "ingest", "who": "yuno"}
+{"detail": "gap-fill(자기 답글) · 2134620300444856399 · +1분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-20T12:03:29Z", "tweet_id": "2134620300444856399", "via": "ingest", "who": "yuno"}
