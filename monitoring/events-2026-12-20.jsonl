@@ -81,3 +81,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_60bc1932", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-20T03:06:45Z", "video_id": null, "who": "ritsu"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_57472ccc", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-20T03:06:45Z", "video_id": null, "who": "yuno"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_b648a027", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-20T03:06:45Z", "video_id": null, "who": "miyako"}
+{"detail": "새 예고 재확인 12/20 20:00 · 2134294047057707211 · 트윗 판정: 변경 없음 (게시물 내용은 방송 취소나 일정 변경에 대한 언급이 없고, 단순 감정 표현이다.)", "flow": "tweet", "result": "ok", "ts": "2026-12-20T03:06:45Z", "via": "ingest", "who": "ritsu"}
