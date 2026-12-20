@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:25:00Z",
+  "generated_at": "2026-12-20T23:10:00Z",
   "items": [
     {
       "actual_end": "2026-12-13T22:36:37Z",
@@ -720,6 +720,39 @@
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "9MIMWcZC7M4",
       "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-20T22:34:34Z",
+      "actual_start": "2026-12-20T21:59:12Z",
+      "announced_start": "2026-12-20T22:00:00Z",
+      "api_start_seen": "2026-12-20T21:58:53Z",
+      "archived_at": "2026-12-20T23:10:00Z",
+      "assumed_live": false,
+      "channel_key": "miyako",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-21T00:58:53Z",
+      "first_seen": "2026-12-20T21:58:57Z",
+      "host": null,
+      "id": "pv_93bdc215",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-20T23:10:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-20T21:58:53Z",
+      "source": "api",
+      "state": "out",
+      "state_since": "2026-12-20T23:10:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/69q_h0G0oD0/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【朝活】さささささささむ！！【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber",
+      "title_ko": "【아침 활동】사사사사사사무!!【무겐다이 뮤타입/후지 미야코】#shorts #세로형방송 #vtuber",
+      "url": "https://www.youtube.com/watch?v=69q_h0G0oD0",
+      "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
+      "video_id": "69q_h0G0oD0"
     }
   ]
 }
