@@ -230,3 +230,4 @@
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-20T13:45:00Z", "who": "ABtMU6w-nYU"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-20T13:49:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-20T13:52:45Z", "tweet_id": "2134646737335992599", "via": "ingest", "who": "miyako"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-20T13:53:02Z", "via": "ingest", "who": "gap-check"}
