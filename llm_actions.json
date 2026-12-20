@@ -7066,6 +7066,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d5d821904b",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "🐶週間予定🐶\n来週のミヤコさんは～？\n・みろ☕\n・ﾜｼｼﾞｬﾖ🎅\n・ど～なちたべるよ❣\n\n💜総合 #みるみやこ #藤都子\n🎨FA #かくみやこ\n✂切り抜きなど #オキニみやこ",
+        "tag": "p#https://x.com/#1tweet-2134483945987121596"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 다음 주 일정과 해시태그를 소개하는 내용이며, 특정 방송의 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-20T03:06:45Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
