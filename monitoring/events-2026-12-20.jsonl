@@ -191,3 +191,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-20T11:49:04Z", "tweet_id": "2134615490559606790", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물 내용이 빙수와 샤베트에 대한 취향을 이야기하고 있을 뿐, 예고된 방송 일정과 관련된 취소나 변경을 언급하고 있지 않기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-20T11:49:04Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-20T11:49:21Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-20T11:53:02Z", "via": "ingest", "who": "gap-check"}
