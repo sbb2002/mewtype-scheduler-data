@@ -228,3 +228,4 @@
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-20T13:39:00Z", "who": "9MIMWcZC7M4"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_435d51bf", "result": "ok", "title": "【 #千石ユノ推し活 】第４回 推し活グランプリ！【 #千石ユノ / #バンドリ 】", "to_state": "end", "ts": "2026-12-20T13:39:00Z", "video_id": "ABtMU6w-nYU", "who": "yuno"}
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-20T13:45:00Z", "who": "ABtMU6w-nYU"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-20T13:49:02Z", "via": "ingest", "who": "gap-check"}
