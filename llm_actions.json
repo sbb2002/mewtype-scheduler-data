@@ -6904,6 +6904,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b906b84dcf",
+      "input": {
+        "channel_key": "arale",
+        "quote": "ゆーきやこんこん🦊！？\nあられや、こんこん🦊！？！",
+        "raw": "🐰「この“こんこん”はキツネじゃないよ。犬や猫は出てくるのに、キツネって出てこないからね。」\n\nき、キツネいるもん……",
+        "tag": "p#https://x.com/#1tweet-2134897684310102491"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 취소나 변경과 관련된 언급이 없고, 단순히 캐릭터와 관련된 이야기만 포함되어 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-21T06:26:21Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
