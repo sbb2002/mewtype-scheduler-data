@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:47:09Z",
+  "generated_at": "2026-12-21T00:47:41Z",
   "tweets": {
     "arale": [
       {
@@ -87,6 +87,20 @@
         "text": "おはようございます☀️ﾊｻﾞｽｯ\nね  む  み",
         "text_ko": "좋은 아침이에요☀️하자스\n네무미",
         "url": "https://x.com/i/status/2134771699874926657"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-23T00:45:28Z",
+        "handle": "arale_yumemita",
+        "id": "2134812461547356576",
+        "media": [],
+        "posted_at": "2026-12-21T00:45:28Z",
+        "quote": null,
+        "received_at": "2026-12-21T00:47:41Z",
+        "reply_to_id": null,
+        "text": "ゆーきやこんこん🦊！？\nあられや、こんこん🦊！？！",
+        "text_ko": "유키야 콘콘🦊!?\n아라레야, 콘콘🦊!?!",
+        "url": "https://x.com/i/status/2134812461547356576"
       }
     ],
     "miyako": [
