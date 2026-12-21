@@ -6924,6 +6924,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_117a67504f",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "本日の配信おやすみになります🙌\nまたパルカNEWSでお会いしましょう✋",
+        "tag": "p#https://x.com/#1tweet-2134911761170190671"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘(12/21)의 방송이 없다고 알리지만, 목록에 있는 방송은 01/01 23:30에 예정된 것이므로 해당 방송과는 관련이 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-21T07:23:42Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
