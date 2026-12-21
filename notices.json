@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:00:08Z",
+  "generated_at": "2026-12-21T11:04:37Z",
   "notices": [
     {
       "anchor_a": "nakamachiarale_live2026",
@@ -281,6 +281,36 @@
       "title_raw": "下記店舗にて #アワーノーツ の広告を掲出中です",
       "title_slug": "下記店舗にての広告を掲出中です",
       "tweet_url": "https://x.com/i/status/2128051629371105721",
+      "url": null
+    },
+    {
+      "anchor_a": null,
+      "anchor_b": null,
+      "body_for_llm": "📢広告掲出中！ JR秋葉原駅新電気街口J･ADビジョンにてmillsageの広告を掲出中です✨ 📅掲出期間 (日)まで お近くにお越しの際はぜひご覧ください💫 ※駅、及び駅係員へのお問合せはご遠慮ください。 #アワーノーツ #millsage",
+      "body_ko": "📢광고 게시 중!\n\nJR 아키하바라역 신전기거리 입구 J·AD 비전에서 millsage 광고를 게시 중입니다✨\n\n📅게시 기간\n1월 3일(일)까지\n\n근처에 오실 때 꼭 확인해주세요💫\n\n※역 및 역 직원에게 문의는 삼가해 주세요.\n#아워노트 #millsage",
+      "body_raw": "📢広告掲出中！\n\nJR秋葉原駅新電気街口J･ADビジョンにてmillsageの広告を掲出中です✨\n\n📅掲出期間\n1月3日(日)まで\n\nお近くにお越しの際はぜひご覧ください💫\n\n※駅、及び駅係員へのお問合せはご遠慮ください。\n#アワーノーツ #millsage",
+      "categories": [
+        "game"
+      ],
+      "category": "etc",
+      "date": "2027-01-03",
+      "deadline": true,
+      "expires_at": "2027-01-03T15:00:00Z",
+      "first_seen": "2026-12-21T11:04:37Z",
+      "id": "2134967202235420911",
+      "last_updated": "2026-12-21T11:04:37Z",
+      "participants": null,
+      "seen_ids": [
+        "2134967202235420911"
+      ],
+      "site": "x",
+      "src_handle": "@bang_dream_on",
+      "time": null,
+      "title": "JR秋葉原駅新電気街口J・ADビジョンでmillsage広告掲載中！",
+      "title_ko": "JR 아키하바라역 신전기거리구 J·AD 비전에서 millsage 광고 게재 중!",
+      "title_raw": "JR秋葉原駅新電気街口J･ADビジョンにてmillsageの広告を掲出中です",
+      "title_slug": "jr秋葉原駅新電気街口jadビジョンにてmill",
+      "tweet_url": "https://x.com/i/status/2134967202235420911",
       "url": null
     },
     {
