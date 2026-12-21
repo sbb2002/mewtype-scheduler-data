@@ -218,3 +218,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-21T14:05:11Z", "tweet_id": "2135009273289810404", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경에 대한 언급이 없고, 단순히 긴장했다는 감정 표현만 있어 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-21T14:05:11Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-21T14:05:29Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-21T14:07:02Z", "via": "ingest", "who": "gap-check"}
