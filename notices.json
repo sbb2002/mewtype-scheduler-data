@@ -1,6 +1,37 @@
 {
-  "generated_at": "2026-12-20T02:10:11Z",
+  "generated_at": "2026-12-21T08:30:06Z",
   "notices": [
+    {
+      "anchor_a": "ymmt-tour2027",
+      "anchor_b": "ymmtriccounterpoint",
+      "body_for_llm": "＼入金期間本日 まで📢／ 🛸夢限大みゅーたいぷ LIVE TOUR 2027 「YMMTric COUNTER POINT」🛸 東京・愛知公演 最速先行でご当選された方の入金期間は 【本日 】まで⏰ ▼ライブ詳細 ご入金がまだの方はお忘れなく🙇‍♀ #バンドリ #ゆめみた",
+      "body_ko": "＼입금 기간 오늘 21:00까지📢／\n\n🛸무겐다이 뮤타입 LIVE TOUR 2027\n「YMMTric COUNTER POINT」🛸\n도쿄·아이치 공연\n\n가장 빠르게 당첨된 분의 입금 기간은\n【오늘 21:00】까지⏰\n\n▼라이브 상세\nhttps://bang-dream.com/events/ymmt-tour2027/\n\n아직 입금 안 하신 분은 잊지 마세요🙇‍♀\n\n#뱅드림 #유메미타",
+      "body_raw": "＼入金期間本日21:00まで📢／\n\n🛸夢限大みゅーたいぷ LIVE TOUR 2027\n「YMMTric COUNTER POINT」🛸\n東京・愛知公演\n\n最速先行でご当選された方の入金期間は\n【本日21:00】まで⏰\n\n▼ライブ詳細\nhttps://bang-dream.com/events/ymmt-tour2027/\n\nご入金がまだの方はお忘れなく🙇‍♀\n\n#バンドリ #ゆめみた",
+      "categories": [
+        "live"
+      ],
+      "category": "etc",
+      "date": "2026-12-21",
+      "deadline": false,
+      "expires_at": "2026-12-21T15:00:00Z",
+      "first_seen": "2026-12-21T08:30:06Z",
+      "id": "2134929365926641909",
+      "last_updated": "2026-12-21T08:30:06Z",
+      "live_name": "YMMTric COUNTER POINT",
+      "participants": null,
+      "seen_ids": [
+        "2134929365926641909"
+      ],
+      "site": "web",
+      "src_handle": "@BDP_yumemita",
+      "time": "21:00",
+      "title": "入金期間本日まで",
+      "title_ko": "입금 기간 오늘까지",
+      "title_raw": "夢限大みゅーたいぷ LIVE TOUR 2027 「YMMTric COUNTER POINT」",
+      "title_slug": "夢限大みゅーたいぷlivetour2027ymm",
+      "tweet_url": "https://x.com/i/status/2134929365926641909",
+      "url": "https://bang-dream.com/events/ymmt-tour2027/"
+    },
     {
       "anchor_a": "post-18",
       "anchor_b": null,
