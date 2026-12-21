@@ -38,15 +38,47 @@
     }
   ],
   "undo": {
-    "action": "소식 added (「RESONEXT」)",
-    "at": "2026-12-21T09:00:08Z",
+    "action": "소식 added (JR秋葉原駅新電気街口J･ADビジョンにてmillsageの)",
+    "at": "2026-12-21T11:04:37Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "7f319ec835e76eaef2b26f24de00eca02cb2059d",
+    "new_sha": "080426fed007db1d3fa162752717cb5716670df9",
     "path": "notices.json",
     "prev_content": {
-      "generated_at": "2026-12-21T08:30:06Z",
+      "generated_at": "2026-12-21T09:00:08Z",
       "notices": [
+        {
+          "anchor_a": "nakamachiarale_live2026",
+          "anchor_b": "resonext",
+          "body_for_llm": "【先行物販のご案内📢】 NAKAMACHI ARALE LIVE 2026 「RESONEXT」 先行物販の整列開始は 〜 となります。 それまでは建物外にてお待ちください。 ・ランダム整理券配布開始: 〜 ・物販開始: 〜 ビル内他テナント様・一般来館者様への配慮のため、共用部での待機・滞留はご遠慮ください。 #RESONEXT #バンドリ",
+          "body_ko": "【선행 물품 판매 안내📢】\n\nNAKAMACHI ARALE LIVE 2026\n「RESONEXT」\n\n선행 물품 판매 정렬 시작은 10:00~ 입니다.\n그때까지 건물 외부에서 기다려 주세요.\n\n・랜덤 정리권 배포 시작:10:30~\n・물품 판매 시작:11:00~\n\n빌딩 내 다른 테넌트님·일반 방문객님을 배려해, 공용부에서의 대기·정체는 삼가해 주세요.\nhttps://bang-dream.com/events/nakamachiarale_live2026/#Goods_onsite\n\n#RESONEXT #뱅드림",
+          "body_raw": "【先行物販のご案内📢】\n\nNAKAMACHI ARALE LIVE 2026\n「RESONEXT」\n\n先行物販の整列開始は10:00〜 となります。\nそれまでは建物外にてお待ちください。\n\n・ランダム整理券配布開始:10:30〜\n・物販開始:11:00〜\n\nビル内他テナント様・一般来館者様への配慮のため、共用部での待機・滞留はご遠慮ください。\nhttps://bang-dream.com/events/nakamachiarale_live2026/#Goods_onsite\n\n#RESONEXT #バンドリ",
+          "categories": [
+            "live",
+            "goods"
+          ],
+          "category": "etc",
+          "date": "2026-12-21",
+          "deadline": false,
+          "expires_at": "2026-12-21T15:00:00Z",
+          "first_seen": "2026-12-21T09:00:08Z",
+          "id": "2134936928113836133",
+          "last_updated": "2026-12-21T09:00:08Z",
+          "live_name": "RESONEXT",
+          "participants": null,
+          "seen_ids": [
+            "2134936928113836133"
+          ],
+          "site": "web",
+          "src_handle": "@BDP_yumemita",
+          "time": "10:00",
+          "title": "先行物販のご案内",
+          "title_ko": "선행 물품 판매 안내",
+          "title_raw": "「RESONEXT」",
+          "title_slug": "resonext",
+          "tweet_url": "https://x.com/i/status/2134936928113836133",
+          "url": "https://bang-dream.com/events/nakamachiarale_live2026/#Goods_onsite"
+        },
         {
           "anchor_a": "ymmt-tour2027",
           "anchor_b": "ymmtriccounterpoint",
