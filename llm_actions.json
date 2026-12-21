@@ -6984,6 +6984,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c8906bf5dc",
+      "input": {
+        "channel_key": "arale",
+        "raw": "緊張して……きたわね………",
+        "tag": "p#https://x.com/#1tweet-2135009273289810404"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경에 대한 언급이 없고, 단순히 긴장했다는 감정 표현만 있어 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-21T14:05:11Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
