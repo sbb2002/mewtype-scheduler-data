@@ -135,3 +135,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-21T07:17:04Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-21T07:22:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-21T07:23:42Z", "tweet_id": "2134911761170190671", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 게시물은 오늘(12/21)의 방송이 없다고 알리지만, 목록에 있는 방송은 01/01 23:30에 예정된 것이므로 해당 방송과는 관련이 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-21T07:23:42Z", "via": "ingest", "who": "yuno"}
