@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:12:05Z",
+  "generated_at": "2026-12-21T14:05:11Z",
   "tweets": {
     "arale": [
       {
@@ -75,6 +75,20 @@
         "text": "🐰「この“こんこん”はキツネじゃないよ。犬や猫は出てくるのに、キツネって出てこないからね。」\n\nき、キツネいるもん……",
         "text_ko": "🐰「이 ‘콘콘’은 여우가 아니야. 개와 고양이는 나오는 데, 여우는 안 나오니까요。」\n\n키, 여우가 있잖아……",
         "url": "https://x.com/i/status/2134897684310102491"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-23T13:47:31Z",
+        "handle": "arale_yumemita",
+        "id": "2135009273289810404",
+        "media": [],
+        "posted_at": "2026-12-21T13:47:31Z",
+        "quote": null,
+        "received_at": "2026-12-21T14:05:11Z",
+        "reply_to_id": null,
+        "text": "緊張して……きたわね………",
+        "text_ko": "긴장돼…… 왔네……",
+        "url": "https://x.com/i/status/2135009273289810404"
       }
     ],
     "miyako": [
