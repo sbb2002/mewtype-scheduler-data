@@ -208,3 +208,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 변경이나 취소에 대한 언급이 없고, 단순히 인사말만 포함하고 있기 때문입니다", "flow": "tweet", "result": "ok", "ts": "2026-12-21T13:12:05Z", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-21T13:12:23Z", "who": "峰月律"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-21T13:18:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-21T13:22:02Z", "via": "ingest", "who": "gap-check"}
