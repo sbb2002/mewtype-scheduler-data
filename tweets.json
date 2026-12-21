@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:00:46Z",
+  "generated_at": "2026-12-21T07:23:42Z",
   "tweets": {
     "arale": [
       {
@@ -484,6 +484,20 @@
         "text": "https://youtube.com/live/ABtMU6w-nYU?feature=share",
         "text_ko": "https://youtube.com/live/ABtMU6w-nYU?feature=share",
         "url": "https://x.com/i/status/2134620300444856399"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-23T07:20:03Z",
+        "handle": "yuno_yumemita",
+        "id": "2134911761170190671",
+        "media": [],
+        "posted_at": "2026-12-21T07:20:03Z",
+        "quote": null,
+        "received_at": "2026-12-21T07:23:42Z",
+        "reply_to_id": null,
+        "text": "本日の配信おやすみになります🙌\nまたパルカNEWSでお会いしましょう✋",
+        "text_ko": "오늘 방송은 쉬어요🙌 다시 파르카NEWS에서 만나자✋",
+        "url": "https://x.com/i/status/2134911761170190671"
       }
     ]
   }
