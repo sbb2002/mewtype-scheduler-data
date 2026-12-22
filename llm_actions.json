@@ -6907,6 +6907,25 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_da310ce426",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "寒すぎてクシャミ10連発しちゃって体力を消耗しました。きっと本日のカロリーはこれにて相殺されたことでしょうね\nとなりますと、明日からまたたくさん食べれる……？(  'ヮ' )⋆˙⟡",
+        "tag": "p#https://x.com/#1tweet-2135387568774717918"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 감기와 식사에 관한 잡담이며 방송 일정 취소나 변경을 언급하고 있지 않기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-22T14:50:48Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
