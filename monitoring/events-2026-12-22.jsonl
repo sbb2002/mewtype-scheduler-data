@@ -63,3 +63,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-22T02:17:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-22T02:22:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-22T02:32:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "broadcast-change none · 게시물 내용이 전기담요에 대한 감상만 언급하고 있어 방송 취소나 일정 변경과 관련된 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-22T02:33:08Z", "via": "ingest", "who": "arale"}
