@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:40:00Z",
+  "generated_at": "2026-12-22T16:35:00Z",
   "items": [
     {
       "actual_end": "2026-12-15T13:42:43Z",
@@ -618,6 +618,38 @@
       "url": "https://www.youtube.com/watch?v=cT5xm7n1CmY",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "cT5xm7n1CmY"
+    },
+    {
+      "actual_end": "2026-12-22T16:02:10Z",
+      "actual_start": "2026-12-22T13:02:32Z",
+      "api_start_seen": "2026-12-22T13:00:00Z",
+      "archived_at": "2026-12-22T16:35:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": 1209,
+      "expires_at": "2026-12-22T16:00:00Z",
+      "first_seen": "2026-12-19T15:33:44Z",
+      "host": null,
+      "id": "pv_d1588ba4",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-22T16:35:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-22T13:00:00Z",
+      "source": "api",
+      "state": "out",
+      "state_since": "2026-12-22T16:35:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/7J6efVCQ1MI/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【🟡歌枠】８万人目指して👆君のこと夢中にさせる歌枠♡【 仲町あられ / 夢限大みゅーたいぷ 】",
+      "title_ko": "【🟡노래 방송】8만 명 목표👆너를 빠져들게 할 노래 방송♡【 나카마치 아라레 / 무겐다이 뮤타입 】",
+      "url": "https://www.youtube.com/watch?v=7J6efVCQ1MI",
+      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
+      "video_id": "7J6efVCQ1MI"
     }
   ]
 }
