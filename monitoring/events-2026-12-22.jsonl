@@ -67,3 +67,4 @@
 {"detail": "gap-fill · 2135200010367316042 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-22T02:33:08Z", "tweet_id": "2135200010367316042", "via": "ingest", "who": "arale"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-22T02:37:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-22T02:48:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-22T02:53:03Z", "via": "ingest", "who": "gap-check"}
