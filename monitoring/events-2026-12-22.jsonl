@@ -205,3 +205,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-22T14:48:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-22T14:50:48Z", "tweet_id": "2135387568774717918", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물 내용이 감기와 식사에 관한 잡담이며 방송 일정 취소나 변경을 언급하고 있지 않기 때문입니다", "flow": "tweet", "result": "ok", "ts": "2026-12-22T14:50:48Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-22T14:51:09Z", "who": "峰月律"}
