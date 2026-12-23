@@ -202,3 +202,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:49:04Z", "tweet_id": "2135674022042153426", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 TV 프로그램 출연 소식이며 개인 채널 방송 일정과는 관련이 없으므로 취소·변경으로 판단할 근거가 없다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:49:04Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T09:49:18Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T09:52:02Z", "via": "ingest", "who": "gap-check"}
