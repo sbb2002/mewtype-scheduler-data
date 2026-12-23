@@ -7506,6 +7506,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d94ac9de27",
+      "input": {
+        "channel_key": "arale",
+        "raw": "あっ、きょうは、れ〜ぞねくすと！\nあ、そーれっ、れぞねくすと！\nあ、よいしょっ、れぞねくすと！",
+        "tag": "p#https://x.com/#1tweet-2135752535462023393"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 방송 일정에 대한 취소나 변경을 언급하지 않고 단순히 레조넥스트를 알리는 내용이므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T15:01:02Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
