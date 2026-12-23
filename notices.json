@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:56:17Z",
+  "generated_at": "2026-12-23T09:26:41Z",
   "notices": [
     {
       "anchor_a": "nakamachiarale_live2026",
@@ -281,6 +281,36 @@
       "title_slug": "jr秋葉原駅新電気街口jadビジョンにてmill",
       "tweet_url": "https://x.com/i/status/2134967202235420911",
       "url": null
+    },
+    {
+      "anchor_a": "lineup.html",
+      "anchor_b": null,
+      "body_for_llm": "＼オフィシャルグッズ 事前通販実施中📢／ ✨ANISAMA FUKUOKA 2027✨ 3種類のメッセージとお好きなアーティスト名を入れられる カスタムメッセージタオルが登場🎉 ⏰受付期間: 日(月) 🔗 お見逃しなく✨ #アニサマ福岡 #バンドリ #ゆめみた",
+      "body_ko": "＼오피셜 굿즈 사전 통신 진행 중📢／\n\n✨ANISAMA FUKUOKA 2027✨\n\n3가지 메시지와 원하는 아티스트명을 넣을 수 있는\n커스텀 메시지 타월 등장🎉\n\n⏰접수 기간:\n~1월 4일(월) 23:59\n\n🔗https://anisama.tv/2027/fukuoka/goods/lineup.html\n\n놓치지 마세요✨\n\n#アニサマ福岡\n#뱅드림 #유메미타",
+      "body_raw": "＼オフィシャルグッズ 事前通販実施中📢／\n\n✨ANISAMA FUKUOKA 2027✨\n\n3種類のメッセージとお好きなアーティスト名を入れられる\nカスタムメッセージタオルが登場🎉\n\n⏰受付期間:\n〜1月4日(月) 23:59\n\n🔗https://anisama.tv/2027/fukuoka/goods/lineup.html\n\nお見逃しなく✨\n\n#アニサマ福岡\n#バンドリ #ゆめみた",
+      "categories": [
+        "goods"
+      ],
+      "category": "release",
+      "date": "2027-01-04",
+      "deadline": true,
+      "expires_at": "2027-01-04T15:00:00Z",
+      "first_seen": "2026-12-23T09:26:41Z",
+      "id": "2135665465053630588",
+      "last_updated": "2026-12-23T09:26:41Z",
+      "participants": null,
+      "seen_ids": [
+        "2135665465053630588"
+      ],
+      "site": "store",
+      "src_handle": "@BDP_yumemita",
+      "time": "23:59",
+      "title": "オフィシャルグッズ事前通販開始！ANISAMA FUKUOKA 2027 カスタムメッセージタオル",
+      "title_ko": "공식 굿즈 사전 판매 시작! ANISAMA FUKUOKA 2027 맞춤 메시지 타월",
+      "title_raw": "オフィシャルグッズ 事前通販実施中",
+      "title_slug": "オフィシャルグッズ事前通販実施中",
+      "tweet_url": "https://x.com/i/status/2135665465053630588",
+      "url": "https://anisama.tv/2027/fukuoka/goods/lineup.html"
     },
     {
       "anchor_a": "24014",
