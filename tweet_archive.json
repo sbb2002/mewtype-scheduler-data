@@ -1553,6 +1553,62 @@
       "text": "https://youtube.com/live/69q_h0G0oD0?feature=share",
       "text_ko": "https://youtube.com/live/69q_h0G0oD0?feature=share",
       "url": "https://x.com/i/status/2134781120646729791"
+    },
+    {
+      "archived_at": "2026-12-23T09:18:09Z",
+      "archived_reason": "expired",
+      "channel_key": "arale",
+      "expires_at": "2026-12-23T06:24:07Z",
+      "handle": "arale_yumemita",
+      "id": "2134897684310102491",
+      "media": [],
+      "posted_at": "2026-12-21T06:24:07Z",
+      "quote": {
+        "media": [],
+        "text": "ゆーきやこんこん🦊！？\nあられや、こんこん🦊！？！",
+        "text_ko": "유키야 콘콘🦊!?\n아라레야, 콘콘🦊!?!"
+      },
+      "received_at": "2026-12-21T06:26:21Z",
+      "reply_to_id": null,
+      "text": "🐰「この“こんこん”はキツネじゃないよ。犬や猫は出てくるのに、キツネって出てこないからね。」\n\nき、キツネいるもん……",
+      "text_ko": "🐰「이 ‘콘콘’은 여우가 아니야. 개와 고양이는 나오는 데, 여우는 안 나오니까요。」\n\n키, 여우가 있잖아……",
+      "url": "https://x.com/i/status/2134897684310102491"
+    },
+    {
+      "archived_at": "2026-12-23T09:18:09Z",
+      "archived_reason": "expired",
+      "channel_key": "nonoka",
+      "expires_at": "2026-12-23T06:59:47Z",
+      "handle": "nonoka_yumemita",
+      "id": "2134906662633042124",
+      "media": [],
+      "posted_at": "2026-12-21T06:59:47Z",
+      "quote": {
+        "media": [],
+        "text": "🐰「この“こんこん”はキツネじゃないよ。犬や猫は出てくるのに、キツネって出てこないからね。」\n\nき、キツネいるもん……",
+        "text_ko": "🐰「이 ‘콘콘’은 여우가 아니야. 개와 고양이는 나오는 데, 여우는 안 나오니까요。」\n\n키, 여우가 있잖아……"
+      },
+      "received_at": "2026-12-21T07:00:46Z",
+      "reply_to_id": null,
+      "text": "あられちゃんが目を輝かせて\n「ののちゃん‼️ゆきやこんこん‼️🦊あられやこんこん‼️🦊」\nと言ってくれたことに対してかけた一言として、まちがってました。\n\n話し始めてすぐ後悔したけど、もう話し始めてしまっていたから、引っ込められなかったんです。",
+      "text_ko": "아라레짱이 눈을 반짝이며 “노노짱‼️유키야콘콘‼️🦊아라레야콘콘‼️🦊” 라고 말해준 것에 대한 한마디로, 잘못했어요.  \n\n말을 시작하자마자 후회했지만, 이미 말을 시작했으니 철회할 수 없었어요.",
+      "url": "https://x.com/i/status/2134906662633042124"
+    },
+    {
+      "archived_at": "2026-12-23T09:18:09Z",
+      "archived_reason": "expired",
+      "channel_key": "yuno",
+      "expires_at": "2026-12-23T07:20:03Z",
+      "handle": "yuno_yumemita",
+      "id": "2134911761170190671",
+      "media": [],
+      "posted_at": "2026-12-21T07:20:03Z",
+      "quote": null,
+      "received_at": "2026-12-21T07:23:42Z",
+      "reply_to_id": null,
+      "text": "本日の配信おやすみになります🙌\nまたパルカNEWSでお会いしましょう✋",
+      "text_ko": "오늘 방송은 쉬어요🙌 다시 파르카NEWS에서 만나자✋",
+      "url": "https://x.com/i/status/2134911761170190671"
     }
   ]
 }
