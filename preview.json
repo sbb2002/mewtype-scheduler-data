@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-22T19:00:00Z",
+  "generated_at": "2026-12-23T08:30:04Z",
   "items": [
     {
       "actual_start": null,
@@ -95,12 +95,13 @@
       "info_at": null,
       "info_source": "api",
       "is_premiere": false,
-      "kind": null,
-      "last_updated": "2026-12-22T19:00:00Z",
+      "kind": "unknown",
+      "last_updated": "2026-12-23T08:30:04Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-23T13:00:00Z",
       "source": "api",
+      "src_url": "https://x.com/i/status/2135654141783572758",
       "state": "upcoming",
       "state_since": "2026-12-22T15:56:20Z",
       "thumbnail": "https://i.ytimg.com/vi/V8gdJQFyjMs/maxresdefault.jpg",
@@ -230,6 +231,37 @@
       "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "ZZMwYj6PM9o"
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": null,
+      "assumed_live": false,
+      "channel_key": "nonoka",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-23T16:00:00Z",
+      "first_seen": "2026-12-23T08:30:04Z",
+      "host": null,
+      "id": "pv_e8912226",
+      "info_at": "2026-12-23T08:30:04Z",
+      "info_source": "x-relay",
+      "is_premiere": false,
+      "kind": "unknown",
+      "last_updated": "2026-12-23T08:30:04Z",
+      "membership": true,
+      "needs_tl": false,
+      "platform": null,
+      "scheduled_start": "2026-12-23T11:00:00Z",
+      "source": "x-relay",
+      "src_url": "https://x.com/i/status/2135654141783572758",
+      "state": "announced",
+      "state_since": "2026-12-23T08:30:04Z",
+      "thumbnail": null,
+      "time_tbd": false,
+      "title": null,
+      "title_ko": null,
+      "url": null,
+      "video_id": null
     }
   ]
 }
