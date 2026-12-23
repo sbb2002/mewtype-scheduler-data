@@ -244,3 +244,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · 6cef9FSYtOA · 예고 watching", "flow": "websub", "merge_key": "websub-notify:6cef9FSYtOA", "result": "ok", "title": "【でかいぬしゅうかい】クリスマスくるしやばい# 27【宮永ののか/夢限大みゅーたいぷ】", "ts": "2026-12-23T11:18:10Z", "video_id": "6cef9FSYtOA", "who": "nonoka"}
 {"detail": "mode: yt-member-live created", "flow": "relay", "result": "ok", "ts": "2026-12-23T11:18:38Z", "via": "ingest", "who": "nonoka"}
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_d6607ece", "result": "ok", "title": "【でかいぬしゅうかい】クリスマスくるしやばい# 27【宮永ののか/夢限大みゅーたいぷ】", "to_state": "live", "ts": "2026-12-23T11:18:38Z", "video_id": null, "who": "nonoka"}
+{"detail": "회원 방송 시작 · nonoka (created)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-23T11:18:52Z", "who": "宮永ののか -Miyanaga Nonoka- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: 【でかいぬしゅうかい】"}
