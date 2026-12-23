@@ -6974,6 +6974,36 @@
       },
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9bcaa2a0a1",
+      "input": {
+        "guest_keys": [
+          "yuno"
+        ],
+        "host_key": "ritsu",
+        "raw": "本日は、\nパルカNEWSの時間だよ⋆˙⟡(  'ヮ' )\nぜひ、あつまるのだ〜！！！！！\n📢✨ 本日20時より生配信！✨📢\n\n『パルワールド オフィシャルカードゲーム』の情報番組「パルカNEWS」DAY5！\n\n本日は、峰月律さん、千石ユノさんが単色限定構築デッキで対戦🔥\nさらに、久しぶりに木谷プロデューサーも登場します！\n\n商品やイベントの最新情報、楽しい企画など、盛りだくさんの内容でお届けします♪\nぜひリアルタイムでご視聴ください👀✨\n\n📅12月23日（水）20:00～\n🎙️出演：峰月律さん、千石ユノさん、木谷高明プロデューサー\n🔗配信はこちら\nhttps://youtube.com/live/vvkEVtus-DU?feature=share\n\n🔔チャンネル登録＆通知設定もよろしくお願いします！\n\n#パルワールドカードゲーム",
+        "target": {
+          "video_id": "vvkEVtus-DU"
+        }
+      },
+      "kind": "collab_guest",
+      "parent_id": null,
+      "reason": "",
+      "summary": "게스트 yuno 합동으로 판정 · パルカNEWS【DAY5】｜パルワールド オフィシャルカード",
+      "ts": "2026-12-23T09:26:41Z",
+      "undo": {
+        "guests": [
+          "yuno"
+        ],
+        "type": "remove_guests",
+        "video_id": "vvkEVtus-DU"
+      },
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
