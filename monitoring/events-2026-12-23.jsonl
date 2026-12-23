@@ -271,3 +271,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T12:48:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T12:48:00Z", "who": "V8gdJQFyjMs"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_055b58c7", "result": "ok", "title": "【でかいぬしゅうかい】クリスマスくるしやばい# 27【宮永ののか/夢限大みゅーたいぷ】", "to_state": "end", "ts": "2026-12-23T12:48:00Z", "video_id": "6cef9FSYtOA", "who": "nonoka"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T12:52:03Z", "via": "ingest", "who": "gap-check"}
