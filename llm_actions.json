@@ -7289,6 +7289,31 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "rule",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_079f2a600f",
+      "input": {
+        "description": "",
+        "published": "2026-12-23T10:00:24+00:00",
+        "title": "六兆年と一夜物語 (Cover)",
+        "video_id": "CaJiWuoDULM"
+      },
+      "kind": "song_register",
+      "parent_id": null,
+      "reason": "곡명 「六兆年と一夜物語」이 목록에 없음 · 제목 끝 (Cover) 있음 → cover · feat. 아님 · 반려한 곡 아님",
+      "summary": "신곡 등록 · 六兆年と一夜物語 (커버)",
+      "ts": "2026-12-23T10:00:30Z",
+      "undo": {
+        "added_at": "2026-12-23T10:00:30Z",
+        "id": "CaJiWuoDULM",
+        "title": "六兆年と一夜物語",
+        "type": "remove_song"
+      },
+      "undone": null,
+      "who": "group"
     }
   ]
 }
