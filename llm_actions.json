@@ -7468,6 +7468,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a1c183a085",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おっと、こんな所にゆめみた公式instが...？！\n\n(約束守って最大限楽しんで！)\n夢限大みゅーたいぷ 楽曲のインスト音源・MV映像を公開！\nhttps://bang-dream.com/yumemita_inst/",
+        "tag": "p#https://x.com/#1tweet-2135751874506899898"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 인스타그램 계정 및 음원 공개 안내이며 방송 일정 취소나 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T14:58:25Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
