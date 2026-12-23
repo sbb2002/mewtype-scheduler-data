@@ -212,3 +212,4 @@
 {"action": "added", "action_id": "llm_079f2a600f", "detail": "신곡 등록 · 六兆年と一夜物語 · cover", "flow": "song", "kind": "cover", "result": "ok", "title": "六兆年と一夜物語", "ts": "2026-12-23T10:00:30Z", "via": "push", "video_id": "CaJiWuoDULM", "who": "group"}
 {"action": "reading", "detail": "독음 작성 · 六兆年と一夜物語 → ろくちょうねんといちやものがたり", "flow": "song", "result": "ok", "title": "六兆年と一夜物語", "ts": "2026-12-23T10:00:30Z", "video_id": "CaJiWuoDULM", "who": "group"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · CaJiWuoDULM · 등록할 곡 없음(이미 있음 · 제외 대상)", "flow": "websub", "merge_key": "websub-notify:CaJiWuoDULM", "result": "ok", "title": "六兆年と一夜物語 (Cover)", "ts": "2026-12-23T10:00:30Z", "video_id": "CaJiWuoDULM", "who": "song-topic"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T10:02:02Z", "via": "ingest", "who": "gap-check"}
