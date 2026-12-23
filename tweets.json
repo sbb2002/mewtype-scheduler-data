@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:49:04Z",
+  "generated_at": "2026-12-23T10:00:05Z",
   "tweets": {
     "arale": [
       {
@@ -209,6 +209,22 @@
         "text": "とどかない\n#ぬいみやこ",
         "text_ko": "닿지 않아",
         "url": "https://x.com/i/status/2135616400777773061"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-25T10:00:01Z",
+        "handle": "miyako_yumemita",
+        "id": "2135676794468704513",
+        "media": [
+          "https://pbs.twimg.com/media/HaMsfh1aYAAvMFx.jpg"
+        ],
+        "posted_at": "2026-12-23T10:00:01Z",
+        "quote": null,
+        "received_at": "2026-12-23T10:00:05Z",
+        "reply_to_id": null,
+        "text": "でけた　きらきら\n#ぬいみやこ",
+        "text_ko": "뿌듯해 반짝반짝\n#ぬ이미야코",
+        "url": "https://x.com/i/status/2135676794468704513"
       }
     ],
     "nonoka": [
