@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:01:02Z",
+  "generated_at": "2026-12-23T15:07:03Z",
   "tweets": {
     "arale": [
       {
@@ -370,6 +370,20 @@
         "text": "めんげん！！20:00",
         "text_ko": "멤버십 한정!! 20:00",
         "url": "https://x.com/i/status/2135670756613009472"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-25T15:06:59Z",
+        "handle": "nonoka_yumemita",
+        "id": "2135754044371300766",
+        "media": [],
+        "posted_at": "2026-12-23T15:06:59Z",
+        "quote": null,
+        "received_at": "2026-12-23T15:07:03Z",
+        "reply_to_id": null,
+        "text": "🤣💤",
+        "text_ko": "🤣💤",
+        "url": "https://x.com/i/status/2135754044371300766"
       }
     ],
     "ritsu": [
