@@ -7004,6 +7004,26 @@
       },
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_184831edef",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "📢✨ 本日20時より生配信！✨📢\n\n『パルワールド オフィシャルカードゲーム』の情報番組「パルカNEWS」DAY5！\n\n本日は、峰月律さん、千石ユノさんが単色限定構築デッキで対戦🔥\nさらに、久しぶりに木谷プロデューサーも登場します！\n\n商品やイベントの最新情報、楽しい企画など、盛りだくさんの内容でお届けします♪\nぜひリアルタイムでご視聴ください👀✨\n\n📅12月23日（水）20:00～\n🎙️出演：峰月律さん、千石ユノさん、木谷高明プロデューサー\n🔗配信はこちら\nhttps://youtube.com/live/vvkEVtus-DU?feature=share\n\n🔔チャンネル登録＆通知設定もよろしくお願いします！\n\n#パルワールドカードゲーム",
+        "raw": "本日は、\nパルカNEWSの時間だよ⋆˙⟡(  'ヮ' )\nぜひ、あつまるのだ〜！！！！！",
+        "tag": "p#https://x.com/#1tweet-2135666185186460039"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 20시 방송을 알리고 참여를 독려하는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T09:26:41Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
