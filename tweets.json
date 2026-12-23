@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:52:02Z",
+  "generated_at": "2026-12-23T06:10:52Z",
   "tweets": {
     "arale": [
       {
@@ -121,6 +121,22 @@
         "text": "案内役として出演させていただきました🐶🦊✨\nTVerでご覧いただけます♪\nブシロードのひみつを見よ❣️",
         "text_ko": "안내 역할로 출연했습니다🐶🦊✨ TVer에서 보실 수 있습니다♪ 부시로드의 비밀을 보세요❣️",
         "url": "https://x.com/i/status/2135599267607871658"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-25T06:00:02Z",
+        "handle": "miyako_yumemita",
+        "id": "2135616400777773061",
+        "media": [
+          "https://pbs.twimg.com/media/HaMJMzYbIAAYHlK.jpg"
+        ],
+        "posted_at": "2026-12-23T06:00:02Z",
+        "quote": null,
+        "received_at": "2026-12-23T06:10:52Z",
+        "reply_to_id": null,
+        "text": "とどかない\n#ぬいみやこ",
+        "text_ko": "닿지 않아",
+        "url": "https://x.com/i/status/2135616400777773061"
       }
     ],
     "nonoka": [
