@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:36:39Z",
+  "generated_at": "2026-12-23T09:39:54Z",
   "tweets": {
     "arale": [
       {
@@ -63,6 +63,28 @@
         "text": "おはようございます☀️ﾊｻﾞｽｯ\n朝寒いとき、ドライヤーを腰にあてるところからはじまる……あたたかい",
         "text_ko": "좋은 아침입니다☀️하자스 추운 아침엔 헤어드라이어를 허리에 대는 것부터 시작해서……따뜻해",
         "url": "https://x.com/i/status/2135540687458492872"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-25T09:39:50Z",
+        "handle": "arale_yumemita",
+        "id": "2135671716458422658",
+        "media": [
+          "https://pbs.twimg.com/media/HaNt4oHbYAAoS08.jpg"
+        ],
+        "posted_at": "2026-12-23T09:39:50Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HaNL0yHbgAAkJNM.jpg"
+          ],
+          "text": "🎉本日発売🎉\n\nSynthesizer V 2 AI 夢ノ結唱 MEWが、いよいよ本日より各販売サイトにて発売開始となりました！\n\nぜひMEWの歌声をみなさんの創作活動にお役立てください✨ \n詳細は公式サイトへ▼ https://yumenokessho.bang-dream.com/products/mew/\n\n#夢ノ結唱 #SynthV #MEW",
+          "text_ko": "🎉본일 발매🎉\n\nSynthesizer V 2 AI 꿈노결창 MEW가, 드디어 오늘부터 각 판매 사이트에서 발매 시작되었습니다!\n\n꼭 MEW의 노래 목소리를 여러분의 창작 활동에 활용해주세요✨ \n자세한 내용은 공식 사이트로▼ https://yumenokessho.bang-dream.com/products/mew/\n\n#꿈노결창 #SynthV #MEW"
+        },
+        "received_at": "2026-12-23T09:39:54Z",
+        "reply_to_id": null,
+        "text": "㊗️本日発売✨️\nMEWちゃんが歌う、たくさんの作品を\nとても楽しみにしています…✨️",
+        "text_ko": "㊗️오늘 발매✨️  \nMEW짱이 부르는, 많은 작품을 정말 기대하고 있어요…✨️",
+        "url": "https://x.com/i/status/2135671716458422658"
       }
     ],
     "miyako": [
