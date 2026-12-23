@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-23T11:20:00Z",
+  "generated_at": "2026-12-23T11:20:07Z",
   "items": [
     {
       "actual_start": "2026-12-23T10:55:15Z",
@@ -132,7 +132,6 @@
       "kind": null,
       "last_updated": "2026-12-23T11:20:00Z",
       "membership": true,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-23T11:15:00Z",
       "source": "api",
@@ -141,7 +140,7 @@
       "thumbnail": "https://i.ytimg.com/vi/6cef9FSYtOA/maxresdefault.jpg?v=6b2badf1",
       "time_tbd": false,
       "title": "【でかいぬしゅうかい】クリスマスくるしやばい# 27【宮永ののか/夢限大みゅーたいぷ】",
-      "title_ko": null,
+      "title_ko": "【대규모 회의】크리스마스가 무섭게 와! # 27【미야나가 노노카/무겐다이 뮤타입】",
       "url": "https://www.youtube.com/watch?v=6cef9FSYtOA",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "6cef9FSYtOA"
