@@ -188,3 +188,4 @@
 {"detail": "broadcast-change none · 게시물은 제품 출시 안내이며 방송 일정 취소나 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:39:54Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T09:40:11Z", "who": "仲町あられ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:44:57Z", "tweet_id": "2135672984241406040", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 12/24 15시 진행을 알리는 안내이며, 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:44:57Z", "via": "ingest", "who": "arale"}
