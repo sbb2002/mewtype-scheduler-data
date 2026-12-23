@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:26:41Z",
+  "generated_at": "2026-12-23T09:36:37Z",
   "tweets": {
     "arale": [
       {
@@ -229,6 +229,30 @@
         "text": "本日は、\nパルカNEWSの時間だよ⋆˙⟡(  'ヮ' )\nぜひ、あつまるのだ〜！！！！！",
         "text_ko": "오늘은, 팔카뉴스 시간이다⋆˙⟡( 'ヮ' ) 꼭, 모여라~~~!!!!!",
         "url": "https://x.com/i/status/2135666185186460039"
+      }
+    ],
+    "yuno": [
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-25T09:35:05Z",
+        "handle": "yuno_yumemita",
+        "id": "2135670518166732930",
+        "media": [
+          "https://pbs.twimg.com/media/HaNtBFWaMAARgyl.jpg"
+        ],
+        "posted_at": "2026-12-23T09:35:05Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HDIgBnWbIAAYIca.jpg"
+          ],
+          "text": "本人部門 \n#千石ユノ推し活",
+          "text_ko": "본인 부문 #千石ユノ推し活"
+        },
+        "received_at": "2026-12-23T09:36:37Z",
+        "reply_to_id": null,
+        "text": "本人部門\n#千石ユノ推し活",
+        "text_ko": "본인 부문\n#센고쿠유노오시활",
+        "url": "https://x.com/i/status/2135670518166732930"
       }
     ]
   }
