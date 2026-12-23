@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-23T12:30:33Z",
+  "generated_at": "2026-12-23T12:35:00Z",
   "items": [
     {
       "actual_start": "2026-12-23T11:18:29Z",
@@ -97,7 +97,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-23T12:05:00Z",
+      "last_updated": "2026-12-23T12:35:00Z",
       "membership": true,
       "platform": null,
       "scheduled_start": "2026-12-23T11:15:00Z",
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-23T12:30:33Z",
+      "last_updated": "2026-12-23T12:35:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-23T13:00:00Z",
@@ -159,7 +159,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-23T12:05:00Z",
+      "last_updated": "2026-12-23T12:35:00Z",
       "membership": false,
       "needs_tl": false,
       "scheduled_start": "2026-12-24T14:59:00Z",
@@ -189,7 +189,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-23T12:05:00Z",
+      "last_updated": "2026-12-23T12:35:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-25T12:30:00Z",
@@ -219,7 +219,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-23T12:05:00Z",
+      "last_updated": "2026-12-23T12:35:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-26T11:00:00Z",
@@ -250,7 +250,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-23T12:05:00Z",
+      "last_updated": "2026-12-23T12:35:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -263,40 +263,6 @@
       "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "ZZMwYj6PM9o"
-    },
-    {
-      "actual_end": "2026-12-23T12:03:54Z",
-      "actual_start": "2026-12-23T10:55:15Z",
-      "api_start_seen": "2026-12-23T11:00:00Z",
-      "assumed_live": false,
-      "channel_key": "ritsu",
-      "collab_with": [
-        "yuno"
-      ],
-      "concurrent_viewers": 249,
-      "expires_at": "2026-12-23T14:00:00Z",
-      "first_seen": "2026-12-23T09:26:41Z",
-      "host": null,
-      "id": "pv_d0487cb9",
-      "info_at": "2026-12-23T09:26:41Z",
-      "info_source": "personal",
-      "is_premiere": false,
-      "kind": "collab",
-      "last_updated": "2026-12-23T12:05:00Z",
-      "membership": false,
-      "platform": null,
-      "scheduled_start": "2026-12-23T11:00:00Z",
-      "source": "personal",
-      "src_url": "https://x.com/i/status/2135666185186460039",
-      "state": "end",
-      "state_since": "2026-12-23T12:05:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/vvkEVtus-DU/maxresdefault.jpg?v=6b2b1f56",
-      "time_tbd": false,
-      "title": "パルカNEWS【DAY5】｜パルワールド オフィシャルカードゲーム",
-      "title_ko": "팔카뉴스【DAY5】｜팔월드 공식 카드 게임",
-      "url": "https://www.youtube.com/watch?v=vvkEVtus-DU",
-      "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
-      "video_id": "vvkEVtus-DU"
     }
   ]
 }
