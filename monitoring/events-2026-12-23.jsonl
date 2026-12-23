@@ -191,3 +191,4 @@
 {"detail": "broadcast-change none · 게시물은 12/24 15시 진행을 알리는 안내이며, 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:44:57Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T09:45:12Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T09:48:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "url-schedule skip: 이미 끝난 방송 7J6efVCQ1MI", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:48:10Z", "via": "ingest", "who": "arale"}
