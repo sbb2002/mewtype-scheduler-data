@@ -258,3 +258,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T12:03:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T12:05:00Z", "who": "vvkEVtus-DU"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_d0487cb9", "result": "ok", "title": "パルカNEWS【DAY5】｜パルワールド オフィシャルカードゲーム", "to_state": "end", "ts": "2026-12-23T12:05:00Z", "video_id": "vvkEVtus-DU", "who": "ritsu"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T12:06:03Z", "via": "ingest", "who": "gap-check"}
