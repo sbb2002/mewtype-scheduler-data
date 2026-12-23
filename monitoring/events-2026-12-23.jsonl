@@ -47,3 +47,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T00:48:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T00:53:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T00:59:15Z", "tweet_id": "2135540687458492872", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 아침 인사와 날씨 이야기만 포함하고 있어 방송 일정 취소나 변경을 알리는 내용이 없으며, 해당 방송과 연결되는 표현이 발견되지 않았습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T00:59:15Z", "via": "ingest", "who": "arale"}
