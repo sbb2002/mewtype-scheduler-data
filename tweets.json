@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:36:40Z",
+  "generated_at": "2026-12-23T09:36:39Z",
   "tweets": {
     "arale": [
       {
@@ -163,6 +163,27 @@
         "text": "ひゃほー👍",
         "text_ko": "히야호~👍",
         "url": "https://x.com/i/status/2135392964352606339"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-25T09:36:01Z",
+        "handle": "nonoka_yumemita",
+        "id": "2135670756613009472",
+        "media": [],
+        "posted_at": "2026-12-23T09:36:01Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HaLzmkfa0AAG0hZ.jpg",
+            "https://pbs.twimg.com/media/HaLznUDbUAAxX9a.jpg"
+          ],
+          "text": "／\n🛸#ゆめみた\n12/23(水)の配信スケジュール🌟\n＼\n\n【メン限】20:00～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n✨22:00～ 仲町あられ\nhttps://www.youtube.com/@arale_yumemita\n\n※URLは本人のXで告知いたします。\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
+          "text_ko": "🛸#유메미타\n12/23(수) 방송 일정🌟\n\n【멤버십 한정】20:00~ 미야나가 노노카\nhttps://www.youtube.com/@nonoka_yumemita\n\n✨22:00~ 나카마치 아라레\nhttps://www.youtube.com/@arale_yumemita\n\n※URL은 본인의 X에서 공지합니다.\n※시간은 사전 예고 없이 변경될 수 있습니다.\n#뱅드림"
+        },
+        "received_at": "2026-12-23T09:36:39Z",
+        "reply_to_id": null,
+        "text": "めんげん！！20:00",
+        "text_ko": "멤버십 한정!! 20:00",
+        "url": "https://x.com/i/status/2135670756613009472"
       }
     ],
     "ritsu": [
