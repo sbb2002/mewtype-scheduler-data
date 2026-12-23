@@ -349,3 +349,5 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T15:07:12Z", "who": "宮永ののか🐰🩹"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T15:08:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T15:19:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T15:20:00Z", "who": "V8gdJQFyjMs"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_3bf17149", "result": "ok", "title": "【🟡雑談】RESONEXT前日お話と、夢ノ結唱MEWちゃんのおはなーし🌸【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "out", "ts": "2026-12-23T15:20:00Z", "video_id": "V8gdJQFyjMs", "who": "arale"}
