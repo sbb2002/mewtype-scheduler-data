@@ -337,3 +337,4 @@
 {"candidates": 63, "detail": "candidates=63 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-23T15:00:03Z", "who": ""}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_c442e354", "result": "ok", "title": "【🟡クリスマス】RESONEXT振り返り【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "upcoming", "ts": "2026-12-23T15:00:03Z", "video_id": "kedaGr5xSC0", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T15:00:10Z", "tweet_id": "2135752309837897781", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 알리는 내용이 없고 단순 인사·예고 내용이다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T15:00:10Z", "via": "ingest", "who": "arale"}
