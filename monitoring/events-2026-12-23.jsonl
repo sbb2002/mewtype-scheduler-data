@@ -184,3 +184,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T09:37:08Z", "who": "宮永ののか🐰🩹"}
 {"detail": "broadcast-change none · 게시물은 12월 23일 20시 예정인 'パルカNEWS DAY5' 방송을 알리는 내용이며, 목록에 있는 1월 1일 23:30의 YUNO 자유 채팅 방송과는 관련이 없어 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:36:40Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T09:37:23Z", "who": "千石ユノ"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:39:54Z", "tweet_id": "2135671716458422658", "via": "ingest", "who": "arale"}
