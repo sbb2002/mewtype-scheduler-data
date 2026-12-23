@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:03:10Z",
+  "generated_at": "2026-12-23T14:18:12Z",
   "tweets": {
     "arale": [
       {
@@ -411,7 +411,7 @@
       },
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-25T09:35:05Z",
+        "expires_at": "2026-12-25T14:17:59Z",
         "handle": "yuno_yumemita",
         "id": "2135670518166732930",
         "media": [
@@ -462,6 +462,20 @@
         "text": "ぽんこちゅ\nとんこちゅ\nみねちゅきりちゅ",
         "text_ko": "폰코추  \n톤코추  \n미네추키리추",
         "url": "https://x.com/i/status/2135737858195681429"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-25T14:17:59Z",
+        "handle": "yuno_yumemita",
+        "id": "2135741714111610931",
+        "media": [],
+        "posted_at": "2026-12-23T14:17:59Z",
+        "quote": null,
+        "received_at": "2026-12-23T14:18:12Z",
+        "reply_to_id": "2135670518166732930",
+        "text": "ちなみに沖縄アクリルパネルの宛名はののかが書いてくれた",
+        "text_ko": "참고로 오키나와 아크릴 패널의 수신자는 노노카가 적어줬어",
+        "url": "https://x.com/i/status/2135741714111610931"
       }
     ]
   }
