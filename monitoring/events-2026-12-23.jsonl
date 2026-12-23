@@ -102,3 +102,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T04:49:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T04:52:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T04:52:02Z", "tweet_id": "2135599267607871658", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 TVer 프로그램 출연 안내이며 개인 방송 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-23T04:52:02Z", "via": "ingest", "who": "miyako"}
