@@ -316,3 +316,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T14:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "retweet skip: 폰 원문이 @bangdream_store 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:42:36Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T14:42:39Z", "who": "宮永ののか🐰🩹"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · kedaGr5xSC0 · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:kedaGr5xSC0", "result": "ok", "title": "【🟡クリスマス】RESONEXT振り返り【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-23T14:46:20Z", "video_id": "kedaGr5xSC0", "who": "arale"}
