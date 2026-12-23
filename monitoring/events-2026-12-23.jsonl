@@ -166,3 +166,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:26:41Z", "tweet_id": "2135666185186460039", "via": "ingest", "who": "ritsu"}
 {"detail": "mode: added", "flow": "notice", "notice_id": "2135665465053630588", "result": "ok", "ts": "2026-12-23T09:26:41Z", "via": "ingest", "who": ""}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_d0487cb9", "result": "ok", "title": "パルカNEWS【DAY5】｜パルワールド オフィシャルカードゲーム", "to_state": "upcoming", "ts": "2026-12-23T09:26:41Z", "video_id": "vvkEVtus-DU", "who": "ritsu"}
+{"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-23T09:26:41Z", "via": "ingest", "who": ""}
