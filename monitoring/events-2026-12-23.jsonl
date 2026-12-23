@@ -232,3 +232,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T10:57:38Z", "tweet_id": "2135691275731165456", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 12/23 22:00에 예정된 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T10:57:38Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T10:57:59Z", "who": "仲町あられ"}
+{"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-23T11:00:01Z", "who": "group"}
