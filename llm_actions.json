@@ -7352,6 +7352,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_3ddb0f8fc2",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "パルカNEWS ありがとうございました！\n強くなりたい！もっとパルカを勉強するぞ！！\nゆのちゃんせんぱいと！\n#パルワールドカードゲーム",
+        "tag": "p#https://x.com/#1tweet-2135733230905250243"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없으며, 단순히 감사와 앞으로의 의지를 밝힌 글이므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T13:44:20Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
