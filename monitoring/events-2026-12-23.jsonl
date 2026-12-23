@@ -326,3 +326,4 @@
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T14:55:00Z", "who": "V8gdJQFyjMs"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:56:49Z", "tweet_id": "2135751466329711044", "via": "ingest", "who": "arale"}
 {"detail": "url-schedule skip: 이미 끝난 방송 V8gdJQFyjMs", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:56:49Z", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물 내용이 MEW 음성에 대한 후기와 홍보이며, 방송 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:56:49Z", "via": "ingest", "who": "arale"}
