@@ -194,3 +194,4 @@
 {"detail": "url-schedule skip: 이미 끝난 방송 7J6efVCQ1MI", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:48:10Z", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 12/22 방송에 대한 안내만 포함하고 있으며, 기존에 제시된 12/23·12/24 방송의 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:48:10Z", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill · 2135326536479981679 · +1379분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-23T09:48:10Z", "tweet_id": "2135326536479981679", "via": "ingest", "who": "arale"}
+{"detail": "url-schedule skip: 이미 끝난 방송 7J6efVCQ1MI", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:48:30Z", "via": "ingest", "who": "arale"}
