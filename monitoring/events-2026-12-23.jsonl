@@ -318,3 +318,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T14:42:39Z", "who": "宮永ののか🐰🩹"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · kedaGr5xSC0 · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:kedaGr5xSC0", "result": "ok", "title": "【🟡クリスマス】RESONEXT振り返り【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-23T14:46:20Z", "video_id": "kedaGr5xSC0", "who": "arale"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · V8gdJQFyjMs · 예고 live", "flow": "websub", "merge_key": "websub-notify:V8gdJQFyjMs", "result": "ok", "title": "【🟡雑談】RESONEXT前日お話と、夢ノ結唱MEWちゃんのおはなーし🌸【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-23T14:46:24Z", "video_id": "V8gdJQFyjMs", "who": "arale"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T14:48:03Z", "via": "ingest", "who": "gap-check"}
