@@ -292,3 +292,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T13:41:31Z", "who": "峰月律"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T13:44:20Z", "tweet_id": "2135733230905250243", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없으며, 단순히 감사와 앞으로의 의지를 밝힌 글이므로", "flow": "tweet", "result": "ok", "ts": "2026-12-23T13:44:20Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T13:44:34Z", "who": "峰月律"}
