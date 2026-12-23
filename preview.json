@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-23T10:57:38Z",
+  "generated_at": "2026-12-23T11:00:01Z",
   "items": [
     {
       "actual_start": "2026-12-23T10:55:15Z",
@@ -131,7 +131,6 @@
       "kind": "unknown",
       "last_updated": "2026-12-23T10:57:38Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-23T13:00:00Z",
       "source": "api",
@@ -141,7 +140,7 @@
       "thumbnail": "https://i.ytimg.com/vi/V8gdJQFyjMs/maxresdefault.jpg?v=6b2ba7b6",
       "time_tbd": false,
       "title": "【🟡雑談】RESONEXT前日お話と、夢ノ結唱MEWちゃんのおはなーし🌸【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡잡담】RESONEXT 전날 이야기와, 꿈노 결창MEW짱의 이야기🌸【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=V8gdJQFyjMs",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "V8gdJQFyjMs"
