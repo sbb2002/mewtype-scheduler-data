@@ -283,3 +283,5 @@
 {"detail": "broadcast-change none · 게시물은 방송이 시작했음을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T13:15:42Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T13:16:08Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T13:17:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T13:20:00Z", "who": "V8gdJQFyjMs"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_055b58c7", "result": "ok", "title": "【でかいぬしゅうかい】クリスマスくるしやばい# 27【宮永ののか/夢限大みゅーたいぷ】", "to_state": "out", "ts": "2026-12-23T13:20:00Z", "video_id": "6cef9FSYtOA", "who": "nonoka"}
