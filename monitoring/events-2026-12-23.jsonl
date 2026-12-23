@@ -263,3 +263,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T12:22:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-23T12:30:33Z", "who": "【🟡雑談】RESONEXT前日お話と、夢ノ結唱MEWちゃんのおはなーし🌸【 仲町あられ / 夢限大みゅーたいぷ 】"}
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_3bf17149", "result": "ok", "title": "【🟡雑談】RESONEXT前日お話と、夢ノ結唱MEWちゃんのおはなーし🌸【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2026-12-23T12:30:33Z", "video_id": "V8gdJQFyjMs", "who": "arale"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T12:33:02Z", "via": "ingest", "who": "gap-check"}
