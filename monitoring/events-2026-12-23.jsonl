@@ -313,3 +313,4 @@
 {"detail": "gap-fill(자기 답글) · 2135741714111610931 · +0분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:18:12Z", "tweet_id": "2135741714111610931", "via": "ingest", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T14:22:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T14:33:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T14:37:02Z", "via": "ingest", "who": "gap-check"}
