@@ -163,3 +163,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 차를 사서 스티커가 붙은 기쁨과 작은 행복에 대한 이야기일 뿐이며, 방송 일정 취소나 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:18:09Z", "via": "ingest", "who": "ritsu"}
 {"detail": "gap-fill · 2135315764693598392 · +1392분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-23T09:18:09Z", "tweet_id": "2135315764693598392", "via": "ingest", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T09:22:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T09:26:41Z", "tweet_id": "2135666185186460039", "via": "ingest", "who": "ritsu"}
