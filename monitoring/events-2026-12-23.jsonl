@@ -325,3 +325,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T14:53:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T14:55:00Z", "who": "V8gdJQFyjMs"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:56:49Z", "tweet_id": "2135751466329711044", "via": "ingest", "who": "arale"}
+{"detail": "url-schedule skip: 이미 끝난 방송 V8gdJQFyjMs", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:56:49Z", "via": "ingest", "who": "arale"}
