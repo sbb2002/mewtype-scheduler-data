@@ -7064,6 +7064,64 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d11a126a13",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "📢✨ 本日20時より生配信！✨📢\n\n『パルワールド オフィシャルカードゲーム』の情報番組「パルカNEWS」DAY5！\n\n本日は、峰月律さん、千石ユノさんが単色限定構築デッキで対戦🔥\nさらに、久しぶりに木谷プロデューサーも登場します！\n\n商品やイベントの最新情報、楽しい企画など、盛りだくさんの内容でお届けします♪\nぜひリアルタイムでご視聴ください👀✨\n\n📅12月23日（水）20:00～\n🎙️出演：峰月律さん、千石ユノさん、木谷高明プロデューサー\n🔗配信はこちら\nhttps://youtube.com/live/vvkEVtus-DU?feature=share\n\n🔔チャンネル登録＆通知設定もよろしくお願いします！\n\n#パルワールドカードゲーム",
+        "raw": "本日20時から！\nパルカNEWS DAY5です！\nよろしくお願いします🙌🙌🙌",
+        "tag": "p#https://x.com/#1tweet-2135670294450999430",
+        "video_id": "vvkEVtus-DU"
+      },
+      "kind": "participation",
+      "parent_id": null,
+      "reason": "",
+      "summary": "외부 채널 영상에 참여로 판정 → 예고 등록 · パルカNEWS【DAY5】｜パルワールド オフィシャルカードゲーム",
+      "ts": "2026-12-23T09:36:40Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": "2026-12-23T11:00:00Z",
+            "assumed_live": false,
+            "channel_key": "ritsu",
+            "collab_with": [
+              "yuno"
+            ],
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-23T14:00:00Z",
+            "first_seen": "2026-12-23T09:26:41Z",
+            "host": null,
+            "id": "pv_d0487cb9",
+            "info_at": "2026-12-23T09:26:41Z",
+            "info_source": "personal",
+            "is_premiere": false,
+            "kind": "collab",
+            "last_updated": "2026-12-23T09:26:41Z",
+            "membership": false,
+            "platform": null,
+            "scheduled_start": "2026-12-23T11:00:00Z",
+            "source": "personal",
+            "src_url": "https://x.com/i/status/2135666185186460039",
+            "state": "upcoming",
+            "state_since": "2026-12-23T09:26:41Z",
+            "thumbnail": "https://i.ytimg.com/vi/vvkEVtus-DU/maxresdefault.jpg?v=6b2b1f56",
+            "time_tbd": false,
+            "title": "パルカNEWS【DAY5】｜パルワールド オフィシャルカードゲーム",
+            "title_ko": "팔카뉴스【DAY5】｜팔월드 공식 카드 게임",
+            "url": "https://www.youtube.com/watch?v=vvkEVtus-DU",
+            "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
+            "video_id": "vvkEVtus-DU"
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
