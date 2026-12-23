@@ -35,6 +35,36 @@
     },
     {
       "anchor_a": null,
+      "anchor_b": null,
+      "body_for_llm": "アニメイトKoreaオンラインショップでの受付は 本日 まで🛸✨",
+      "body_ko": "아니메이트 Korea 온라인샵에서 접수는 오늘 23:59까지🛸✨",
+      "body_raw": "アニメイトKoreaオンラインショップでの受付は\n本日23:59まで🛸✨",
+      "categories": [
+        "goods"
+      ],
+      "category": "etc",
+      "date": "2026-12-23",
+      "deadline": false,
+      "expires_at": "2026-12-23T15:00:00Z",
+      "first_seen": "2026-12-23T03:56:17Z",
+      "id": "2135585236155355531",
+      "last_updated": "2026-12-23T03:56:17Z",
+      "participants": null,
+      "seen_ids": [
+        "2135585236155355531"
+      ],
+      "site": "x",
+      "src_handle": "@BDP_yumemita",
+      "time": "23:59",
+      "title": "アニメイトKoreaオンラインショップ受付は本日まで",
+      "title_ko": "Animeit Korea 온라인 샵 접수는 오늘까지",
+      "title_raw": "アニメイトKoreaオンラインショップでの受付は",
+      "title_slug": "アニメイトkoreaオンラインショップでの受付は",
+      "tweet_url": "https://x.com/i/status/2135585236155355531",
+      "url": null
+    },
+    {
+      "anchor_a": null,
       "anchor_b": "synthesizerv2ai夢ノ結唱mew",
       "body_for_llm": "RT @yumenokessho: ＼ 🎉発売日決定＆予約スタート！／ 『Synthesizer V 2 AI 夢ノ結唱 MEW』 発売日が【2026年 (水)】に決定！✨ 本日より、ブシロードオンラインストア限定で 【受注生産限定パッケージ】の予約がスタートして…",
       "body_ko": "RT @yumenokessho: ＼ 🎉発売日決정＆예약 시작! ／\n\n『Synthesizer V 2 AI 夢ノ結唱 MEW』 발매일이 【2026년 12월 23일(수)】로 결정! ✨\n\n오늘부터, 부시로드 온라인 스토어 한정으로 【주문 생산 한정 패키지】의 예약이 시작됩니다…",
