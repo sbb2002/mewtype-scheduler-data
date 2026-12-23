@@ -6849,6 +6849,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_80d01ccf09",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おはようございます☀️ﾊｻﾞｽｯ\n朝寒いとき、ドライヤーを腰にあてるところからはじまる……あたたかい",
+        "tag": "p#https://x.com/#1tweet-2135540687458492872"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 아침 인사와 날씨 이야기만 포함하고 있어 방송 일정 취소나 변경을 알리는 내용이 없으며, 해당 방송과 연결되는 표현이 발견되지 않았습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T00:59:15Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
