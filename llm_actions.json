@@ -7314,6 +7314,25 @@
       },
       "undone": null,
       "who": "group"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_47d8cd49c2",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/23(水) 22:00~┊#RESONEXT\n\n┊ 前日雑談 ┊どきどき...💖\n夢ノ結唱MEWちゃんにも歌ってもらおうかな！？\n\n🔗 https://youtube.com/live/V8gdJQFyjMs",
+        "tag": "p#https://x.com/#1tweet-2135691275731165456"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/23 22:00에 예정된 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T10:57:38Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
