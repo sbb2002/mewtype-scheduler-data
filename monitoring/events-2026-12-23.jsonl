@@ -340,3 +340,4 @@
 {"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 알리는 내용이 없고 단순 인사·예고 내용이다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T15:00:10Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T15:00:39Z", "who": "仲町あられ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T15:01:02Z", "tweet_id": "2135752535462023393", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 방송 일정에 대한 취소나 변경을 언급하지 않고 단순히 레조넥스트를 알리는 내용이므로", "flow": "tweet", "result": "ok", "ts": "2026-12-23T15:01:02Z", "via": "ingest", "who": "arale"}
