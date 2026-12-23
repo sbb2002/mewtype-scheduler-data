@@ -268,3 +268,4 @@
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_d0487cb9", "result": "ok", "title": "パルカNEWS【DAY5】｜パルワールド オフィシャルカードゲーム", "to_state": "out", "ts": "2026-12-23T12:35:00Z", "video_id": "vvkEVtus-DU", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T12:37:03Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 6cef9FSYtOA · 예고 live", "flow": "websub", "merge_key": "websub-notify:6cef9FSYtOA", "result": "ok", "title": "【でかいぬしゅうかい】クリスマスくるしやばい# 27【宮永ののか/夢限大みゅーたいぷ】", "ts": "2026-12-23T12:46:13Z", "video_id": "6cef9FSYtOA", "who": "nonoka"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T12:48:02Z", "via": "ingest", "who": "gap-check"}
