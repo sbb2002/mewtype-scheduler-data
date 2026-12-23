@@ -38,11 +38,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 ritsu (vvkEVtus-DU)",
-    "at": "2026-12-23T09:26:41Z",
+    "action": "URL 확정 예고 yuno (vvkEVtus-DU)",
+    "at": "2026-12-23T09:36:40Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "ea3bd70616e3c5588a9ffde76043dfc358b24adc",
+    "new_sha": "68db6987398decd8b513dc32a8a15a646e36d566",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,8 +125,41 @@
           ]
         }
       },
-      "generated_at": "2026-12-23T08:30:04Z",
+      "generated_at": "2026-12-23T09:30:02Z",
       "items": [
+        {
+          "actual_start": null,
+          "api_start_seen": "2026-12-23T11:00:00Z",
+          "assumed_live": false,
+          "channel_key": "ritsu",
+          "collab_with": [
+            "yuno"
+          ],
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-23T14:00:00Z",
+          "first_seen": "2026-12-23T09:26:41Z",
+          "host": null,
+          "id": "pv_d0487cb9",
+          "info_at": "2026-12-23T09:26:41Z",
+          "info_source": "personal",
+          "is_premiere": false,
+          "kind": "collab",
+          "last_updated": "2026-12-23T09:26:41Z",
+          "membership": false,
+          "platform": null,
+          "scheduled_start": "2026-12-23T11:00:00Z",
+          "source": "personal",
+          "src_url": "https://x.com/i/status/2135666185186460039",
+          "state": "upcoming",
+          "state_since": "2026-12-23T09:26:41Z",
+          "thumbnail": "https://i.ytimg.com/vi/vvkEVtus-DU/maxresdefault.jpg?v=6b2b1f56",
+          "time_tbd": false,
+          "title": "パルカNEWS【DAY5】｜パルワールド オフィシャルカードゲーム",
+          "title_ko": "팔카뉴스【DAY5】｜팔월드 공식 카드 게임",
+          "url": "https://www.youtube.com/watch?v=vvkEVtus-DU",
+          "video_channel_id": "UCM4htZW8dPYLtyX4VKGT0Nw",
+          "video_id": "vvkEVtus-DU"
+        },
         {
           "actual_start": null,
           "api_start_seen": "2026-12-23T13:00:00Z",
