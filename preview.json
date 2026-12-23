@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-23T11:18:10Z",
+  "generated_at": "2026-12-23T11:18:38Z",
   "items": [
     {
       "actual_start": "2026-12-23T10:55:15Z",
@@ -296,6 +296,36 @@
       "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "ZZMwYj6PM9o"
+    },
+    {
+      "actual_start": "2026-12-23T11:18:38Z",
+      "api_start_seen": null,
+      "assumed_live": false,
+      "channel_key": "nonoka",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-23T16:18:38Z",
+      "first_seen": "2026-12-23T11:18:38Z",
+      "host": null,
+      "id": "pv_d6607ece",
+      "info_at": null,
+      "info_source": "yt-notif",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-23T11:18:38Z",
+      "membership": true,
+      "needs_tl": true,
+      "platform": null,
+      "scheduled_start": "2026-12-23T11:18:38Z",
+      "source": "yt-notif",
+      "state": "live",
+      "state_since": "2026-12-23T11:18:38Z",
+      "thumbnail": null,
+      "time_tbd": false,
+      "title": "【でかいぬしゅうかい】クリスマスくるしやばい# 27【宮永ののか/夢限大みゅーたいぷ】",
+      "title_ko": null,
+      "url": "https://www.youtube.com/channel/UCGeCnpimiSN5rgiKbJzHd3A/streams",
+      "video_id": null
     }
   ]
 }
