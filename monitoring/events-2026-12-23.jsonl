@@ -275,3 +275,4 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-23T13:00:02Z", "who": "group"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T13:02:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T13:07:02Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · V8gdJQFyjMs · 예고 watching", "flow": "websub", "merge_key": "websub-notify:V8gdJQFyjMs", "result": "ok", "title": "【🟡雑談】RESONEXT前日お話と、夢ノ結唱MEWちゃんのおはなーし🌸【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-23T13:09:15Z", "video_id": "V8gdJQFyjMs", "who": "arale"}
