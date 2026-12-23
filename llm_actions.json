@@ -7429,6 +7429,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b6e2ccefe0",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "ちなみに沖縄アクリルパネルの宛名はののかが書いてくれた",
+        "tag": "p#https://x.com/#1tweet-2135741714111610931"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 취소나 일정 변경과 관련된 언급이 없고, 단순히 아크릴 패널 이름에 대한 언급만 포함하고 있기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T14:18:12Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
