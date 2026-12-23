@@ -7044,6 +7044,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_0eac4a34cb",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸#ゆめみた\n12/23(水)の配信スケジュール🌟\n＼\n\n【メン限】20:00～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n✨22:00～ 仲町あられ\nhttps://www.youtube.com/@arale_yumemita\n\n※URLは本人のXで告知いたします。\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
+        "raw": "めんげん！！20:00",
+        "tag": "p#https://x.com/#1tweet-2135670756613009472"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 20:00에 진행될 ‘宮永ののか’ 방송을 포함한 일정 안내이며, 취소나 변경을 알리는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T09:36:39Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
