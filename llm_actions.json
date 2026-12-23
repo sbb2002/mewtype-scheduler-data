@@ -7192,6 +7192,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_115094e82d",
+      "input": {
+        "channel_key": "arale",
+        "quote": "ˏˋ📢＜通販実施のお知らせ‼\n\n12/24(木)開催\nNAKAMACHI ARALE LIVE 2026\n「RESONEXT」\n\n当日販売予定の新商品を\nブシロード オンラインストアで通販実施✨\n\n【通販日程】\n📅2026年12月24日15時00分～\n\n▼通販ページはコチラ！\nhttps://bushiroad-store.com/collections/nakamachiarale_live2026\n\n#RESONEXT #バンドリ",
+        "raw": "#RESONEXT 通販やるらしい…！！✨️\n\nお迎えしたいと思ってくださる方に、1人でも多くお届けできる機会をいただけて嬉しいです…！！✨️\n\n12/24(木) 15:00~✨️\n検討中のきみ🫵︎\nとりあえず14:59待機が吉です",
+        "tag": "p#https://x.com/#1tweet-2135672984241406040"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/24 15시 진행을 알리는 안내이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-23T09:44:57Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
