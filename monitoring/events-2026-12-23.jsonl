@@ -302,3 +302,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경과 관련된 언급이 없고 단순히 개인 취미를 이야기하고 있기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:01:39Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T14:01:56Z", "who": "千石ユノ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:02:44Z", "tweet_id": "2135737858195681429", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경과 관련된 언급이 없고, 단순히 'ちゅ'에 대한 재미를 표현하고 있기 때문입니다", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:02:44Z", "via": "ingest", "who": "yuno"}
