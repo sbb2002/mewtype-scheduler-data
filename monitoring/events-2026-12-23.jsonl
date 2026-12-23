@@ -324,3 +324,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · -YIaCbc2a_s · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:-YIaCbc2a_s", "result": "ok", "title": "【🟡メン限】くりすます【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-23T14:48:16Z", "video_id": "-YIaCbc2a_s", "who": "arale"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T14:53:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T14:55:00Z", "who": "V8gdJQFyjMs"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-23T14:56:49Z", "tweet_id": "2135751466329711044", "via": "ingest", "who": "arale"}
