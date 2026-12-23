@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:15:42Z",
+  "generated_at": "2026-12-23T13:44:20Z",
   "tweets": {
     "arale": [
       {
@@ -370,6 +370,22 @@
         "text": "本日は、\nパルカNEWSの時間だよ⋆˙⟡(  'ヮ' )\nぜひ、あつまるのだ〜！！！！！",
         "text_ko": "오늘은, 팔카뉴스 시간이다⋆˙⟡( 'ヮ' ) 꼭, 모여라~~~!!!!!",
         "url": "https://x.com/i/status/2135666185186460039"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-25T13:44:16Z",
+        "handle": "ritsu_yumemita",
+        "id": "2135733230905250243",
+        "media": [
+          "https://pbs.twimg.com/media/HaOl4SWaIAAG23v.jpg"
+        ],
+        "posted_at": "2026-12-23T13:44:16Z",
+        "quote": null,
+        "received_at": "2026-12-23T13:44:20Z",
+        "reply_to_id": null,
+        "text": "パルカNEWS ありがとうございました！\n強くなりたい！もっとパルカを勉強するぞ！！\nゆのちゃんせんぱいと！\n#パルワールドカードゲーム",
+        "text_ko": "파르카NEWS 감사합니다!\n강해지고 싶어! 파르카를 더 공부할 거야!!\n유노짱 선배와!\n#パルワールドカードゲーム",
+        "url": "https://x.com/i/status/2135733230905250243"
       }
     ],
     "yuno": [
