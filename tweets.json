@@ -4,34 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-22T22:03:30Z",
-        "handle": "arale_yumemita",
-        "id": "2134771699874926657",
-        "media": [],
-        "posted_at": "2026-12-20T22:03:30Z",
-        "quote": null,
-        "received_at": "2026-12-20T22:38:00Z",
-        "reply_to_id": null,
-        "text": "おはようございます☀️ﾊｻﾞｽｯ\nね  む  み",
-        "text_ko": "좋은 아침이에요☀️하자스\n네무미",
-        "url": "https://x.com/i/status/2134771699874926657"
-      },
-      {
-        "channel_key": "arale",
-        "expires_at": "2026-12-23T00:45:28Z",
-        "handle": "arale_yumemita",
-        "id": "2134812461547356576",
-        "media": [],
-        "posted_at": "2026-12-21T00:45:28Z",
-        "quote": null,
-        "received_at": "2026-12-21T00:47:41Z",
-        "reply_to_id": null,
-        "text": "ゆーきやこんこん🦊！？\nあられや、こんこん🦊！？！",
-        "text_ko": "유키야 콘콘🦊!?\n아라레야, 콘콘🦊!?!",
-        "url": "https://x.com/i/status/2134812461547356576"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-23T06:24:07Z",
         "handle": "arale_yumemita",
         "id": "2134897684310102491",
@@ -109,58 +81,6 @@
         "text": "おはようございます☀️ﾊｻﾞｽｯ\n朝寒いとき、ドライヤーを腰にあてるところからはじまる……あたたかい",
         "text_ko": "좋은 아침입니다☀️하자스 추운 아침엔 헤어드라이어를 허리에 대는 것부터 시작해서……따뜻해",
         "url": "https://x.com/i/status/2135540687458492872"
-      }
-    ],
-    "miyako": [
-      {
-        "channel_key": "miyako",
-        "expires_at": "2026-12-22T21:59:55Z",
-        "handle": "miyako_yumemita",
-        "id": "2134770801329295602",
-        "media": [],
-        "posted_at": "2026-12-20T21:59:55Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HZ_J5LxakAIPeFW.jpg"
-          ],
-          "text": "💜配信よてい💜\n12/21（月）7:00〜朝活☀️\n\n運営さんに提出した配信予定には\nまちがえて7:30と書いてしもうた❕🐶\n\n7️⃣7:007️⃣に集合〜♪🦆💨💨💨\n#みるみやこ",
-          "text_ko": "💜방송 예정💜\n12/21(월) 7:00~아침 활동☀️\n\n운영님에게 제출한 방송 예정에 실수로 7:30이라고 적어버렸어요❕🐶\n\n7️⃣7:00에 모여요〜♪🦆💨💨💨\n#みるみやこ"
-        },
-        "received_at": "2026-12-20T22:38:53Z",
-        "reply_to_id": null,
-        "text": "ぽはよ〜ぽはよ〜☀\n始まるぜよ❣\nhttps://youtube.com/live/69q_h0G0oD0?feature=share",
-        "text_ko": "포하요~ 포하요~☀\n시작한다요❣\nhttps://youtube.com/live/69q_h0G0oD0?feature=share",
-        "url": "https://x.com/i/status/2134770801329295602"
-      },
-      {
-        "channel_key": "miyako",
-        "expires_at": "2026-12-22T22:40:56Z",
-        "handle": "miyako_yumemita",
-        "id": "2134781049192522212",
-        "media": [
-          "https://pbs.twimg.com/media/HaBDs3lbcAA1PVu.png"
-        ],
-        "posted_at": "2026-12-20T22:40:39Z",
-        "quote": null,
-        "received_at": "2026-12-20T22:40:57Z",
-        "reply_to_id": null,
-        "text": "朝活ありゃとうございました☀\nくりすます準備ばんたん🎄✨\nLIVE用耳栓はいいぞ❣\n\n今週仕事納めのひとも、そうじゃないひとも\nいそがしｼﾜｽを駆け抜けろ🦆💨💨\n今週もいてらしゃ〜い♪\n＃みるみやこ",
-        "text_ko": "아침 활동 감사합니다☀\n크리스마스 준비 반탄🎄✨\n라이브용 귀마개 좋다❣\n이번 주 퇴근하는 사람도, 그렇지 않은 사람도\n바쁜 시와스를 달려라🦆💨💨\n이번 주도 있어라~♪\n#みるみやこ",
-        "url": "https://x.com/i/status/2134781049192522212"
-      },
-      {
-        "channel_key": "miyako",
-        "expires_at": "2026-12-22T22:40:56Z",
-        "handle": "miyako_yumemita",
-        "id": "2134781120646729791",
-        "media": [],
-        "posted_at": "2026-12-20T22:40:56Z",
-        "quote": null,
-        "received_at": "2026-12-20T22:47:09Z",
-        "reply_to_id": "2134781049192522212",
-        "text": "https://youtube.com/live/69q_h0G0oD0?feature=share",
-        "text_ko": "https://youtube.com/live/69q_h0G0oD0?feature=share",
-        "url": "https://x.com/i/status/2134781120646729791"
       }
     ],
     "nonoka": [
