@@ -145,3 +145,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-23T08:23:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: none · 공식 글 아님 · 리트윗: 폰 원문이 @BushiM_info 의 글", "flow": "relay", "result": "ok", "ts": "2026-12-23T08:27:29Z", "via": "ingest", "who": ""}
 {"detail": "무시(반영 대상 아님) · 공식 글 아님 · 리트윗: 폰 원문이 @BushiM_info 의 글", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-23T08:27:32Z", "who": "夢限大みゅーたいぷ"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_e8912226", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-23T08:30:04Z", "video_id": null, "who": "nonoka"}
