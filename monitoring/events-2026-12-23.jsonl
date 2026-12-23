@@ -224,3 +224,5 @@
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T10:40:00Z", "who": "vvkEVtus-DU"}
 {"assumed_live": false, "detail": "upcoming→watching", "flow": "preview", "from_state": "upcoming", "item_id": "pv_d0487cb9", "result": "ok", "title": "パルカNEWS【DAY5】｜パルワールド オフィシャルカードゲーム", "to_state": "watching", "ts": "2026-12-23T10:40:00Z", "video_id": "vvkEVtus-DU", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-23T10:48:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-23T10:51:36Z", "who": "V8gdJQFyjMs"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · V8gdJQFyjMs · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:V8gdJQFyjMs", "result": "ok", "title": "【🟡RESONEXT前日】【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-23T10:51:36Z", "video_id": "V8gdJQFyjMs", "who": "arale"}
