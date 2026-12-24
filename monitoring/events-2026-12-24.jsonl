@@ -211,3 +211,4 @@
 {"detail": "broadcast-change none · 게시물은 인스타그램에 크리스마스 디너 영상을 올렸다는 내용이며, 방송 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-24T11:15:09Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T11:15:41Z", "who": "藤都子"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T11:15:46Z", "who": "藤都子"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T11:15:49Z", "who": "藤都子"}
