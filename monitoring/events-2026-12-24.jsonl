@@ -116,3 +116,4 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T04:52:12Z", "who": "仲町あられ"}
 {"detail": "live_info: 공연일 못 정함 — 「공연일 미정」 으로 올라감 · RESONEXT", "flow": "notice", "result": "warn", "ts": "2026-12-24T04:52:09Z", "via": "ingest", "who": ""}
 {"detail": "mode: updated", "flow": "notice", "notice_id": "2135959904888541521", "result": "ok", "ts": "2026-12-24T04:52:09Z", "via": "ingest", "who": ""}
+{"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-24T04:52:09Z", "via": "ingest", "who": ""}
