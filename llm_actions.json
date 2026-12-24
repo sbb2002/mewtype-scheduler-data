@@ -7768,6 +7768,25 @@
       },
       "undone": null,
       "who": "notice"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_18c2d6014f",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "くりすます ごはん \nてづくりしたよ\n#ぬいみやこ #Xmas",
+        "tag": "p#https://x.com/#1tweet-2136054298308166074"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 크리스마스 음식 사진을 올린 잡담이며 방송 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-24T11:15:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
