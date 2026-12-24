@@ -184,3 +184,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-24T09:53:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-24T09:59:11Z", "tweet_id": "2136036808379277523", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 점심 인사와 밤 인사만 포함하고 있어 방송 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-24T09:59:11Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T09:59:29Z", "who": "仲町あられ"}
