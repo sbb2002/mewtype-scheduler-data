@@ -38,11 +38,11 @@
     }
   ],
   "undo": {
-    "action": "소식 updated (まもなく13:15から昼の部開場です)",
-    "at": "2026-12-24T04:00:12Z",
+    "action": "소식 updated (「RESONEXT」)",
+    "at": "2026-12-24T04:52:09Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "5cb692a427e9ca3e6598dd42a7126291f58c6ba8",
+    "new_sha": "adabcd8343d314b28d19a13deb29c4bc45a23372",
     "path": "notices.json",
     "prev_content": {
       "generated_at": "2026-12-24T04:00:12Z",
@@ -50,37 +50,37 @@
         {
           "anchor_a": "nakamachiarale_live2026",
           "anchor_b": "resonext",
-          "body_for_llm": "＼物販情報📢／ (木)開催 🎤NAKAMACHI ARALE LIVE 2026 「RESONEXT」🎤 ✨グッズ販売情報を公開✨ 💛詳細はこちら ぜひチェックしてくださいね！ #RESONEXT #バンドリ",
-          "body_ko": "＼물품 판매 안내📢／\n\n12/24(목) 개최\n🎤NAKAMACHI ARALE LIVE 2026\n「RESONEXT」🎤\n\n✨굿즈 판매 정보를 공개✨\n\n💛자세한 내용은 여기\nhttps://bang-dream.com/events/nakamachiarale_live2026/\n\n꼭 확인해주세요!\n\n#RESONEXT #뱅드림",
-          "body_raw": "＼物販情報📢／\n\n12/24(木)開催\n🎤NAKAMACHI ARALE LIVE 2026\n「RESONEXT」🎤\n\n✨グッズ販売情報を公開✨\n\n💛詳細はこちら\nhttps://bang-dream.com/events/nakamachiarale_live2026/\n\nぜひチェックしてくださいね！\n\n#RESONEXT #バンドリ",
+          "body_for_llm": "【💛#RESONEXT💛】 まもなく から昼の部開場です✨ お早めのご入場をお願いいたします🙇‍♀ 会場チケット SOLD OUT🎉 🔗公演に関する注意事項はこちら #バンドリ",
+          "body_ko": "【💛#RESONEXT💛】\n\n곧 13:15부터 낮 파트 개장합니다✨\n가능한 빨리 입장 부탁드립니다🙇‍♀\n\n현장 티켓 SOLD OUT🎉\n\n🔗공연 관련 안내사항은 여기\nhttps://bang-dream.com/events/nakamachiarale_live2026/#Notice\n\n#뱅드림",
+          "body_raw": "【💛#RESONEXT💛】\n\nまもなく13:15から昼の部開場です✨\nお早めのご入場をお願いいたします🙇‍♀\n\n会場チケット SOLD OUT🎉\n\n🔗公演に関する注意事項はこちら\nhttps://bang-dream.com/events/nakamachiarale_live2026/#Notice\n\n#バンドリ",
           "categories": [
-            "live",
-            "goods"
+            "live"
           ],
-          "category": "release",
+          "category": "etc",
           "date": "2026-12-24",
           "deadline": false,
           "expires_at": "2026-12-24T15:00:00Z",
           "first_seen": "2026-09-30T10:30:08Z",
           "id": "2105243763694244096",
-          "last_updated": "2026-12-16T11:08:20Z",
+          "last_updated": "2026-12-24T04:00:12Z",
           "live_date": "2026-12-24",
           "live_name": "RESONEXT",
           "participants": null,
           "seen_ids": [
             "2105243763694244096",
             "2105960991897080077",
-            "2133155180803936589"
+            "2133155180803936589",
+            "2135948587053846705"
           ],
           "site": "web",
           "src_handle": "@BDP_yumemita",
-          "time": "12:00",
-          "title": "NAKAMACHI ARALE LIVE 2026 「RESONEXT」 グッズ販売情報",
-          "title_ko": "NAKAMACHI ARALE LIVE 2026 「RESONEXT」 굿즈 판매 안내",
-          "title_raw": "グッズ販売情報を公開",
-          "title_slug": "グッズ販売情報を公開",
-          "tweet_url": "https://x.com/i/status/2133155180803936589",
-          "url": "https://bang-dream.com/events/nakamachiarale_live2026/"
+          "time": "13:15",
+          "title": "まもなく昼の部開場です",
+          "title_ko": "곧 낮부 개장합니다",
+          "title_raw": "まもなく13:15から昼の部開場です",
+          "title_slug": "まもなくから昼の部開場です",
+          "tweet_url": "https://x.com/i/status/2135948587053846705",
+          "url": "https://bang-dream.com/events/nakamachiarale_live2026/#Notice"
         },
         {
           "anchor_a": "millsage_1st",
