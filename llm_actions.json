@@ -7787,6 +7787,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_dbcd8e039d",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "クリスマスイブなので、\n昼に念願のぼっち麻辣湯に来ました\nそして、自分へのプレゼントにエステに行って肌をぷるぷるにして、美容院も行ってきた！\nエステは、肌綺麗なのでマッサージにしますと変更された面白い\n充実していますね、〆はスタバです(  'ヮ' )⋆˙⟡",
+        "tag": "p#https://x.com/#1tweet-2136056623672266980"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 크리스마스 이브 개인 일정에 대한 내용이며, 방송 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-24T11:15:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
