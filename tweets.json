@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:26:38Z",
+  "generated_at": "2026-12-24T00:28:43Z",
   "tweets": {
     "arale": [
       {
@@ -247,6 +247,20 @@
         "text": "おはようございます☀️ﾊｻﾞｽｯ\n\n今日も仲町あられは元気です",
         "text_ko": "좋은 아침이에요☀️하자스\n오늘도 나카마치 아라레는 활기워요",
         "url": "https://x.com/i/status/2135894869445083366"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-26T00:28:39Z",
+        "handle": "arale_yumemita",
+        "id": "2135895391933751466",
+        "media": [],
+        "posted_at": "2026-12-24T00:28:39Z",
+        "quote": null,
+        "received_at": "2026-12-24T00:28:43Z",
+        "reply_to_id": null,
+        "text": "皆さま、お足もとお気をつけくださいね…\n朝雨降ったからね",
+        "text_ko": "여러분, 발밑 조심하세요… 아침에 비가 왔으니까요",
+        "url": "https://x.com/i/status/2135895391933751466"
       }
     ],
     "miyako": [
