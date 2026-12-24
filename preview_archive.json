@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:20:00Z",
+  "generated_at": "2026-12-24T16:33:00Z",
   "items": [
     {
       "actual_end": "2026-12-17T15:35:05Z",
@@ -610,6 +610,38 @@
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "V8gdJQFyjMs",
       "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-24T16:00:15Z",
+      "actual_start": "2026-12-24T14:33:07Z",
+      "api_start_seen": "2026-12-24T14:30:00Z",
+      "archived_at": "2026-12-24T16:33:00Z",
+      "assumed_live": false,
+      "channel_key": "yuno",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-24T17:30:00Z",
+      "first_seen": "2026-12-24T14:29:23Z",
+      "host": null,
+      "id": "pv_327589b4",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-24T16:33:00Z",
+      "membership": true,
+      "platform": null,
+      "scheduled_start": "2026-12-24T14:30:00Z",
+      "source": "api",
+      "state": "out",
+      "state_since": "2026-12-24T16:33:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/0NNDVD1wMqs/maxresdefault.jpg?v=6b2d2c41",
+      "time_tbd": false,
+      "title": "YUNO's+ 限定配信",
+      "title_ko": "유노's+ 제한 방송",
+      "url": "https://www.youtube.com/watch?v=0NNDVD1wMqs",
+      "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
+      "video_id": "0NNDVD1wMqs"
     }
   ]
 }
