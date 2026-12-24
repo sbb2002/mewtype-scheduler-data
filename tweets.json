@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:12:55Z",
+  "generated_at": "2026-12-24T04:47:10Z",
   "tweets": {
     "arale": [
       {
@@ -227,6 +227,20 @@
         "text": "皆さま、お足もとお気をつけくださいね…\n朝雨降ったからね",
         "text_ko": "여러분, 발밑 조심하세요… 아침에 비가 왔으니까요",
         "url": "https://x.com/i/status/2135895391933751466"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-26T04:37:10Z",
+        "handle": "arale_yumemita",
+        "id": "2135957936090611732",
+        "media": [],
+        "posted_at": "2026-12-24T04:37:10Z",
+        "quote": null,
+        "received_at": "2026-12-24T04:47:10Z",
+        "reply_to_id": null,
+        "text": "#RESONEXT 昼公演もうすぐ！！✨️\n楽しむぞーーーーー！！！🎄✨️",
+        "text_ko": "#RESONEXT 낮 공연 곧 시작!!✨️\n즐기자!!!🎄✨️",
+        "url": "https://x.com/i/status/2135957936090611732"
       }
     ],
     "miyako": [
