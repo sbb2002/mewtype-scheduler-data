@@ -7528,6 +7528,64 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a3cbd0470e",
+      "input": {
+        "raw": "＼昼の部まもなく開演✨／\n\n🎤NAKAMACHI ARALE LIVE 2026\n「RESONEXT」🎤\n\nまもなく14:00～開演です📢\n\n🔗詳細はこちら\nhttps://bang-dream.com/events/nakamachiarale_live2026/\n\n#RESONEXT #バンドリ",
+        "tag": "p#https://x.com/#1tweet-2135959904888541521",
+        "title": "夢限大みゅーたいぷ"
+      },
+      "kind": "duplicate_notice",
+      "parent_id": null,
+      "reason": "기존 소식 2105243763694244096",
+      "summary": "같은 소식으로 판정 — 「RESONEXT」",
+      "ts": "2026-12-24T04:52:09Z",
+      "undo": {
+        "before": {
+          "anchor_a": "nakamachiarale_live2026",
+          "anchor_b": "resonext",
+          "body_for_llm": "【💛#RESONEXT💛】 まもなく から昼の部開場です✨ お早めのご入場をお願いいたします🙇‍♀ 会場チケット SOLD OUT🎉 🔗公演に関する注意事項はこちら #バンドリ",
+          "body_ko": "【💛#RESONEXT💛】\n\n곧 13:15부터 낮 파트 개장합니다✨\n가능한 빨리 입장 부탁드립니다🙇‍♀\n\n현장 티켓 SOLD OUT🎉\n\n🔗공연 관련 안내사항은 여기\nhttps://bang-dream.com/events/nakamachiarale_live2026/#Notice\n\n#뱅드림",
+          "body_raw": "【💛#RESONEXT💛】\n\nまもなく13:15から昼の部開場です✨\nお早めのご入場をお願いいたします🙇‍♀\n\n会場チケット SOLD OUT🎉\n\n🔗公演に関する注意事項はこちら\nhttps://bang-dream.com/events/nakamachiarale_live2026/#Notice\n\n#バンドリ",
+          "categories": [
+            "live"
+          ],
+          "category": "etc",
+          "date": "2026-12-24",
+          "deadline": false,
+          "expires_at": "2026-12-24T15:00:00Z",
+          "first_seen": "2026-09-30T10:30:08Z",
+          "id": "2105243763694244096",
+          "last_updated": "2026-12-24T04:00:12Z",
+          "live_date": "2026-12-24",
+          "live_name": "RESONEXT",
+          "participants": null,
+          "seen_ids": [
+            "2105243763694244096",
+            "2105960991897080077",
+            "2133155180803936589",
+            "2135948587053846705"
+          ],
+          "site": "web",
+          "src_handle": "@BDP_yumemita",
+          "time": "13:15",
+          "title": "まもなく昼の部開場です",
+          "title_ko": "곧 낮부 개장합니다",
+          "title_raw": "まもなく13:15から昼の部開場です",
+          "title_slug": "まもなくから昼の部開場です",
+          "tweet_url": "https://x.com/i/status/2135948587053846705",
+          "url": "https://bang-dream.com/events/nakamachiarale_live2026/#Notice"
+        },
+        "id": "2105243763694244096",
+        "parsed_id": "2135959904888541521",
+        "type": "restore_notice"
+      },
+      "undone": null,
+      "who": "notice"
     }
   ]
 }
