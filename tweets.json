@@ -330,6 +330,26 @@
       },
       {
         "channel_key": "miyako",
+        "expires_at": "2026-12-26T11:05:33Z",
+        "handle": "miyako_yumemita",
+        "id": "2136055676153872552",
+        "media": [],
+        "posted_at": "2026-12-24T11:05:33Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HaTI_UYaYAA4MP7.jpg"
+          ],
+          "text": "くりすます ごはん \nてづくりしたよ\n#ぬいみやこ #Xmas",
+          "text_ko": "크리스마스 밥 직접 만들었어\n#ぬいみやこ #Xmas"
+        },
+        "received_at": "2026-12-24T11:15:09Z",
+        "reply_to_id": null,
+        "text": "いんすたぐらむにクリスマスディナー作り動画をあっぷしました🎄✨\n\n今後もごはん作りやたべたべのほか、みやこのにちじょうやひにちじょうを動画でもお届け💌\n\n更新をぽたのしみに♪\nhttps://www.instagram.com/reel/DhVCciHBFgl/?dmpr=MWUybno2bXdhN2Y1YQ==",
+        "text_ko": "인스타그램에 크리스마스 디너 만드는 영상을 올렸어요🎄✨\n\n앞으로도 밥 만들기와 먹방 외에, 미야코의 일상과 히니치조를 영상으로도 전해드릴게요💌\n\n업데이트를 기대해요♪",
+        "url": "https://x.com/i/status/2136055676153872552"
+      },
+      {
+        "channel_key": "miyako",
         "expires_at": "2026-12-26T11:07:08Z",
         "handle": "miyako_yumemita",
         "id": "2136056074621108619",
