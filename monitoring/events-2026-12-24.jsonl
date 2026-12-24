@@ -46,3 +46,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-24T00:26:38Z", "tweet_id": "2135894869445083366", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물에 방송 취소나 일정 변경에 대한 언급이 없고 단순 인사와 현재 상황을 알리는 내용이므로", "flow": "tweet", "result": "ok", "ts": "2026-12-24T00:26:38Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T00:26:50Z", "who": "仲町あられ"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-24T00:28:43Z", "tweet_id": "2135895391933751466", "via": "ingest", "who": "arale"}
