@@ -7509,6 +7509,25 @@
       },
       "undone": null,
       "who": "notice"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1122297e80",
+      "input": {
+        "channel_key": "arale",
+        "raw": "#RESONEXT 昼公演もうすぐ！！✨️\n楽しむぞーーーーー！！！🎄✨️",
+        "tag": "p#https://x.com/#1tweet-2135957936090611732"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 공연이 곧 시작된다는 내용이며 일정 취소나 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-24T04:47:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
