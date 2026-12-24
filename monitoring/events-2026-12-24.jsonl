@@ -273,3 +273,4 @@
 {"detail": "회원 방송 시작 · yuno (updated)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-24T14:33:22Z", "who": "千石ユノ -Sengoku Yuno- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: YUNO's+ 限定配信"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-24T14:39:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-24T14:39:20Z", "tweet_id": "2136107113441329181", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 크리스마스 이브가 행복했다는 후기이며, 방송 취소나 일정 변경을 언급하지 않아 판단했습니다", "flow": "tweet", "result": "ok", "ts": "2026-12-24T14:39:20Z", "via": "ingest", "who": "arale"}
