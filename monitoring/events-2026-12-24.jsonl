@@ -304,3 +304,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · 0NNDVD1wMqs · 예고 live", "flow": "websub", "merge_key": "websub-notify:0NNDVD1wMqs", "result": "ok", "title": "YUNO's+ 限定配信", "ts": "2026-12-24T16:00:18Z", "video_id": "0NNDVD1wMqs", "who": "yuno"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-24T16:03:00Z", "who": "h31Mi6AS7a0"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_327589b4", "result": "ok", "title": "YUNO's+ 限定配信", "to_state": "end", "ts": "2026-12-24T16:03:00Z", "video_id": "0NNDVD1wMqs", "who": "yuno"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-24T16:04:03Z", "via": "ingest", "who": "gap-check"}
