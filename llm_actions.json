@@ -7392,6 +7392,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_18b56a54d5",
+      "input": {
+        "channel_key": "arale",
+        "raw": "皆さま、お足もとお気をつけくださいね…\n朝雨降ったからね",
+        "tag": "p#https://x.com/#1tweet-2135895391933751466"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 비오는 아침에 조심하라는 내용만 포함하고 있어 방송 취소나 일정 변경과 관련된 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-24T00:28:43Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
