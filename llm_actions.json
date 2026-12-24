@@ -7903,6 +7903,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b00de93725",
+      "input": {
+        "channel_key": "arale",
+        "raw": "最幸のクリスマスイブになった…🎄✨️",
+        "tag": "p#https://x.com/#1tweet-2136107113441329181"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 크리스마스 이브가 행복했다는 후기이며, 방송 취소나 일정 변경을 언급하지 않아 판단했습니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-24T14:39:20Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
