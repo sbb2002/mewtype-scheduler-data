@@ -260,3 +260,4 @@
 {"detail": "broadcast-change none · 게시물은 2027년 신춘 발표회 출연에 관한 내용이며, 12/26 20:00에 예정된 BanG Dream! Our Notes 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-24T14:25:07Z", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T14:25:28Z", "who": "宮永ののか🐰🩹"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T14:25:33Z", "who": "峰月律"}
+{"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-24T14:29:15Z", "who": "🌟ライブ開催🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026年12月24日(木)　@大"}
