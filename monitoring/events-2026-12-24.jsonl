@@ -50,3 +50,4 @@
 {"detail": "broadcast-change none · 게시물은 비오는 아침에 조심하라는 내용만 포함하고 있어 방송 취소나 일정 변경과 관련된 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-24T00:28:43Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T00:28:56Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-24T00:33:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-24T00:38:02Z", "via": "ingest", "who": "gap-check"}
