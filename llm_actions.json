@@ -7411,6 +7411,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5cd95a535b",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "＼グッズ再販実施中🎉／\n\n💖千石ユノ主催DJイベント\n「YUNO’s PARTY Lv.3」💖\n\nブシロード オンラインストアにて、\n#ゆのぱ3 のグッズ再販を実施中🎊\n\nこの機会をお見逃しなく✨\n\n🛒ご注文はコチラから\nhttps://bushiroad-store.com/collections/yumemita_yunos_party_lv3\n\n#バンドリ",
+        "raw": "#ゆのぱ3",
+        "tag": "p#https://x.com/#1tweet-2135935690135449911"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 굿즈 재판매 안내이며 방송 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-24T03:08:52Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
