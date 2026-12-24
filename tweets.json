@@ -314,6 +314,22 @@
       },
       {
         "channel_key": "miyako",
+        "expires_at": "2026-12-26T11:00:05Z",
+        "handle": "miyako_yumemita",
+        "id": "2136054298308166074",
+        "media": [
+          "https://pbs.twimg.com/media/HaTI_UYaYAA4MP7.jpg"
+        ],
+        "posted_at": "2026-12-24T11:00:05Z",
+        "quote": null,
+        "received_at": "2026-12-24T11:15:09Z",
+        "reply_to_id": null,
+        "text": "くりすます ごはん\nてづくりしたよ\n#ぬいみやこ #Xmas",
+        "text_ko": "크리스마스 식사\n수제했어\n#ぬ이미야코 #Xmas",
+        "url": "https://x.com/i/status/2136054298308166074"
+      },
+      {
+        "channel_key": "miyako",
         "expires_at": "2026-12-26T11:07:08Z",
         "handle": "miyako_yumemita",
         "id": "2136056074621108619",
