@@ -229,3 +229,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-24T12:22:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-24T12:28:34Z", "tweet_id": "2136074612635263228", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물은 12월 스케줄 공개와 감탄을 표현할 뿐, 해당 방송을 취소하거나 일정 변경한다는 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-24T12:28:34Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-24T12:28:52Z", "who": "峰月律"}
