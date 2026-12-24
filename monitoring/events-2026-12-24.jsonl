@@ -257,3 +257,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-24T14:22:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-24T14:25:07Z", "tweet_id": "2136104871585812839", "via": "ingest", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-24T14:25:08Z", "tweet_id": "2136104603410452552", "via": "ingest", "who": "nonoka"}
+{"detail": "broadcast-change none · 게시물은 2027년 신춘 발표회 출연에 관한 내용이며, 12/26 20:00에 예정된 BanG Dream! Our Notes 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-24T14:25:07Z", "via": "ingest", "who": "ritsu"}
