@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:15:09Z",
+  "generated_at": "2026-12-24T12:07:09Z",
   "tweets": {
     "arale": [
       {
@@ -363,6 +363,22 @@
         "text": "🌹君の瞳に𝒦𝒜𝒩𝒫𝒜ℐ🌹",
         "text_ko": "🌹너의 눈에 KANPAI🌹",
         "url": "https://x.com/i/status/2136056074621108619"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-26T11:30:01Z",
+        "handle": "miyako_yumemita",
+        "id": "2136061832452329702",
+        "media": [
+          "https://pbs.twimg.com/media/HaTMDA7bsAAhzZF.jpg"
+        ],
+        "posted_at": "2026-12-24T11:30:01Z",
+        "quote": null,
+        "received_at": "2026-12-24T12:07:09Z",
+        "reply_to_id": null,
+        "text": "みやこ えきたい\nじゅーすに なちゃた\n#ぬいみやこ",
+        "text_ko": "미야코 역대\n주스가 됐어\n#ぬいみ야코",
+        "url": "https://x.com/i/status/2136061832452329702"
       }
     ],
     "nonoka": [
