@@ -1,0 +1,20 @@
+{
+  "tweets": [
+    {
+      "archived_at": "2026-12-20T02:27:50Z",
+      "archived_reason": "expired",
+      "channel_key": "arale",
+      "expires_at": "2026-12-19T15:19:50Z",
+      "handle": "arale_yumemita",
+      "id": "2133582952093348057",
+      "media": [],
+      "posted_at": "2026-12-17T15:19:50Z",
+      "quote": null,
+      "received_at": "2026-12-17T15:19:53Z",
+      "reply_to_id": null,
+      "text": "仲町あられ、寝ます\nおやすみなさい…🌃",
+      "text_ko": "나카마치 아라레, 잘게\n잘 자요…🌃",
+      "url": "https://x.com/i/status/2133582952093348057"
+    }
+  ]
+}
