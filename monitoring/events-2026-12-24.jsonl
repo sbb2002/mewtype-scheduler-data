@@ -318,3 +318,4 @@
 {"assumed_live": false, "detail": "watching→upcoming", "flow": "preview", "from_state": "watching", "item_id": "pv_30fc42dc", "result": "ok", "title": "🌟ライブ開催🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026年12月24日(木)　@大手町三井ホール", "to_state": "upcoming", "ts": "2026-12-24T17:00:00Z", "video_id": "h31Mi6AS7a0", "who": "arale"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-24T17:00:05Z", "who": "group"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-24T17:03:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-24T17:07:03Z", "via": "ingest", "who": "gap-check"}
