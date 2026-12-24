@@ -7825,6 +7825,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_cb9c5fe333",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "くりすます ごはん \nてづくりしたよ\n#ぬいみやこ #Xmas",
+        "raw": "いんすたぐらむにクリスマスディナー作り動画をあっぷしました🎄✨\n\n今後もごはん作りやたべたべのほか、みやこのにちじょうやひにちじょうを動画でもお届け💌\n\n更新をぽたのしみに♪\nhttps://www.instagram.com/reel/DhVCciHBFgl/?dmpr=MWUybno2bXdhN2Y1YQ==",
+        "tag": "p#https://x.com/#1tweet-2136055676153872552"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 인스타그램에 크리스마스 디너 영상을 올렸다는 내용이며, 방송 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-24T11:15:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
