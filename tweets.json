@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:25:08Z",
+  "generated_at": "2026-12-24T14:39:20Z",
   "tweets": {
     "arale": [
       {
@@ -225,6 +225,20 @@
         "text": "#RESONEXT お昼ありがとう！✨️\n夜もよろしくね^ ͈ᴗ̀ ̫ᴗ́ ͈^",
         "text_ko": "#RESONEXT 점심 고마워!✨️\n밤에도 잘 부탁해^ ͈ᴗ̀ ̫ᴗ́ ͈^",
         "url": "https://x.com/i/status/2136036808379277523"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-26T14:29:57Z",
+        "handle": "arale_yumemita",
+        "id": "2136107113441329181",
+        "media": [],
+        "posted_at": "2026-12-24T14:29:57Z",
+        "quote": null,
+        "received_at": "2026-12-24T14:39:20Z",
+        "reply_to_id": null,
+        "text": "最幸のクリスマスイブになった…🎄✨️",
+        "text_ko": "가장 행복한 크리스마스 이브가 되었어…🎄✨️",
+        "url": "https://x.com/i/status/2136107113441329181"
       }
     ],
     "miyako": [
