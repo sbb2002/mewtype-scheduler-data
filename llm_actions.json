@@ -7864,6 +7864,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_96547c0d44",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "りっちゃんの12月スケジュール公開です(  'ヮ' )⋆˙⟡\n2026年……終わるのか……？\n\n#りつの配信予定",
+        "tag": "p#https://x.com/#1tweet-2136074612635263228"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12월 스케줄 공개와 감탄을 표현할 뿐, 해당 방송을 취소하거나 일정 변경한다는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-24T12:28:34Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
