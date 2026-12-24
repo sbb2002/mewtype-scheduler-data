@@ -463,20 +463,6 @@
     "yuno": [
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-24T03:33:19Z",
-        "handle": "yuno_yumemita",
-        "id": "2135217089493561678",
-        "media": [],
-        "posted_at": "2026-12-22T03:33:19Z",
-        "quote": null,
-        "received_at": "2026-12-23T14:03:10Z",
-        "reply_to_id": null,
-        "text": "ユノちゃんちのねこちゃんはおててないないしてるけど、ユノちゃん本人はおかねねいないしてるよ\n\nなんでかって？\n\nヴァn",
-        "text_ko": "유노짱 집 고양이는 손을 안 움직이고 있는데, 유노짱 본인은 돈을 안 없애고 있어요\n왜냐면?\n바n",
-        "url": "https://x.com/i/status/2135217089493561678"
-      },
-      {
-        "channel_key": "yuno",
         "expires_at": "2026-12-25T09:34:11Z",
         "handle": "yuno_yumemita",
         "id": "2135670294450999430",
