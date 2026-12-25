@@ -7930,6 +7930,26 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_bd98199b7e",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "／\n🛸#ゆめみた\n12/25(金)の配信スケジュール🌟\n＼\n\n🎄20:30～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n✨21:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n🎄21:30～ 藤都子\nhttps://www.youtube.com/live/jRhFA-kcFzg\n\n💭22:00～／【メン限】24:00～ 仲町あられ\nhttps://www.youtube.com/@arale_yumemita\n\n🎄23:30～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n#バンドリ",
+        "raw": "このあと20:30は、ののちゃんとチキンとケーキを食べましょう🎶",
+        "tag": "p#https://x.com/#1tweet-2136408651653066993"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 20:30에 ののちゃん과 함께 식사할 것이라고 알리는 내용이며, 방송 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T10:36:26Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
