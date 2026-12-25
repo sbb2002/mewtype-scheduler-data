@@ -7816,6 +7816,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_dc01544218",
+      "input": {
+        "channel_key": "arale",
+        "raw": "今日は振り返り配信で話したいこと、たくさんある！！！✨️\n\n改めてライブへ懸けた気持ちと全力出し切った感想、楽屋裏話…セトリ…生バンド形態…𝑺𝒑𝒆𝒄𝒊𝒂𝒍𝑮𝒖𝒆𝒔𝒕𝑵𝒐𝒏𝒐𝒌𝒂…などなど\n\n何よりも、会場や場所問わず、応援してくれた全員に感謝を伝えたいな…！",
+        "tag": "p#https://x.com/#1tweet-2136297940817985649"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 회고 방송에서 이야기할 내용과 감사 인사를 전하고 싶다는 내용이며, 방송 취소나 일정 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T03:14:34Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
