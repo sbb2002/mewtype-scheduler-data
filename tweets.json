@@ -380,20 +380,6 @@
     "nonoka": [
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-25T15:06:59Z",
-        "handle": "nonoka_yumemita",
-        "id": "2135754044371300766",
-        "media": [],
-        "posted_at": "2026-12-23T15:06:59Z",
-        "quote": null,
-        "received_at": "2026-12-23T15:07:03Z",
-        "reply_to_id": null,
-        "text": "🤣💤",
-        "text_ko": "🤣💤",
-        "url": "https://x.com/i/status/2135754044371300766"
-      },
-      {
-        "channel_key": "nonoka",
         "expires_at": "2026-12-26T14:19:59Z",
         "handle": "nonoka_yumemita",
         "id": "2136104603410452552",
