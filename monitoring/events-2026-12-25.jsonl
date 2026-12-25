@@ -320,3 +320,4 @@
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_23fd0718", "result": "ok", "title": "【実写💖クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】", "to_state": "watching", "ts": "2026-12-25T14:00:24Z", "video_id": "wMyDhcYyIyY", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-25T14:05:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T14:09:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-25T14:20:02Z", "via": "ingest", "who": "gap-check"}
