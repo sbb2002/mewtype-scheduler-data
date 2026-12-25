@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:33:00Z",
+  "generated_at": "2026-12-25T13:35:06Z",
   "items": [
     {
       "actual_end": "2026-12-18T02:24:20Z",
@@ -609,6 +609,40 @@
       "url": "https://www.youtube.com/watch?v=0NNDVD1wMqs",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "0NNDVD1wMqs"
+    },
+    {
+      "actual_end": "2026-12-25T13:04:56Z",
+      "actual_start": "2026-12-25T12:01:23Z",
+      "announced_start": "2026-12-25T12:00:00Z",
+      "api_start_seen": "2026-12-25T12:00:00Z",
+      "archived_at": "2026-12-25T13:35:06Z",
+      "assumed_live": false,
+      "channel_key": "yuno",
+      "collab_with": null,
+      "concurrent_viewers": 453,
+      "expires_at": "2026-12-25T15:00:00Z",
+      "first_seen": "2026-12-25T11:48:16Z",
+      "host": null,
+      "id": "pv_7b3a20b6",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-25T13:35:06Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-25T12:00:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2136429260374217067",
+      "state": "out",
+      "state_since": "2026-12-25T13:35:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/kE4jT96wqJs/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【 #クリスマス 】いい子？悪い子？判定会【 #千石ユノ / #バンドリ 】",
+      "title_ko": "【 #クリスマ스 】착한 아이? 나쁜 아이? 판정회【 #千石ユ노 / #뱅드림 】",
+      "url": "https://www.youtube.com/watch?v=kE4jT96wqJs",
+      "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
+      "video_id": "kE4jT96wqJs"
     }
   ]
 }
