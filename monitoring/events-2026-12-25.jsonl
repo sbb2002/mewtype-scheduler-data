@@ -367,3 +367,4 @@
 {"detail": "broadcast-change none · 게시물은 오늘 11시 방송을 예고하고 있으며 취소나 일정 변경을 언급하지 않음.", "flow": "tweet", "result": "ok", "ts": "2026-12-25T15:18:00Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T15:18:39Z", "who": "宮永ののか🐰🩹"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-25T15:20:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T15:20:00Z", "who": "wMyDhcYyIyY"}
