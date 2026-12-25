@@ -406,3 +406,4 @@
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T16:30:00Z", "who": "-YIaCbc2a_s"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_1111f254", "result": "ok", "title": "【🟡クリスマス】#RESONEXT 振り返り🌟ありがとう！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "out", "ts": "2026-12-25T16:30:00Z", "video_id": "rFX9mEM6vQM", "who": "arale"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_23fd0718", "result": "ok", "title": "【実写💖クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】", "to_state": "out", "ts": "2026-12-25T16:30:00Z", "video_id": "wMyDhcYyIyY", "who": "ritsu"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-25T16:34:02Z", "via": "ingest", "who": "gap-check"}
