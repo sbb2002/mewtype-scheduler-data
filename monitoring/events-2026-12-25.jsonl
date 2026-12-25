@@ -229,3 +229,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T11:39:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T11:40:13Z", "tweet_id": "2136424926777364779", "via": "ingest", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T11:40:13Z", "tweet_id": "2136426649252180194", "via": "ingest", "who": "nonoka"}
+{"detail": "broadcast-change none · 게시물 내용이 크리스마스 인사와 이미지 언급만 포함하고 있어 방송 취소나 일정 변경을 알리는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-25T11:40:13Z", "via": "ingest", "who": "arale"}
