@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-25T13:21:31Z",
+  "generated_at": "2026-12-25T13:30:04Z",
   "items": [
     {
       "actual_start": "2026-12-25T11:40:18Z",
@@ -162,7 +162,6 @@
       "kind": null,
       "last_updated": "2026-12-25T13:21:31Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-25T13:16:13Z",
       "source": "api",
@@ -171,7 +170,7 @@
       "thumbnail": "https://i.ytimg.com/vi/rFX9mEM6vQM/maxresdefault.jpg?v=6b2e6ca0",
       "time_tbd": false,
       "title": "【🟡クリスマス】#RESONEXT 振り返り🌟ありがとう！【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡크리스마스】#RESONEXT 회고🌟고마워!【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=rFX9mEM6vQM",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "rFX9mEM6vQM"
