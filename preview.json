@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-25T13:58:23Z",
+  "generated_at": "2026-12-25T14:00:03Z",
   "items": [
     {
       "actual_start": "2026-12-25T11:40:18Z",
@@ -223,7 +223,6 @@
       "kind": "unknown",
       "last_updated": "2026-12-25T13:58:23Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-25T14:30:00Z",
       "source": "personal",
@@ -233,7 +232,7 @@
       "thumbnail": "https://i.ytimg.com/vi/wMyDhcYyIyY/maxresdefault.jpg?v=6b2df108",
       "time_tbd": false,
       "title": "【実写💖クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】",
-      "title_ko": null,
+      "title_ko": "【실사💖크리스마스 회장】혼자서 두 사람 분 치킨을 다 먹어치우다【미네츠키 리츠/유메미타】",
       "url": "https://www.youtube.com/watch?v=wMyDhcYyIyY",
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "wMyDhcYyIyY"
