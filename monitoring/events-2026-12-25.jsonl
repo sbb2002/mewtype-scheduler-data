@@ -312,3 +312,5 @@
 {"candidates": 8, "detail": "candidates=8 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T13:50:00Z", "who": "bcgPUGMLkTA"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_c442e354", "result": "ok", "title": "【🟡クリスマス】#RESONEXT 振り返り🌟ありがとう！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "out", "ts": "2026-12-25T13:50:00Z", "video_id": "kedaGr5xSC0", "who": "arale"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T13:54:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T13:58:23Z", "who": "wMyDhcYyIyY"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · wMyDhcYyIyY · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:wMyDhcYyIyY", "result": "ok", "title": "【クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】", "ts": "2026-12-25T13:58:23Z", "video_id": "wMyDhcYyIyY", "who": "ritsu"}
