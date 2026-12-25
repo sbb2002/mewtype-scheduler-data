@@ -7970,6 +7970,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d4b7c475f7",
+      "input": {
+        "channel_key": "arale",
+        "raw": "くりすます かちゅーしゃ！\nみて！！くまさん！！！！！！\n\n…と言いたげな、ぬいあらちゃん",
+        "tag": "p#https://x.com/#1tweet-2136424926777364779"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 크리스마스 인사와 이미지 언급만 포함하고 있어 방송 취소나 일정 변경을 알리는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T11:40:13Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
