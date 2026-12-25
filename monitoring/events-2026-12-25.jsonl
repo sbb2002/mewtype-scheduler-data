@@ -354,3 +354,4 @@
 {"assumed_live": false, "detail": "announced→live", "flow": "preview", "from_state": "announced", "item_id": "pv_1111f254", "result": "ok", "title": "【🟡クリスマス】#RESONEXT 振り返り🌟ありがとう！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-25T15:02:11Z", "video_id": "rFX9mEM6vQM", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T15:04:06Z", "tweet_id": "2136478080546070592", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T15:04:19Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-25T15:05:02Z", "via": "ingest", "who": "gap-check"}
