@@ -183,3 +183,4 @@
 {"detail": "broadcast-change none · 게시물은 방송 취소나 일정 변경에 대한 언급 없이 개인 일정(잠깐 다시 잤다, 몸 풀러 간다)만을 언급하고 있어", "flow": "tweet", "result": "ok", "ts": "2026-12-25T09:06:36Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T09:06:49Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T09:09:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T09:11:38Z", "tweet_id": "2136389378440307124", "via": "ingest", "who": "arale"}
