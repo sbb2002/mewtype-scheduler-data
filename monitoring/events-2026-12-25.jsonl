@@ -158,3 +158,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_b6abb72d", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-25T08:00:31Z", "video_id": null, "who": "yuno"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_1111f254", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-25T08:00:31Z", "video_id": null, "who": "arale"}
 {"detail": "새 예고 재확인 12/25 20:30 · 2136290673171275825 · 트윗 판정: 변경 없음 (게시물은 12월 27일 이벤트 안내이며 12월 25일 20:30에 예정된 개인 채널 방송과는 관련이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-25T08:00:31Z", "via": "ingest", "who": "nonoka"}
+{"detail": "새 예고 재확인 12/25 20:30 · 2136104603410452552 · 트윗 판정: 변경 없음 (게시물은 2026년 라이브 공연에 대한 후기이며, 12/25 20:30에 예정된 개인 채널 방송과 관련된 취)", "flow": "tweet", "result": "ok", "ts": "2026-12-25T08:00:31Z", "via": "ingest", "who": "nonoka"}
