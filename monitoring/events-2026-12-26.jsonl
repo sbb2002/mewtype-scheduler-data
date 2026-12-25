@@ -24,3 +24,4 @@
 {"detail": "broadcast-change del · ‘11:00むりです’ 라는 문구로 11시 방송이 불가능함을 알리고 있어 취소로 판단 · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-25T22:15:06Z", "via": "ingest", "who": "nonoka"}
 {"collab_with": [], "detail": "nonoka 방송 취소(LLM) · announced→cancelled", "flow": "preview", "from_state": "announced", "id": "pv_deb36f49", "result": "ok", "title": null, "to_state": "cancelled", "ts": "2026-12-25T22:15:06Z", "video_id": null, "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T22:15:25Z", "who": "宮永ののか🐰🩹"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-25T22:17:02Z", "via": "ingest", "who": "gap-check"}
