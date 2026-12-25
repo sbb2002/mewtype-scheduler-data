@@ -7911,6 +7911,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_28f0ab101c",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "サンタさん、迷子ですか？\n律は待っていますよ？？？？？\nにんてんどーすいっちつーとべいぶれーどとおとしだまとほねつきにくください\nって強欲が出すぎてダメだったのでしょうか",
+        "tag": "p#https://x.com/#1tweet-2136400870917230621"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 일정 취소나 변경을 언급하지 않고 단순한 잡담이므로 방송 일정에 대한 변경 사항이 없다고 판단했습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T09:57:18Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
