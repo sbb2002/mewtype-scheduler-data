@@ -7733,6 +7733,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_461c27ca02",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "🎄配信よてい🎄\n12/25（金）21:30〜\nクリスマス配信✨🎅ﾜｼｼﾞｬﾖ\n\n🔗 https://www.youtube.com/live/jRhFA-kcFzg?si=mBgVJm9G2UuN1zM1\n\nおかしのおうちを作るぜよ❣️\nサンタさんをおびき寄せよう♪\n🎂🍨🍰🧁🐶🍭🍬🍫🍪🍯\n#みるみやこ",
+        "raw": "さんた　ほかくする\n#ぬいみやこ",
+        "tag": "p#https://x.com/#1tweet-2136295907607851485"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/25 21:30에 진행될 크리스마스 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T03:01:23Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
