@@ -324,3 +324,4 @@
 {"detail": "무시(반영 대상 아님)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-25T14:20:14Z", "who": "30분 후 仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: 【🟡メン限"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T14:22:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · wMyDhcYyIyY · 예고 watching", "flow": "websub", "merge_key": "websub-notify:wMyDhcYyIyY", "result": "ok", "title": "【実写💖クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】", "ts": "2026-12-25T14:30:36Z", "video_id": "wMyDhcYyIyY", "who": "ritsu"}
+{"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-25T14:31:32Z", "who": "【実写💖クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】"}
