@@ -77,3 +77,4 @@
 {"detail": "gap-fill · 2136290673171275825 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-25T02:47:13Z", "tweet_id": "2136290673171275825", "via": "ingest", "who": "nonoka"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +13분 · 2136290673171275825", "flow": "tweet", "result": "ok", "ts": "2026-12-25T02:52:41Z", "tweet_id": "2136290673171275825", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T02:52:45Z", "who": "宮永ののか🐰🩹"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T02:53:02Z", "via": "ingest", "who": "gap-check"}
