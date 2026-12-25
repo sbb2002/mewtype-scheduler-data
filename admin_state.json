@@ -39,10 +39,10 @@
   ],
   "undo": {
     "action": "URL 확정 예고 miyako (jRhFA-kcFzg)",
-    "at": "2026-12-25T00:47:12Z",
+    "at": "2026-12-25T03:01:23Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "dbd2df07f4d25f7f26efbd068e23c80481cd9e64",
+    "new_sha": "bfb845149cff8cc00a517e2ce035bee1a9065982",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,7 +125,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-24T17:00:00Z",
+      "generated_at": "2026-12-25T00:47:12Z",
       "items": [
         {
           "actual_start": null,
@@ -173,11 +173,12 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-24T17:00:00Z",
+          "last_updated": "2026-12-25T00:47:12Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-25T12:30:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2136252839630655767",
           "state": "upcoming",
           "state_since": "2026-12-20T00:46:28Z",
           "thumbnail": "https://i.ytimg.com/vi/jRhFA-kcFzg/maxresdefault.jpg?v=6b271f34",
