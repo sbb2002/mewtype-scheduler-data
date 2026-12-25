@@ -8105,6 +8105,32 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_36ca1205c0",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "メリークリスマスました🎄🎅\n\nとっても充実したクリスマスで、しあわせものです🥰\n\n今日昼11:00からも配信あります‼️\nよろしくね‼️✋😃",
+        "tag": "p#https://x.com/#1tweet-2136481574988529762"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "오늘 낮 11시부터 진행될 방송을 알리는 구체적인 날짜·시각이 포함되어 있어 예고로 판단합니다. (근거: 「今日昼11:00からも配信あります‼️」)",
+      "summary": "본인 예고로 등록 — 11:00 JST · メリークリスマスました🎄🎅\n\nとっても充実したクリスマスで、しあわせものです🥰\n",
+      "ts": "2026-12-25T15:18:00Z",
+      "undo": {
+        "items": [
+          {
+            "id": "pv_deb36f49"
+          }
+        ],
+        "type": "remove_items"
+      },
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
