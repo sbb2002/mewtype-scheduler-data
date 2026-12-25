@@ -505,22 +505,6 @@
     "ritsu": [
       {
         "channel_key": "ritsu",
-        "expires_at": "2026-12-25T13:44:16Z",
-        "handle": "ritsu_yumemita",
-        "id": "2135733230905250243",
-        "media": [
-          "https://pbs.twimg.com/media/HaOl4SWaIAAG23v.jpg"
-        ],
-        "posted_at": "2026-12-23T13:44:16Z",
-        "quote": null,
-        "received_at": "2026-12-23T13:44:20Z",
-        "reply_to_id": null,
-        "text": "パルカNEWS ありがとうございました！\n強くなりたい！もっとパルカを勉強するぞ！！\nゆのちゃんせんぱいと！\n#パルワールドカードゲーム",
-        "text_ko": "파르카NEWS 감사합니다!\n강해지고 싶어! 파르카를 더 공부할 거야!!\n유노짱 선배와!\n#パルワールドカードゲーム",
-        "url": "https://x.com/i/status/2135733230905250243"
-      },
-      {
-        "channel_key": "ritsu",
         "expires_at": "2026-12-26T11:09:19Z",
         "handle": "ritsu_yumemita",
         "id": "2136056623672266980",
@@ -656,74 +640,6 @@
       }
     ],
     "yuno": [
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-25T14:17:59Z",
-        "handle": "yuno_yumemita",
-        "id": "2135670518166732930",
-        "media": [
-          "https://pbs.twimg.com/media/HaNtBFWaMAARgyl.jpg"
-        ],
-        "posted_at": "2026-12-23T09:35:05Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HDIgBnWbIAAYIca.jpg"
-          ],
-          "text": "本人部門 \n#千石ユノ推し活",
-          "text_ko": "본인 부문 #千石ユノ推し活"
-        },
-        "received_at": "2026-12-23T09:36:37Z",
-        "reply_to_id": null,
-        "text": "本人部門\n#千石ユノ推し活",
-        "text_ko": "본인 부문\n#센고쿠유노오시활",
-        "url": "https://x.com/i/status/2135670518166732930"
-      },
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-25T14:01:36Z",
-        "handle": "yuno_yumemita",
-        "id": "2135737592813609338",
-        "media": [],
-        "posted_at": "2026-12-23T14:01:36Z",
-        "quote": null,
-        "received_at": "2026-12-23T14:01:39Z",
-        "reply_to_id": null,
-        "text": "「つ」を「ちゅ」にすることにハマっています\nなぜならかわいいため\n\nもちゅなべ",
-        "text_ko": "‘츠’를 ‘추’로 바꾸는 것에 빠져 있어요\n왜냐면 귀여우니까\n모추나베",
-        "url": "https://x.com/i/status/2135737592813609338"
-      },
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-25T14:02:40Z",
-        "handle": "yuno_yumemita",
-        "id": "2135737858195681429",
-        "media": [],
-        "posted_at": "2026-12-23T14:02:40Z",
-        "quote": {
-          "media": [],
-          "text": "「つ」を「ちゅ」にすることにハマっています\nなぜならかわいいため\n\nもちゅなべ",
-          "text_ko": "‘츠’를 ‘추’로 바꾸는 것에 빠져 있어요\n왜냐면 귀여우니까\n모추나베"
-        },
-        "received_at": "2026-12-23T14:02:44Z",
-        "reply_to_id": null,
-        "text": "ぽんこちゅ\nとんこちゅ\nみねちゅきりちゅ",
-        "text_ko": "폰코추  \n톤코추  \n미네추키리추",
-        "url": "https://x.com/i/status/2135737858195681429"
-      },
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-25T14:17:59Z",
-        "handle": "yuno_yumemita",
-        "id": "2135741714111610931",
-        "media": [],
-        "posted_at": "2026-12-23T14:17:59Z",
-        "quote": null,
-        "received_at": "2026-12-23T14:18:12Z",
-        "reply_to_id": "2135670518166732930",
-        "text": "ちなみに沖縄アクリルパネルの宛名はののかが書いてくれた",
-        "text_ko": "참고로 오키나와 아크릴 패널의 수신자는 노노카가 적어줬어",
-        "url": "https://x.com/i/status/2135741714111610931"
-      },
       {
         "channel_key": "yuno",
         "expires_at": "2026-12-26T03:08:46Z",
