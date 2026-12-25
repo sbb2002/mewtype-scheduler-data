@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:30:00Z",
+  "generated_at": "2026-12-25T17:35:00Z",
   "items": [
     {
       "actual_end": "2026-12-18T02:24:20Z",
@@ -813,6 +813,38 @@
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "wMyDhcYyIyY",
       "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-25T17:00:40Z",
+      "actual_start": "2026-12-25T16:00:26Z",
+      "api_start_seen": "2026-12-25T14:50:00Z",
+      "archived_at": "2026-12-25T17:35:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-25T17:50:00Z",
+      "first_seen": "2026-12-25T16:00:28Z",
+      "host": null,
+      "id": "pv_bc908654",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-25T17:35:00Z",
+      "membership": true,
+      "platform": null,
+      "scheduled_start": "2026-12-25T14:50:00Z",
+      "source": "api",
+      "state": "out",
+      "state_since": "2026-12-25T17:35:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/-YIaCbc2a_s/maxresdefault.jpg?v=6b2ea192",
+      "time_tbd": false,
+      "title": "【🟡メン限】くりすます【 仲町あられ / 夢限大みゅーたいぷ 】",
+      "title_ko": "【🟡멤버십 한정】크리스마스【 나카마치 아라레 / 무겐다이 뮤타입 】",
+      "url": "https://www.youtube.com/watch?v=-YIaCbc2a_s",
+      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
+      "video_id": "-YIaCbc2a_s"
     }
   ]
 }
