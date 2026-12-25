@@ -7873,6 +7873,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_d5d51e5815",
+      "input": {
+        "channel_key": "arale",
+        "raw": "二度寝をし、これから整体でボーカル楽器メンテナンスへ……🫡✨",
+        "tag": "p#https://x.com/#1tweet-2136388112469369300"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 방송 취소나 일정 변경에 대한 언급 없이 개인 일정(잠깐 다시 잤다, 몸 풀러 간다)만을 언급하고 있어",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T09:06:36Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
