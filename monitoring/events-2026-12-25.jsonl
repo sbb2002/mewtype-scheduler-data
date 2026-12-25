@@ -316,3 +316,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · wMyDhcYyIyY · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:wMyDhcYyIyY", "result": "ok", "title": "【クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】", "ts": "2026-12-25T13:58:23Z", "video_id": "wMyDhcYyIyY", "who": "ritsu"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-25T14:00:03Z", "who": "group"}
 {"candidates": 64, "detail": "candidates=64 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-25T14:00:03Z", "who": ""}
+{"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-25T14:00:24Z", "who": "【実写💖クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】"}
