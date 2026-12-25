@@ -360,3 +360,4 @@
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_1beb1e93", "result": "ok", "title": "🎄クリスマス🎄おかしのおうち、つくるよ❣🍭🍬🍫🍮🍰🍪🍯🍧【ゆめみた/藤都子】", "to_state": "out", "ts": "2026-12-25T15:10:00Z", "video_id": "jRhFA-kcFzg", "who": "miyako"}
 {"candidates": 78, "detail": "candidates=78 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-25T15:10:08Z", "who": ""}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T15:18:00Z", "tweet_id": "2136481574988529762", "via": "ingest", "who": "nonoka"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_deb36f49", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-25T15:18:00Z", "video_id": null, "who": "nonoka"}
