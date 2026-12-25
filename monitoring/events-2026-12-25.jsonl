@@ -297,3 +297,5 @@
 {"candidates": 9, "detail": "candidates=9 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T13:20:42Z", "who": "rFX9mEM6vQM"}
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_da751deb", "result": "ok", "title": "【🟡クリスマス】#RESONEXT 振り返り🌟ありがとう！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2026-12-25T13:20:42Z", "video_id": "rFX9mEM6vQM", "who": "arale"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-25T13:21:31Z", "who": "【🟡クリスマス】#RESONEXT 振り返り🌟ありがとう！【 仲町あられ / 夢限大みゅーたいぷ 】"}
+{"candidates": 9, "detail": "candidates=9 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T13:21:31Z", "who": "rFX9mEM6vQM"}
+{"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_da751deb", "result": "ok", "title": "【🟡クリスマス】#RESONEXT 振り返り🌟ありがとう！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-25T13:21:31Z", "video_id": "rFX9mEM6vQM", "who": "arale"}
