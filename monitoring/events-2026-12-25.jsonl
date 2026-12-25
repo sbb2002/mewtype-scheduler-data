@@ -355,3 +355,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T15:04:06Z", "tweet_id": "2136478080546070592", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T15:04:19Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-25T15:05:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T15:09:03Z", "via": "ingest", "who": "gap-check"}
