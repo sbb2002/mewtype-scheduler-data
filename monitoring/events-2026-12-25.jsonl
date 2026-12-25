@@ -97,3 +97,4 @@
 {"detail": "broadcast-change none · 게시물 내용이 몸 상태에 대한 언급만 있고 방송 취소나 일정 변경을 알리는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-25T03:14:34Z", "via": "ingest", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T03:14:34Z", "tweet_id": "2136297940817985649", "via": "ingest", "who": "arale"}
 {"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-25T03:14:34Z", "via": "ingest", "who": ""}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T03:14:51Z", "who": "仲町あられ"}
