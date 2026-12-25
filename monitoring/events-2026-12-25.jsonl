@@ -308,3 +308,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T13:39:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 취소나 일정 변경과 관련된 언급이 없고, 단순히 개인 활동을 알리는 글이므로", "flow": "tweet", "result": "ok", "ts": "2026-12-25T13:39:00Z", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T13:39:15Z", "who": "峰月律"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-25T13:50:02Z", "via": "ingest", "who": "gap-check"}
