@@ -7797,6 +7797,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c6a9504a05",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おはよ〜……ﾊｻﾞｽｯ…\n身体バキバキです…楽しさ余韻〜……",
+        "tag": "p#https://x.com/#1tweet-2136297582431531041"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 몸 상태에 대한 언급만 있고 방송 취소나 일정 변경을 알리는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T03:14:34Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
