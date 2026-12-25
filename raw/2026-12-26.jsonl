@@ -1,0 +1,1 @@
+{"kind": "broadcast_change", "meta": {"action": "del", "channel_key": "nonoka", "reason": "‘11:00むりです’ 라는 문구로 11시 방송이 불가능함을 알리고 있어 취소로 판단", "tag": "p#https://x.com/#1tweet-2136582070583591026", "targets": ["12/26 11:00"], "via": "ingest"}, "raw": "おはよう\n\nののちゃんはじょうずにねれませんでした\n\nおきたらはいしんします\n11:00むりです\n\n14:00にぢます", "ts": "2026-12-25T22:15:06Z"}
