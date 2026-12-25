@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:35:06Z",
+  "generated_at": "2026-12-25T13:50:00Z",
   "items": [
     {
       "actual_end": "2026-12-18T02:24:20Z",
@@ -643,6 +643,40 @@
       "url": "https://www.youtube.com/watch?v=kE4jT96wqJs",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "kE4jT96wqJs"
+    },
+    {
+      "actual_end": "2026-12-25T13:19:46Z",
+      "actual_start": "2026-12-25T13:01:52Z",
+      "api_start_seen": "2026-12-25T13:00:00Z",
+      "archived_at": "2026-12-25T13:50:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": 493,
+      "expires_at": "2026-12-25T16:00:00Z",
+      "first_seen": "2026-12-23T15:00:03Z",
+      "host": null,
+      "id": "pv_c442e354",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "talk",
+      "last_updated": "2026-12-25T13:50:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-25T13:00:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2136371372767019447",
+      "state": "out",
+      "state_since": "2026-12-25T13:50:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/kedaGr5xSC0/maxresdefault.jpg?v=6b2e690b",
+      "time_tbd": false,
+      "title": "【🟡クリスマス】#RESONEXT 振り返り🌟ありがとう！【 仲町あられ / 夢限大みゅーたいぷ 】",
+      "title_ko": "【🟡크리스마스】#RESONEXT 회고🌟고마워!【 나카마치 아라레 / 무겐다이 뮤타입 】",
+      "url": "https://www.youtube.com/watch?v=kedaGr5xSC0",
+      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
+      "video_id": "kedaGr5xSC0",
+      "yt_tunein": true
     }
   ]
 }
