@@ -328,3 +328,4 @@
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T14:31:32Z", "who": "wMyDhcYyIyY"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_23fd0718", "result": "ok", "title": "【実写💖クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】", "to_state": "live", "ts": "2026-12-25T14:31:32Z", "video_id": "wMyDhcYyIyY", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T14:31:53Z", "tweet_id": "2136469966216196345", "via": "ingest", "who": "ritsu"}
+{"detail": "broadcast-change none · 게시물은 오늘 23:30에 방송을 시작한다는 안내이며, 취소나 일정 변경을 알리는 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-25T14:31:53Z", "via": "ingest", "who": "ritsu"}
