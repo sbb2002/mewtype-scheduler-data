@@ -4,20 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2026-12-25T15:00:59Z",
-        "handle": "arale_yumemita",
-        "id": "2135752535462023393",
-        "media": [],
-        "posted_at": "2026-12-23T15:00:59Z",
-        "quote": null,
-        "received_at": "2026-12-23T15:01:02Z",
-        "reply_to_id": null,
-        "text": "あっ、きょうは、れ〜ぞねくすと！\nあ、そーれっ、れぞねくすと！\nあ、よいしょっ、れぞねくすと！",
-        "text_ko": "아, 오늘은 레~조넥스트!  \n아, 그래, 레조넥스트!  \n아, 힘내, 레조넥스트!",
-        "url": "https://x.com/i/status/2135752535462023393"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2026-12-26T00:26:34Z",
         "handle": "arale_yumemita",
         "id": "2135894869445083366",
