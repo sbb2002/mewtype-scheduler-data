@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-25T12:31:17Z",
+  "generated_at": "2026-12-25T12:33:12Z",
   "items": [
     {
       "actual_start": "2026-12-25T11:40:18Z",
@@ -151,7 +151,7 @@
       "assumed_live": false,
       "channel_key": "miyako",
       "collab_with": null,
-      "concurrent_viewers": 120,
+      "concurrent_viewers": 321,
       "expires_at": "2026-12-25T15:30:00Z",
       "first_seen": "2026-12-20T00:46:28Z",
       "host": null,
@@ -160,7 +160,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-25T12:31:17Z",
+      "last_updated": "2026-12-25T12:33:12Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-25T12:30:00Z",
