@@ -8066,6 +8066,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8cbcfac8c5",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "サンタさん来なかったから自分がサンタさんになりました(裸眼ナチュラルメイクにしてみたよ)",
+        "tag": "p#https://x.com/#1tweet-2136456432086299061"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 취소나 일정 변경과 관련된 언급이 없고, 단순히 개인 활동을 알리는 글이므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T13:39:00Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
