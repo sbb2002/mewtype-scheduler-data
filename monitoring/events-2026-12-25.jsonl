@@ -288,3 +288,4 @@
 {"candidates": 8, "detail": "candidates=8 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T13:10:06Z", "who": "kE4jT96wqJs"}
 {"detail": "broadcast-change none · 게시물은 방송이 시작됐음을 알리는 내용으로, 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-25T13:09:54Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T13:10:28Z", "who": "仲町あられ"}
+{"candidates": 50, "detail": "candidates=50 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-25T13:10:42Z", "who": ""}
