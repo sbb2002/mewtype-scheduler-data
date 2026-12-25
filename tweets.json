@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:40:13Z",
+  "generated_at": "2026-12-25T11:50:50Z",
   "tweets": {
     "arale": [
       {
@@ -716,6 +716,22 @@
         "text": "おい、サンタ来てない\nワンチャン狙って二度寝するぞ",
         "text_ko": "야, 산타 안 왔어\n한 번 기회 노리고 다시 잘 거야",
         "url": "https://x.com/i/status/2136283369592029452"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-27T11:50:03Z",
+        "handle": "yuno_yumemita",
+        "id": "2136429260374217067",
+        "media": [
+          "https://pbs.twimg.com/media/HaYfFuhaoAAHRoT.jpg"
+        ],
+        "posted_at": "2026-12-25T11:50:03Z",
+        "quote": null,
+        "received_at": "2026-12-25T11:50:50Z",
+        "reply_to_id": null,
+        "text": "〈配信のおしらせ〉\n12/25 21:00〜 #クリスマス いい子？悪い子？判定会\n\n今年みんながいい子だったか、はたまた悪い子だったか判定します\nユノちゃんの独断です\n\nhttps://www.youtube.com/live/kE4jT96wqJs?si=MZs5w7bDSKwNEoew",
+        "text_ko": "〈방송 안내〉\n12/25 21:00~ #크리스마스 착한 아이? 나쁜 아이? 판정회\n\n올해 모두가 착했는지, 아니면 나빴는지 판정합니다\n유노짱의 독단입니다\n\nhttps://www.youtube.com/live/kE4jT96wqJs?si=MZs5w7bDSKwNEoew",
+        "url": "https://x.com/i/status/2136429260374217067"
       }
     ]
   }
