@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-25T11:48:16Z",
+  "generated_at": "2026-12-25T11:50:03Z",
   "items": [
     {
       "actual_start": "2026-12-25T11:40:18Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-25T11:48:16Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-25T11:35:00Z",
       "source": "api",
@@ -109,7 +108,7 @@
       "thumbnail": "https://i.ytimg.com/vi/bcgPUGMLkTA/maxresdefault.jpg?v=6b2e55c5",
       "time_tbd": false,
       "title": "【メリクリ2027】チキン！ケーキ！ほね！【宮永ののか/夢限大みゅーたいぷ】",
-      "title_ko": null,
+      "title_ko": "【메리크리2027】치킨! 케이크! 뼈!【미야나가 노노카/무겐다이 뮤타입】",
       "url": "https://www.youtube.com/watch?v=bcgPUGMLkTA",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "bcgPUGMLkTA"
@@ -132,7 +131,6 @@
       "kind": null,
       "last_updated": "2026-12-25T11:48:16Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-25T12:00:00Z",
       "source": "api",
@@ -141,7 +139,7 @@
       "thumbnail": "https://i.ytimg.com/vi/kE4jT96wqJs/maxresdefault.jpg?v=6b2e57fe",
       "time_tbd": false,
       "title": "【 #クリスマス 】いい子？悪い子？判定会【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #クリスマ스 】착한 아이? 나쁜 아이? 판정회【 #千石ユ노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=kE4jT96wqJs",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "kE4jT96wqJs"
