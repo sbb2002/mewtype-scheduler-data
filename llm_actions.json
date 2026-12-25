@@ -7714,6 +7714,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_cc28734d6e",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "おい、サンタ来てない\nワンチャン狙って二度寝するぞ",
+        "tag": "p#https://x.com/#1tweet-2136283369592029452"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경에 대한 언급이 없고, 단순히 개인적인 상황을 이야기하고 있기 때문에 취소·변경으로 판단할 근거가 없습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T02:15:52Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
