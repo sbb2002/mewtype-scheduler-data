@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:09:54Z",
+  "generated_at": "2026-12-25T13:39:00Z",
   "tweets": {
     "arale": [
       {
@@ -616,6 +616,23 @@
         "text": "サンタさん、迷子ですか？\n律は待っていますよ？？？？？\nにんてんどーすいっちつーとべいぶれーどとおとしだまとほねつきにくください\nって強欲が出すぎてダメだったのでしょうか",
         "text_ko": "산타 씨, 길을 잃었나요?\n리츠는 기다리고 있어요?????\n닌텐도 스위치와 투트베이브레드, 오토시다마, 호네츠키 고기 주세요\n그게 욕심이 너무 나와서 안 됐나요?",
         "url": "https://x.com/i/status/2136400870917230621"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2026-12-27T13:38:01Z",
+        "handle": "ritsu_yumemita",
+        "id": "2136456432086299061",
+        "media": [
+          "https://pbs.twimg.com/media/HaY3zBebAAAbeQ-.jpg",
+          "https://pbs.twimg.com/media/HaY3zBQboAAWBc-.jpg"
+        ],
+        "posted_at": "2026-12-25T13:38:01Z",
+        "quote": null,
+        "received_at": "2026-12-25T13:39:00Z",
+        "reply_to_id": null,
+        "text": "サンタさん来なかったから自分がサンタさんになりました(裸眼ナチュラルメイクにしてみたよ)",
+        "text_ko": "산타가 안 와서 내가 산타가 됐어요(벌거벗은 내추럴 메이크 해봤어요)",
+        "url": "https://x.com/i/status/2136456432086299061"
       }
     ],
     "yuno": [
