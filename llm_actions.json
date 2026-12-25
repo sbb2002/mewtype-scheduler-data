@@ -7676,6 +7676,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5924ea63b8",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "クリスマスのあさ🎄\nパッパがたくさんどーなちを買ってきてどれを食べようか迷うというぜいたくな夢を見ました\n吉夢❣️\n\n✨🍩🍩🍩🐶🍩🍩🍩✨",
+        "tag": "p#https://x.com/#1tweet-2136251573957464252"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 취소나 일정 변경을 알리는 내용이 아니라 크리스마스 아침에 대한 감상과 꿈을 이야기하고 있기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T00:47:12Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
