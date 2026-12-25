@@ -79,10 +79,10 @@
       ]
     }
   },
-  "generated_at": "2026-12-25T16:00:28Z",
+  "generated_at": "2026-12-25T16:01:07Z",
   "items": [
     {
-      "actual_start": null,
+      "actual_start": "2026-12-25T16:01:07Z",
       "api_start_seen": "2026-12-25T14:50:00Z",
       "assumed_live": false,
       "channel_key": "arale",
@@ -96,14 +96,14 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-25T16:00:28Z",
-      "membership": false,
+      "last_updated": "2026-12-25T16:01:07Z",
+      "membership": true,
       "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-25T14:50:00Z",
       "source": "api",
-      "state": "watching",
-      "state_since": "2026-12-25T16:00:28Z",
+      "state": "live",
+      "state_since": "2026-12-25T16:01:07Z",
       "thumbnail": "https://i.ytimg.com/vi/-YIaCbc2a_s/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【🟡メン限】くりすます【 仲町あられ / 夢限大みゅーたいぷ 】",
