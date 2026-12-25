@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-25T16:10:00Z",
+  "generated_at": "2026-12-25T16:10:06Z",
   "items": [
     {
       "actual_start": "2026-12-25T16:00:26Z",
@@ -98,7 +98,6 @@
       "kind": null,
       "last_updated": "2026-12-25T16:10:00Z",
       "membership": true,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-25T14:50:00Z",
       "source": "api",
@@ -107,7 +106,7 @@
       "thumbnail": "https://i.ytimg.com/vi/-YIaCbc2a_s/maxresdefault.jpg?v=2",
       "time_tbd": false,
       "title": "【🟡メン限】くりすます【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡멤버십 한정】크리스마스【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=-YIaCbc2a_s",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "-YIaCbc2a_s"
