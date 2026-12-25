@@ -38,11 +38,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 ritsu (wMyDhcYyIyY)",
-    "at": "2026-12-25T04:32:03Z",
+    "action": "ingest 夢限大みゅーたいぷ",
+    "at": "2026-12-25T08:00:31Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "5d68dd003a3f4e1658eda62cd945fcd246077990",
+    "new_sha": "ae7deb35a72b9fcc693dd960d4c54a1c65241d9d",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,7 +125,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-25T03:01:23Z",
+      "generated_at": "2026-12-25T04:40:01Z",
       "items": [
         {
           "actual_start": null,
@@ -218,6 +218,37 @@
           "url": "https://www.youtube.com/watch?v=kedaGr5xSC0",
           "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
           "video_id": "kedaGr5xSC0"
+        },
+        {
+          "actual_start": null,
+          "api_start_seen": "2026-12-25T14:30:00Z",
+          "assumed_live": false,
+          "channel_key": "ritsu",
+          "collab_with": null,
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-25T17:30:00Z",
+          "first_seen": "2026-12-25T04:32:03Z",
+          "host": null,
+          "id": "pv_23fd0718",
+          "info_at": "2026-12-25T04:32:03Z",
+          "info_source": "personal",
+          "is_premiere": false,
+          "kind": null,
+          "last_updated": "2026-12-25T04:32:03Z",
+          "membership": false,
+          "platform": null,
+          "scheduled_start": "2026-12-25T14:30:00Z",
+          "source": "personal",
+          "src_url": "https://x.com/i/status/2136319017141088391",
+          "state": "upcoming",
+          "state_since": "2026-12-25T04:32:03Z",
+          "thumbnail": "https://i.ytimg.com/vi/wMyDhcYyIyY/maxresdefault.jpg?v=6b2df108",
+          "time_tbd": false,
+          "title": "【クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】",
+          "title_ko": "【크리스마스 회장】혼자서 두 사람 분 치킨을 다 먹어치우는【미네츠키 리츠/유메미타】",
+          "url": "https://www.youtube.com/watch?v=wMyDhcYyIyY",
+          "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+          "video_id": "wMyDhcYyIyY"
         },
         {
           "actual_start": null,
