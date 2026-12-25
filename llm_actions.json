@@ -7989,6 +7989,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1a1da8095c",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nめりーくりすます‼️🥰\nうたげを開始します\n\n【メリクリ2027】チキン！ケーキ！ほね！【宮永ののか/夢限大みゅーたいぷ】 https://www.youtube.com/live/bcgPUGMLkTA?si=erHOAxcIyJN4EuG5",
+        "tag": "p#https://x.com/#1tweet-2136426649252180194"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 \"配信開始\"와 스트리밍 링크를 알리는 내용으로, 취소나 일정 변경을 언급하고 있지 않기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T11:40:13Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
