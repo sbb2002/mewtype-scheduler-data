@@ -114,3 +114,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T04:24:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · wMyDhcYyIyY · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:wMyDhcYyIyY", "result": "ok", "title": "【クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】", "ts": "2026-12-25T04:28:05Z", "video_id": "wMyDhcYyIyY", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T04:32:03Z", "tweet_id": "2136319017141088391", "via": "ingest", "who": "ritsu"}
+{"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_23fd0718", "result": "ok", "title": "【クリスマス会場】一人で二人分のチキンを喰らい尽くす【峰月律/ゆめみた】", "to_state": "upcoming", "ts": "2026-12-25T04:32:03Z", "video_id": "wMyDhcYyIyY", "who": "ritsu"}
