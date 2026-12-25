@@ -344,3 +344,4 @@
 {"candidates": 7, "detail": "candidates=7 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T14:55:00Z", "who": "rFX9mEM6vQM"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_e92a8181", "result": "ok", "title": "【メリクリ2027】チキン！ケーキ！ほね！【宮永ののか/夢限大みゅーたいぷ】", "to_state": "end", "ts": "2026-12-25T14:55:00Z", "video_id": "bcgPUGMLkTA", "who": "nonoka"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-25T15:00:03Z", "who": "group"}
+{"candidates": 78, "detail": "candidates=78 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-25T15:00:03Z", "who": ""}
