@@ -7835,6 +7835,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_13c816c171",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜23:30~\n\nクリスマス会場はこちら🎄\nチキン予約したけど1人前じゃなさそう。一人で全て食べる会です。量がやばそうです。\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/wMyDhcYyIyY?si=dgh-CQRS9JUQK_qK\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2136319017141088391"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23:30에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않아",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-25T04:32:03Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
