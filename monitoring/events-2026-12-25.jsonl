@@ -184,3 +184,4 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T09:06:49Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T09:09:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-25T09:11:38Z", "tweet_id": "2136389378440307124", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 알리는 구체적인 내용이 없고, 단순한 감정 표현과 링크만 포함되어 있어 방송 일정에 대한 변경이라고 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-25T09:11:38Z", "via": "ingest", "who": "arale"}
