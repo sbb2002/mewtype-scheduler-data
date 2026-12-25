@@ -394,3 +394,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-25T16:07:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T16:10:00Z", "who": "-YIaCbc2a_s"}
 {"candidates": 6, "detail": "candidates=6 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-25T16:10:06Z", "who": ""}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-25T16:15:00Z", "who": "rFX9mEM6vQM"}
