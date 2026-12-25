@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:50:50Z",
+  "generated_at": "2026-12-25T12:33:12Z",
   "tweets": {
     "arale": [
       {
@@ -381,6 +381,26 @@
         "text": "くりすまけーき\nまいにち　かてこいよ\n#ぬいみやこ",
         "text_ko": "크리스마스케이크\n매일 가테코이요\n#ぬいみやこ",
         "url": "https://x.com/i/status/2136418678199529814"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-27T12:31:51Z",
+        "handle": "miyako_yumemita",
+        "id": "2136439780347093346",
+        "media": [],
+        "posted_at": "2026-12-25T12:31:51Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HaV-ohiboAArNa0.jpg"
+          ],
+          "text": "🎄配信よてい🎄\n12/25（金）21:30〜\nクリスマス配信✨🎅ﾜｼｼﾞｬﾖ\n\n🔗 https://www.youtube.com/live/jRhFA-kcFzg?si=mBgVJm9G2UuN1zM1\n\nおかしのおうちを作るぜよ❣️\nサンタさんをおびき寄せよう♪\n🎂🍨🍰🧁🐶🍭🍬🍫🍪🍯\n#みるみやこ",
+          "text_ko": "🎄방송 예정🎄\n12/25（金）21:30〜\n크리스마스 방송✨🎅와시쟈요\n\n🔗 https://www.youtube.com/live/jRhFA-kcFzg?si=mBgVJm9G2UuN1zM1\n\n과자를 집처럼 만들 거야❣️\n산타 씨를 유인해 보자♪\n🎂🍨🍰🧁🐶🍭🍬🍫🍪🍯\n#みるみやこ"
+        },
+        "received_at": "2026-12-25T12:33:12Z",
+        "reply_to_id": null,
+        "text": "クリスマス配信はじまるよ🎅✨\nおかしのおうち建築士みやこがあらわれる♪",
+        "text_ko": "크리스마스 방송 시작한다🎅✨\n간식 집 건축가 미야코가 등장한다♪",
+        "url": "https://x.com/i/status/2136439780347093346"
       }
     ],
     "nonoka": [
