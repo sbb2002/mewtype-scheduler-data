@@ -86,3 +86,4 @@
 {"detail": "broadcast-change none · 게시물은 12/25 21:30에 진행될 크리스마스 방송을 알리는 내용이며, 취소나 일정 변경을 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2026-12-25T03:01:23Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T03:01:47Z", "who": "藤都子"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-25T03:02:54Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-25T03:03:01Z", "who": "バンドリ！アワーノーツ"}
