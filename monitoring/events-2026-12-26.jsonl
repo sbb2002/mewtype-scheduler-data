@@ -357,3 +357,4 @@
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T13:21:56Z", "who": "峰月律"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +15분 · 2136810956219187222", "flow": "tweet", "result": "ok", "ts": "2026-12-26T13:21:46Z", "tweet_id": "2136810956219187222", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T13:22:04Z", "who": "仲町あられ"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T13:22:04Z", "who": "仲町あられ"}
