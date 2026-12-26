@@ -38,11 +38,11 @@
     }
   ],
   "undo": {
-    "action": "nonoka 방송 취소(LLM)",
-    "at": "2026-12-25T22:15:06Z",
+    "action": "ingest 夢限大みゅーたいぷ",
+    "at": "2026-12-26T03:11:48Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "f4a1c70a1f3b7fbad38a9e20bcc2be727db17292",
+    "new_sha": "507721137ba48afaf497847b5cc6c98d6ce87865",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -125,7 +125,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-25T17:35:00Z",
+      "generated_at": "2026-12-25T22:15:06Z",
       "items": [
         {
           "actual_start": null,
@@ -222,6 +222,12 @@
           "actual_start": null,
           "api_start_seen": null,
           "assumed_live": false,
+          "cancelled": {
+            "at": "2026-12-25T22:15:06Z",
+            "by": "tweet",
+            "tweet_id": "2136582070583591026",
+            "tweet_url": "https://x.com/i/status/2136582070583591026"
+          },
           "channel_key": "nonoka",
           "collab_with": [],
           "concurrent_viewers": null,
@@ -233,7 +239,7 @@
           "info_source": "personal",
           "is_premiere": false,
           "kind": "unknown",
-          "last_updated": "2026-12-25T15:18:00Z",
+          "last_updated": "2026-12-25T22:15:06Z",
           "membership": false,
           "needs_tl": false,
           "platform": null,
