@@ -239,3 +239,4 @@
 {"candidates": 49, "detail": "candidates=49 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-26T11:20:08Z", "who": ""}
 {"detail": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter ガチャ」(2026-12-29 15:00 ~ 2027-01-02 14:59) 시작이 같은 이벤트 「2027新春 チャレンジライブイベント」에 붙임 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:20:03Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:20:29Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "broadcast-change edit · 게시물에 \"※21:30開始から変更になりました\" 라고 적혀 있어 기존 21:30 시작을 22:00으로 변경한다는 의미이므로 일정이 변경된 것으로 판단했습니다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-26T11:19:54Z", "via": "ingest", "who": "miyako"}
