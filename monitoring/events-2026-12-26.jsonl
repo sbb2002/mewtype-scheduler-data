@@ -254,3 +254,4 @@
 {"detail": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter ガチャ」(시작? ~ 종료?) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:24:27Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:24:37Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:25:22Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:25:29Z", "who": "バンドリ！アワーノーツ"}
