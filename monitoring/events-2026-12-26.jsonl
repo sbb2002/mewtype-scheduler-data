@@ -408,3 +408,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T15:36:34Z", "tweet_id": "2136846664086462912", "via": "ingest", "who": "miyako"}
 {"detail": "url-schedule skip: 이미 끝난 방송 y-vwFXKAOuY", "flow": "tweet", "result": "ok", "ts": "2026-12-26T15:36:34Z", "via": "ingest", "who": "miyako"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T15:36:34Z", "tweet_id": "2136846880411935047", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T15:36:52Z", "who": "藤都子"}
