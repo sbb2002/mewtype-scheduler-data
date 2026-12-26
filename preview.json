@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-26T11:20:02Z",
+  "generated_at": "2026-12-26T11:20:08Z",
   "items": [
     {
       "actual_start": "2026-12-26T10:51:15Z",
@@ -131,7 +131,6 @@
       "kind": null,
       "last_updated": "2026-12-26T11:20:02Z",
       "membership": true,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-26T13:30:00Z",
       "source": "api",
@@ -140,7 +139,7 @@
       "thumbnail": "https://i.ytimg.com/vi/UvemIn_Z7Nw/maxresdefault.jpg?v=6b2fa2c0",
       "time_tbd": false,
       "title": "【🟡メン限】くりすます2【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡멤버십 한정】크리스마스2【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=UvemIn_Z7Nw",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "UvemIn_Z7Nw"
