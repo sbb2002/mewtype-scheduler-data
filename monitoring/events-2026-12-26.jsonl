@@ -348,3 +348,4 @@
 {"detail": "broadcast-change none · 게시물은 새로운 스냅 일러스트를 소개하는 내용이며, 방송 일정 변경이나 취소에 대한 언급이 없으므로 취소·변경이 아님", "flow": "tweet", "result": "ok", "ts": "2026-12-26T13:16:10Z", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill · 2136810956219187222 · +9분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:16:10Z", "tweet_id": "2136810956219187222", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 변경이나 취소를 언급하지 않으며, 단순히 옷차림과 방송에 대한 언급에 그치고 있다", "flow": "tweet", "result": "ok", "ts": "2026-12-26T13:18:06Z", "via": "ingest", "who": "arale"}
+{"detail": "gap-fill · 2136811939011682618 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:18:06Z", "tweet_id": "2136811939011682618", "via": "ingest", "who": "arale"}
