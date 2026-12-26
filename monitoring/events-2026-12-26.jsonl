@@ -389,3 +389,4 @@
 {"detail": "broadcast-change none · 게시물은 단순히 연말연시 방송을 기대한다는 내용이며, 취소나 일정 변경을 알리는 표현이 없음", "flow": "tweet", "result": "ok", "ts": "2026-12-26T14:44:25Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T14:44:44Z", "who": "仲町あられ"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T14:44:49Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T14:49:02Z", "via": "ingest", "who": "gap-check"}
