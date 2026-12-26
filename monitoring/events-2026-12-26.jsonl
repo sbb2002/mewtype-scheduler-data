@@ -331,3 +331,4 @@
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_8ebdf433", "result": "ok", "title": "【おえかき】ミスド❄️冬のショコラ第2弾食レポ、そして美少女となる【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber", "to_state": "live", "ts": "2026-12-26T13:01:21Z", "video_id": "y-vwFXKAOuY", "who": "miyako"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-26T13:02:00Z", "who": "group"}
 {"candidates": 80, "detail": "candidates=80 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-26T13:02:00Z", "who": ""}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:04:02Z", "via": "ingest", "who": "gap-check"}
