@@ -364,3 +364,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_f3a17b8b", "result": "ok", "title": "【🟡メン限】くりすます2【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2026-12-26T13:33:00Z", "video_id": "UvemIn_Z7Nw", "who": "arale"}
 {"detail": "회원 방송 시작 · arale (noop)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-26T13:33:24Z", "who": "仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: 【🟡メン限】くりすます"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:35:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:37:03Z", "via": "ingest", "who": "gap-check"}
