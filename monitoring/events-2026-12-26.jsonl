@@ -135,3 +135,4 @@
 {"action": "notify", "count": 2, "detail": "알림 수신 · v2sfYS6ZAac · 예고 watching", "flow": "websub", "last_ts": "2026-12-26T06:16:01Z", "merge_key": "websub-notify:v2sfYS6ZAac", "result": "ok", "title": "【年末】2026年のしめくくりを考えましょう【宮永ののか/夢限大みゅーたいぷ】", "ts": "2026-12-26T06:15:20Z", "video_id": "v2sfYS6ZAac", "who": "nonoka"}
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-26T06:16:01Z", "who": "v2sfYS6ZAac"}
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_5f8ba1c3", "result": "ok", "title": "【年末】2026年のしめくくりを考えましょう【宮永ののか/夢限大みゅーたいぷ】", "to_state": "watching", "ts": "2026-12-26T06:16:01Z", "video_id": "v2sfYS6ZAac", "who": "nonoka"}
+{"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-26T06:16:16Z", "who": "【年末】2026年のしめくくりを考えましょう【宮永ののか/夢限大みゅーたいぷ】"}
