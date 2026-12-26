@@ -7898,6 +7898,25 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_72e676647c",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nおはようございます！！！！\nおまたせしまし、た！！！！！！！\n年末ははじまりました\n\n【年末】2026年のしめくくりを考えましょう【宮永ののか/夢限大みゅーたいぷ】 https://www.youtube.com/live/v2sfYS6ZAac?si=hoWOqU9He1Y8q7Pf",
+        "tag": "p#https://x.com/#1tweet-2136708203316650228"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 시작 인사와 링크 공유이며, 취소나 일정 변경을 알리는 표현이 없어서",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-26T06:18:31Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
