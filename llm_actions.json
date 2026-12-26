@@ -8114,6 +8114,38 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_024ea7269f",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadbTlHaYAER0yD.jpg",
+          "https://pbs.twimg.com/media/HadbUpsb0AABPS6.jpg"
+        ],
+        "raw": "📢お正月イベント開催決定🌄\n「初茜さす、めいめいの祈りと白息」\n\n本イベントは夢限大みゅーたいぷ・millsage・一家Dumb Rock!のバンド混合イベント！\nイベントを進めていくことで、イマーシブホームを合計6枚GETできます💫\n\nさらに今回は特別形式の「2027新春 チャレンジライブイベント」として開催🎉\n1️⃣イベント参加者全員の獲得イベントptの合計値で達成を目指す全体ミッションを追加！\n合計「スター×2000」や「アワーノーツガチャチケット×20」などが獲得できます！\n\n2️⃣2027新春 チャレンジライブイベントでは、イベントptランキングを導入✨\nランキング帯に応じて、報酬ステッカーを獲得できます！\n\n※本イベントにはイベントストーリーはございません。\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136782805824876937"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 이벤트와 보상에 대한 안내이므로 in_game에 해당한다. (근거: 「📢お正月イベント開催決定🌄」 「本イベントは夢限大みゅーたいぷ・millsage・一家Dumb Rock!のバン」 「イベントを進めていくことで、イマーシブホームを合計6枚GETできます💫」) / 본문과 이미지에서 인게임 이벤트 이름과 기간을 추출함",
+      "summary": "행사 배너 추가 — 2027新春 チャレンジライブイベント",
+      "ts": "2026-12-26T11:16:47Z",
+      "undo": {
+        "items": [
+          {
+            "before": null,
+            "id": "bn_242a3d91",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
