@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-26T10:00:11Z",
+  "generated_at": "2026-12-26T10:00:34Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-26T09:20:00Z",
+      "last_updated": "2026-12-26T10:00:34Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-26T11:00:00Z",
@@ -132,7 +132,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "collab",
-      "last_updated": "2026-12-26T10:00:11Z",
+      "last_updated": "2026-12-26T10:00:34Z",
       "membership": false,
       "needs_tl": true,
       "platform": null,
@@ -146,6 +146,7 @@
       "title": "【めっちゃカメレオン】バンドリ！夢限大みゅーたいぷのメンバーでかくれんぼ！🛸【ゆめみた】",
       "title_ko": null,
       "url": "https://www.youtube.com/watch?v=bbKMsPkfb3M",
+      "video_channel_id": "UCxL_Vlnhfo46sN6vPHR_4hA",
       "video_id": "bbKMsPkfb3M"
     },
     {
@@ -163,7 +164,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-26T09:20:00Z",
+      "last_updated": "2026-12-26T10:00:34Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
