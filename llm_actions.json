@@ -8275,6 +8275,35 @@
       },
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_137991a32a",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n今夜22:00🍩ミスドお絵描き配信\n※21:30開始から変更になりました🦆⏰💦\n\n冬のショコラ第二弾♪🍫✨\nタテ型配信につき配信URLは直前につい～よ❣\n#みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2136784053538062409"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 \"※21:30開始から変更になりました\" 라고 적혀 있어 기존 21:30 시작을 22:00으로 변경한다는 의미이므로 일정이 변경된 것으로 판단했습니다.",
+      "summary": "방송 시각 변경 1건 → 12/26 22:00",
+      "ts": "2026-12-26T11:19:54Z",
+      "undo": {
+        "changes": [
+          {
+            "field": "scheduled_start",
+            "from": "2026-12-26T13:00:00Z",
+            "id": "pv_b3a39d17",
+            "to": "2026-12-26T13:00:00Z"
+          }
+        ],
+        "type": "restore_fields"
+      },
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
