@@ -250,3 +250,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:23:32Z", "who": "藤都子"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:23:32Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter」(시작? ~ 종료?) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:23:34Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:23:44Z", "who": "バンドリ！アワーノーツ"}
