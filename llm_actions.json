@@ -8577,6 +8577,28 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8cb3cb4d48",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadceRlbcAA3ptw.jpg"
+        ],
+        "raw": "📢ミラスタフェス開催記念 特別ログインボーナス\n\n初のミラスタフェス開催を記念して、開催期間中にログインした方全員に「スター×2000」をプレゼント✨\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136785427734683794"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내 로그인 보너스를 제공한다는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「📢ミラスタフェス開催記念 特別ログインボーナス」 「初のミラスタフェス開催を記念して、開催期間中にログインした方全員に「スター×20」) / 본문과 이미지에 인게임 이벤트와 가챠 이름이 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-12-26T11:25:22Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
