@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-26T13:01:21Z",
+  "generated_at": "2026-12-26T13:02:00Z",
   "items": [
     {
       "actual_start": "2026-12-26T10:51:15Z",
@@ -131,7 +131,6 @@
       "kind": null,
       "last_updated": "2026-12-26T13:01:21Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-26T13:00:47Z",
       "source": "api",
@@ -140,7 +139,7 @@
       "thumbnail": "https://i.ytimg.com/vi/y-vwFXKAOuY/maxresdefault.jpg?v=6b2fba85",
       "time_tbd": false,
       "title": "【おえかき】ミスド❄️冬のショコラ第2弾食レポ、そして美少女となる【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber",
-      "title_ko": null,
+      "title_ko": "【그림그리기】미스드❄️겨울 초콜라 2탄 식레포, 그리고 미소녀가 되다【무겐다이 뮤타입/藤都子】#shorts #縦型配信 #vtuber",
       "url": "https://www.youtube.com/watch?v=y-vwFXKAOuY",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "y-vwFXKAOuY"
