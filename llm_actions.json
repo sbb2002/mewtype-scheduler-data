@@ -8599,6 +8599,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a609b6bea6",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadfBg7agAAO-Ix.jpg"
+        ],
+        "raw": "「百花咲く新春の宴ガチャ」より新登場する、ののか&あられ&律の期間限定SSRスナップイラストを紹介🛸\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136786667587657953"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 가챠와 기간 한정 SSR 스냅 일러스트 소개는 게임 내에서 진행되는 이벤트이기 때문입니다. (근거: 「「百花咲く新春の宴ガチャ」より新登場する、ののか&あられ&律の期間限定SSRスナ」) / 본문에 명시된 가챠 이름을 추출했습니다.",
+      "summary": "행사 배너 — 해당 없음 — 百花咲く新春の宴",
+      "ts": "2026-12-26T11:30:52Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
