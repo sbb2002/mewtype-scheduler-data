@@ -552,22 +552,6 @@
     "ritsu": [
       {
         "channel_key": "ritsu",
-        "expires_at": "2026-12-26T15:00:16Z",
-        "handle": "ritsu_yumemita",
-        "id": "2136114743207510464",
-        "media": [
-          "https://pbs.twimg.com/media/HaUBCZcbIAAVdJ8.jpg"
-        ],
-        "posted_at": "2026-12-24T15:00:16Z",
-        "quote": null,
-        "received_at": "2026-12-24T15:00:20Z",
-        "reply_to_id": null,
-        "text": "メリークレマチス",
-        "text_ko": "메리클레마티스",
-        "url": "https://x.com/i/status/2136114743207510464"
-      },
-      {
-        "channel_key": "ritsu",
         "expires_at": "2026-12-27T04:31:59Z",
         "handle": "ritsu_yumemita",
         "id": "2136319017141088391",
