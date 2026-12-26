@@ -71,3 +71,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T03:09:03Z", "via": "ingest", "who": "gap-check"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_154df632", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-26T03:11:48Z", "video_id": null, "who": "nonoka"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_b3a39d17", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-26T03:11:48Z", "video_id": null, "who": "miyako"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_c80040f8", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-26T03:11:48Z", "video_id": null, "who": "arale"}
