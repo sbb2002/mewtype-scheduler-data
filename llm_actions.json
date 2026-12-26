@@ -8221,6 +8221,60 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_43861344fb",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n今夜22:00🍩ミスドお絵描き配信\n※21:30開始から変更になりました🦆⏰💦\n\n冬のショコラ第二弾♪🍫✨\nタテ型配信につき配信URLは直前につい～よ❣\n#みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2136784053538062409"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "작성자가 \"配信よてい\" 라고 명시하고, \"今夜22:00\" 등 구체적인 날짜·시각을 함께 적어 앞으로 할 방송을 알리는 예고이기 때문입니다. (근거: 「💜配信よてい💜\n今夜22:00🍩ミスドお絵描き配信\n※21:30開始から変更になりました🦆⏰💦」)",
+      "summary": "본인 예고로 등록 — 22:00 JST · 💜配信よてい💜\n今夜22:00🍩ミスドお絵描き配信\n※21:30開始から変更にな",
+      "ts": "2026-12-26T11:19:54Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "miyako",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-26T15:30:00Z",
+            "first_seen": "2026-12-26T03:11:48Z",
+            "host": null,
+            "id": "pv_b3a39d17",
+            "info_at": "2026-12-26T03:11:48Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "unknown",
+            "last_updated": "2026-12-26T03:11:48Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-26T12:30:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2136658264544940080",
+            "state": "announced",
+            "state_since": "2026-12-26T03:11:48Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
