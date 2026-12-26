@@ -9051,6 +9051,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e8667c065e",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadmlPGbAAAju3w.jpg"
+        ],
+        "raw": "📢バンドストーリー公開キャンペーン📚\n\n5バンドのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開📺️\n\nあわせて公式Xにて、ハッシュタグキャンペーンを開催！\nキャンペーン期間中に専用ハッシュタグをつけてストーリーの感想を投稿いただくと、各バンド抽選で10名様、計50名様に「スター×10000」プレゼント✨\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136791922463371707"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 앱 외부의 유튜브 공개와 SNS 해시태그 캠페인으로, 게임 내 활동이 아니다. (근거: 「5バンドのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開📺️」 「キャンペーン期間中に専用ハッシュタグをつけてストーリーの感想を投稿いただくと、各」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 none)",
+      "ts": "2026-12-26T11:57:45Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
