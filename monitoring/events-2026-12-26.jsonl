@@ -385,3 +385,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T14:38:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T14:44:26Z", "tweet_id": "2136834214100451830", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 곡 추가에 관한 내용이며 방송 일정 변경이나 취소를 언급하지 않음", "flow": "tweet", "result": "ok", "ts": "2026-12-26T14:44:26Z", "via": "ingest", "who": "arale"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T14:44:25Z", "tweet_id": "2136835344633143553", "via": "ingest", "who": "arale"}
