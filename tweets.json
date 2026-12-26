@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:10:35Z",
+  "generated_at": "2026-12-26T14:33:17Z",
   "tweets": {
     "arale": [
       {
@@ -191,6 +191,22 @@
         "text": "2026年……………",
         "text_ko": "2026년……………",
         "url": "https://x.com/i/status/2136812190737002583"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-28T14:33:03Z",
+        "handle": "arale_yumemita",
+        "id": "2136832667488592139",
+        "media": [
+          "https://pbs.twimg.com/media/HaeN_AbawAIDHuO.jpg"
+        ],
+        "posted_at": "2026-12-26T14:33:03Z",
+        "quote": null,
+        "received_at": "2026-12-26T14:33:17Z",
+        "reply_to_id": null,
+        "text": "そいえば！\n昨日食べたクリスマスケーキ…🎂🎄✨️\n\n＼おいしそう！／",
+        "text_ko": "그나저나! 어제 먹은 크리스마스 케이크…🎂🎄✨️  \n\\맛있어 보여!／",
+        "url": "https://x.com/i/status/2136832667488592139"
       }
     ],
     "miyako": [
