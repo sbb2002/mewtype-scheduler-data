@@ -386,3 +386,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T14:44:26Z", "tweet_id": "2136834214100451830", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 곡 추가에 관한 내용이며 방송 일정 변경이나 취소를 언급하지 않음", "flow": "tweet", "result": "ok", "ts": "2026-12-26T14:44:26Z", "via": "ingest", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T14:44:25Z", "tweet_id": "2136835344633143553", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 단순히 연말연시 방송을 기대한다는 내용이며, 취소나 일정 변경을 알리는 표현이 없음", "flow": "tweet", "result": "ok", "ts": "2026-12-26T14:44:25Z", "via": "ingest", "who": "arale"}
