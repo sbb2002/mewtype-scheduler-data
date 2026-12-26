@@ -211,3 +211,4 @@
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-26T10:51:35Z", "who": "~BanG Dream! Our Notes~ だんらんTV！第2回"}
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-26T10:51:35Z", "who": "6TjIh-Ldc58"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_ae9bb0b6", "result": "ok", "title": "~BanG Dream! Our Notes~ だんらんTV！第2回", "to_state": "live", "ts": "2026-12-26T10:51:35Z", "video_id": "6TjIh-Ldc58", "who": "ritsu"}
+{"detail": "banner mode: notice · 소식 none", "flow": "notice", "result": "ok", "ts": "2026-12-26T10:53:42Z", "via": "ingest", "who": "bang_dream_on"}
