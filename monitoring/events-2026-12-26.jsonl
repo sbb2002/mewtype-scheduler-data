@@ -204,3 +204,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T10:22:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-26T10:30:24Z", "who": "Pastel＊Palettes×NayutalieN『Kira Kira Kiddin!』애니메이션 MV【아티스트 타"}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-26T10:30:40Z", "who": "~BanG Dream! Our Notes~ だんらんTV！第2回"}
+{"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_ae9bb0b6", "result": "ok", "title": "~BanG Dream! Our Notes~ だんらんTV！第2回", "to_state": "watching", "ts": "2026-12-26T10:30:39Z", "video_id": "6TjIh-Ldc58", "who": "ritsu"}
