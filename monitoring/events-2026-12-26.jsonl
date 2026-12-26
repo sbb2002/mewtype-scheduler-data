@@ -141,3 +141,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T06:18:31Z", "tweet_id": "2136708203316650228", "via": "ingest", "who": "nonoka"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 시작 인사와 링크 공유이며, 취소나 일정 변경을 알리는 표현이 없어서", "flow": "tweet", "result": "ok", "ts": "2026-12-26T06:18:31Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T06:18:51Z", "who": "宮永ののか🐰🩹"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T06:19:02Z", "via": "ingest", "who": "gap-check"}
