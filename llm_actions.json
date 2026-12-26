@@ -7784,6 +7784,26 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_68dfa3d704",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "昨日は、ゆのちこと千石ユノちゃんとクリスマおデートしてきましたわ🎄🎶\n笑顔のゆのちとクリスマスを過ごせてHappyでした！",
+        "raw": "ちはるんとデートしたのは…俺⁉️俺❗️俺❗️俺❗️俺❗️俺‼️Ah～↑↑↑💥真夏の🌞🌴🏄Jamboree〜〜‼️‼️レゲエ🇯🇲💃🙌🏻砂浜🌺🏖🌴🌞𝑴𝒆𝒓𝒓𝒚 𝑪𝒉𝒓𝒊𝒔𝒕𝒎𝒂𝒔…🫶🫶🫶🫶",
+        "tag": "p#https://x.com/#1tweet-2136692829636440348"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 취소나 변경을 언급하지 않고 개인적인 데이트 후기이므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-26T05:19:38Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
