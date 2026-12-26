@@ -290,3 +290,4 @@
 {"detail": "banner mode: added · 가챠 「2027新春 1日1回無料10連ガチャ」(2027-01-01 00:00 ~ 2027-01-03 23:59) 붙을 이벤트 없음 → 가챠 단독 배너 → added", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:42:22Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:42:33Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:43:15Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:43:22Z", "who": "バンドリ！アワーノーツ"}
