@@ -352,3 +352,4 @@
 {"detail": "broadcast-change none · 트위터 게시물 원문이 제공되지 않아 방송 취소·변경 여부를 판단할 수 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-26T13:19:06Z", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill · 2136812190737002583 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:19:06Z", "tweet_id": "2136812190737002583", "via": "ingest", "who": "arale"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +10분 · 2136812190737002583", "flow": "tweet", "result": "ok", "ts": "2026-12-26T13:21:46Z", "tweet_id": "2136812190737002583", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T13:21:49Z", "who": "仲町あられ"}
