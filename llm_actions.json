@@ -8512,6 +8512,71 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8644b17a9a",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadcY3eawAAmvdn.jpg"
+        ],
+        "raw": "「ミラスタフェス 27 Winter ガチャ」より新登場する、アモーリスのミラスタフェス限定SSRスナップイラストを紹介🌙\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136785198738264242"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내 가챠에서 제공되는 새로운 SSR 일러스트를 알리는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「「ミラスタフェス 27 Winter ガチャ」より新登場する、アモーリスのミラス」) / 본문에 명시된 가챠 이름을 추출했습니다.",
+      "summary": "행사 배너 갱신 — ミラスタフェス 27 Winter ガチャ",
+      "ts": "2026-12-26T11:24:27Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": "2027-01-07T05:59:00Z",
+              "first_seen": "2026-12-26T11:16:47Z",
+              "gachas": [
+                {
+                  "end_at": "2027-01-02T05:59:00Z",
+                  "id": "gc_f00236ad",
+                  "image_urls": [],
+                  "start_at": "2026-12-29T06:00:00Z",
+                  "title_ja": "ミラスタフェス 27 Winter ガチャ",
+                  "title_ko": "미라스타 페스 27 윈터 가챠"
+                }
+              ],
+              "hold": null,
+              "id": "bn_242a3d91",
+              "image_urls": [
+                "https://pbs.twimg.com/media/HadbTlHaYAER0yD.jpg"
+              ],
+              "last_updated": "2026-12-26T11:23:34Z",
+              "match_keys": [
+                "2027新春チャレンジライブイベント",
+                "ミラスタフェス27winterガチャ"
+              ],
+              "name_ja": "2027新春 チャレンジライブイベント",
+              "name_ko": "2027 새해 챌린지 라이브 이벤트",
+              "src_ids": [
+                "2136782805824876937",
+                "2136784086614323481",
+                "2136784316046950846",
+                "2136784680569786515",
+                "2136784976754647270"
+              ],
+              "start_at": "2026-12-29T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_242a3d91",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
