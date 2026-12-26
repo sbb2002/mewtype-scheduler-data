@@ -9159,6 +9159,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_4a7d70d41c",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "はじまる❣\nhttps://youtube.com/live/y-vwFXKAOuY",
+        "tag": "p#https://x.com/#1tweet-2136809999385120901"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 방송 시작을 알리는 내용만 있고 취소·변경을 언급하지 않음",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-26T13:06:35Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
