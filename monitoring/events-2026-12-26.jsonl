@@ -194,3 +194,4 @@
 {"detail": "새 예고 재확인 12/29 21:00 · 2136424926777364779 · 트윗 판정: 변경 없음 (게시물 내용이 크리스마스 인사와 사진에 대한 언급이며 일정 변경이나 취소를 언급하고 있지 않다)", "flow": "tweet", "result": "ok", "ts": "2026-12-26T10:00:11Z", "via": "ingest", "who": "arale"}
 {"detail": "mode: added · 파싱 1건", "flow": "relay", "result": "ok", "ts": "2026-12-26T10:00:11Z", "via": "ingest", "who": ""}
 {"detail": "공식 스케줄 · 예고 1건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T10:00:47Z", "who": "夢限大みゅーたいぷ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T10:03:02Z", "via": "ingest", "who": "gap-check"}
