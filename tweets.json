@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:16:10Z",
+  "generated_at": "2026-12-26T13:18:06Z",
   "tweets": {
     "arale": [
       {
@@ -157,6 +157,26 @@
         "text": "ｱｯ…",
         "text_ko": "아…",
         "url": "https://x.com/i/status/2136810956219187222"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2026-12-28T13:10:40Z",
+        "handle": "arale_yumemita",
+        "id": "2136811939011682618",
+        "media": [],
+        "posted_at": "2026-12-26T13:10:40Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/Hadf3KoaIAE-ud9.jpg"
+          ],
+          "text": "「New Yearキャンペーン Vol.1 特別ミッション」で獲得できるSRメンバー、仲町 あられのイラストはこちら🛸\n\n#アワーノーツ #だんらんTV",
+          "text_ko": "New Year 캠페인 Vol.1 특별 미션에서 획득할 수 있는 SR 멤버, 나카마치 아라레의 일러스트는 여기야🛸\n\n#아워노츠 #단란TV"
+        },
+        "received_at": "2026-12-26T13:18:06Z",
+        "reply_to_id": null,
+        "text": "こ、これは…転けそうに……？\n\n確かに、アニメゆめみた放送初日のみならず、RESONEXTライブ当日にも派手にズッコケて膝小僧が元気状態になってますもんね…ﾄﾎﾎ\n\n(振袖めっちゃ可愛い)",
+        "text_ko": "이, 이게… 넘어질 것 같아…?\n\n맞아, 애니 유메미타 방송 첫날뿐 아니라 RESONEXT 라이브 당일에도 화려하게 넘어져서 무릎이 활발한 상태야… 토호호\n\n(振袖めっちゃ可愛い)",
+        "url": "https://x.com/i/status/2136811939011682618"
       }
     ],
     "miyako": [
