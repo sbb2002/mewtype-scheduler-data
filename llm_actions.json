@@ -9198,6 +9198,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5f37ae3fa2",
+      "input": {
+        "channel_key": "arale",
+        "quote": "「New Yearキャンペーン Vol.1 特別ミッション」で獲得できるSRメンバー、仲町 あられのイラストはこちら🛸\n\n#アワーノーツ #だんらんTV",
+        "raw": "こ、これは…転けそうに……？\n\n確かに、アニメゆめみた放送初日のみならず、RESONEXTライブ当日にも派手にズッコケて膝小僧が元気状態になってますもんね…ﾄﾎﾎ\n\n(振袖めっちゃ可愛い)",
+        "tag": "p#https://x.com/#1tweet-2136811939011682618"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 변경이나 취소를 언급하지 않으며, 단순히 옷차림과 방송에 대한 언급에 그치고 있다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-26T13:18:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
