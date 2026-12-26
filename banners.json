@@ -42,24 +42,35 @@
     {
       "end_at": "2027-01-07T05:59:00Z",
       "first_seen": "2026-12-26T11:16:47Z",
-      "gachas": [],
+      "gachas": [
+        {
+          "end_at": "2027-01-02T05:59:00Z",
+          "id": "gc_f00236ad",
+          "image_urls": [],
+          "start_at": "2026-12-29T06:00:00Z",
+          "title_ja": "ミラスタフェス 27 Winter ガチャ",
+          "title_ko": "미라스타 페스 27 윈터 가챠"
+        }
+      ],
       "hold": null,
       "id": "bn_242a3d91",
       "image_urls": [
         "https://pbs.twimg.com/media/HadbTlHaYAER0yD.jpg"
       ],
-      "last_updated": "2026-12-26T11:16:47Z",
+      "last_updated": "2026-12-26T11:20:03Z",
       "match_keys": [
-        "2027新春チャレンジライブイベント"
+        "2027新春チャレンジライブイベント",
+        "ミラスタフェス27winterガチャ"
       ],
       "name_ja": "2027新春 チャレンジライブイベント",
       "name_ko": "2027 새해 챌린지 라이브 이벤트",
       "src_ids": [
-        "2136782805824876937"
+        "2136782805824876937",
+        "2136784086614323481"
       ],
       "start_at": "2026-12-29T06:00:00Z",
       "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-12-26T11:16:47Z"
+  "generated_at": "2026-12-26T11:20:03Z"
 }
