@@ -8170,6 +8170,57 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ca682fc0a1",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Hadbm2kbkAAhHQr.jpg"
+        ],
+        "raw": "📢ミラスタフェスガチャの開催決定！🎆\n「ミラスタフェス 27 Winter ガチャ」\n\nアワーノーツ初のフェスガチャを開催！フェスではSSRメンバーの登場確率が2倍に！\n\nまた本ガチャからは初のミラスタフェス限定のSSRメンバーとSSRスナップが登場✨\n12月29日(火)15:00より開催🎉ぜひお楽しみに！\n\n※ミラスタフェスはSPシール獲得の対象外となります\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136784086614323481"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 가챠 이벤트를 알리는 내용이므로 in_game이다. (근거: 「📢ミラスタフェスガチャの開催決定！🎆」 「「ミラスタフェス 27 Winter ガチャ」」 「アワーノーツ初のフェスガチャを開催！フェスではSSRメンバーの登場確率が2倍に！」) / 본문과 이미지에서 가챠 정보를 추출했습니다.",
+      "summary": "행사 배너 갱신 — ミラスタフェス 27 Winter ガチャ",
+      "ts": "2026-12-26T11:20:03Z",
+      "undo": {
+        "items": [
+          {
+            "before": {
+              "end_at": "2027-01-07T05:59:00Z",
+              "first_seen": "2026-12-26T11:16:47Z",
+              "gachas": [],
+              "hold": null,
+              "id": "bn_242a3d91",
+              "image_urls": [
+                "https://pbs.twimg.com/media/HadbTlHaYAER0yD.jpg"
+              ],
+              "last_updated": "2026-12-26T11:16:47Z",
+              "match_keys": [
+                "2027新春チャレンジライブイベント"
+              ],
+              "name_ja": "2027新春 チャレンジライブイベント",
+              "name_ko": "2027 새해 챌린지 라이브 이벤트",
+              "src_ids": [
+                "2136782805824876937"
+              ],
+              "start_at": "2026-12-29T06:00:00Z",
+              "start_time_tbd": null
+            },
+            "id": "bn_242a3d91",
+            "type": "restore_banner"
+          }
+        ],
+        "type": "restore_banner"
+      },
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
