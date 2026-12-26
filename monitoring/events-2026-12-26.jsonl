@@ -241,3 +241,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:20:29Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "broadcast-change edit · 게시물에 \"※21:30開始から変更になりました\" 라고 적혀 있어 기존 21:30 시작을 22:00으로 변경한다는 의미이므로 일정이 변경된 것으로 판단했습니다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-26T11:19:54Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:20:43Z", "who": "藤都子"}
+{"detail": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter ガチャ」(시작? ~ 종료?) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:20:58Z", "via": "ingest", "who": "bang_dream_on"}
