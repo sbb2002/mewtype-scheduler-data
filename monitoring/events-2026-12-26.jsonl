@@ -207,3 +207,4 @@
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_ae9bb0b6", "result": "ok", "title": "~BanG Dream! Our Notes~ だんらんTV！第2回", "to_state": "watching", "ts": "2026-12-26T10:30:39Z", "video_id": "6TjIh-Ldc58", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T10:33:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T10:36:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T10:46:02Z", "via": "ingest", "who": "gap-check"}
