@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "action": "delete_preview",
+      "error": null,
+      "id": "81eeeeb800",
+      "job_id": null,
+      "ok": true,
+      "summary": "arale 🌟ライブ開催🌟NAKAMACHI ARALE LIVE 2026「RESONEXT」 2026年12月24日(木)　@大手町三井ホール (재등록 차단)",
+      "target": "pv_30fc42dc",
+      "ts": "2026-12-26T05:42:09Z"
+    },
+    {
       "action": "ingest_tweet",
       "error": null,
       "id": "60d2ac2067",
