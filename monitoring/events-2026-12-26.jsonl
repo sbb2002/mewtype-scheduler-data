@@ -333,3 +333,4 @@
 {"candidates": 80, "detail": "candidates=80 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-26T13:02:00Z", "who": ""}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:04:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:06:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "banner mode: notice · 소식 none", "flow": "notice", "result": "ok", "ts": "2026-12-26T13:06:33Z", "via": "ingest", "who": "bang_dream_on"}
