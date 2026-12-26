@@ -9004,6 +9004,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c37f14d653",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadkIHVaoAE4fiV.jpg"
+        ],
+        "raw": "📢TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」カウントダウン特別ログインボーナス✨\n\n1月3日(日)からTVアニメ放送前日の1月7日(木)まで、毎日「スター×50」をプレゼント💫\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136791422783361335"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 로그인 보너스는 게임 앱 안에서 제공되는 이벤트이므로 in_game이다. (근거: 「📢TVアニメ「BanG Dream! MyGO!!!!! // Ave Muji」 「1月3日(日)からTVアニメ放送前日の1月7日(木)まで、毎日「スター×50」を」) / 본문과 이미지 모두 인게임 이벤트와 가챠에 해당하는 내용이 없으므로 items를 빈 배열로 반환했습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-12-26T11:49:14Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
