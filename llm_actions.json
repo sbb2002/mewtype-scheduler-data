@@ -8731,6 +8731,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_0e4de434b2",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadfH1SaMAAHHJH.jpg"
+        ],
+        "raw": "「百花咲く新春の宴ガチャ」より新登場する、心玖&蕾叶&寧月の期間限定SSRスナップイラストを紹介✌️\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136787131439923336"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내 가챠와 기간 한정 SSR 일러스트 소개이므로 게임 앱 안에서 하는 일이다. (근거: 「「百花咲く新春の宴ガチャ」より新登場する、心玖&蕾叶&寧月の期間限定SSRスナッ」) / 본문에 가챠 이름만 있었고, 날짜 정보가 없으며 이미지에는 가챠와 관련된 내용이 없어 추출했습니다.",
+      "summary": "행사 배너 — 해당 없음 — 百花咲く新春の宴",
+      "ts": "2026-12-26T11:32:33Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
