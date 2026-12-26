@@ -111,3 +111,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T05:19:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "retweet skip: 폰 원문이 @chiharu_okr 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-26T05:19:38Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T05:19:40Z", "who": "千石ユノ"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T05:19:38Z", "tweet_id": "2136692829636440348", "via": "ingest", "who": "yuno"}
