@@ -8709,6 +8709,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_3787fafefd",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadfE38a8AAagnA.jpg"
+        ],
+        "raw": "「百花咲く新春の宴ガチャ」より新登場する、millsageの期間限定SSRスナップイラストを紹介💐\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136787039341379873"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내 가챠와 해당 스냅 일러스트 소개이므로 게임 앱 안에서 하는 내용이다. (근거: 「「百花咲く新春の宴ガチャ」より新登場する、millsageの期間限定SSRスナッ」) / 본문에 가챠 이름만 존재하여 가챠 항목을 추출함",
+      "summary": "행사 배너 — 해당 없음 — 百花咲く新春の宴ガチャ",
+      "ts": "2026-12-26T11:31:48Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
