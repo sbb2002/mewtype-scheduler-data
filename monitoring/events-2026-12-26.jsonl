@@ -78,3 +78,4 @@
 {"detail": "mode: updated", "flow": "notice", "notice_id": "2136658264565940226", "result": "ok", "ts": "2026-12-26T03:11:48Z", "via": "ingest", "who": ""}
 {"detail": "새 예고 재확인 12/26 21:30 · 2136478080546070592 · 트윗 판정: 변경 없음 (게시물은 크리스마스 달성 축하와 내일 방송 예고만 언급하고 있으며, 기존에 예정된 12/26 21:30 방송)", "flow": "tweet", "result": "ok", "ts": "2026-12-26T03:11:48Z", "via": "ingest", "who": "miyako"}
 {"detail": "새 예고 재확인 12/26 21:30 · 2136477091684368555 · 트윗 판정: 변경 없음 (게시물은 12/25 크리스마스 방송과 사탕 집 만들기에 대한 내용이며 12/26 21:30에 예정된 방송에 )", "flow": "tweet", "result": "ok", "ts": "2026-12-26T03:11:48Z", "via": "ingest", "who": "miyako"}
+{"detail": "banner mode: notice · 소식 updated", "flow": "notice", "result": "ok", "ts": "2026-12-26T03:11:48Z", "via": "ingest", "who": "bang_dream_on"}
