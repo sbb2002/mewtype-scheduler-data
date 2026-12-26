@@ -261,3 +261,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:31:05Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: none · 가챠 「百花咲く新春の宴ガチャ」 버림 — 시작 일자가 적혀 있지 않고 붙을 배너도 없음", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:30:52Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:31:11Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "banner mode: none · 가챠 「百花咲く新春の宴ガチャ」 버림 — 시작 일자가 적혀 있지 않고 붙을 배너도 없음", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:30:52Z", "via": "ingest", "who": "bang_dream_on"}
