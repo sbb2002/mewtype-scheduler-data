@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:23:18Z",
+  "generated_at": "2026-12-26T13:06:35Z",
   "tweets": {
     "arale": [
       {
@@ -335,6 +335,22 @@
         "text": "まいにち　くりすます\nぱっぱ　でかけーき　かてくれたよ\n#ぬいみやこ",
         "text_ko": "매일 크리스마스\n파파가 케이크 사와 줬어\n#ぬいみやこ",
         "url": "https://x.com/i/status/2136784566807572769"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-28T13:02:58Z",
+        "handle": "miyako_yumemita",
+        "id": "2136809999385120901",
+        "media": [
+          "https://pbs.twimg.com/media/Had5XfVa8AAumlj.jpg"
+        ],
+        "posted_at": "2026-12-26T13:02:58Z",
+        "quote": null,
+        "received_at": "2026-12-26T13:06:35Z",
+        "reply_to_id": null,
+        "text": "はじまる❣\nhttps://youtube.com/live/y-vwFXKAOuY",
+        "text_ko": "시작❣",
+        "url": "https://x.com/i/status/2136809999385120901"
       }
     ],
     "nonoka": [
