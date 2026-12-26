@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:20:00Z",
+  "generated_at": "2026-12-26T13:40:00Z",
   "items": [
     {
       "actual_end": "2026-12-19T13:40:54Z",
@@ -739,6 +739,40 @@
       "url": "https://www.youtube.com/watch?v=v2sfYS6ZAac",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "v2sfYS6ZAac"
+    },
+    {
+      "actual_end": "2026-12-26T13:05:16Z",
+      "actual_start": "2026-12-26T10:51:15Z",
+      "api_start_seen": "2026-12-26T11:00:00Z",
+      "archived_at": "2026-12-26T13:40:00Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": null,
+      "concurrent_viewers": 1566,
+      "expires_at": "2026-12-26T14:00:00Z",
+      "first_seen": "2026-12-18T04:56:21Z",
+      "host": null,
+      "id": "pv_ae9bb0b6",
+      "info_at": "2026-12-18T04:56:21Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-26T13:40:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-26T11:00:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2133788355574026296",
+      "state": "out",
+      "state_since": "2026-12-26T13:40:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/6TjIh-Ldc58/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "~BanG Dream! Our Notes~ だんらんTV！第2回",
+      "title_ko": "~BanG Dream! Our Notes~ 단란TV! 제2회",
+      "url": "https://www.youtube.com/watch?v=6TjIh-Ldc58",
+      "video_channel_id": "UCN-bFIdJM0gQlgX7h6LKcZA",
+      "video_id": "6TjIh-Ldc58",
+      "yt_tunein": true
     }
   ]
 }
