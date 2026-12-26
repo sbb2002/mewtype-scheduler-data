@@ -267,3 +267,4 @@
 {"detail": "ocr pending banner · Groq 비전 호출 실패 · ocr_8f50fb83", "flow": "notice", "result": "warn", "ts": "2026-12-26T11:31:04Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:31:41Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: none · 가챠 「百花咲く新春の宴ガチャ」 버림 — 시작 일자가 적혀 있지 않고 붙을 배너도 없음", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:31:48Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:31:56Z", "who": "バンドリ！アワーノーツ"}
