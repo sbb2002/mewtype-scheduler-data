@@ -38,7 +38,28 @@
       ],
       "start_at": "2026-12-19T06:00:00Z",
       "start_time_tbd": null
+    },
+    {
+      "end_at": "2027-01-07T05:59:00Z",
+      "first_seen": "2026-12-26T11:16:47Z",
+      "gachas": [],
+      "hold": null,
+      "id": "bn_242a3d91",
+      "image_urls": [
+        "https://pbs.twimg.com/media/HadbTlHaYAER0yD.jpg"
+      ],
+      "last_updated": "2026-12-26T11:16:47Z",
+      "match_keys": [
+        "2027新春チャレンジライブイベント"
+      ],
+      "name_ja": "2027新春 チャレンジライブイベント",
+      "name_ko": "2027 새해 챌린지 라이브 이벤트",
+      "src_ids": [
+        "2136782805824876937"
+      ],
+      "start_at": "2026-12-29T06:00:00Z",
+      "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-12-23T15:02:37Z"
+  "generated_at": "2026-12-26T11:16:47Z"
 }
