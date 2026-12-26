@@ -167,3 +167,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T08:22:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T08:32:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T08:38:02Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · v2sfYS6ZAac · 예고 live", "flow": "websub", "merge_key": "websub-notify:v2sfYS6ZAac", "result": "ok", "title": "【年末】2026年のしめくくりを考えましょう【宮永ののか/夢限大みゅーたいぷ】", "ts": "2026-12-26T08:47:53Z", "video_id": "v2sfYS6ZAac", "who": "nonoka"}
