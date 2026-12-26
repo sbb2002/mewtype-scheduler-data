@@ -9276,6 +9276,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_09cb4f188b",
+      "input": {
+        "channel_key": "arale",
+        "quote": "📢年末年始楽曲追加スケジュールまとめ🎶\n\nチャレンジライブの課題曲と「2027新春 カバー楽曲追加キャンペーン！」をあわせて、8曲追加予定✨お楽しみに！\n\n12月29日(火)\n『黒のバースデイ(MyGO!!!!! ver.)』🧭\n『潜在表明(Ave Mujica ver.)』🌙\n『オーバーライド』✌️\n\n12月30日(水)\n『ハム太郎とっとこうた』🛸\n\n12月31日(木)\n『美しい鰭』💐\n\n1月1日(金･祝)\n『Henceforth』🧭\n\n1月2日(土)\n『モエチャッカファイア』🌙\n\n1月3日(日)\n『ロキ』✌️\n\n#アワーノーツ #だんらんTV",
+        "raw": "あ、アッッッツ…！！！！❤️‍🔥❤️‍🔥\n年末年始楽しみすぎる……\n\nゆめみた🐹ハム",
+        "tag": "p#https://x.com/#1tweet-2136835344633143553"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 단순히 연말연시 방송을 기대한다는 내용이며, 취소나 일정 변경을 알리는 표현이 없음",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-26T14:44:25Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
