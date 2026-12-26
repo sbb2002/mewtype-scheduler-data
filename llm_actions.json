@@ -8687,6 +8687,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_317614a082",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadchY8bcAAc8pb.jpg"
+        ],
+        "raw": "📢お正月期間限定ガチャの開催決定！🎍\n「百花咲く新春の宴ガチャ」\n\n本ガチャからは期間限定のSSRメンバーとSSRスナップが登場✨\nまたミラスタフェスにも、期間限定メンバーと期間限定スナップが先行登場！\n\n1月2日(土)15:00より開催🎉ぜひお楽しみに！\n\n※季節限定の期間限定ガチャはSPシールの対象となります\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136785687840203237"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 기간 한정 가챠 이벤트이므로 in_game에 해당한다. (근거: 「📢お正月期間限定ガチャの開催決定！🎍」 「「百花咲く新春の宴ガチャ」」 「本ガチャからは期間限定のSSRメンバーとSSRスナップが登場✨」) / 본문에 명시된 기간 한정 가챠 하나를 추출했습니다.",
+      "summary": "행사 배너 — 해당 없음 — 百花咲く新春の宴ガチャ",
+      "ts": "2026-12-26T11:31:04Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
