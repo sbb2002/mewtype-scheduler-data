@@ -354,3 +354,4 @@
 {"detail": "폰 늦게 도착 · 보충 뒤 +10분 · 2136812190737002583", "flow": "tweet", "result": "ok", "ts": "2026-12-26T13:21:46Z", "tweet_id": "2136812190737002583", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T13:21:49Z", "who": "仲町あられ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T13:21:46Z", "tweet_id": "2136814598380835180", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T13:21:56Z", "who": "峰月律"}
