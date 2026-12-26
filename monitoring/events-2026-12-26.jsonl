@@ -246,3 +246,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T11:23:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T11:23:18Z", "tweet_id": "2136784566807572769", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 취소나 일정 변경을 언급하지 않고 케이크를 받은 소식을 전하고 있기 때문에", "flow": "tweet", "result": "ok", "ts": "2026-12-26T11:23:18Z", "via": "ingest", "who": "miyako"}
+{"detail": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter ガチャ」(시작? ~ 종료?) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:23:18Z", "via": "ingest", "who": "bang_dream_on"}
