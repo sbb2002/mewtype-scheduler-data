@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-26T10:10:01Z",
+  "generated_at": "2026-12-26T10:30:39Z",
   "items": [
     {
       "actual_start": null,
@@ -96,21 +96,22 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-26T10:00:34Z",
+      "last_updated": "2026-12-26T10:30:39Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-26T11:00:00Z",
       "source": "personal",
       "src_url": "https://x.com/i/status/2133788355574026296",
-      "state": "upcoming",
-      "state_since": "2026-12-18T04:56:21Z",
+      "state": "watching",
+      "state_since": "2026-12-26T10:30:39Z",
       "thumbnail": "https://i.ytimg.com/vi/6TjIh-Ldc58/maxresdefault.jpg?v=6b235f70",
       "time_tbd": false,
       "title": "~BanG Dream! Our Notes~ だんらんTV！第2回",
       "title_ko": "~BanG Dream! Our Notes~ 단란TV! 제2회",
       "url": "https://www.youtube.com/watch?v=6TjIh-Ldc58",
       "video_channel_id": "UCN-bFIdJM0gQlgX7h6LKcZA",
-      "video_id": "6TjIh-Ldc58"
+      "video_id": "6TjIh-Ldc58",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
