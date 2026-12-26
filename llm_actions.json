@@ -9178,6 +9178,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_000dd0867d",
+      "input": {
+        "channel_key": "arale",
+        "quote": "「百花咲く新春の宴ガチャ」より新登場する、ののか&あられ&律の期間限定SSRスナップイラストを紹介🛸\n\n#アワーノーツ #だんらんTV",
+        "raw": "ｱｯ…",
+        "tag": "p#https://x.com/#1tweet-2136810956219187222"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새로운 스냅 일러스트를 소개하는 내용이며, 방송 일정 변경이나 취소에 대한 언급이 없으므로 취소·변경이 아님",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-26T13:16:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
