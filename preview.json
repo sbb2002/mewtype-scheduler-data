@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-26T08:50:00Z",
+  "generated_at": "2026-12-26T08:55:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-26T08:50:00Z",
+      "last_updated": "2026-12-26T08:55:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-26T11:00:00Z",
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-26T08:50:00Z",
+      "last_updated": "2026-12-26T08:55:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -257,7 +257,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-26T08:50:00Z",
+      "last_updated": "2026-12-26T08:55:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-26T06:15:00Z",
@@ -265,7 +265,7 @@
       "src_url": "https://x.com/i/status/2136708203316650228",
       "state": "end",
       "state_since": "2026-12-26T08:50:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/v2sfYS6ZAac/maxresdefault.jpg?v=6b2f5b75",
+      "thumbnail": "https://i.ytimg.com/vi/v2sfYS6ZAac/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【年末】2026年のしめくくりを考えましょう【宮永ののか/夢限大みゅーたいぷ】",
       "title_ko": "【연말】2026년 마무리를 생각해봅시다【미야나가 노노카/무겐다이 뮤타입】",
