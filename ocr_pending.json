@@ -1,6 +1,6 @@
 {
   "groq": {
-    "at": "2026-12-26T11:31:04Z",
+    "at": "2026-12-26T11:40:17Z",
     "state": "Groq 비전 호출 실패"
   },
   "items": [
@@ -19,6 +19,22 @@
       "status": "pending",
       "tag": "p#https://x.com/#1tweet-2136785687840203237",
       "tweet_url": "https://x.com/i/status/2136785687840203237"
+    },
+    {
+      "acct": "bang_dream_on",
+      "created_at": "2026-12-26T11:40:17Z",
+      "current": "행사 배너 — 해당 없음 — 뽑을 이벤트 · 가챠 없음",
+      "id": "ocr_851840fd",
+      "kind": "banner",
+      "last_seen": "2026-12-26T11:40:17Z",
+      "media": [
+        "https://pbs.twimg.com/media/HadfkDJbkAA4uwl.jpg"
+      ],
+      "raw": "📢スタートダッシュミッション追加！\n\nライブのプレイ回数に応じて「スター×100」や「リリース記念！SSRメンバー確定ガチャチケット」をGETできるミッションを追加✨\n\n12月28日(月)のメンテナンス終了後よりミッションは登場いたしますのでお見逃しなく！\n\n※本ミッションはすべてのお客さまが対象となり、各報酬は1度限り受け取ることができます。\n#アワーノーツ #だんらんTV",
+      "reason": "Groq 비전 호출 실패",
+      "status": "pending",
+      "tag": "p#https://x.com/#1tweet-2136788370433175700",
+      "tweet_url": "https://x.com/i/status/2136788370433175700"
     }
   ],
   "last_dm_at": "2026-12-26T11:31:04Z",
