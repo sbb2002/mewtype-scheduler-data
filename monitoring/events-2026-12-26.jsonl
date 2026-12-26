@@ -172,3 +172,4 @@
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-26T08:50:00Z", "who": "v2sfYS6ZAac"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_5f8ba1c3", "result": "ok", "title": "【年末】2026年のしめくくりを考えましょう【宮永ののか/夢限大みゅーたいぷ】", "to_state": "end", "ts": "2026-12-26T08:50:00Z", "video_id": "v2sfYS6ZAac", "who": "nonoka"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T08:53:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-26T08:55:00Z", "who": "v2sfYS6ZAac"}
