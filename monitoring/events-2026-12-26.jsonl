@@ -190,3 +190,4 @@
 {"detail": "mode: added", "flow": "notice", "notice_id": "2136763967221403665", "result": "ok", "ts": "2026-12-26T10:00:11Z", "via": "ingest", "who": ""}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_debf6810", "result": "ok", "title": "【めっちゃカメレオン】バンドリ！夢限大みゅーたいぷのメンバーでかくれんぼ！🛸【ゆめみた】", "to_state": "upcoming", "ts": "2026-12-26T10:00:11Z", "video_id": "bbKMsPkfb3M", "who": "arale"}
 {"detail": "새 예고 재확인 12/29 21:00 · 2136448229944525101 · 트윗 판정: 변경 없음 (게시물은 #RESONEXT 크리스마스 회고와 감사 인사 내용이며, 일정 변경이나 취소를 알리는 표현이 없으므)", "flow": "tweet", "result": "ok", "ts": "2026-12-26T10:00:11Z", "via": "ingest", "who": "arale"}
+{"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-26T10:00:34Z", "who": "bbKMsPkfb3M"}
