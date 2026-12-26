@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:00:10Z",
+  "generated_at": "2026-12-26T10:00:11Z",
   "notices": [
     {
       "anchor_a": "nakamachiarale_live2026",
@@ -132,6 +132,38 @@
       "title_slug": "次回は月animatehallblack様にて開",
       "tweet_url": "https://x.com/i/status/2116477783555633158",
       "url": null
+    },
+    {
+      "anchor_a": "bbKMsPkfb3M",
+      "anchor_b": null,
+      "body_for_llm": "＼🎊全体生配信決定🎊／ 📅 (火) 〜 【めっちゃカメレオン】 バンドリ！#ゆめみた メンバーでプレイ！🎨 📺配信URL アワーノーツのストーリー同時視聴も✨ お見逃しなく👀 #バンドリ",
+      "body_ko": "＼🎊전원 생방송 결정🎊／\n\n📅12/29(화) 21:00〜\n\n【엄청 카멜레온】\n뱅드림! #유메미타 멤버와 플레이!🎨\n\n📺방송URL\nhttps://youtube.com/live/bbKMsPkfb3M\n\n아워노츠 스토리 동시 시청도✨\n놓치지 마세요👀\n\n#뱅드림",
+      "body_raw": "＼🎊全体生配信決定🎊／\n\n📅12/29(火) 21:00〜\n\n【めっちゃカメレオン】\nバンドリ！#ゆめみた メンバーでプレイ！🎨\n\n📺配信URL\nhttps://youtube.com/live/bbKMsPkfb3M\n\nアワーノーツのストーリー同時視聴も✨\nお見逃しなく👀\n\n#バンドリ",
+      "categories": [
+        "live",
+        "broadcast"
+      ],
+      "category": "live",
+      "date": "2026-12-29",
+      "deadline": false,
+      "expires_at": "2026-12-29T15:00:00Z",
+      "first_seen": "2026-12-26T10:00:11Z",
+      "id": "2136763967221403665",
+      "last_updated": "2026-12-26T10:00:11Z",
+      "live_date": "2026-12-29",
+      "participants": null,
+      "seen_ids": [
+        "2136763967221403665"
+      ],
+      "site": "youtube",
+      "src_handle": "@BDP_yumemita",
+      "time": "21:00",
+      "title": "全体生配信決定！めっちゃカメレオン バンドリ",
+      "title_ko": "전체 생방송 결정! 메챠 카멜레온 뱅드림",
+      "title_raw": "全体生配信決定",
+      "title_slug": "全体生配信決定",
+      "tweet_url": "https://x.com/i/status/2136763967221403665",
+      "url": "https://youtube.com/live/bbKMsPkfb3M"
     },
     {
       "anchor_a": null,
