@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-26T09:20:00Z",
+  "generated_at": "2026-12-26T10:00:11Z",
   "items": [
     {
       "actual_start": null,
@@ -111,6 +111,42 @@
       "url": "https://www.youtube.com/watch?v=6TjIh-Ldc58",
       "video_channel_id": "UCN-bFIdJM0gQlgX7h6LKcZA",
       "video_id": "6TjIh-Ldc58"
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": "2026-12-29T12:00:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": [
+        "yuno",
+        "nonoka",
+        "ritsu",
+        "miyako"
+      ],
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-26T13:00:11Z",
+      "first_seen": "2026-12-26T10:00:11Z",
+      "host": "group",
+      "id": "pv_debf6810",
+      "info_at": "2026-12-26T10:00:11Z",
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "collab",
+      "last_updated": "2026-12-26T10:00:11Z",
+      "membership": false,
+      "needs_tl": true,
+      "platform": null,
+      "scheduled_start": "2026-12-29T12:00:00Z",
+      "source": "x-relay",
+      "src_url": "https://x.com/i/status/2136763967221403665",
+      "state": "upcoming",
+      "state_since": "2026-12-26T10:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/bbKMsPkfb3M/maxresdefault.jpg?v=6b2f8e4a",
+      "time_tbd": false,
+      "title": "【めっちゃカメレオン】バンドリ！夢限大みゅーたいぷのメンバーでかくれんぼ！🛸【ゆめみた】",
+      "title_ko": null,
+      "url": "https://www.youtube.com/watch?v=bbKMsPkfb3M",
+      "video_id": "bbKMsPkfb3M"
     },
     {
       "actual_start": null,
