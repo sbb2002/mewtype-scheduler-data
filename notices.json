@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:11:48Z",
+  "generated_at": "2026-12-26T06:00:10Z",
   "notices": [
     {
       "anchor_a": "nakamachiarale_live2026",
@@ -348,11 +348,11 @@
       "url": null
     },
     {
-      "anchor_a": "goodsNo=1000097448",
+      "anchor_a": "3684057",
       "anchor_b": null,
-      "body_for_llm": "＼📢ソウルでのステッカーお渡し会受付開始📢／ (日)開催 ステッカーお渡し会🛸✨ アニメイトKoreaオンラインショップ での 受付がスタート❕ 🔗ご購入はこちら 1部: 2部: アニメイト通販での受付開始は12月下旬ごろを予定💡 ご案内まで今しばらくお待ちください🛸 #バンドリ #ゆめみた",
-      "body_ko": "＼📢서울 스티커 전달회 접수 시작📢／\n\n1/24(일) 개최 스티커 전달회🛸✨\n\nAnimate Korea 온라인샵에서\n접수가 시작되었습니다❕\n\n🔗구매는 여기\n1부: https://animate-onlineshop.co.kr/goods/goods_view.php?goodsNo=1000097448\n2부: https://animate-onlineshop.co.kr/goods/goods_view.php?goodsNo=1000097642\n\nAnimate 통신 판매 접수 시작은 12월 하순 예정💡\n안내가 올 때까지 조금만 기다려 주세요🛸\n\n#뱅드림 #유메미타",
-      "body_raw": "＼📢ソウルでのステッカーお渡し会受付開始📢／\n\n1/24(日)開催 ステッカーお渡し会🛸✨\n\nアニメイトKoreaオンラインショップ での\n受付がスタート❕\n\n🔗ご購入はこちら\n1部:https://animate-onlineshop.co.kr/goods/goods_view.php?goodsNo=1000097448\n2部:https://animate-onlineshop.co.kr/goods/goods_view.php?goodsNo=1000097642\n\nアニメイト通販での受付開始は12月下旬ごろを予定💡\nご案内まで今しばらくお待ちください🛸\n\n#バンドリ #ゆめみた",
+      "body_for_llm": "＼📢ソウルでのステッカーお渡し会受付開始📢／ (日)開催 ステッカーお渡し会🛸✨ アニメイト通販での先着受付がスタート❕ 🔗ご購入はこちら 1部: 部: ぜひチェックしてください🛸 #バンドリ #ゆめみた",
+      "body_ko": "＼📢소울에서 스티커 전달회 접수 시작📢／\n\n1/24(일) 개최 스티커 전달회🛸✨\n\n애니메이트 온라인 쇼핑에서 선착순 접수가 시작❕\n\n🔗구매는 여기\n1부:https://www.animate-onlineshop.jp/pd/3684057/\n2부:https://www.animate-onlineshop.jp/pd/3684058/\n\n꼭 확인해주세요🛸\n\n#뱅드림 #유메미타",
+      "body_raw": "＼📢ソウルでのステッカーお渡し会受付開始📢／\n\n1/24(日)開催 ステッカーお渡し会🛸✨\n\nアニメイト通販での先着受付がスタート❕\n\n🔗ご購入はこちら\n1部:https://www.animate-onlineshop.jp/pd/3684057/\n2部:https://www.animate-onlineshop.jp/pd/3684058/\n\nぜひチェックしてください🛸\n\n#バンドリ #ゆめみた",
       "categories": [
         "event"
       ],
@@ -362,20 +362,21 @@
       "expires_at": "2027-01-24T15:00:00Z",
       "first_seen": "2026-12-16T03:03:51Z",
       "id": "2133035329519267920",
-      "last_updated": "2026-12-16T03:03:51Z",
+      "last_updated": "2026-12-26T06:00:10Z",
       "participants": null,
       "seen_ids": [
-        "2133035329519267920"
+        "2133035329519267920",
+        "2136703555268702670"
       ],
       "site": "store",
       "src_handle": "@BDP_yumemita",
       "time": null,
       "title": "ソウルでのステッカーお渡し会受付開始",
-      "title_ko": "서울 스티커 전달회 접수 시작",
-      "title_raw": "1部:https://animate-onlineshop.co.kr/goods/goods_view.php?goodsNo=1000097448",
-      "title_slug": "1部httpsanimateonlineshop",
-      "tweet_url": "https://x.com/i/status/2133035329519267920",
-      "url": "https://animate-onlineshop.co.kr/goods/goods_view.php?goodsNo=1000097448"
+      "title_ko": "서울에서 스티커 전달회 접수 시작",
+      "title_raw": "1部:https://www.animate-onlineshop.jp/pd/3684057/",
+      "title_slug": "1部httpswwwanimateonlines",
+      "tweet_url": "https://x.com/i/status/2136703555268702670",
+      "url": "https://www.animate-onlineshop.jp/pd/3684057/"
     },
     {
       "anchor_a": "4259",
