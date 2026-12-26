@@ -224,3 +224,4 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:10:26Z", "who": "仲町あられ"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:16:47Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:16:54Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "banner mode: none · 가챠 「アイテムガチャ」 버림 — 시작 일자가 적혀 있지 않고 붙을 배너도 없음", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:16:57Z", "via": "ingest", "who": "bang_dream_on"}
