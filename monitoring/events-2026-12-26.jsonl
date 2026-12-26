@@ -365,3 +365,5 @@
 {"detail": "회원 방송 시작 · arale (noop)", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-26T13:33:24Z", "who": "仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작: 【🟡メン限】くりすます"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:35:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T13:37:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-26T13:40:00Z", "who": "y-vwFXKAOuY"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_ae9bb0b6", "result": "ok", "title": "~BanG Dream! Our Notes~ だんらんTV！第2回", "to_state": "out", "ts": "2026-12-26T13:40:00Z", "video_id": "6TjIh-Ldc58", "who": "ritsu"}
