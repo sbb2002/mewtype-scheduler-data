@@ -300,3 +300,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:49:21Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T11:53:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "banner mode: notice · 소식 none", "flow": "notice", "result": "ok", "ts": "2026-12-26T11:57:43Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-26T11:57:48Z", "who": "バンドリ！アワーノーツ"}
