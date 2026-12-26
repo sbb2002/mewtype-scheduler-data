@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 nonoka (v2sfYS6ZAac)",
-    "at": "2026-12-26T06:18:31Z",
+    "action": "URL 확정 예고 ritsu (6TjIh-Ldc58)",
+    "at": "2026-12-26T07:20:10Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "cd360c51a7ca672bf1ddbf6fd7954e4798049f5a",
+    "new_sha": "1c02a6ec8aa2d698063411693a85eac59bd87f49",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -129,7 +129,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-26T06:16:16Z",
+      "generated_at": "2026-12-26T06:20:01Z",
       "items": [
         {
           "actual_start": "2026-12-26T06:15:58Z",
@@ -138,7 +138,7 @@
           "assumed_live": false,
           "channel_key": "nonoka",
           "collab_with": null,
-          "concurrent_viewers": 4,
+          "concurrent_viewers": 148,
           "expires_at": "2026-12-26T09:15:00Z",
           "first_seen": "2026-12-26T06:16:01Z",
           "host": null,
@@ -147,18 +147,18 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-26T06:16:16Z",
+          "last_updated": "2026-12-26T06:18:31Z",
           "membership": false,
-          "needs_tl": true,
           "platform": null,
           "scheduled_start": "2026-12-26T06:15:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2136708203316650228",
           "state": "live",
           "state_since": "2026-12-26T06:16:16Z",
           "thumbnail": "https://i.ytimg.com/vi/v2sfYS6ZAac/maxresdefault.jpg?v=6b2f5b75",
           "time_tbd": false,
           "title": "【年末】2026年のしめくくりを考えましょう【宮永ののか/夢限大みゅーたいぷ】",
-          "title_ko": null,
+          "title_ko": "【연말】2026년 마무리를 생각해봅시다【미야나가 노노카/무겐다이 뮤타입】",
           "url": "https://www.youtube.com/watch?v=v2sfYS6ZAac",
           "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
           "video_id": "v2sfYS6ZAac"
