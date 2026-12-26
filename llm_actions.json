@@ -7993,6 +7993,26 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_7755e5f3ef",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "＼🎊全体生配信決定🎊／\n\n📅12/29(火) 21:00～\n\n【めっちゃカメレオン】\nバンドリ！#ゆめみた メンバーでプレイ！🎨\n\n📺配信URL\nhttps://youtube.com/live/bbKMsPkfb3M\n\nアワーノーツのストーリー同時視聴も✨\nお見逃しなく👀\n\n#バンドリ",
+        "raw": "12/29は同時視聴ですぞ❣️\nめっちゃカメレオン🐢ｶﾒﾚｵﾝﾃﾞｽ\n\n「きみはまるくん」も同時視聴するぜよฅ∬꒰ ⚈ ᴥ´⚈꙳꒱\nぽたのしみに✨",
+        "tag": "p#https://x.com/#1tweet-2136765704292692460"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/29에 새로운 동시 시청 방송을 알리는 내용이며, 12/26에 예정된 방송 취소나 일정 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-26T10:07:02Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
