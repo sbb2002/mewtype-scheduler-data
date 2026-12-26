@@ -8938,6 +8938,28 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_edae698acb",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HadgBWWaEAAAJF5.jpg"
+        ],
+        "raw": "📢2027新春 特別ログインボーナス🎍\n\n開催期間中にログインした方全員に「スター×2027」をプレゼント✨\n\n#アワーノーツ #だんらんTV",
+        "tag": "p#https://x.com/#1tweet-2136789924317921633"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 로그인 보너스는 게임 앱 안에서 제공되는 이벤트이기 때문에 in_game으로 판단한다. (근거: 「📢2027新春 特別ログインボーナス🎍」 「開催期間中にログインした方全員に「スター×2027」をプレゼント✨」) / 본문과 이미지에 인게임 이벤트와 가챠가 없으므로 items를 빈 배열로 반환했습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-12-26T11:43:15Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
