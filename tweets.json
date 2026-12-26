@@ -142,22 +142,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-26T11:30:01Z",
-        "handle": "miyako_yumemita",
-        "id": "2136061832452329702",
-        "media": [
-          "https://pbs.twimg.com/media/HaTMDA7bsAAhzZF.jpg"
-        ],
-        "posted_at": "2026-12-24T11:30:01Z",
-        "quote": null,
-        "received_at": "2026-12-24T12:07:09Z",
-        "reply_to_id": null,
-        "text": "みやこ えきたい\nじゅーすに なちゃた\n#ぬいみやこ",
-        "text_ko": "미야코 역대\n주스가 됐어\n#ぬいみ야코",
-        "url": "https://x.com/i/status/2136061832452329702"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-27T00:03:59Z",
         "handle": "miyako_yumemita",
         "id": "2136251573957464252",
@@ -493,22 +477,6 @@
       }
     ],
     "ritsu": [
-      {
-        "channel_key": "ritsu",
-        "expires_at": "2026-12-26T12:20:48Z",
-        "handle": "ritsu_yumemita",
-        "id": "2136074612635263228",
-        "media": [
-          "https://pbs.twimg.com/media/HaTMsqjbsAAPgvj.jpg"
-        ],
-        "posted_at": "2026-12-24T12:20:48Z",
-        "quote": null,
-        "received_at": "2026-12-24T12:28:34Z",
-        "reply_to_id": null,
-        "text": "りっちゃんの12月スケジュール公開です(  'ヮ' )⋆˙⟡\n2026年……終わるのか……？\n\n#りつの配信予定",
-        "text_ko": "리츠짱의 12월 일정 공개합니다(  'ヮ' )⋆˙⟡\n2026년……끝나는 건가……?\n\n#리츠의 방송 예정",
-        "url": "https://x.com/i/status/2136074612635263228"
-      },
       {
         "channel_key": "ritsu",
         "expires_at": "2026-12-26T14:21:02Z",
