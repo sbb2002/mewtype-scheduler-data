@@ -74,7 +74,29 @@
       ],
       "start_at": "2026-12-29T06:00:00Z",
       "start_time_tbd": null
+    },
+    {
+      "end_at": "2027-01-03T14:59:00Z",
+      "first_seen": "2026-12-26T11:42:22Z",
+      "gacha_only": true,
+      "gachas": [],
+      "hold": null,
+      "id": "bn_286f11b9",
+      "image_urls": [
+        "https://pbs.twimg.com/media/Hadf7y7aMAAJagI.jpg"
+      ],
+      "last_updated": "2026-12-26T11:42:22Z",
+      "match_keys": [
+        "2027新春1日1回無料10連ガチャ"
+      ],
+      "name_ja": "2027新春 1日1回無料10連ガチャ",
+      "name_ko": "2027년 새해 1일 1회 무료 10연 가챠",
+      "src_ids": [
+        "2136789701399101772"
+      ],
+      "start_at": "2026-12-31T15:00:00Z",
+      "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-12-26T11:24:27Z"
+  "generated_at": "2026-12-26T11:42:22Z"
 }
