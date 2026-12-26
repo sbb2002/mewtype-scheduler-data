@@ -42,14 +42,14 @@
     }
   ],
   "undo": {
-    "action": "소식 added (各音楽配信サービスにてデジタルリリース決定)",
-    "at": "2026-12-26T12:11:11Z",
+    "action": "소식 added (『バンドリ！アワーノーツ』の魅力をお届けするラジオ番組となっ)",
+    "at": "2026-12-26T12:32:34Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "52afabd38f4e46486bdad204b3f4022bcb94833b",
+    "new_sha": "a6542bc1e07f95f6086b55af1e408d467ef2ec8c",
     "path": "notices.json",
     "prev_content": {
-      "generated_at": "2026-12-26T11:57:45Z",
+      "generated_at": "2026-12-26T12:11:11Z",
       "notices": [
         {
           "anchor_a": "nakamachiarale_live2026",
@@ -244,6 +244,36 @@
           "title_slug": "3引用rpまたはリプライにスクショをつけて投稿",
           "tweet_url": "https://x.com/i/status/2135978790840869164",
           "url": null
+        },
+        {
+          "anchor_a": "yumemita_UNDEADtw",
+          "anchor_b": "undead(cover)",
+          "body_for_llm": "＼🎶楽曲情報🎶／ 🛸夢限大みゅーたいぷ 「UNDEAD(Cover)」🛸 (水) より、 各音楽配信サービスにてデジタルリリース決定🎉 ♪Streaming/Download お楽しみに✨ #バンドリ #ゆめみた",
+          "body_ko": "＼🎶곡 정보🎶／\n\n🛸무겐다이 뮤타입\n　「UNDEAD(Cover)」🛸\n\n12/30(수) 0:00부터,\n각 음악 스트리밍 서비스에서 디지털 발매 확정🎉\n\n♪스트리밍/다운로드\nhttps://bmu.lnk.to/yumemita_UNDEADtw\n\n많이 기대해요✨\n\n#뱅드림 #유메미타",
+          "body_raw": "＼🎶楽曲情報🎶／\n\n🛸夢限大みゅーたいぷ\n　「UNDEAD(Cover)」🛸\n\n12/30(水) 0:00より、\n各音楽配信サービスにてデジタルリリース決定🎉\n\n♪Streaming/Download\nhttps://bmu.lnk.to/yumemita_UNDEADtw\n\nお楽しみに✨\n\n#バンドリ #ゆめみた",
+          "categories": [
+            "goods"
+          ],
+          "category": "release",
+          "date": "2026-12-30",
+          "deadline": false,
+          "expires_at": "2026-12-30T15:00:00Z",
+          "first_seen": "2026-12-26T12:11:11Z",
+          "id": "2136796413401120987",
+          "last_updated": "2026-12-26T12:11:11Z",
+          "participants": null,
+          "seen_ids": [
+            "2136796413401120987"
+          ],
+          "site": "music",
+          "src_handle": "@BDP_yumemita",
+          "time": "00:00",
+          "title": "UNDEAD(Cover) デジタルリリース決定",
+          "title_ko": "UNDEAD(Cover) 디지털 릴리스 결정",
+          "title_raw": "各音楽配信サービスにてデジタルリリース決定",
+          "title_slug": "各音楽配信サービスにてデジタルリリース決定",
+          "tweet_url": "https://x.com/i/status/2136796413401120987",
+          "url": "https://bmu.lnk.to/yumemita_UNDEADtw"
         },
         {
           "anchor_a": null,
