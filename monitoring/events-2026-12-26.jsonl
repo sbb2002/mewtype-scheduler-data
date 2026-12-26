@@ -420,3 +420,6 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T16:07:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T16:17:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-26T16:22:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-26T16:27:32Z", "who": "UvemIn_Z7Nw"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_f3a17b8b", "result": "ok", "title": "【🟡メン限】くりすます2【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "end", "ts": "2026-12-26T16:27:32Z", "video_id": "UvemIn_Z7Nw", "who": "arale"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · UvemIn_Z7Nw · 예고 end", "flow": "websub", "merge_key": "websub-notify:UvemIn_Z7Nw", "result": "ok", "title": "【🟡メン限】くりすます2【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-26T16:27:32Z", "video_id": "UvemIn_Z7Nw", "who": "arale"}
