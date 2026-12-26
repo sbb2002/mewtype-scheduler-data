@@ -7973,6 +7973,26 @@
       },
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c7100bec2a",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "📢本日20:00より生配信！✌️\n「~BanG Dream! Our Notes~ だんらんTV！第2回」\n\n配信では年末年始のキャンペーン情報など、アワーノーツの最新情報を盛りだくさんでお届けいたします！ぜひご覧ください💫\n\n▼YouTube Live\nhttps://youtube.com/live/6TjIh-Ldc58\n\n#アワーノーツ #だんらんTV",
+        "raw": "本日は\n#だんらんTV に出演させて頂きます！\nよろしくお願いします🐻‍🐻‍🐻‍🐻‍\nたのしみです！！！",
+        "tag": "p#https://x.com/#1tweet-2136721672057319855"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 방송에 출연한다는 내용이며, 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-26T07:20:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
