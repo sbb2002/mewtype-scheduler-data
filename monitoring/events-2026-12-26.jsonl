@@ -405,3 +405,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-26T15:33:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-26T15:35:00Z", "who": "y-vwFXKAOuY"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_8ebdf433", "result": "ok", "title": "【おえかき】ミスド❄️冬のショコラ第2弾食レポ、そして美少女となる【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber", "to_state": "out", "ts": "2026-12-26T15:35:00Z", "video_id": "y-vwFXKAOuY", "who": "miyako"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-26T15:36:34Z", "tweet_id": "2136846664086462912", "via": "ingest", "who": "miyako"}
