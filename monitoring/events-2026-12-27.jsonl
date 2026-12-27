@@ -174,3 +174,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T08:16:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T08:22:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T08:32:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "retweet skip: 폰 원문이 @shushuqiezi 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-27T08:37:07Z", "via": "ingest", "who": "ritsu"}
