@@ -127,3 +127,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · pCzUlQ6zREY · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:pCzUlQ6zREY", "result": "ok", "title": "【振り返り】2026年・・・終わるのか・・？なあ、２０２６・・っ！！！！！【峰月律/ゆめみた】", "ts": "2026-12-27T05:56:48Z", "video_id": "pCzUlQ6zREY", "who": "ritsu"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-27T06:00:01Z", "who": "group"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T06:03:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T06:05:38Z", "tweet_id": "2137065478430609875", "via": "ingest", "who": "ritsu"}
