@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-27T12:03:13Z",
+  "generated_at": "2026-12-27T12:10:03Z",
   "items": [
     {
       "actual_start": "2026-12-27T12:02:13Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-27T12:03:13Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-27T12:00:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/nzaqwvsAFaQ/maxresdefault.jpg?v=6b30fd4b",
       "time_tbd": false,
       "title": "【 #ベストバイ2026 】千石ユノさんのベスバイを発表します！【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #베스트바이2026 】센고쿠 유노님의 베스트바이를 발표합니다！【 #千石ユノ / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=nzaqwvsAFaQ",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "nzaqwvsAFaQ"
