@@ -220,8 +220,10 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:48:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 77, "detail": "candidates=77 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-27T11:50:01Z", "who": ""}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:52:02Z", "via": "ingest", "who": "gap-check"}
-{"action": "notify", "count": 1, "detail": "알림 수신 · nzaqwvsAFaQ · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:nzaqwvsAFaQ", "result": "ok", "title": "【 #ベストバイ2026 】千石ユノさんのベスバイを発表します！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-27T11:58:04Z", "video_id": "nzaqwvsAFaQ", "who": "yuno"}
+{"action": "notify", "count": 2, "detail": "알림 수신 · nzaqwvsAFaQ · 예고 watching", "flow": "websub", "last_ts": "2026-12-27T12:02:17Z", "merge_key": "websub-notify:nzaqwvsAFaQ", "result": "ok", "title": "【 #ベストバイ2026 】千石ユノさんのベスバイを発表します！【 #千石ユノ / #バンドリ 】", "ts": "2026-12-27T11:58:04Z", "video_id": "nzaqwvsAFaQ", "who": "yuno"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-27T12:00:01Z", "who": "group"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-27T12:02:00Z", "who": "group"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T12:02:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 62, "detail": "candidates=62 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 102, "result": "ok", "ts": "2026-12-27T12:02:00Z", "who": ""}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-27T12:02:17Z", "who": "nzaqwvsAFaQ"}
+{"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_0bbcf396", "result": "ok", "title": "【 #ベストバイ2026 】千石ユノさんのベスバイを発表します！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-12-27T12:02:17Z", "video_id": "nzaqwvsAFaQ", "who": "yuno"}
