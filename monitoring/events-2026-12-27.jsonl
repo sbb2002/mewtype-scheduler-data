@@ -131,3 +131,4 @@
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_f711b1ac", "result": "ok", "title": "【振り返り】2026年・・・終わるのか・・？なあ、２０２６・・っ！！！！！【峰月律/ゆめみた】", "to_state": "upcoming", "ts": "2026-12-27T06:05:38Z", "video_id": "pCzUlQ6zREY", "who": "ritsu"}
 {"detail": "새 예고 재확인 12/27 22:30 · 2136827002200158688 · 트윗 판정: 변경 없음 (게시물은 방송에 대한 감사와 감상 표현만 포함하고 있으며 일정 취소나 변경을 알리는 내용이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-27T06:05:38Z", "via": "ingest", "who": "ritsu"}
 {"detail": "새 예고 재확인 12/27 22:30 · 2136823337125019757 · 트윗 판정: 변경 없음 (게시물 내용이 방송 일정 취소나 변경과 관련된 언급이 없고, 단순히 개인 감상을 표현하고 있기 때문입니다.)", "flow": "tweet", "result": "ok", "ts": "2026-12-27T06:05:38Z", "via": "ingest", "who": "ritsu"}
+{"detail": "새 예고 재확인 12/27 22:30 · 2136814598380835180 · 트윗 판정: 변경 없음 (게시물은 신규 SSR 캐릭터 획득을 알리는 내용이며 방송 일정 변경이나 취소와 관련된 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-27T06:05:38Z", "via": "ingest", "who": "ritsu"}
