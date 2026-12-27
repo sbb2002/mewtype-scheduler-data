@@ -9393,6 +9393,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_308d2f30ec",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "他候補\n・バンドマン\n・Vtuber\n・女性声優\n・廃課金オタク\n・ガチャ爆死芸人",
+        "tag": "p#https://x.com/#1tweet-2137147957904589203"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용은 후보 직업 리스트만 나열하고 있어 방송 취소나 일정 변경을 알리는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-27T11:33:36Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
