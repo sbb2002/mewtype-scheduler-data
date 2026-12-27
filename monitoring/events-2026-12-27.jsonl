@@ -266,3 +266,4 @@
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-27T13:33:00Z", "who": "pCzUlQ6zREY"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_f711b1ac", "result": "ok", "title": "【振り返り】2026年・・・終わるのか・・？なあ、２０２６・・っ！！！！！【峰月律/ゆめみた】", "to_state": "live", "ts": "2026-12-27T13:33:00Z", "video_id": "pCzUlQ6zREY", "who": "ritsu"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_0bbcf396", "result": "ok", "title": "【 #ベストバイ2026 】千石ユノさんのベスバイを発表します！【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-27T13:33:00Z", "video_id": "nzaqwvsAFaQ", "who": "yuno"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T13:37:02Z", "via": "ingest", "who": "gap-check"}
