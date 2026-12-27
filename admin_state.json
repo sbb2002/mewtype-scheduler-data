@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "본인 예고 나카마치 아라레 (本日の23:30~の配信はありません🙏💦\nぼくの記入ミスです…！ｺﾞﾒﾝ！！)",
+    "action": "arale 방송 취소(LLM)",
     "at": "2026-12-27T12:31:49Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "ee4f5284ad3725901239045fc7103a2908fc0f13",
+    "new_sha": "8403ee3f56726f1e8bea690a3b58e0be96bf5be8",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -129,7 +129,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-27T12:10:03Z",
+      "generated_at": "2026-12-27T12:31:49Z",
       "items": [
         {
           "actual_start": "2026-12-27T12:02:13Z",
@@ -379,6 +379,37 @@
           "title": null,
           "title_ko": null,
           "url": null,
+          "video_id": null
+        },
+        {
+          "actual_start": null,
+          "api_start_seen": null,
+          "assumed_live": false,
+          "channel_key": "arale",
+          "collab_with": [],
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-30T17:30:00Z",
+          "first_seen": "2026-12-27T12:31:49Z",
+          "host": null,
+          "id": "pv_a6a02a03",
+          "info_at": "2026-12-27T12:26:33Z",
+          "info_source": "personal",
+          "is_premiere": false,
+          "kind": "unknown",
+          "last_updated": "2026-12-27T12:31:49Z",
+          "membership": false,
+          "needs_tl": false,
+          "platform": null,
+          "scheduled_start": "2026-12-30T14:30:00Z",
+          "source": "personal",
+          "src_url": "https://x.com/i/status/2137163224093254097",
+          "state": "announced",
+          "state_since": "2026-12-27T12:31:49Z",
+          "thumbnail": null,
+          "time_tbd": false,
+          "title": null,
+          "title_ko": null,
+          "url": "https://www.youtube.com/@arale_yumemita",
           "video_id": null
         }
       ]
