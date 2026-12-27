@@ -239,3 +239,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T12:31:49Z", "tweet_id": "2137163224093254097", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T12:32:09Z", "who": "仲町あられ"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_a6a02a03", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-27T12:31:49Z", "video_id": null, "who": "arale"}
+{"detail": "새 예고 재확인 12/30 23:30 · 2137162281461170638 · 트윗 판정: 변경 없음 (게시물은 이벤트 참석 후기와 감상 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-27T12:31:49Z", "via": "ingest", "who": "arale"}
