@@ -9320,6 +9320,60 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_12461bc91a",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/27 21:00～ #ベストバイ2026 \n\n2026年を駆け抜けた強顔面ネタツイッタラー 千石ユノさんのベスバイをご紹介！",
+        "tag": "p#https://x.com/#1tweet-2137147954846920788"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "‘配信のおしらせ’와 구체적인 날짜·시각이 함께 있어 작성자의 향후 방송 예고임을 확인했습니다. (근거: 「〈配信のおしらせ〉\n12/27 21:00～」)",
+      "summary": "본인 예고로 등록 — 21:00 JST · 〈配信のおしらせ〉\n12/27 21:00～ #ベストバイ2026 \n\n2026",
+      "ts": "2026-12-27T11:33:10Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "yuno",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-27T15:00:00Z",
+            "first_seen": "2026-12-27T03:05:30Z",
+            "host": null,
+            "id": "pv_9fdae5e9",
+            "info_at": "2026-12-27T03:05:30Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "unknown",
+            "last_updated": "2026-12-27T03:05:30Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-27T12:00:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2137020658878124224",
+            "state": "announced",
+            "state_since": "2026-12-27T03:05:30Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
