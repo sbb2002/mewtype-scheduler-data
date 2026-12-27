@@ -9459,6 +9459,62 @@
       },
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_46388b924b",
+      "input": {
+        "channel_key": "arale",
+        "quote": "／\n🛸#ゆめみた\n12/27(日)の配信スケジュール🌟\n＼\n\n✨21:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n✨22:30～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n🎤23:30～ 仲町あられ\nhttps://www.youtube.com/@arale_yumemita\n\n☀明日朝7:00～ 藤都子\nhttps://www.youtube.com/@miyako_yumemita\n\n#バンドリ",
+        "raw": "本日の23:30~の配信はありません🙏💦\nぼくの記入ミスです…！ｺﾞﾒﾝ！！\n\n次回の配信は12/30(水)22:00~！\nよろしくね⸜🌷︎⸝‍\n\n(29には全体配信もあるね！)",
+        "tag": "p#https://x.com/#1tweet-2137163224093254097"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "‘본日の23:30~の配信はありません’이라고 명시해 오늘 23:30 방송이 없다고 알림",
+      "summary": "방송 취소 1건(취소됨 표시) — 12/27 23:30 ",
+      "ts": "2026-12-27T12:31:49Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "arale",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-27T17:30:00Z",
+            "first_seen": "2026-12-27T03:05:30Z",
+            "host": null,
+            "id": "pv_6581876b",
+            "info_at": "2026-12-27T03:05:30Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "song",
+            "last_updated": "2026-12-27T03:05:30Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-27T14:30:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2137020658878124224",
+            "state": "announced",
+            "state_since": "2026-12-27T03:05:30Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "restore_items",
+        "unsuppress": []
+      },
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
