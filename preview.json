@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-27T22:00:08Z",
+  "generated_at": "2026-12-27T22:02:00Z",
   "items": [
     {
       "actual_start": "2026-12-27T22:00:01Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-27T22:00:08Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-27T21:59:46Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/oN6bxRTLtoc/maxresdefault.jpg?v=6b318a53",
       "time_tbd": false,
       "title": "【🌸2026振り返り】来年は○○の勉強と○○○をがんばるぞ！【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber",
-      "title_ko": null,
+      "title_ko": "【🌸2026 회고】내년엔 ○○ 공부와 ○○○ 열게!【무겐다이 뮤타입/후지 미야코】#shorts #縦型配信 #vtuber",
       "url": "https://www.youtube.com/watch?v=oN6bxRTLtoc",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "oN6bxRTLtoc"
