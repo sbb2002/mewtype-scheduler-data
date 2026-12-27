@@ -170,3 +170,4 @@
 {"detail": "broadcast-change none · 게시물은 다음 주 일정과 해시태그를 소개하는 내용이며, 기존에 공지된 방송을 취소하거나 변경한다는 표현이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-27T08:11:36Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T08:11:50Z", "who": "藤都子"}
 {"detail": "retweet skip: 폰 원문이 @bang_dream_info 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-27T08:13:27Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T08:13:29Z", "who": "藤都子"}
