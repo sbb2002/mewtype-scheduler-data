@@ -155,3 +155,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · pgSyYPQkba8 · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:pgSyYPQkba8", "result": "ok", "title": "【歌枠】🔥第3回ひとり歌合戦🔥勝つのはみやこか？それともみやこ？【ゆめみた/藤都子】", "ts": "2026-12-27T07:33:11Z", "video_id": "pgSyYPQkba8", "who": "miyako"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · cfQ1uMDfVgE · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:cfQ1uMDfVgE", "result": "ok", "title": "【新年】あけぽめ🌸書初めといけばなで幸先がよろし♪【ゆめみた/藤都子】", "ts": "2026-12-27T07:35:14Z", "video_id": "cfQ1uMDfVgE", "who": "miyako"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T07:37:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T07:48:02Z", "via": "ingest", "who": "gap-check"}
