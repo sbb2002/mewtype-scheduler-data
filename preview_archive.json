@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:33:00Z",
+  "generated_at": "2026-12-27T15:50:00Z",
   "items": [
     {
       "actual_end": "2026-12-20T13:37:42Z",
@@ -776,6 +776,41 @@
       "url": "https://www.youtube.com/watch?v=nzaqwvsAFaQ",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "nzaqwvsAFaQ"
+    },
+    {
+      "actual_end": "2026-12-27T15:19:15Z",
+      "actual_start": "2026-12-27T13:30:33Z",
+      "announced_start": "2026-12-27T13:30:00Z",
+      "api_start_seen": "2026-12-27T13:30:00Z",
+      "archived_at": "2026-12-27T15:50:00Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": null,
+      "concurrent_viewers": 616,
+      "expires_at": "2026-12-27T16:30:00Z",
+      "first_seen": "2026-12-27T06:05:38Z",
+      "host": null,
+      "id": "pv_f711b1ac",
+      "info_at": "2026-12-27T06:05:38Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-27T15:50:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-27T13:30:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2137065478430609875",
+      "state": "out",
+      "state_since": "2026-12-27T15:50:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/pCzUlQ6zREY/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【振り返り】2026年・・・終わるのか・・？なあ、２０２６・・っ！！！！！【峰月律/ゆめみた】",
+      "title_ko": "【회고】2026년… 끝나는 건가…? 야, 2026…!!!!!【미네츠키 리츠/유메미타】",
+      "url": "https://www.youtube.com/watch?v=pCzUlQ6zREY",
+      "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+      "video_id": "pCzUlQ6zREY",
+      "yt_tunein": true
     }
   ]
 }
