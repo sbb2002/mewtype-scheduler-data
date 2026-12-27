@@ -9301,6 +9301,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_fba3d5f96c",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "🐶週間予定🐶\n来週のミヤコさんは～？\n\n・年末も働くぽふとんはがし名人\n・ひとり歌合戦2026\n・あけぽめ🌸\n\n💜総合 #みるみやこ #藤都子\n🎨FA #かくみやこ\n✂切り抜きなど #オキニみやこ",
+        "tag": "p#https://x.com/#1tweet-2137099041775534416"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 다음 주 일정과 해시태그를 소개하는 내용이며, 기존에 공지된 방송을 취소하거나 변경한다는 표현이 없으므로 취소·변경이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-27T08:11:36Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
