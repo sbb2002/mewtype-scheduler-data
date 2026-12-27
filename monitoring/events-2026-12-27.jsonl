@@ -117,3 +117,4 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T05:07:19Z", "who": "仲町あられ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T05:07:17Z", "tweet_id": "2137051188453576842", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 12/27에 열리는 이벤트 안내이며, 멤버의 개인 방송 일정과는 관련이 없으므로 취소·변경으로 판단할 근거가 없다.", "flow": "tweet", "result": "ok", "ts": "2026-12-27T05:07:17Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T05:07:33Z", "who": "仲町あられ"}
