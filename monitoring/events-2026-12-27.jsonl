@@ -168,3 +168,4 @@
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_483a9283", "result": "ok", "title": "【新年】あけぽめ🌸書初めといけばなで幸先がよろし♪【ゆめみた/藤都子】", "to_state": "upcoming", "ts": "2026-12-27T08:10:01Z", "video_id": "cfQ1uMDfVgE", "who": "miyako"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T08:11:36Z", "tweet_id": "2137099041775534416", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 다음 주 일정과 해시태그를 소개하는 내용이며, 기존에 공지된 방송을 취소하거나 변경한다는 표현이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-27T08:11:36Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T08:11:50Z", "who": "藤都子"}
