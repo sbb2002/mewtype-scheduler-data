@@ -9412,6 +9412,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_16ea6e37a8",
+      "input": {
+        "channel_key": "arale",
+        "quote": "📢イベント情報！\n\n12月27日(日)開催\n「GIRAFULL Weiß Schwarz CLIMAX CUP」\n\nゲスト・ステージ・サイドイベント情報を更新しました✨\n\n◆CXチャレンジ「ガールズ＆パンツァー」「夢限大みゅーたいぷ」を開催！\nブシナビにて12/22(火)12:00 より先着にて申し込み開始！\n\n◆ゲストイベントとして「ヴァイスシュヴァルツ オンライン 対戦ステージ」と「レッツ！パックオープン！！」を開催！\n\n▼詳細はこちら！\nhttps://ws-tcg.com/events/5818/\n\n#夢限大みゅーたいぷ #WS",
+        "raw": "本日！\n📍GIRAFULL なんば店様\n「GIRAFULL Weiß Schwarz CLIMAX CUP」\nありがとうございました！✨️\n\nWSOはリベンジしたいな…🔥\nレッツ！パックオープン！とっても面白かったのでまたやりたいし、ぜひみんなにもやってもらいたい……！！✨️\n#WS",
+        "tag": "p#https://x.com/#1tweet-2137162281461170638"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 열리는 이벤트 참석 후기이며 개인 방송 일정 변경이나 취소와 관련된 내용이 없어서",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-27T12:31:49Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
