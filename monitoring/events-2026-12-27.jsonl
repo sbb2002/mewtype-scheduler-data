@@ -232,3 +232,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_0bbcf396", "result": "ok", "title": "【 #ベストバイ2026 】千石ユノさんのベスバイを発表します！【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-27T12:03:13Z", "video_id": "nzaqwvsAFaQ", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T12:07:03Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 63, "detail": "candidates=63 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-27T12:10:03Z", "who": ""}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T12:18:03Z", "via": "ingest", "who": "gap-check"}
