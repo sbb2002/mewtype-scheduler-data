@@ -218,3 +218,4 @@
 {"detail": "gap-fill(자기 답글) · 2137147957904589203 · +7분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T11:33:36Z", "tweet_id": "2137147957904589203", "via": "ingest", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:37:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:48:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 77, "detail": "candidates=77 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-27T11:50:01Z", "who": ""}
