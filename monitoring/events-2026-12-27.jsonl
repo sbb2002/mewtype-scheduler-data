@@ -238,3 +238,4 @@
 {"detail": "broadcast-change none · 게시물은 오늘 열리는 이벤트 참석 후기이며 개인 방송 일정 변경이나 취소와 관련된 내용이 없어서", "flow": "tweet", "result": "ok", "ts": "2026-12-27T12:31:49Z", "via": "ingest", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T12:31:49Z", "tweet_id": "2137163224093254097", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T12:32:09Z", "who": "仲町あられ"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_a6a02a03", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-27T12:31:49Z", "video_id": null, "who": "arale"}
