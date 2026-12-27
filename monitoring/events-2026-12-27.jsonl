@@ -213,3 +213,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:23:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:33:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물은 12/27 21:00에 예정된 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-27T11:33:10Z", "via": "ingest", "who": "yuno"}
+{"detail": "gap-fill · 2137147954846920788 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:33:10Z", "tweet_id": "2137147954846920788", "via": "ingest", "who": "yuno"}
