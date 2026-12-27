@@ -216,3 +216,4 @@
 {"detail": "gap-fill · 2137147954846920788 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:33:10Z", "tweet_id": "2137147954846920788", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물 내용은 후보 직업 리스트만 나열하고 있어 방송 취소나 일정 변경을 알리는 표현이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-27T11:33:36Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill(자기 답글) · 2137147957904589203 · +7분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T11:33:36Z", "tweet_id": "2137147957904589203", "via": "ingest", "who": "yuno"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T11:37:03Z", "via": "ingest", "who": "gap-check"}
