@@ -213,28 +213,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-27T15:00:07Z",
-        "handle": "miyako_yumemita",
-        "id": "2136477091684368555",
-        "media": [
-          "https://pbs.twimg.com/media/HaZKl1kacAAF9Jv.jpg"
-        ],
-        "posted_at": "2026-12-25T15:00:07Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HaV-ohiboAArNa0.jpg"
-          ],
-          "text": "🎄配信よてい🎄\n12/25（金）21:30〜\nクリスマス配信✨🎅ﾜｼｼﾞｬﾖ\n\n🔗 https://www.youtube.com/live/jRhFA-kcFzg?si=mBgVJm9G2UuN1zM1\n\nおかしのおうちを作るぜよ❣️\nサンタさんをおびき寄せよう♪\n🎂🍨🍰🧁🐶🍭🍬🍫🍪🍯\n#みるみやこ",
-          "text_ko": "🎄방송 예정🎄\n12/25（金）21:30〜\n크리스마스 방송✨🎅와시쟈요\n\n🔗 https://www.youtube.com/live/jRhFA-kcFzg?si=mBgVJm9G2UuN1zM1\n\n과자를 집처럼 만들 거야❣️\n산타 씨를 유인해 보자♪\n🎂🍨🍰🧁🐶🍭🍬🍫🍪🍯\n#みるみやこ"
-        },
-        "received_at": "2026-12-25T15:00:12Z",
-        "reply_to_id": null,
-        "text": "みやこのおかしのおうち❣️\nでけたよ✨🎄✨\n\nめり〜くりすます✨🎅",
-        "text_ko": "미야코의 과자 집❣️  \n완성했어✨🎄✨  \n\n메리~크리스마스✨🎅",
-        "url": "https://x.com/i/status/2136477091684368555"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-27T15:04:02Z",
         "handle": "miyako_yumemita",
         "id": "2136478080546070592",
@@ -506,26 +484,6 @@
       }
     ],
     "ritsu": [
-      {
-        "channel_key": "ritsu",
-        "expires_at": "2026-12-27T14:31:48Z",
-        "handle": "ritsu_yumemita",
-        "id": "2136469966216196345",
-        "media": [],
-        "posted_at": "2026-12-25T14:31:48Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HaW60anaQAAHpRE.jpg"
-          ],
-          "text": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜23:30~\n\nクリスマス会場はこちら🎄\nチキン予約したけど1人前じゃなさそう。一人で全て食べる会です。量がやばそうです。\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/wMyDhcYyIyY?si=dgh-CQRS9JUQK_qK\n\n🩵 ･･････････････････････ 🩵",
-          "text_ko": "【방송 예정】 \n🩵 ･･････････････････････ 🩵 \n\n오늘 밤 23:30~\n\n크리스마스 장소는 여기🎄\n치킨 예약했는데 1인분이 아닐 것 같아. 혼자서 전부 먹는 모임이에요. 양이 엄청 많을 것 같아요.\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/wMyDhcYyIyY?si=dgh-CQRS9JUQK_qK\n\n🩵 ･･････････････････････ 🩵"
-        },
-        "received_at": "2026-12-25T14:31:53Z",
-        "reply_to_id": null,
-        "text": "はじめるる",
-        "text_ko": "시작한다",
-        "url": "https://x.com/i/status/2136469966216196345"
-      },
       {
         "channel_key": "ritsu",
         "expires_at": "2026-12-28T07:11:59Z",
