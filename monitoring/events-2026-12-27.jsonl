@@ -270,3 +270,4 @@
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-27T13:43:48Z", "who": "峰月律-Minetsuki Ritsu- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T13:43:51Z", "tweet_id": "2137179350130892825", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물에 기존 방송을 취소하거나 일정 변경한다는 내용이 없고, 오히려 오늘 22:30에 시작한다는 안내만 포함되어 있기 때문이다", "flow": "tweet", "result": "ok", "ts": "2026-12-27T13:43:51Z", "via": "ingest", "who": "ritsu"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T13:44:17Z", "who": "峰月律"}
