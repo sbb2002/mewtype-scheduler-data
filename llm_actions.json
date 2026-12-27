@@ -9436,6 +9436,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_3f7d16469b",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "2026年ふりかえり配信\nありゃとうございました🌸🎍\n\n🔗ｱｰｶｲﾌﾞ\nhttps://www.youtube.com/watch?v=oN6bxRTLtoc\n\nもっともっと演奏＆パフォーマンスを良くするために❣\nすこやかに体力をつけるために❣\n\n来年はダンスレッスン(超基礎)に通い\n栄養学の勉強と料理をがんばるぜよ✨🐶\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2137327365961486806"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 2026년 회고와 다음 해 계획을 소개하는 내용이며, 방송 취소나 일정 변경을 알리는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-27T23:18:52Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
