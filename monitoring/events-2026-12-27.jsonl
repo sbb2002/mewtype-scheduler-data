@@ -235,3 +235,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T12:18:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-27T12:22:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T12:31:49Z", "tweet_id": "2137162281461170638", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 오늘 열리는 이벤트 참석 후기이며 개인 방송 일정 변경이나 취소와 관련된 내용이 없어서", "flow": "tweet", "result": "ok", "ts": "2026-12-27T12:31:49Z", "via": "ingest", "who": "arale"}
