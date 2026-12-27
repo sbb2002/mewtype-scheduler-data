@@ -227,3 +227,4 @@
 {"candidates": 62, "detail": "candidates=62 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 102, "result": "ok", "ts": "2026-12-27T12:02:00Z", "who": ""}
 {"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-27T12:02:17Z", "who": "nzaqwvsAFaQ"}
 {"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_0bbcf396", "result": "ok", "title": "【 #ベストバイ2026 】千石ユノさんのベスバイを発表します！【 #千石ユノ / #バンドリ 】", "to_state": "watching", "ts": "2026-12-27T12:02:17Z", "video_id": "nzaqwvsAFaQ", "who": "yuno"}
+{"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-27T12:03:13Z", "who": "【 #ベストバイ2026 】千石ユノさんのベスバイを発表します！【 #千石ユノ / #バンドリ 】"}
