@@ -9535,6 +9535,60 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8b14bf3483",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n12/28（月）7:00☀️朝活\n2026年ふりかえり特番♪\n\nいつもの朝活は30分ですが\n今回は1時間ぐらいぽしゃべり🐶💭\n来年の目標とがんばることを宣言するぞ❣️\n#みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2137207176179692030"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "‘配信よてい’와 구체적인 날짜·시각이 함께 제시되어 작성자의 앞으로 할 방송을 알리는 예고이므로 true입니다. (근거: 「配信よてい 12/28（月）7:00 朝活」)",
+      "summary": "본인 예고로 등록 — 07:00 JST · 💜配信よてい💜\n12/28（月）7:00☀️朝活\n2026年ふりかえり特番♪\n\n",
+      "ts": "2026-12-27T15:24:51Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "miyako",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-28T01:00:00Z",
+            "first_seen": "2026-12-27T03:05:30Z",
+            "host": null,
+            "id": "pv_60f25aaf",
+            "info_at": "2026-12-27T03:05:30Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "morning",
+            "last_updated": "2026-12-27T03:05:30Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-27T22:00:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2137020658878124224",
+            "state": "announced",
+            "state_since": "2026-12-27T03:05:30Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
