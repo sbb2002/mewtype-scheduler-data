@@ -59,3 +59,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-27T02:04:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +97분 · 2136982322033619086", "flow": "tweet", "result": "ok", "ts": "2026-12-27T02:05:24Z", "tweet_id": "2136982322033619086", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-27T02:05:27Z", "who": "藤都子"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-27T02:05:24Z", "tweet_id": "2136987644370555238", "via": "ingest", "who": "miyako"}
