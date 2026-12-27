@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:50:00Z",
+  "generated_at": "2026-12-27T19:00:00Z",
   "items": [
     {
       "actual_end": "2026-12-20T13:37:42Z",
@@ -811,6 +811,44 @@
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "pCzUlQ6zREY",
       "yt_tunein": true
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": null,
+      "archived_at": "2026-12-27T19:00:00Z",
+      "assumed_live": false,
+      "cancelled": {
+        "at": "2026-12-27T12:31:49Z",
+        "by": "tweet",
+        "tweet_id": "2137163224093254097",
+        "tweet_url": "https://x.com/i/status/2137163224093254097"
+      },
+      "channel_key": "arale",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-27T17:30:00Z",
+      "first_seen": "2026-12-27T03:05:30Z",
+      "host": null,
+      "id": "pv_6581876b",
+      "info_at": "2026-12-27T03:05:30Z",
+      "info_source": "x-relay",
+      "is_premiere": false,
+      "kind": "song",
+      "last_updated": "2026-12-27T12:31:49Z",
+      "membership": false,
+      "needs_tl": false,
+      "platform": null,
+      "scheduled_start": "2026-12-27T14:30:00Z",
+      "source": "x-relay",
+      "src_url": "https://x.com/i/status/2137020658878124224",
+      "state": "announced",
+      "state_since": "2026-12-27T03:05:30Z",
+      "thumbnail": null,
+      "time_tbd": false,
+      "title": null,
+      "title_ko": null,
+      "url": null,
+      "video_id": null
     }
   ]
 }
