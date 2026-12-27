@@ -9432,6 +9432,33 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9bda570839",
+      "input": {
+        "channel_key": "arale",
+        "quote": "／\n🛸#ゆめみた\n12/27(日)の配信スケジュール🌟\n＼\n\n✨21:00～ 千石ユノ\nhttps://www.youtube.com/@yuno_yumemita\n\n✨22:30～ 峰月律\nhttps://www.youtube.com/@ritsu_yumemita\n\n🎤23:30～ 仲町あられ\nhttps://www.youtube.com/@arale_yumemita\n\n☀明日朝7:00～ 藤都子\nhttps://www.youtube.com/@miyako_yumemita\n\n#バンドリ",
+        "raw": "本日の23:30~の配信はありません🙏💦\nぼくの記入ミスです…！ｺﾞﾒﾝ！！\n\n次回の配信は12/30(水)22:00~！\nよろしくね⸜🌷︎⸝‍\n\n(29には全体配信もあるね！)",
+        "tag": "p#https://x.com/#1tweet-2137163224093254097"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "다음 방송 날짜와 시간을 명시하여 앞으로 진행될 방송을 알리는 예고이기 때문입니다. (근거: 「次回の配信は12/30(水)22:00~！」)",
+      "summary": "본인 예고로 등록 — 23:30 JST · 本日の23:30~の配信はありません🙏💦\nぼくの記入ミスです…！ｺﾞﾒﾝ！！\n\n",
+      "ts": "2026-12-27T12:31:49Z",
+      "undo": {
+        "items": [
+          {
+            "id": "pv_a6a02a03"
+          }
+        ],
+        "type": "remove_items"
+      },
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
