@@ -425,20 +425,6 @@
     "nonoka": [
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-27T21:57:16Z",
-        "handle": "nonoka_yumemita",
-        "id": "2136582070583591026",
-        "media": [],
-        "posted_at": "2026-12-25T21:57:16Z",
-        "quote": null,
-        "received_at": "2026-12-25T22:15:06Z",
-        "reply_to_id": null,
-        "text": "おはよう\n\nののちゃんはじょうずにねれませんでした\n\nおきたらはいしんします\n11:00むりです\n\n14:00にぢます",
-        "text_ko": "좋은 아침\n노노짱은 잘 못 잤어요\n일어나면 방송합니다\n11시 안돼요\n14시에 할게요",
-        "url": "https://x.com/i/status/2136582070583591026"
-      },
-      {
-        "channel_key": "nonoka",
         "expires_at": "2026-12-28T05:53:04Z",
         "handle": "nonoka_yumemita",
         "id": "2136701810576670847",
