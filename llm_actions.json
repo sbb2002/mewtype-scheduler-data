@@ -9589,6 +9589,25 @@
       },
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_bc71786eed",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "💜配信よてい💜\n12/28（月）7:00☀️朝活\n2026年ふりかえり特番♪\n\nいつもの朝活は30分ですが\n今回は1時間ぐらいぽしゃべり🐶💭\n来年の目標とがんばることを宣言するぞ❣️\n#みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2137207176179692030"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/28 07:00에 진행될 방송을 새롭게 알리는 내용이며 취소·변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-27T15:24:51Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
