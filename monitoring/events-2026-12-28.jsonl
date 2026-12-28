@@ -235,3 +235,4 @@
 {"detail": "gap-fill(자기 답글) · 2137169609119900069 · +1301분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:33:31Z", "tweet_id": "2137169609119900069", "via": "ingest", "who": "yuno"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:29Z", "tweet_id": "2137496454545678373", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물에 '台風振替出来てよかった' 라는 표현은 일정이 변경됐음을 암시하지만, 새로운 날짜·시간이나 어떤 방송이 변경됐는지 구체적인 언급이 없어 목록의 방송과 연결할 수 없으므로 취소·변경으로 판단하지 못했습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:29Z", "via": "ingest", "who": "arale"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_3a3fb998", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-28T10:34:29Z", "video_id": null, "who": "yuno"}
