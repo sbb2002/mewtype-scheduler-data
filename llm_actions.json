@@ -10677,6 +10677,28 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b0674cc701",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Hamw9RIaoAA8VSD.jpg"
+        ],
+        "raw": "明日15:00より開催🎉\nNew Yearキャンペーン Vol.1 特別ミッション✨\n\nミッション報酬で手に入る、SRメンバー仲町 あられのイラストを紹介🛸\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2137482688944644354"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 진행되는 캠페인 및 미션 보상에 대한 안내이므로 게임 앱 안에서 하는 일이다. (근거: 「明日15:00より開催🎉」 「New Yearキャンペーン Vol.1 特別ミッション✨」 「ミッション報酬で手に入る、SRメンバー仲町 あられのイラストを紹介🛸」) / 본문과 이미지에 이벤트·가챠 이름이 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-12-28T09:36:06Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
