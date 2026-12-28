@@ -681,30 +681,6 @@
     "yuno": [
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-28T05:17:23Z",
-        "handle": "yuno_yumemita",
-        "id": "2136692829636440348",
-        "media": [
-          "https://pbs.twimg.com/media/HacOzatbEAAzSUb.jpg"
-        ],
-        "posted_at": "2026-12-26T05:17:23Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HacNn3EaIAANyR1.jpg",
-            "https://pbs.twimg.com/media/HacNn3HbwAAS_6u.jpg",
-            "https://pbs.twimg.com/media/HacNn3Ha8AAI4PG.jpg"
-          ],
-          "text": "昨日は、ゆのちこと千石ユノちゃんとクリスマおデートしてきましたわ🎄🎶\n笑顔のゆのちとクリスマスを過ごせてHappyでした！",
-          "text_ko": "어제는 유노치와 센고쿠 유노짱과 함께 크리스마스 데이트를 했어요🎄🎶\n웃는 유노치와 크리스마스를 보낼 수 있어서 행복했어요!"
-        },
-        "received_at": "2026-12-26T05:19:38Z",
-        "reply_to_id": null,
-        "text": "ちはるんとデートしたのは…俺⁉️俺❗️俺❗️俺❗️俺❗️俺‼️Ah〜↑↑↑💥真夏の🌞🌴🏄Jamboree〜〜‼️‼️レゲエ🇯🇲💃🙌🏻砂浜🌺🏖🌴🌞𝑴𝒆𝒓𝒓𝒚 𝑪𝒉𝒓𝒊𝒔𝒕𝒎𝒂𝒔…🫶🫶🫶🫶",
-        "text_ko": "치하루와 데이트한 건… 나⁉️ 나❗️ 나❗️ 나❗️ 나❗️ 나‼️ Ah~↑↑↑💥 한여름 🌞🌴🏄 잼버리~‼️‼️ 레게🇯🇲💃🙌🏻 모래사장🌺🏖🌴🌞 Merry Christmas…🫶🫶🫶🫶",
-        "url": "https://x.com/i/status/2136692829636440348"
-      },
-      {
-        "channel_key": "yuno",
         "expires_at": "2026-12-29T11:25:54Z",
         "handle": "yuno_yumemita",
         "id": "2137147954846920788",
