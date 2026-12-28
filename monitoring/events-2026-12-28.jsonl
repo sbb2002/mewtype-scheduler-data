@@ -210,3 +210,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-28T10:02:28Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:04:15Z", "tweet_id": "2137489781399683343", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물 내용이 이벤트 감사와 그림 공개에 관한 것이며, 방송 일정 취소나 변경을 언급하고 있지 않기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:04:15Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-28T10:04:33Z", "who": "藤都子"}
