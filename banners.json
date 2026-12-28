@@ -51,18 +51,28 @@
           "start_at": "2026-12-29T06:00:00Z",
           "title_ja": "ミラスタフェス 27 Winter ガチャ",
           "title_ko": "미라스타 페스 27 윈터 가챠"
+        },
+        {
+          "end_at": null,
+          "id": "gc_f5482aab",
+          "image_urls": [],
+          "start_at": "2026-12-29T06:00:00Z",
+          "title_ja": "ミラスタフェスガチャ",
+          "title_ko": "미라스타페스 가챠"
         }
       ],
       "hold": null,
       "id": "bn_242a3d91",
       "image_urls": [
         "https://pbs.twimg.com/media/HadbTlHaYAER0yD.jpg",
-        "https://pbs.twimg.com/media/HamwZJ5bwAA7O9Q.jpg"
+        "https://pbs.twimg.com/media/HamwZJ5bwAA7O9Q.jpg",
+        "https://pbs.twimg.com/media/Hamwj8fbwAAdlF-.jpg"
       ],
-      "last_updated": "2026-12-28T09:32:04Z",
+      "last_updated": "2026-12-28T09:34:28Z",
       "match_keys": [
         "2027新春チャレンジライブイベント",
-        "ミラスタフェス27winterガチャ"
+        "ミラスタフェス27winterガチャ",
+        "ミラスタフェスガチャ"
       ],
       "name_ja": "2027新春 チャレンジライブイベント",
       "name_ko": "2027 새해 챌린지 라이브 이벤트",
@@ -85,7 +95,8 @@
         "2137480172320481355",
         "2137480675683086608",
         "2137481183290392854",
-        "2137481682634551386"
+        "2137481682634551386",
+        "2137482186307854396"
       ],
       "start_at": "2026-12-29T06:00:00Z",
       "start_time_tbd": null
@@ -100,18 +111,19 @@
       "image_urls": [
         "https://pbs.twimg.com/media/Hadf7y7aMAAJagI.jpg"
       ],
-      "last_updated": "2026-12-26T11:42:22Z",
+      "last_updated": "2026-12-28T09:34:28Z",
       "match_keys": [
         "2027新春1日1回無料10連ガチャ"
       ],
       "name_ja": "2027新春 1日1回無料10連ガチャ",
       "name_ko": "2027년 새해 1일 1회 무료 10연 가챠",
       "src_ids": [
-        "2136789701399101772"
+        "2136789701399101772",
+        "2137482186307854396"
       ],
       "start_at": "2026-12-31T15:00:00Z",
       "start_time_tbd": null
     }
   ],
-  "generated_at": "2026-12-28T09:32:04Z"
+  "generated_at": "2026-12-28T09:34:28Z"
 }
