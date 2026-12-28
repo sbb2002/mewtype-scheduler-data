@@ -236,3 +236,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:29Z", "tweet_id": "2137496454545678373", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물에 '台風振替出来てよかった' 라는 표현은 일정이 변경됐음을 암시하지만, 새로운 날짜·시간이나 어떤 방송이 변경됐는지 구체적인 언급이 없어 목록의 방송과 연결할 수 없으므로 취소·변경으로 판단하지 못했습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:29Z", "via": "ingest", "who": "arale"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_3a3fb998", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-28T10:34:29Z", "video_id": null, "who": "yuno"}
+{"detail": "새 예고 재확인 12/28 23:00 · 2137417934251429965 · 트윗 판정: 변경 없음 (게시물은 릴리즈 이벤트 안내이며 방송 일정 변경이나 취소와 관련된 내용이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:29Z", "via": "ingest", "who": "yuno"}
