@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "ingest 夢限大みゅーたいぷ",
-    "at": "2026-12-28T10:34:29Z",
+    "action": "본인 예고 센고쿠 유노 (本日12/28 23:00～の配信予定をアワーノーツからメン限に変更させて頂きま)",
+    "at": "2026-12-28T10:34:30Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "776cbdcf8f33a6ae48d5c54cb0312505147bbfc4",
+    "new_sha": "b7a0da39942d537971ae63805bd6d2ec824b2b94",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -129,7 +129,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-27T23:40:00Z",
+      "generated_at": "2026-12-28T10:34:29Z",
       "items": [
         {
           "actual_start": null,
@@ -255,6 +255,37 @@
           "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
           "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
           "video_id": "ZZMwYj6PM9o"
+        },
+        {
+          "actual_start": null,
+          "api_start_seen": null,
+          "assumed_live": false,
+          "channel_key": "yuno",
+          "collab_with": null,
+          "concurrent_viewers": null,
+          "expires_at": "2026-12-28T19:00:00Z",
+          "first_seen": "2026-12-28T10:34:29Z",
+          "host": null,
+          "id": "pv_3a3fb998",
+          "info_at": "2026-12-28T10:34:29Z",
+          "info_source": "x-relay",
+          "is_premiere": false,
+          "kind": "unknown",
+          "last_updated": "2026-12-28T10:34:29Z",
+          "membership": true,
+          "needs_tl": false,
+          "platform": null,
+          "scheduled_start": "2026-12-28T14:00:00Z",
+          "source": "x-relay",
+          "src_url": "https://x.com/i/status/2137497004054085935",
+          "state": "announced",
+          "state_since": "2026-12-28T10:34:29Z",
+          "thumbnail": null,
+          "time_tbd": false,
+          "title": null,
+          "title_ko": null,
+          "url": null,
+          "video_id": null
         },
         {
           "actual_start": null,
