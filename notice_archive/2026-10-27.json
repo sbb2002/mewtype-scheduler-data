@@ -1,0 +1,40 @@
+{
+  "notices": [
+    {
+      "anchor_a": "u7f5p223ByA",
+      "anchor_b": null,
+      "archived_at": "2026-11-28T01:27:06Z",
+      "body_for_llm": "＼本日生配信📡／ ⏰ 〜 🛸夢限大みゅーたいぷ デビュー3周年記念配信！🛸 #ゆめみた3周年 で ぜひお祝いください！🎉 🔗配信URLはこちら 配信内では新情報も...👀 #バンドリ",
+      "body_ko": "＼오늘 생방송📡／\n⏰21:00〜\n🛸무겐다이 뮤타입\n　데뷔 3주년 기념 방송!🛸\n#유메미타3주년 에\n꼭 축하해주세요!🎉\n🔗방송 URL은 여기\nhttps://www.youtube.com/watch?v=u7f5p223ByA\n방송 안에서는 새로운 정보도...👀\n#뱅드림",
+      "body_raw": "＼本日生配信📡／\n\n⏰21:00〜\n🛸夢限大みゅーたいぷ\n　デビュー3周年記念配信！🛸\n\n#ゆめみた3周年 で\nぜひお祝いください！🎉\n\n🔗配信URLはこちら\nhttps://www.youtube.com/watch?v=u7f5p223ByA\n\n配信内では新情報も...👀\n\n#バンドリ",
+      "categories": [
+        "live",
+        "broadcast"
+      ],
+      "category": "live",
+      "date": "2026-11-20",
+      "deadline": false,
+      "expires_at": "2026-11-20T15:00:00Z",
+      "first_seen": "2026-10-27T13:52:43Z",
+      "id": "2115079238126833792",
+      "last_updated": "2026-11-20T03:00:04Z",
+      "live_date": "2026-11-20",
+      "live_name": "夢限大みゅーたいぷ デビュー3周年記念配信",
+      "participants": null,
+      "seen_ids": [
+        "2115079238126833792",
+        "2123348056594894983",
+        "2123612297822158902"
+      ],
+      "site": "youtube",
+      "src_handle": "@BDP_yumemita",
+      "time": "21:00",
+      "title": "デビュー3周年記念配信",
+      "title_ko": "데뷔 3주년 기념 방송",
+      "title_raw": "本日生配信📡",
+      "title_slug": "本日生配信",
+      "tweet_url": "https://x.com/i/status/2123612297822158902",
+      "url": "https://www.youtube.com/watch?v=u7f5p223ByA"
+    }
+  ]
+}
