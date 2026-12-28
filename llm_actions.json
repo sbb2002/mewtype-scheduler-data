@@ -10895,6 +10895,61 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_065cb3e19c",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "📢ミラスタフェスガチャの開催決定！🎆\n「ミラスタフェス 27 Winter ガチャ」\n\nアワーノーツ初のフェスガチャを開催！フェスではSSRメンバーの登場確率が2倍に！\n\nまた本ガチャからは初のミラスタフェス限定のSSRメンバーとSSRスナップが登場✨\n12月29日(火)15:00より開催🎉ぜひお楽しみに！\n\n※ミラスタフェスはSPシール獲得の対象外となります\n#アワーノーツ #だんらんTV",
+        "raw": "本日12/28 23:00～の配信予定をアワーノーツからメン限に変更させて頂きます！\n\n逆に、12/30のメン限がアワーノーツに変更になります！\n\nどうしてもミラスタフェスガチャ引きたくて😭😭😭\nみんなも一緒に引こう！！！\n\nよろしくお願いします！",
+        "tag": "p#https://x.com/#1tweet-2137496873435078823"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "작성자가 자신의 방송 일정 변경을 알리는 예고이므로 true (근거: 「本日12/28 23:00～の配信予定をアワーノーツからメン限に変更させて頂きます！」)",
+      "summary": "본인 예고로 등록 — 23:00 JST · 本日12/28 23:00～の配信予定をアワーノーツからメン限に変更させて頂きま",
+      "ts": "2026-12-28T10:34:30Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "yuno",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-28T19:00:00Z",
+            "first_seen": "2026-12-28T10:34:29Z",
+            "host": null,
+            "id": "pv_3a3fb998",
+            "info_at": "2026-12-28T10:34:29Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "unknown",
+            "last_updated": "2026-12-28T10:34:29Z",
+            "membership": true,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-28T14:00:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2137497004054085935",
+            "state": "announced",
+            "state_since": "2026-12-28T10:34:29Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
