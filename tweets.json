@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:33:08Z",
+  "generated_at": "2026-12-28T10:33:31Z",
   "tweets": {
     "arale": [
       {
@@ -659,7 +659,7 @@
       },
       {
         "channel_key": "yuno",
-        "expires_at": "2026-12-29T12:51:55Z",
+        "expires_at": "2026-12-29T12:51:56Z",
         "handle": "yuno_yumemita",
         "id": "2137169605881954543",
         "media": [
@@ -672,6 +672,20 @@
         "text": "千石ユノさんの #ベストバイ2026",
         "text_ko": "센고쿠 유노씨의 #베스트바이2026",
         "url": "https://x.com/i/status/2137169605881954543"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2026-12-29T12:51:56Z",
+        "handle": "yuno_yumemita",
+        "id": "2137169609119900069",
+        "media": [],
+        "posted_at": "2026-12-27T12:51:56Z",
+        "quote": null,
+        "received_at": "2026-12-28T10:33:31Z",
+        "reply_to_id": "2137169605881954543",
+        "text": "詳しくは配信でおしゃべりしました\nhttps://www.youtube.com/live/nzaqwvsAFaQ?si=wdbechR8QBWPnQJg",
+        "text_ko": "자세한 내용은 방송에서 이야기했어요\nhttps://www.youtube.com/live/nzaqwvsAFaQ?si=wdbechR8QBWPnQJg",
+        "url": "https://x.com/i/status/2137169609119900069"
       },
       {
         "channel_key": "yuno",
