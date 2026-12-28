@@ -106,3 +106,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-28T04:32:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-28T04:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T04:40:28Z", "tweet_id": "2137408299251482751", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 오늘 열리는 이벤트 안내이며, 제시된 방송 일정(pv_00a1e7f3, pv_483a9283)과 관련된 취소·변경 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-28T04:40:28Z", "via": "ingest", "who": "miyako"}
