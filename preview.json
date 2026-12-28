@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-28T14:02:53Z",
+  "generated_at": "2026-12-28T14:10:02Z",
   "items": [
     {
       "actual_start": "2026-12-28T14:02:12Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-28T14:02:53Z",
       "membership": true,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-28T14:00:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/GENHh7HqC2E/maxresdefault.jpg?v=6b326b64",
       "time_tbd": false,
       "title": "YUNO's+ 限定配信",
-      "title_ko": null,
+      "title_ko": "유노's+ 제한 방송",
       "url": "https://www.youtube.com/watch?v=GENHh7HqC2E",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "GENHh7HqC2E"
