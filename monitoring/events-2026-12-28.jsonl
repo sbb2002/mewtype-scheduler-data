@@ -319,3 +319,4 @@
 {"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-28T15:25:00Z", "who": "GENHh7HqC2E"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_9f4deae8", "result": "ok", "title": "YUNO's+ 限定配信", "to_state": "end", "ts": "2026-12-28T15:25:00Z", "video_id": "GENHh7HqC2E", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-28T15:25:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-28T15:35:02Z", "via": "ingest", "who": "gap-check"}
