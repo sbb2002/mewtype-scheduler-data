@@ -195,3 +195,4 @@
 {"detail": "banner mode: updated · 이벤트 「お正月イベント」 — 이름은 다르지만 시작이 같은 이벤트 배너 「2027新春 チャレンジライブイベント」로 봄 · 이벤트 「お正月イベント」(2026-12-29 15:00 ~ 종료?) 기존 배너 갱신 → updated · 가챠 「ミラスタフェスガチャ」(2026-12-29 15:00 ~ 종료?) 시작이 같은 이벤트 「", "flow": "notice", "result": "ok", "ts": "2026-12-28T09:34:28Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-28T09:34:42Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-28T09:36:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-28T09:36:06Z", "via": "ingest", "who": "bang_dream_on"}
