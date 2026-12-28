@@ -208,3 +208,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-28T10:02:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-28T10:02:21Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-28T10:02:28Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:04:15Z", "tweet_id": "2137489781399683343", "via": "ingest", "who": "miyako"}
