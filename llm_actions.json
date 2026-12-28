@@ -10876,6 +10876,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ff15b89b8e",
+      "input": {
+        "channel_key": "arale",
+        "raw": "#ゆめみた 5th Single\n「これはぼくたちの生存のあらすじ」\nリリースイベント🎉✨️\nanimate hall BLACK様✨️\n\nありがとうございました！✨️\n\n台風振替出来てよかった…😭\nうさぎにおけしょうしただけだよ🐰💄？\n\n本日のコーデは「RESONEXTアナザー」\nデニムでまとめようかとも悩んでた💭",
+        "tag": "p#https://x.com/#1tweet-2137496454545678373"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 '台風振替出来てよかった' 라는 표현은 일정이 변경됐음을 암시하지만, 새로운 날짜·시간이나 어떤 방송이 변경됐는지 구체적인 언급이 없어 목록의 방송과 연결할 수 없으므로 취소·변경으로 판단하지 못했습니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-28T10:34:29Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
