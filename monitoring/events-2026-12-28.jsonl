@@ -359,3 +359,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-28T19:23:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-28T19:33:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-28T19:37:02Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · GENHh7HqC2E · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:GENHh7HqC2E", "result": "ok", "title": "YUNO's+ 限定配信", "ts": "2026-12-28T19:41:04Z", "video_id": "GENHh7HqC2E", "who": "yuno"}
