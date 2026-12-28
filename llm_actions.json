@@ -9475,6 +9475,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_93c9c35918",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "＼本日開催📢／\n\n🛸夢限大みゅーたいぷ 5th Single\n「これはぼくたちの生存のあらすじ」\nリリースイベント🛸\n\n📍animate hall BLACK\n\n▼詳細はこちら\nhttps://bushiroad-music.com/topics/22079/\n\n特典お渡し会へのご参加はまだ間に合いますので、\nお見逃しなく✨\n\n#バンドリ",
+        "raw": "こんにちわん🐶\n本日はいけぶくろくろ♪\nりり〜すいべんとですぞ✨\n\n年末なので景気良く\nきょうのみやこはでかりぼん🎀\n\nお集まりのみなさまはるんるんでお越しくださいね♪",
+        "tag": "p#https://x.com/#1tweet-2137408299251482751"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 열리는 이벤트 안내이며, 제시된 방송 일정(pv_00a1e7f3, pv_483a9283)과 관련된 취소·변경 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-28T04:40:28Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
