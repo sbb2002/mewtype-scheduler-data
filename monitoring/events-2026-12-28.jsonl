@@ -99,3 +99,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-28T04:02:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-28T04:06:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T04:11:28Z", "tweet_id": "2137401000130687259", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 5thSG 리리이벤트 개최 안내이며, 방송 일정 변경이나 취소와 관련된 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-28T04:11:28Z", "via": "ingest", "who": "arale"}
