@@ -245,3 +245,4 @@
 {"detail": "mode: added · 파싱 1건", "flow": "relay", "result": "ok", "ts": "2026-12-28T10:34:29Z", "via": "ingest", "who": ""}
 {"detail": "공식 스케줄 · 예고 1건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-28T10:35:06Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "broadcast-change none · 12/28 23:00 방송이 아워노츠에서 멤버 제한으로 변경되었다는 내용 (변경 시각을 해석하지 못해 미반영)", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:30Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-28T10:35:19Z", "who": "千石ユノ"}
