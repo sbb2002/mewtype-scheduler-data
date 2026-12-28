@@ -242,3 +242,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:30Z", "tweet_id": "2137496873435078823", "via": "ingest", "who": "yuno"}
 {"detail": "새 예고 재확인 12/28 23:00 · 2137169605881954543 · 트윗 판정: 변경 없음 (게시물에 방송 취소나 일정 변경을 알리는 표현이 없고, 단순히 #베스트바이2026을 언급하고 있다)", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:29Z", "via": "ingest", "who": "yuno"}
 {"detail": "새 예고 재확인 12/28 23:00 · 2137147957904589203 · 트윗 판정: 변경 없음 (게시물 내용은 후보 직업 리스트를 나열한 것이며 방송 취소나 일정 변경을 언급하고 있지 않으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:29Z", "via": "ingest", "who": "yuno"}
+{"detail": "mode: added · 파싱 1건", "flow": "relay", "result": "ok", "ts": "2026-12-28T10:34:29Z", "via": "ingest", "who": ""}
