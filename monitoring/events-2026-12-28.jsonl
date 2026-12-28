@@ -263,3 +263,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · XDzQKVNsH50 · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:XDzQKVNsH50", "result": "ok", "title": "寄る辺のSunny, Sunny / Morfonica #バンドリ #歌ってみた #歌枠切り抜き #shorts", "ts": "2026-12-28T11:16:35Z", "video_id": "XDzQKVNsH50", "who": "arale"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-28T11:17:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-28T11:22:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-28T11:32:03Z", "via": "ingest", "who": "gap-check"}
