@@ -229,3 +229,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-28T10:21:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-28T10:31:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 알리는 내용이 없으며 단순 해시태그 언급만 있다.", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:33:08Z", "via": "ingest", "who": "yuno"}
+{"detail": "gap-fill · 2137169605881954543 · +1301분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-28T10:33:08Z", "tweet_id": "2137169605881954543", "via": "ingest", "who": "yuno"}
