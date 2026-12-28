@@ -10737,6 +10737,28 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_19998edbba",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/HaniLY0acAEM3Sl.jpg"
+        ],
+        "raw": "【Ver.1.4.0アップデートのお知らせ】\nVer.1.4.0の公開、及び強制アップデートを実施いたしました。\n\n通信環境のよい場所にて、アップデートをお願いいたします。\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2137489978422956078"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 앱 업데이트는 게임 내에서 진행되는 작업이므로 in_game으로 판단합니다. (근거: 「Ver.1.4.0の公開、及び強制アップデートを実施いたしました。」 「通信環境のよい場所にて、アップデートをお願いいたします。」) / 본문과 이미지에 인게임 이벤트나 가챠 정보가 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-12-28T10:05:02Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
