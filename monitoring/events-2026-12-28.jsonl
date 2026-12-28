@@ -233,3 +233,4 @@
 {"detail": "url-schedule skip: 이미 끝난 방송 nzaqwvsAFaQ", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:33:31Z", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 자세한 내용이 방송에서 이야기됐다고만 언급하고 있어, 방송 취소나 일정 변경을 알리는 내용이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:33:31Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill(자기 답글) · 2137169609119900069 · +1301분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:33:31Z", "tweet_id": "2137169609119900069", "via": "ingest", "who": "yuno"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-28T10:34:29Z", "tweet_id": "2137496454545678373", "via": "ingest", "who": "arale"}
