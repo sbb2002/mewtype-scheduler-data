@@ -9495,6 +9495,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_63933b5d9f",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "ぽはよ～♪\n配信はじまる❣\n\n【🌸2026振り返り】来年は○○の勉強と○○○をがんばるぞ！【夢限大みゅーたいぷ/藤都子】#shorts #縦型配信 #vtuber https://www.youtube.com/live/oN6bxRTLtoc?si=hwypNw-2CWU-oI6I",
+        "tag": "p#https://x.com/#1tweet-2137307800124661769"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새 방송 시작을 알리는 내용이며 기존에 예고된 12/30과 01/02 방송에 대한 취소나 일정 변경을 언급하지 않는다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-28T04:48:07Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
