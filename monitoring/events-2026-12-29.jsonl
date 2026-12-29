@@ -112,3 +112,4 @@
 {"detail": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경을 나타내는 표현이 없고, 단순한 잡담으로 보이기 때문에", "flow": "tweet", "result": "ok", "ts": "2026-12-29T06:04:17Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T06:04:35Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T06:06:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-29T06:16:02Z", "via": "ingest", "who": "gap-check"}
