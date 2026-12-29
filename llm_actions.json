@@ -11141,6 +11141,31 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "rule",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e3deb635fb",
+      "input": {
+        "description": "",
+        "published": "2026-12-29T10:02:06+00:00",
+        "title": "UNDEAD (Cover)",
+        "video_id": "3CjBW43M-qM"
+      },
+      "kind": "song_register",
+      "parent_id": null,
+      "reason": "곡명 「UNDEAD」이 목록에 없음 · 제목 끝 (Cover) 있음 → cover · feat. 아님 · 반려한 곡 아님",
+      "summary": "신곡 등록 · UNDEAD (커버)",
+      "ts": "2026-12-29T10:02:10Z",
+      "undo": {
+        "added_at": "2026-12-29T10:02:10Z",
+        "id": "3CjBW43M-qM",
+        "title": "UNDEAD",
+        "type": "remove_song"
+      },
+      "undone": null,
+      "who": "group"
     }
   ]
 }
