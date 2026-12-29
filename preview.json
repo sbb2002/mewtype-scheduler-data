@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-29T12:00:00Z",
+  "generated_at": "2026-12-29T12:00:07Z",
   "items": [
     {
       "actual_start": "2026-12-29T11:58:26Z",
@@ -165,7 +165,6 @@
       "kind": null,
       "last_updated": "2026-12-29T12:00:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-30T14:30:00Z",
       "source": "api",
@@ -174,7 +173,7 @@
       "thumbnail": "https://i.ytimg.com/vi/cnroK9YjqhM/maxresdefault.jpg?v=6b339f1e",
       "time_tbd": false,
       "title": "【バンドリ！アワーノーツ】ついにきた！ミラスタフェス 27 Winter ガチャでＳＳＲ律を引くぞ【峰月律/ゆめみた】#アワーノーツ",
-      "title_ko": null,
+      "title_ko": "【뱅드림! 아워노츠】드디어 왔다! 미라스타 페스 27 Winter 가챠에서 SSR 리츠 뽑는다【미네츠키 리츠/유메미타】#아워노츠",
       "url": "https://www.youtube.com/watch?v=cnroK9YjqhM",
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "cnroK9YjqhM"
