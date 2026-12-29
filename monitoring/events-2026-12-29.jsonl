@@ -113,3 +113,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T06:04:35Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T06:06:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-29T06:16:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter ガチャ」(2026-12-29 15:00 ~ 2027-01-02 14:59) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-29T06:19:45Z", "via": "ingest", "who": "bang_dream_on"}
