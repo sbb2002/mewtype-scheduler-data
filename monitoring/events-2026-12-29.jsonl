@@ -262,3 +262,4 @@
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T14:03:47Z", "who": "仲町あられ"}
 {"detail": "retweet skip: 폰 원문이 @KOE_Official_ 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-29T14:06:55Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T14:06:58Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T14:08:03Z", "via": "ingest", "who": "gap-check"}
