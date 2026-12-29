@@ -70,3 +70,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_2089c464", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-29T03:03:58Z", "video_id": null, "who": "nonoka"}
 {"detail": "새 예고 재확인 12/29 16:00 · 2137716444314112077 · 트윗 판정: 변경 없음 (게시물 내용이 이벤트 감사와 앨범 안내이며 방송 일정 취소나 변경에 대한 언급이 없으므로)", "flow": "tweet", "result": "ok", "ts": "2026-12-29T03:03:58Z", "via": "ingest", "who": "nonoka"}
 {"detail": "mode: added · 파싱 2건", "flow": "relay", "result": "ok", "ts": "2026-12-29T03:03:58Z", "via": "ingest", "who": ""}
+{"detail": "공식 스케줄 · 예고 2건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T03:04:13Z", "who": "夢限大みゅーたいぷ"}
