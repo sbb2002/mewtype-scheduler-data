@@ -217,3 +217,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-29T12:10:34Z", "tweet_id": "2137880902227394599", "via": "ingest", "who": "nonoka"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-29T12:10:34Z", "tweet_id": "2137880940504605169", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T12:10:50Z", "who": "宮永ののか🐰🩹"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-29T12:10:35Z", "tweet_id": "2137881296680661259", "via": "ingest", "who": "arale"}
