@@ -10751,6 +10751,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ec7ae49323",
+      "input": {
+        "channel_key": "arale",
+        "raw": "おはようございます☀️ﾊｻﾞｽｯ\n\n昨日のリリイベでは、幼少期の発掘の公開がありまして。\n\n5歳の「うさぎのおけしょう」という絵は\n大変、猟奇的でどよめきが起こりましたね\n\nぼくも見た時びっくりしたよ",
+        "tag": "p#https://x.com/#1tweet-2137762385301852571"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 어제 이벤트에 대한 감상과 인사일 뿐이며, 방송 일정 취소나 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-29T04:07:29Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
