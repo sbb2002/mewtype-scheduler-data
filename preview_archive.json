@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:55:00Z",
+  "generated_at": "2026-12-29T14:30:00Z",
   "items": [
     {
       "actual_end": "2026-12-22T13:06:27Z",
@@ -813,6 +813,45 @@
       "url": "https://www.youtube.com/watch?v=GENHh7HqC2E",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "GENHh7HqC2E"
+    },
+    {
+      "actual_end": "2026-12-29T13:59:25Z",
+      "actual_start": "2026-12-29T11:58:26Z",
+      "api_start_seen": "2026-12-29T12:00:00Z",
+      "archived_at": "2026-12-29T14:30:00Z",
+      "assumed_live": false,
+      "channel_key": "arale",
+      "collab_with": [
+        "yuno",
+        "nonoka",
+        "ritsu",
+        "miyako"
+      ],
+      "concurrent_viewers": 852,
+      "expires_at": "2026-12-26T13:00:11Z",
+      "first_seen": "2026-12-26T10:00:11Z",
+      "host": "group",
+      "id": "pv_debf6810",
+      "info_at": "2026-12-26T10:00:11Z",
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": "collab",
+      "last_updated": "2026-12-29T14:30:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-29T12:00:00Z",
+      "source": "x-relay",
+      "src_url": "https://x.com/i/status/2136763967221403665",
+      "state": "out",
+      "state_since": "2026-12-29T14:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/bbKMsPkfb3M/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【めっちゃカメレオン】バンドリ！夢限大みゅーたいぷのメンバーでかくれんぼ！🛸【ゆめみた】",
+      "title_ko": "완전 카멜레온뱅드림！무겐다이 뮤타입의 멤버들과 숨바꼭질!🛸【유메미타】",
+      "url": "https://www.youtube.com/watch?v=bbKMsPkfb3M",
+      "video_channel_id": "UCxL_Vlnhfo46sN6vPHR_4hA",
+      "video_id": "bbKMsPkfb3M",
+      "yt_tunein": true
     }
   ]
 }
