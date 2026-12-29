@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:53:18Z",
+  "generated_at": "2026-12-29T13:54:37Z",
   "notices": [
     {
       "anchor_a": "nakamachiarale_live2026",
@@ -593,6 +593,37 @@
       "title_slug": "チケットなどの詳細は後日公開いたしますので",
       "tweet_url": "https://x.com/i/status/2101307201470263636",
       "url": "https://bang-dream.com/events/miyako_atelier/"
+    },
+    {
+      "anchor_a": "24614",
+      "anchor_b": null,
+      "body_for_llm": "＼📢台北でのリリースイベント情報📢／ (土) アニメイト台北、同ビル内にて ステッカーお渡し会の開催が決定🛸✨ アニメイト台湾オンラインショップ・ アニメイト通販それぞれで 購入方法・受付期間が異なります💡 アニメイト台湾オンラインショップでの受付は (火) からスタート❕ 🔗詳細はこちら #バンドリ #ゆめみた",
+      "body_ko": "📢대만 타이베이 릴리스 이벤트 안내📢\n\n4/10(토) 애니메이트 타이베이, 같은 건물 내에서\n스티커 전달회 개최 확정🛸✨\n\n애니메이트 대만 온라인샵·\n애니메이트 통신 각각에서\n구매 방법·접수 기간이 다릅니다💡\n\n애니메이트 대만 온라인샵 접수는\n1/12(화) 15:00부터 시작❕\n\n🔗상세는 여기\nhttps://bushiroad-music.com/topics/24614/ \n\n#뱅드림 #유메미타",
+      "body_raw": "＼📢台北でのリリースイベント情報📢／\n\n4/10(土) アニメイト台北、同ビル内にて\nステッカーお渡し会の開催が決定🛸✨\n\nアニメイト台湾オンラインショップ・\nアニメイト通販それぞれで\n購入方法・受付期間が異なります💡\n\nアニメイト台湾オンラインショップでの受付は\n1/12(火) 15:00からスタート❕\n\n🔗詳細はこちら\nhttps://bushiroad-music.com/topics/24614/ \n\n#バンドリ #ゆめみた",
+      "categories": [
+        "event",
+        "goods"
+      ],
+      "category": "release",
+      "date": "2027-04-10",
+      "deadline": false,
+      "expires_at": "2027-04-10T15:00:00Z",
+      "first_seen": "2026-12-29T13:54:37Z",
+      "id": "2137910150363271537",
+      "last_updated": "2026-12-29T13:54:37Z",
+      "participants": null,
+      "seen_ids": [
+        "2137910150363271537"
+      ],
+      "site": "store",
+      "src_handle": "@BDP_yumemita",
+      "time": "15:00",
+      "title": "台北リリースイベント開催決定！ステッカーお渡し会",
+      "title_ko": "타이베이 릴리스 이벤트 개최 확정! 스티커 전달회",
+      "title_raw": "台北でのリリースイベント情報",
+      "title_slug": "台北でのリリースイベント情報",
+      "tweet_url": "https://x.com/i/status/2137910150363271537",
+      "url": "https://bushiroad-music.com/topics/24614/"
     }
   ]
 }
