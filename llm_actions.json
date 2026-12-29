@@ -10729,6 +10729,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_44a565173d",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Han1erLasAAWrn5.jpg"
+        ],
+        "raw": "明日20:00より開催🎉\nバンドストーリー公開キャンペーン📚\n\n5バンドのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開📺️\n\nあわせてハッシュタグキャンペーンを開催！\n公開から1週間以内に専用ハッシュタグをつけて、ストーリーの感想を投稿した方の中から、各バンド抽選で10名様、計50名様に「スター×10000」プレゼント✨お楽しみに！\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2137745426103091354"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 앱 외부인 YouTube와 해시태그 캠페인을 통한 이벤트이므로 outside이다. (근거: 「5バンドのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開📺️」 「公開から1週間以内に専用ハッシュタグをつけて、ストーリーの感想を投稿した方の中か」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 added)",
+      "ts": "2026-12-29T03:03:57Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
