@@ -102,22 +102,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-29T08:11:31Z",
-        "handle": "miyako_yumemita",
-        "id": "2137099041775534416",
-        "media": [
-          "https://pbs.twimg.com/media/Hah__D7a8AAVMwA.jpg"
-        ],
-        "posted_at": "2026-12-27T08:11:31Z",
-        "quote": null,
-        "received_at": "2026-12-27T08:11:36Z",
-        "reply_to_id": null,
-        "text": "🐶週間予定🐶\n来週のミヤコさんは〜？\n\n・年末も働くぽふとんはがし名人\n・ひとり歌合戦2026\n・あけぽめ🌸\n\n💜総合 #みるみやこ #藤都子\n🎨FA #かくみやこ\n✂切り抜きなど #オキニみやこ",
-        "text_ko": "🐶주간 일정🐶\n다음 주 미야코 씨는~？\n\n・연말에도 일하는 포푸톤 벗기 명인\n・1인 노래 대결2026\n・아케포메🌸\n\n💜종합 #みるみやこ #藤都子\n🎨FA #かくみやこ\n✂클립 등 #オキニみやこ",
-        "url": "https://x.com/i/status/2137099041775534416"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-29T15:21:12Z",
         "handle": "miyako_yumemita",
         "id": "2137207176179692030",
@@ -442,36 +426,6 @@
       }
     ],
     "yuno": [
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-29T11:25:54Z",
-        "handle": "yuno_yumemita",
-        "id": "2137147954846920788",
-        "media": [
-          "https://pbs.twimg.com/media/HaisvODaYAAMuIC.jpg"
-        ],
-        "posted_at": "2026-12-27T11:25:53Z",
-        "quote": null,
-        "received_at": "2026-12-27T11:33:10Z",
-        "reply_to_id": null,
-        "text": "〈配信のおしらせ〉\n12/27 21:00〜 #ベストバイ2026\n\n2026年を駆け抜けた強顔面ネタツイッタラー 千石ユノさんのベスバイをご紹介！",
-        "text_ko": "〈방송 안내〉\n12/27 21:00〜 #베스트바이2026\n\n2026년을 달려온 강얼굴 네타 트위터러 센고쿠 유노 씨의 베스바이를 소개!",
-        "url": "https://x.com/i/status/2137147954846920788"
-      },
-      {
-        "channel_key": "yuno",
-        "expires_at": "2026-12-29T11:25:54Z",
-        "handle": "yuno_yumemita",
-        "id": "2137147957904589203",
-        "media": [],
-        "posted_at": "2026-12-27T11:25:54Z",
-        "quote": null,
-        "received_at": "2026-12-27T11:33:36Z",
-        "reply_to_id": "2137147954846920788",
-        "text": "他候補\n・バンドマン\n・Vtuber\n・女性声優\n・廃課金オタク\n・ガチャ爆死芸人",
-        "text_ko": "다른 후보\n・밴드맨\n・Vtuber\n・여성 성우\n・폐과금 오타쿠\n・가챠 폭사 개그맨",
-        "url": "https://x.com/i/status/2137147957904589203"
-      },
       {
         "channel_key": "yuno",
         "expires_at": "2026-12-29T12:51:56Z",
