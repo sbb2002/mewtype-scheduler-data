@@ -120,3 +120,4 @@
 {"detail": "banner mode: invalid · 이벤트 「初茜さす、めいめいの祈りと白息」 — 이름은 다르지만 시작이 같은 이벤트 배너 「2027新春 チャレンジライブイベント」로 봄 · 이벤트 「初茜さす、めいめいの祈りと白息」(2026-12-29 15:00 ~ 2026-01-07 14:59) 기존 배너 갱신 → invalid (종료가 시작보다 앞섬)", "flow": "notice", "result": "ok", "ts": "2026-12-29T06:19:46Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T06:20:13Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: updated · 가챠 「ミラスタフェスガチャ」(시작? ~ 종료?) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2026-12-29T06:19:46Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "ocr pending banner · Groq 비전 호출 실패 · ocr_ef30765e", "flow": "notice", "result": "warn", "ts": "2026-12-29T06:19:46Z", "via": "ingest", "who": "bang_dream_on"}
