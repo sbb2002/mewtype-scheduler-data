@@ -85,3 +85,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-29T04:01:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T04:07:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-29T04:07:29Z", "tweet_id": "2137762385301852571", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물은 어제 이벤트에 대한 감상과 인사일 뿐이며, 방송 일정 취소나 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2026-12-29T04:07:29Z", "via": "ingest", "who": "arale"}
