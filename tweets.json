@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:42:23Z",
+  "generated_at": "2026-12-29T06:04:17Z",
   "tweets": {
     "arale": [
       {
@@ -229,6 +229,22 @@
         "text": "ふれんちとすと しみしみ\n#ぬいみやこ",
         "text_ko": "프렌치토스트 시미시미\n#ぬいみやこ",
         "url": "https://x.com/i/status/2137503831449796882"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2026-12-31T06:00:00Z",
+        "handle": "miyako_yumemita",
+        "id": "2137790721444774036",
+        "media": [
+          "https://pbs.twimg.com/media/HarbFmrbQAAyZkq.jpg"
+        ],
+        "posted_at": "2026-12-29T06:00:00Z",
+        "quote": null,
+        "received_at": "2026-12-29T06:04:17Z",
+        "reply_to_id": null,
+        "text": "さしいれど〜なち\nのこり もらちゃたよ\nはぴはぴ てぃ〜たいむ\n#ぬいみやこ",
+        "text_ko": "사시이레도~나치\n남은거 받았어\n해피해피 티~타임\n#ぬいみやこ",
+        "url": "https://x.com/i/status/2137790721444774036"
       }
     ],
     "nonoka": [
