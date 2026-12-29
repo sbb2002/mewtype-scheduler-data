@@ -10826,6 +10826,25 @@
       },
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_2859648ecc",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "さしいれど～なち\nのこり もらちゃたよ\nはぴはぴ てぃ〜たいむ\n#ぬいみやこ",
+        "tag": "p#https://x.com/#1tweet-2137790721444774036"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경을 나타내는 표현이 없고, 단순한 잡담으로 보이기 때문에",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-29T06:04:17Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
