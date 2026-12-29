@@ -196,3 +196,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-29T11:18:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T11:21:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-29T11:31:03Z", "who": "【めっちゃカメレオン】バンドリ！夢限大みゅーたいぷのメンバーでかくれんぼ！🛸【ゆめみた】"}
+{"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_debf6810", "result": "ok", "title": "【めっちゃカメレオン】バンドリ！夢限大みゅーたいぷのメンバーでかくれんぼ！🛸【ゆめみた】", "to_state": "watching", "ts": "2026-12-29T11:31:02Z", "video_id": "bbKMsPkfb3M", "who": "arale"}
