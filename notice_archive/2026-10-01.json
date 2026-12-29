@@ -83,6 +83,37 @@
       "title_slug": "rtbushicreative土秋葉原で開催入場",
       "tweet_url": "https://x.com/i/status/2105572647342084478",
       "url": null
+    },
+    {
+      "anchor_a": "event",
+      "anchor_b": "アニメ・スタいしかわ2026",
+      "archived_at": "2026-11-29T01:00:06Z",
+      "body_for_llm": "＼🛸お知らせ📢／ (土)・29(日)開催 「アニメ・スタいしかわ 2026」 夢限大みゅーたいぷの出演が決定🎉 (日) より、 スペシャルトークショーを実施✨ 🔗お申込みはこちら #アニメスタいしかわ #バンドリ",
+      "body_ko": "＼🛸공지📢／\n\n11/28(토)·29(일) 개최\n「애니메·스타 이시카와 2026」\n\n무겐다이 뮤타입의 출연이 확정🎉\n\n11/29(일) 16:30부터,\n스페셜 토크쇼를 진행✨\n\n🔗신청은 여기서\nhttps://animest-ishikawa.com/event/\n\n#アニメスタいしかわ #뱅드림",
+      "body_raw": "＼🛸お知らせ📢／\n\n11/28(土)・29(日)開催\n「アニメ・スタいしかわ 2026」\n\n夢限大みゅーたいぷの出演が決定🎉\n\n11/29(日) 16:30より、\nスペシャルトークショーを実施✨\n\n🔗お申込みはこちら\nhttps://animest-ishikawa.com/event/\n\n#アニメスタいしかわ #バンドリ",
+      "categories": [
+        "event"
+      ],
+      "category": "etc",
+      "date": "2026-11-28",
+      "deadline": false,
+      "expires_at": "2026-11-28T15:00:00Z",
+      "first_seen": "2026-10-01T08:02:28Z",
+      "id": "2105568407240544703",
+      "last_updated": "2026-10-23T07:26:56Z",
+      "participants": null,
+      "seen_ids": [
+        "2105568407240544703"
+      ],
+      "site": "web",
+      "src_handle": "@BDP_yumemita",
+      "time": "16:30",
+      "title": "アニメ・スタいしかわ 2026 夢限大みゅーたいぷ出演決定！スペシャルトークショー開催",
+      "title_ko": "애니메 스타이시카와 2026 무겐다이 뮤타입 출연 확정! 스페셜 토크쇼 개최",
+      "title_raw": "「アニメ・スタいしかわ 2026」",
+      "title_slug": "アニメ・スタいしかわ2026",
+      "tweet_url": "https://x.com/i/status/2105568407240544703",
+      "url": "https://animest-ishikawa.com/event/"
     }
   ]
 }
