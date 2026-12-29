@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:07:29Z",
+  "generated_at": "2026-12-29T05:42:23Z",
   "tweets": {
     "arale": [
       {
@@ -318,6 +318,27 @@
         "text": "改めまして、昨日はリリースイベントありがとうございました✨\n\nちっちゃいころのみんなの、創作物？？\nどうだったかな？\n\nののちゃんは、台風の気持ちを考えていた子どもだったようです☆",
         "text_ko": "다시 한 번, 어제는 릴리스 이벤트 감사합니다✨  \n어릴 적 모두의 창작물??  \n어땠을까?  \n노노카는, 태풍의 기분을 생각하고 있던 아이였던 것 같습니다☆",
         "url": "https://x.com/i/status/2137716444314112077"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2026-12-31T05:30:22Z",
+        "handle": "nonoka_yumemita",
+        "id": "2137783263297245286",
+        "media": [],
+        "posted_at": "2026-12-29T05:30:22Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/HaojFVkbEAA4B5R.jpg",
+            "https://pbs.twimg.com/media/HaojHzubAAIqorg.jpg"
+          ],
+          "text": "／\n🛸#ゆめみた\n12/29(火)の配信スケジュール🌟\n＼\n\n✨16:00～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n🛸21:00～ 全員\nhttps://youtube.com/live/bbKMsPkfb3M\n\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
+          "text_ko": "🛸#ゆめみた\n12/29(화) 방송 일정🌟\n✨16:00～ 미야나가 노노카\nhttps://www.youtube.com/@nonoka_yumemita\n\n🛸21:00～ 전원\nhttps://youtube.com/live/bbKMsPkfb3M\n\n※시간은 사전 예고 없이 변경될 수 있습니다.\n#뱅드림"
+        },
+        "received_at": "2026-12-29T05:42:23Z",
+        "reply_to_id": null,
+        "text": "今日の16:00からの配信はお仕事の関係でおやすみにさせていただきます\n\n楽しみにしてくださっていたみなさま、申し訳ありません\n\n21:00からの全体配信で、おあいしましょう！！",
+        "text_ko": "오늘 16:00부터의 방송은 업무 관계로 휴식합니다  \n기대해 주셨던 여러분, 죄송합니다  \n21:00부터의 전체 방송에서, 만나죠!!",
+        "url": "https://x.com/i/status/2137783263297245286"
       }
     ],
     "ritsu": [
