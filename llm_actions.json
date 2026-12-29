@@ -11285,6 +11285,26 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_97dbbfcb5e",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "◤　　Official Music Video　 　◥\n　  　  夢限大みゅーたいぷ\n◣　　　　KEEP ON　 　　 　◢\n\n✔️https://youtu.be/pVCdkTPQU1c\n\n作詞：q*Left\n作曲・編曲：Aiobahn +81\n\n#バンドリ #ゆめみた",
+        "raw": "＃アワーノーツ\n「きみはまるくん」イベント楽曲でございました\n「KEEP ON」のMVが公開されました✨🎉\n\n🐶🍩\n\nたくさん聴いて、観てくださいね♪",
+        "tag": "p#https://x.com/#1tweet-2137914337146892521"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 MV 공개와 청취 요청을 알리는 내용이며 방송 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-29T14:18:36Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
