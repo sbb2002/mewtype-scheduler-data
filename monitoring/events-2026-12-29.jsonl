@@ -264,3 +264,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T14:06:58Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T14:08:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-29T14:09:23Z", "tweet_id": "2137913803870457905", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 아시아 투어 발표와 감사 인사 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-29T14:09:23Z", "via": "ingest", "who": "miyako"}
