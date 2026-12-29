@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:08:04Z",
+  "generated_at": "2026-12-29T13:53:18Z",
   "notices": [
     {
       "anchor_a": "nakamachiarale_live2026",
@@ -342,6 +342,36 @@
       "title_slug": "ブシロード新春大発表会2027",
       "tweet_url": "https://x.com/i/status/2137398140714066164",
       "url": "https://bushiroad-music.com/topics/24014/"
+    },
+    {
+      "anchor_a": "WVXO-NqxGAY",
+      "anchor_b": "bangdream!mygo!!!!!//avemujica",
+      "body_for_llm": "＼同時視聴配信決定🎉／ TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」 #ゆめみた メンバーでの 同時視聴配信が決定！ 初回は (水) 〜 📺 ぜひご覧ください✨ #バンドリ #MyGOMujica",
+      "body_ko": "＼동시 시청 방송 결정🎉／\n\nTV 애니「BanG Dream! MyGO!!!!! // Ave Mujica」\n\n#유메미타 멤버와의\n동시 시청 방송이 결정!\n\n첫 방송은 1/13(수) 22:30~\n\n📺https://youtube.com/live/WVXO-NqxGAY\n\n꼭 시청해주세요✨\n\n#뱅드림 #MyGOMujica",
+      "body_raw": "＼同時視聴配信決定🎉／\n\nTVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」\n\n#ゆめみた メンバーでの\n同時視聴配信が決定！\n\n初回は1/13(水) 22:30〜\n\n📺https://youtube.com/live/WVXO-NqxGAY\n\nぜひご覧ください✨\n\n#バンドリ #MyGOMujica",
+      "categories": [
+        "etc"
+      ],
+      "category": "live",
+      "date": "2027-01-13",
+      "deadline": false,
+      "expires_at": "2027-01-13T15:00:00Z",
+      "first_seen": "2026-12-29T13:53:18Z",
+      "id": "2137909462962975211",
+      "last_updated": "2026-12-29T13:53:18Z",
+      "participants": null,
+      "seen_ids": [
+        "2137909462962975211"
+      ],
+      "site": "youtube",
+      "src_handle": "@BDP_yumemita",
+      "time": "22:30",
+      "title": "同時視聴配信決定！BanG Dream! MyGO!!!!! // Ave Mujica",
+      "title_ko": "동시 시청 스트리밍 결정! BanG Dream! MyGO!!!!! // Ave Mujica",
+      "title_raw": "同時視聴配信決定",
+      "title_slug": "同時視聴配信決定",
+      "tweet_url": "https://x.com/i/status/2137909462962975211",
+      "url": "https://youtube.com/live/WVXO-NqxGAY"
     },
     {
       "anchor_a": "kimchikura",
