@@ -168,3 +168,4 @@
 {"action": "reading", "detail": "독음 작성 · UNDEAD → アンデッド", "flow": "song", "result": "ok", "title": "UNDEAD", "ts": "2026-12-29T10:02:10Z", "video_id": "3CjBW43M-qM", "who": "group"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · 3CjBW43M-qM · 등록할 곡 없음(이미 있음 · 제외 대상)", "flow": "websub", "merge_key": "websub-notify:3CjBW43M-qM", "result": "ok", "title": "UNDEAD (Cover)", "ts": "2026-12-29T10:02:10Z", "video_id": "3CjBW43M-qM", "who": "song-topic"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T10:07:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: recap", "flow": "notice", "notice_id": "2137851119061639315", "result": "ok", "ts": "2026-12-29T10:11:24Z", "via": "ingest", "who": ""}
