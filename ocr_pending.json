@@ -3,25 +3,7 @@
     "at": "2026-12-29T06:19:46Z",
     "state": "Groq 비전 호출 실패"
   },
-  "items": [
-    {
-      "acct": "bang_dream_on",
-      "created_at": "2026-12-29T06:19:46Z",
-      "current": "행사 배너 갱신 — 가챠 「ミラスタフェスガチャ」(시작? ~ 종료?) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated",
-      "id": "ocr_ef30765e",
-      "kind": "banner",
-      "last_seen": "2026-12-29T06:19:46Z",
-      "media": [
-        "https://pbs.twimg.com/media/HarxuU_bgAEMBNq.jpg",
-        "https://pbs.twimg.com/media/HarxvQ_bcAE6t62.jpg"
-      ],
-      "raw": "📢本日より開催中！\n年末年始のイベント・キャンペーンまとめ🎉\n\n・特別形式のイベントを開催！本イベントのみイベントptランキングが登場💫さらにイベント参加者全員で達成を目指すミッションも登場✨\n\n・初のミラスタフェスガチャ開催🎆SSRメンバーの登場確率が2倍！また、フェスガチャの開催を記念し「スター×2000」をプレゼント🎶\n\n・年末年始を記念し、様々なキャンペーンを実施🎊\n\n#バンドリ #アワーノーツ",
-      "reason": "Groq 비전 호출 실패",
-      "status": "pending",
-      "tag": "p#https://x.com/#1tweet-2137795534748565538",
-      "tweet_url": "https://x.com/i/status/2137795534748565538"
-    }
-  ],
+  "items": [],
   "last_dm_at": "2026-12-29T06:19:46Z",
   "usage": {
     "2026-11": 1
