@@ -11265,6 +11265,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_c6293c864e",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "＼速報📢／\n\n夢限大みゅーたいぷ ASIA TOUR 2027\n開催決定🎉\n\n#ゆめみた がついに世界に🌎\n台北・ソウル・香港にて単独公演を開催✨\n\n日本国内公演も後日発表予定ですので、\nお楽しみに👀\n\n#バンドリ",
+        "raw": "#ゆめみた交信中 \n全体配信ありがとうございました！\nめっちゃカメレオン、楽しかった〜！\n\n重大発表は、アジアツアー！\n世界！いくぞいくぞー！楽しみがまた増えた(っ'ヮ'c)✨️✨️",
+        "tag": "p#https://x.com/#1tweet-2137915747355832781"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 아시아 투어 발표와 감사 인사 내용이며, 방송 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-29T14:18:36Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
