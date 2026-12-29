@@ -74,3 +74,4 @@
 {"detail": "mode: added", "flow": "notice", "notice_id": "2137745426103091354", "result": "ok", "ts": "2026-12-29T03:03:57Z", "via": "ingest", "who": ""}
 {"detail": "banner mode: notice · 소식 added", "flow": "notice", "result": "ok", "ts": "2026-12-29T03:03:57Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T03:04:24Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T03:08:02Z", "via": "ingest", "who": "gap-check"}
