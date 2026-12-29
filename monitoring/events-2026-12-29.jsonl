@@ -189,3 +189,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T11:08:10Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "mode: updated", "flow": "notice", "notice_id": "2137866240186372412", "result": "ok", "ts": "2026-12-29T11:08:04Z", "via": "ingest", "who": ""}
 {"detail": "mode: recap", "flow": "notice", "notice_id": "2137866227078816149", "result": "ok", "ts": "2026-12-29T11:08:04Z", "via": "ingest", "who": ""}
+{"detail": "mode: none", "flow": "relay", "result": "ok", "ts": "2026-12-29T11:08:04Z", "via": "ingest", "who": ""}
