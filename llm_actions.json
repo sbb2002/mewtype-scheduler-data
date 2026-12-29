@@ -11225,6 +11225,26 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_4ef52c0af6",
+      "input": {
+        "channel_key": "arale",
+        "quote": "▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️\n\n        　   　   𝗞𝗘𝗘𝗣 𝗢𝗡\n     　     𝗡𝗮𝗸𝗮𝗺𝗮𝗰𝗵𝗶 𝗔𝗿𝗮𝗹𝗲\n  \n✔️https://youtu.be/pVCdkTPQU1c\n\n          𝟮𝟬𝟮𝟲.𝟭𝟮.𝟮𝟵(𝗧𝘂𝗲.) 𝟮𝟯:𝟬𝟬　 \n▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️\n\n#バンドリ #ゆめみた",
+        "raw": "全体配信に続き、MVプレミア公開！✨️\n\nﾜｰｷｬｰいっぱいパッションしました😂\nうまくカメレオンなれたかな？ᘛ⁐̤ᕐᐷ💚\n\nそして、超重大告知はなんと……！！\nASIA TOUR…🌈✨️✨️\n\n海を越えて会いに行くぞー！！！！✊",
+        "tag": "p#https://x.com/#1tweet-2137912367086485836"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 MV 공개와 투어 발표에 관한 내용이며 방송 일정 변경이나 취소에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-29T14:03:27Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
