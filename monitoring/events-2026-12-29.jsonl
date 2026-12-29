@@ -261,3 +261,4 @@
 {"detail": "broadcast-change none · 게시물은 MV 공개와 투어 발표에 관한 내용이며 방송 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-29T14:03:27Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T14:03:47Z", "who": "仲町あられ"}
 {"detail": "retweet skip: 폰 원문이 @KOE_Official_ 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-29T14:06:55Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T14:06:58Z", "who": "藤都子"}
