@@ -187,3 +187,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T11:07:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "banner mode: notice · 소식 none", "flow": "notice", "result": "ok", "ts": "2026-12-29T11:08:04Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T11:08:10Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "mode: updated", "flow": "notice", "notice_id": "2137866240186372412", "result": "ok", "ts": "2026-12-29T11:08:04Z", "via": "ingest", "who": ""}
