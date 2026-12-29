@@ -279,3 +279,4 @@
 {"detail": "broadcast-change none · 게시물은 MV 공개와 청취 요청을 알리는 내용이며 방송 일정 변경이나 취소에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-29T14:18:36Z", "via": "ingest", "who": "miyako"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-29T14:19:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-29T14:19:07Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-29T14:23:02Z", "via": "ingest", "who": "gap-check"}
