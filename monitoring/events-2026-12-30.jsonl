@@ -267,3 +267,4 @@
 {"detail": "retweet skip: 폰 원문이 @swaezc 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-30T12:24:08Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T12:24:10Z", "who": "宮永ののか🐰🩹"}
 {"detail": "retweet skip: 폰 원문이 @celgr_ 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-30T12:24:15Z", "via": "ingest", "who": "nonoka"}
+{"detail": "retweet skip: 폰 원문이 @K4tsU_U 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-30T12:24:17Z", "via": "ingest", "who": "nonoka"}
