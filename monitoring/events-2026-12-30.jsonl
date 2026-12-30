@@ -311,3 +311,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T13:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-30T13:48:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T13:53:03Z", "via": "ingest", "who": "gap-check"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · pgSyYPQkba8 · 예고 live", "flow": "websub", "merge_key": "websub-notify:pgSyYPQkba8", "result": "ok", "title": "【歌枠】🔥第4回ひとり歌合戦2026🔥勝つのはみやこか？それともみやこ？【ゆめみた/藤都子】", "ts": "2026-12-30T13:53:47Z", "video_id": "pgSyYPQkba8", "who": "miyako"}
