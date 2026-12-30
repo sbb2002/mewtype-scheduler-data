@@ -106,3 +106,4 @@
 {"collab_with": [], "detail": "arale 방송 취소(LLM) · announced→cancelled", "flow": "preview", "from_state": "announced", "id": "pv_a6a02a03", "result": "ok", "title": null, "to_state": "cancelled", "ts": "2026-12-30T05:09:40Z", "video_id": null, "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T05:10:02Z", "who": "仲町あられ"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T05:10:05Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-30T05:15:03Z", "via": "ingest", "who": "gap-check"}
