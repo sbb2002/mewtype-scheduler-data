@@ -221,3 +221,5 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T11:36:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-30T11:46:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T11:52:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 6, "detail": "candidates=6 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-30T12:00:00Z", "who": "Yo9V4zCs0Xc"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_e9f5370a", "result": "ok", "title": "パルカNEWS【DAY6】｜パルワールド オフィシャルカードゲーム", "to_state": "end", "ts": "2026-12-30T12:00:00Z", "video_id": "Yo9V4zCs0Xc", "who": "yuno"}
