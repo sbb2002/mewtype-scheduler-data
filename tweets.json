@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:06:23Z",
+  "generated_at": "2026-12-30T16:13:09Z",
   "tweets": {
     "arale": [
       {
@@ -499,6 +499,20 @@
         "text": "みんなで自分のお年玉を決めよう☆",
         "text_ko": "다 같이 우리 각자의 새해 용돈을 정하자☆",
         "url": "https://x.com/i/status/2138304782788129091"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2027-01-01T16:13:04Z",
+        "handle": "nonoka_yumemita",
+        "id": "2138307390160445807",
+        "media": [],
+        "posted_at": "2026-12-30T16:13:04Z",
+        "quote": null,
+        "received_at": "2026-12-30T16:13:09Z",
+        "reply_to_id": null,
+        "text": "お年玉のせいでののちゃんやみなさんがもやし生活になる可能性もあって、こわいです☆",
+        "text_ko": "용돈 때문에 노노카와 여러분이 숙주 생활을 할 가능성도 있어서 무섭네요☆",
+        "url": "https://x.com/i/status/2138307390160445807"
       }
     ],
     "ritsu": [
