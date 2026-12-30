@@ -10548,6 +10548,25 @@
       },
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a22cd7d0cd",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜23:30~\n今日は、アワーノーツをやります！\n絶対絶対SSR律を引く！\n#アワーノーツ\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/cnroK9YjqhM?si=Ogs0eRAkEwQWIePl\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2138148525468967250"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23:30에 진행될 방송을 알리는 예고이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T05:49:07Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
