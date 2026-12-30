@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 nonoka (xcGVySpi6JM)",
-    "at": "2026-12-30T09:17:22Z",
+    "action": "본인 예고 센고쿠 유노 (〈配信のおしらせ〉\n12/30 23:00～ #アワーノーツ\n\nガチャ爆死常連女)",
+    "at": "2026-12-30T09:26:01Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "1b68a5fee952febc8e21d8fa071b15ac8b250b80",
+    "new_sha": "241c425b6b8e1bd3124a2f85ee91c29ddbd4b587",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -129,7 +129,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-30T09:15:26Z",
+      "generated_at": "2026-12-30T09:20:04Z",
       "items": [
         {
           "actual_start": "2026-12-30T09:12:55Z",
@@ -138,7 +138,7 @@
           "assumed_live": false,
           "channel_key": "nonoka",
           "collab_with": null,
-          "concurrent_viewers": 2,
+          "concurrent_viewers": 248,
           "expires_at": "2026-12-30T12:10:00Z",
           "first_seen": "2026-12-30T09:13:07Z",
           "host": null,
@@ -147,18 +147,18 @@
           "info_source": "personal",
           "is_premiere": false,
           "kind": null,
-          "last_updated": "2026-12-30T09:15:26Z",
+          "last_updated": "2026-12-30T09:17:22Z",
           "membership": false,
-          "needs_tl": true,
           "platform": null,
           "scheduled_start": "2026-12-30T09:00:00Z",
           "source": "api",
+          "src_url": "https://x.com/i/status/2138202751326953945",
           "state": "live",
           "state_since": "2026-12-30T09:13:07Z",
           "thumbnail": "https://i.ytimg.com/vi/xcGVySpi6JM/maxresdefault.jpg?v=6b34cafb",
           "time_tbd": false,
           "title": "【恐怖耐性診断テスト 】㊗初ソロホラゲ...怖いと思うから怖いんですよ？（笑）【ゆめみた/夢限大みゅーたいぷ】",
-          "title_ko": null,
+          "title_ko": "【공포 내성 진단 테스트】㊗첫 솔로 호라게... 무섭다고 생각해서 무서운 거예요?（웃음）【유메미타/무겐다이 뮤타입】",
           "url": "https://www.youtube.com/watch?v=xcGVySpi6JM",
           "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
           "video_id": "xcGVySpi6JM"
