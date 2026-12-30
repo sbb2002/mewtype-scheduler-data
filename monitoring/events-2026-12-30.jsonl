@@ -104,3 +104,4 @@
 {"detail": "broadcast-change del · 오늘은 머리 아파서 오늘 예정된 방송을 쉬겠다고 밝혀 해당 방송을 취소한다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-30T05:09:40Z", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 글에 방송 취소나 일정 변경을 알리는 구체적인 표현이 없고, 단지 2026년까지 남은 시간에 대한 감탄만 있어 취소·변경으로 판단할 근거가 없습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-30T05:09:39Z", "via": "ingest", "who": "arale"}
 {"collab_with": [], "detail": "arale 방송 취소(LLM) · announced→cancelled", "flow": "preview", "from_state": "announced", "id": "pv_a6a02a03", "result": "ok", "title": null, "to_state": "cancelled", "ts": "2026-12-30T05:09:40Z", "video_id": null, "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T05:10:02Z", "who": "仲町あられ"}
