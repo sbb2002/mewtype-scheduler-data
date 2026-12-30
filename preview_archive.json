@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:25:00Z",
+  "generated_at": "2026-12-30T15:30:00Z",
   "items": [
     {
       "actual_end": "2026-12-23T12:03:54Z",
@@ -895,6 +895,40 @@
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
       "video_id": "pgSyYPQkba8",
       "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-30T14:59:38Z",
+      "actual_start": "2026-12-30T14:00:20Z",
+      "announced_start": "2026-12-30T14:00:00Z",
+      "api_start_seen": "2026-12-30T14:00:00Z",
+      "archived_at": "2026-12-30T15:30:00Z",
+      "assumed_live": false,
+      "channel_key": "yuno",
+      "collab_with": null,
+      "concurrent_viewers": 1995,
+      "expires_at": "2026-12-30T17:00:00Z",
+      "first_seen": "2026-12-30T13:54:15Z",
+      "host": null,
+      "id": "pv_bbfe8803",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-30T15:30:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-30T14:00:00Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2138272974461608381",
+      "state": "out",
+      "state_since": "2026-12-30T15:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/2iAiz6BbAhI/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【 #アワーノーツ 】ガチャ大爆死常連女性声優バンドマン VS SSRメンバー確率2倍ミラスタフェス【 #千石ユノ / #バンドリ 】",
+      "title_ko": "【 #アワーノーツ 】가챠 대폭사 상시 여성 성우 밴드맨 VS SSR 멤버 확률 2배 미라스타페스【 #千石ユノ / #뱅드림 】",
+      "url": "https://www.youtube.com/watch?v=2iAiz6BbAhI",
+      "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
+      "video_id": "2iAiz6BbAhI"
     }
   ]
 }
