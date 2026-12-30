@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-30T12:32:26Z",
+  "generated_at": "2026-12-30T12:33:04Z",
   "items": [
     {
       "actual_start": "2026-12-30T12:32:20Z",
@@ -87,7 +87,7 @@
       "assumed_live": false,
       "channel_key": "miyako",
       "collab_with": null,
-      "concurrent_viewers": 282,
+      "concurrent_viewers": 277,
       "expires_at": "2026-12-30T15:30:00Z",
       "first_seen": "2026-12-27T07:50:45Z",
       "host": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "song",
-      "last_updated": "2026-12-30T12:32:26Z",
+      "last_updated": "2026-12-30T12:33:04Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-30T12:30:00Z",
