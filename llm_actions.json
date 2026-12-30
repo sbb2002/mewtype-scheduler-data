@@ -10834,6 +10834,35 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1b83fd8bc2",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "18:00初ソロホラゲ😭",
+        "tag": "p#https://x.com/#1tweet-2138202282378559791"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 \"18:00初ソロホラゲ\"라고 적혀 있어 기존 18:10 방송 시간을 10분 앞당긴 것으로 판단됨.",
+      "summary": "방송 시각 변경 1건 → 12/30 18:00",
+      "ts": "2026-12-30T09:15:26Z",
+      "undo": {
+        "changes": [
+          {
+            "field": "scheduled_start",
+            "from": "2026-12-30T09:10:00Z",
+            "id": "pv_ece548c9",
+            "to": "2026-12-30T09:00:00Z"
+          }
+        ],
+        "type": "restore_fields"
+      },
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
