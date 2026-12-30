@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:37:56Z",
+  "generated_at": "2026-12-30T14:03:10Z",
   "tweets": {
     "arale": [
       {
@@ -563,7 +563,7 @@
       },
       {
         "channel_key": "yuno",
-        "expires_at": "2027-01-01T09:31:41Z",
+        "expires_at": "2027-01-01T13:56:18Z",
         "handle": "yuno_yumemita",
         "id": "2138204936940961919",
         "media": [
@@ -579,7 +579,7 @@
       },
       {
         "channel_key": "yuno",
-        "expires_at": "2027-01-01T09:31:41Z",
+        "expires_at": "2027-01-01T13:56:18Z",
         "handle": "yuno_yumemita",
         "id": "2138206377571147938",
         "media": [],
@@ -590,6 +590,20 @@
         "text": "ASMR確定！とか言ってる方々は千石ユノさんが神引きしたら逆にASMRやるんですよ？？\n囁いてもらいますよ？？？\n覚悟はいいですね？？？？？？？",
         "text_ko": "ASMR 확정!이라고 말하는 사람들은 센고쿠 유노가 신당첨되면 오히려 ASMR을 해요??  \n속삭여 드릴게요???  \n각오가 돼 있나요???",
         "url": "https://x.com/i/status/2138206377571147938"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2027-01-01T13:56:18Z",
+        "handle": "yuno_yumemita",
+        "id": "2138272974461608381",
+        "media": [],
+        "posted_at": "2026-12-30T13:56:18Z",
+        "quote": null,
+        "received_at": "2026-12-30T14:03:10Z",
+        "reply_to_id": "2138204936940961919",
+        "text": "https://youtube.com/live/2iAiz6BbAhI?feature=share",
+        "text_ko": "https://youtube.com/live/2iAiz6BbAhI?feature=share",
+        "url": "https://x.com/i/status/2138272974461608381"
       }
     ]
   }
