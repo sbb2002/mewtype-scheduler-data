@@ -387,3 +387,4 @@
 {"detail": "gap-fill · 2138301818681921554 · +15분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-30T16:06:08Z", "tweet_id": "2138301818681921554", "via": "ingest", "who": "nonoka"}
 {"detail": "gap-fill(자기 답글) · 2138304309226017036 · +5분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T16:06:19Z", "tweet_id": "2138304309226017036", "via": "ingest", "who": "nonoka"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T16:06:23Z", "tweet_id": "2138304782788129091", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T16:06:36Z", "who": "宮永ののか🐰🩹"}
