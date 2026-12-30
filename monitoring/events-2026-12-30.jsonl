@@ -294,3 +294,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T12:33:28Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T12:34:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T12:37:56Z", "tweet_id": "2138253149605634061", "via": "ingest", "who": "ritsu"}
+{"detail": "broadcast-change none · 글에 방송 취소나 일정 변경을 알리는 내용이 없고, 단순히 감사 인사와 앞으로도 활발히 진행하겠다는 의지만 포함되어 있습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-30T12:37:56Z", "via": "ingest", "who": "ritsu"}
