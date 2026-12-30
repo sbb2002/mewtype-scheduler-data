@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 ritsu (cnroK9YjqhM)",
-    "at": "2026-12-30T05:49:07Z",
+    "action": "URL 확정 예고 yuno (Yo9V4zCs0Xc)",
+    "at": "2026-12-30T07:35:17Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "5edb0a1ef92021af095df4e7ab02580343a3ff9c",
+    "new_sha": "335d6041bf5b5b5c0e611eef3c5c33b52c8c68dd",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -129,7 +129,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-30T05:09:40Z",
+      "generated_at": "2026-12-30T05:49:07Z",
       "items": [
         {
           "actual_start": null,
@@ -177,7 +177,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "game",
-          "last_updated": "2026-12-30T03:14:25Z",
+          "last_updated": "2026-12-30T05:49:07Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-30T14:30:00Z",
