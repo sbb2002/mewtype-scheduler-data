@@ -10608,6 +10608,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_98777242b7",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "2027新春 カバー楽曲追加キャンペーン🎶\n\n夢限大みゅーたいぷが歌うカバー楽曲『ハム太郎とっとこうた』を追加しました🛸\n\nカバー楽曲は「楽曲ショップ」で「楽曲チケット×10」と交換できます💿️ぜひプレイしてみてくださいね！\n\n#バンドリ #アワーノーツ",
+        "raw": "https://x.com/bang_dream_on/status/2138153467084669343",
+        "tag": "p#https://x.com/#1tweet-2138174748169498648"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 게임의 신규 커버곡 추가 캠페인을 알리는 것이며, 방송 일정 변경이나 취소와 관련된 언급이 없기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T07:33:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
