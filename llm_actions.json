@@ -11133,6 +11133,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_bf2fb49c6c",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "すぐに出てきてネ🈸でした",
+        "tag": "p#https://x.com/#1tweet-2138293761851736359"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경을 나타내는 표현이 없으며, 단순한 감탄이나 잡담으로 판단됩니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T15:19:01Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
