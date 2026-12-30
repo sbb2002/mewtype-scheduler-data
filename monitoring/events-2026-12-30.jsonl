@@ -298,3 +298,5 @@
 {"detail": "retweet skip: 폰 원문이 @8root5 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-30T12:38:13Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T12:38:16Z", "who": "宮永ののか🐰🩹"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T12:38:14Z", "who": "峰月律"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-30T12:40:09Z", "who": "xcGVySpi6JM"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_ece548c9", "result": "ok", "title": "【恐怖耐性診断テスト 】㊗初ソロホラゲ...怖いと思うから怖いんですよ？（笑）【ゆめみた/夢限大みゅーたいぷ】", "to_state": "out", "ts": "2026-12-30T12:40:09Z", "video_id": "xcGVySpi6JM", "who": "nonoka"}
