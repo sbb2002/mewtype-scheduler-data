@@ -10628,6 +10628,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_873a0378e6",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "＼速報📢／\n\n夢限大みゅーたいぷ ASIA TOUR 2027\n開催決定🎉\n\n#ゆめみた がついに世界に🌎\n台北・ソウル・香港にて単独公演を開催✨\n\n日本国内公演も後日発表予定ですので、\nお楽しみに👀\n\n#バンドリ",
+        "raw": "昨日はゆめみた全体配信ありがとうございました！\n\n来年のゆめみたはツアー2本立てでお送りすることが決定し、嬉しい気持ちでいっぱいです！\n\n来年もゆめみたをよろしくお願いします！",
+        "tag": "p#https://x.com/#1tweet-2138176797795856468"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 투어 일정 발표이며, 제시된 방송 목록과 관련된 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T07:34:12Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
