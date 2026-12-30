@@ -332,3 +332,4 @@
 {"detail": "gap-fill(자기 답글) · 2138272974461608381 · +6분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T14:03:10Z", "tweet_id": "2138272974461608381", "via": "ingest", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T14:07:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T14:17:45Z", "tweet_id": "2138277309610381689", "via": "ingest", "who": "miyako"}
+{"detail": "url-schedule skip: 이미 끝난 방송 pgSyYPQkba8", "flow": "tweet", "result": "ok", "ts": "2026-12-30T14:17:45Z", "via": "ingest", "who": "miyako"}
