@@ -280,3 +280,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T12:24:38Z", "who": "宮永ののか🐰🩹"}
 {"detail": "retweet skip: 폰 원문이 @bees_inc_info 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-30T12:24:27Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T12:24:42Z", "who": "宮永ののか🐰🩹"}
+{"detail": "retweet skip: 폰 원문이 @ojkaka20 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-30T12:24:39Z", "via": "ingest", "who": "nonoka"}
