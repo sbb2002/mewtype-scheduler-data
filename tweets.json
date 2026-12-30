@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:33:04Z",
+  "generated_at": "2026-12-30T12:37:56Z",
   "tweets": {
     "arale": [
       {
@@ -488,6 +488,22 @@
         "text": "本日20:00からは\nパルカNEWSの時間ですよ( ᴖ ̫ᴖ )♩\n年内最後〜！みてくださいね🦖",
         "text_ko": "오늘 20:00부터는 파르카 NEWS 시간이에요 ( ᴖ ̫ᴖ )♩ 연말 마지막~! 봐 주세요🦖",
         "url": "https://x.com/i/status/2138195852288283049"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2027-01-01T12:37:32Z",
+        "handle": "ritsu_yumemita",
+        "id": "2138253149605634061",
+        "media": [
+          "https://pbs.twimg.com/media/HayZ50ha0AEQnNp.jpg"
+        ],
+        "posted_at": "2026-12-30T12:37:32Z",
+        "quote": null,
+        "received_at": "2026-12-30T12:37:56Z",
+        "reply_to_id": null,
+        "text": "パルカNEWS年内最後、\nありがとうございました🌸\nこれからも盛り上げていきます！！\n\n#パルワールドカードゲーム",
+        "text_ko": "파루카뉴스 연내 마지막,\n감사합니다🌸\n앞으로도 계속 뜨겁게 달아올리겠습니다!! \n\n#パルワールドカードゲーム",
+        "url": "https://x.com/i/status/2138253149605634061"
       }
     ],
     "yuno": [
