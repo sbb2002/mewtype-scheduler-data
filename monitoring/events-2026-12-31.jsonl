@@ -38,3 +38,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_8cf04d6e", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-30T23:32:10Z", "video_id": null, "who": "yuno"}
 {"detail": "새 예고 재확인 12/31 18:00 · 2138307390160445807 · 트윗 판정: 변경 없음 (트윗 내용이 방송 일정 취소나 변경에 관한 언급이 없고, 단순히 새해 용돈 때문에 생활이 어려워질까 봐 무섭)", "flow": "tweet", "result": "ok", "ts": "2026-12-30T23:32:10Z", "via": "ingest", "who": "nonoka"}
 {"detail": "새 예고 재확인 12/31 18:00 · 2138306500473102821 · 트윗 판정: 변경 없음 (게시물 내용이 방송 일정 취소나 변경에 관한 언급이 없고, 가격 안내와 DIMOO 획득 조건만 언급하고 있기)", "flow": "tweet", "result": "ok", "ts": "2026-12-30T23:32:10Z", "via": "ingest", "who": "nonoka"}
+{"detail": "새 예고 재확인 12/31 18:00 · 2138304782788129091 · 트윗 판정: 변경 없음 (게시물 내용이 2027년 새해 복권 규칙 안내이며 방송 일정 취소나 변경에 대한 언급이 없기 때문입니다.)", "flow": "tweet", "result": "ok", "ts": "2026-12-30T23:32:10Z", "via": "ingest", "who": "nonoka"}
