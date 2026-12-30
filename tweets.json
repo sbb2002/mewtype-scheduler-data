@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:28:16Z",
+  "generated_at": "2026-12-30T07:33:09Z",
   "tweets": {
     "arale": [
       {
@@ -447,7 +447,7 @@
       },
       {
         "channel_key": "yuno",
-        "expires_at": "2027-01-01T07:25:30Z",
+        "expires_at": "2027-01-01T07:25:59Z",
         "handle": "yuno_yumemita",
         "id": "2138174626052379030",
         "media": [],
@@ -458,6 +458,26 @@
         "text": "おはようみんな、とっとこしてる？",
         "text_ko": "좋은 아침 모두, 잘 지내?",
         "url": "https://x.com/i/status/2138174626052379030"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2027-01-01T07:25:59Z",
+        "handle": "yuno_yumemita",
+        "id": "2138174748169498648",
+        "media": [],
+        "posted_at": "2026-12-30T07:25:59Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/Haw9Ji3aEAAcYxe.jpg"
+          ],
+          "text": "2027新春 カバー楽曲追加キャンペーン🎶\n\n夢限大みゅーたいぷが歌うカバー楽曲『ハム太郎とっとこうた』を追加しました🛸\n\nカバー楽曲は「楽曲ショップ」で「楽曲チケット×10」と交換できます💿️ぜひプレイしてみてくださいね！\n\n#バンドリ #アワーノーツ",
+          "text_ko": "2027 신춘 커버곡 추가 캠페인🎶\n\n무겐다이 뮤타입가 부르는 커버곡『ハム太郎とっとこうた』를 추가했습니다🛸\n\n커버곡은 「楽曲ショップ」에서 「楽曲チケット×10」와 교환할 수 있어요💿️꼭 플레이해 보세요!\n\n#뱅드림 #アワーノーツ"
+        },
+        "received_at": "2026-12-30T07:33:09Z",
+        "reply_to_id": "2138174626052379030",
+        "text": "https://x.com/bang_dream_on/status/2138153467084669343",
+        "text_ko": "https://x.com/bang_dream_on/status/2138153467084669343",
+        "url": "https://x.com/i/status/2138174748169498648"
       }
     ]
   }
