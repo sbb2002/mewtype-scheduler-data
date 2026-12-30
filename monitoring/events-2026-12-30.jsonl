@@ -177,3 +177,4 @@
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_ece548c9", "result": "ok", "title": "【恐怖耐性診断テスト 】㊗初ソロホラゲ...怖いと思うから怖いんですよ？（笑）【ゆめみた/夢限大みゅーたいぷ】", "to_state": "live", "ts": "2026-12-30T09:13:07Z", "video_id": "xcGVySpi6JM", "who": "nonoka"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T09:15:26Z", "tweet_id": "2138202282378559791", "via": "ingest", "who": "nonoka"}
 {"detail": "broadcast-change edit · 게시물에 \"18:00初ソロホラゲ\"라고 적혀 있어 기존 18:10 방송 시간을 10분 앞당긴 것으로 판단됨. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-30T09:15:26Z", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T09:15:47Z", "who": "宮永ののか🐰🩹"}
