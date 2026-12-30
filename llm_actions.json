@@ -10863,6 +10863,25 @@
       },
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_20f3b1b00c",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nいままでホラゲーとか、怖くなさすぎてソロでやってもおもしろくないかなーとか思ってやってこなかったんですけど年末だしやってみるかーみたいな笑かんじでやってみようかな笑全然怖くなさすぎて企画倒れの可能性あるごめん笑\n\n【恐怖耐性診断テスト 】㊗初ソロホラゲ...怖いと思うから怖いんですよ？（笑）【ゆめみた/夢限大みゅーたいぷ】 https://www.youtube.com/live/xcGVySpi6JM?si=vNz0O3socie6G2lv",
+        "tag": "p#https://x.com/#1tweet-2138202751326953945"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 스트리밍을 시작한다는 안내이며, 취소나 일정 변경을 언급하고 있지 않기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T09:17:22Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
