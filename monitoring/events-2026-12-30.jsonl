@@ -137,3 +137,4 @@
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T07:28:30Z", "who": "千石ユノ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-30T07:33:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물 내용이 게임의 신규 커버곡 추가 캠페인을 알리는 것이며, 방송 일정 변경이나 취소와 관련된 언급이 없기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-30T07:33:09Z", "via": "ingest", "who": "yuno"}
+{"detail": "gap-fill(자기 답글) · 2138174748169498648 · +7분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T07:33:09Z", "tweet_id": "2138174748169498648", "via": "ingest", "who": "yuno"}
