@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-30T09:20:04Z",
+  "generated_at": "2026-12-30T09:26:01Z",
   "items": [
     {
       "actual_start": "2026-12-30T09:12:55Z",
@@ -278,11 +278,11 @@
       "first_seen": "2026-12-30T03:14:25Z",
       "host": null,
       "id": "pv_78ac299e",
-      "info_at": "2026-12-30T03:14:25Z",
-      "info_source": "x-relay",
+      "info_at": "2026-12-30T09:25:57Z",
+      "info_source": "personal",
       "is_premiere": false,
       "kind": "game",
-      "last_updated": "2026-12-30T03:14:25Z",
+      "last_updated": "2026-12-30T09:26:01Z",
       "membership": false,
       "needs_tl": false,
       "platform": null,
