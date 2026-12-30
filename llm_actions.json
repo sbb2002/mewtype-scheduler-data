@@ -10589,6 +10589,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_12bf1d538c",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "おはようみんな、とっとこしてる？",
+        "tag": "p#https://x.com/#1tweet-2138174626052379030"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "글에 방송 취소나 일정 변경을 알리는 내용이 없고 단순히 인사만 하고 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T07:28:16Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
