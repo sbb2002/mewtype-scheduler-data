@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:18:58Z",
+  "generated_at": "2026-12-30T09:26:01Z",
   "tweets": {
     "arale": [
       {
@@ -584,6 +584,22 @@
         "text": "本日20時から！\n『パルカNEWS』です！\n\n年内最後のパルカNEWS…\n絶対見てくれよな！🫵🫵🫵(？)\n\nよろしくお願いします！",
         "text_ko": "오늘 20시부터!\n『파루카NEWS』입니다!\n\n연내 마지막 파루카NEWS…\n절대 봐줘요!🫵🫵🫵(？)\n\n잘 부탁드립니다!",
         "url": "https://x.com/i/status/2138177068617863435"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2027-01-01T09:25:57Z",
+        "handle": "yuno_yumemita",
+        "id": "2138204936940961919",
+        "media": [
+          "https://pbs.twimg.com/media/HaxuDsfaQAASXlp.jpg"
+        ],
+        "posted_at": "2026-12-30T09:25:57Z",
+        "quote": null,
+        "received_at": "2026-12-30T09:26:01Z",
+        "reply_to_id": null,
+        "text": "〈配信のおしらせ〉\n12/30 23:00〜 #アワーノーツ\n\nガチャ爆死常連女性声優バンドマン(顔がいい)が限界資金でフェスに挑みます！\n\nASMRを賭けた決死のガチャを見届けてください",
+        "text_ko": "〈방송 안내〉\n12/30 23:00〜 #아워노츠\n\n가챠 폭사(단골 여성 성우 겸 밴드맨(외모 좋음))가 한계 자금으로 페스에 도전합니다!\n\nASMR을 걸고 목숨 건 가챠를 지켜봐 주세요",
+        "url": "https://x.com/i/status/2138204936940961919"
       }
     ]
   }
