@@ -143,3 +143,4 @@
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T07:34:26Z", "who": "千石ユノ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T07:35:17Z", "tweet_id": "2138177068617863435", "via": "ingest", "who": "yuno"}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_e9f5370a", "result": "ok", "title": "パルカNEWS【DAY6】｜パルワールド オフィシャルカードゲーム", "to_state": "upcoming", "ts": "2026-12-30T07:35:17Z", "video_id": "Yo9V4zCs0Xc", "who": "yuno"}
+{"detail": "새 예고 재확인 12/30 20:00 · 2138176797795856468 · 트윗 판정: 변경 없음 (게시물은 감사 인사와 내년 투어 일정 안내이며, 해당 방송(pv_e9f5370a)의 취소나 일정 변경을 언급)", "flow": "tweet", "result": "ok", "ts": "2026-12-30T07:35:17Z", "via": "ingest", "who": "yuno"}
