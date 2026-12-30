@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "URL 확정 예고 miyako (pgSyYPQkba8)",
-    "at": "2026-12-30T04:52:09Z",
+    "action": "arale 방송 취소(LLM)",
+    "at": "2026-12-30T05:09:40Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "b03db48f90fada2ccc619d4430136ac6d7ca4906",
+    "new_sha": "1f3a7171de5570bcde556fdff80afdcdc199d0f0",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -129,7 +129,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-30T03:14:25Z",
+      "generated_at": "2026-12-30T04:52:09Z",
       "items": [
         {
           "actual_start": null,
@@ -146,7 +146,7 @@
           "info_source": "api",
           "is_premiere": false,
           "kind": "song",
-          "last_updated": "2026-12-30T03:14:25Z",
+          "last_updated": "2026-12-30T04:52:09Z",
           "membership": false,
           "platform": null,
           "scheduled_start": "2026-12-30T12:30:00Z",
