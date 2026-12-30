@@ -133,3 +133,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-30T07:18:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T07:22:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T07:28:16Z", "tweet_id": "2138174626052379030", "via": "ingest", "who": "yuno"}
+{"detail": "broadcast-change none · 글에 방송 취소나 일정 변경을 알리는 내용이 없고 단순히 인사만 하고 있기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-30T07:28:16Z", "via": "ingest", "who": "yuno"}
