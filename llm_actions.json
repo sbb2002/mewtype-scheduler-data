@@ -11055,6 +11055,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_90789d53f6",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "https://youtube.com/live/2iAiz6BbAhI?feature=share",
+        "tag": "p#https://x.com/#1tweet-2138272974461608381"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 단순히 유튜브 라이브 링크만 제공하고 있어 방송 취소나 일정 변경을 알리는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T14:03:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
