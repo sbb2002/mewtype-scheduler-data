@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "arale 방송 취소(LLM)",
-    "at": "2026-12-30T05:09:40Z",
+    "action": "URL 확정 예고 ritsu (cnroK9YjqhM)",
+    "at": "2026-12-30T05:49:07Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "1f3a7171de5570bcde556fdff80afdcdc199d0f0",
+    "new_sha": "5edb0a1ef92021af095df4e7ab02580343a3ff9c",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -129,7 +129,7 @@
           ]
         }
       },
-      "generated_at": "2026-12-30T04:52:09Z",
+      "generated_at": "2026-12-30T05:09:40Z",
       "items": [
         {
           "actual_start": null,
@@ -318,6 +318,12 @@
           "actual_start": null,
           "api_start_seen": null,
           "assumed_live": false,
+          "cancelled": {
+            "at": "2026-12-30T05:09:40Z",
+            "by": "tweet",
+            "tweet_id": "2138137860373123410",
+            "tweet_url": "https://x.com/i/status/2138137860373123410"
+          },
           "channel_key": "arale",
           "collab_with": [],
           "concurrent_viewers": null,
@@ -329,7 +335,7 @@
           "info_source": "personal",
           "is_premiere": false,
           "kind": "unknown",
-          "last_updated": "2026-12-27T12:31:49Z",
+          "last_updated": "2026-12-30T05:09:40Z",
           "membership": false,
           "needs_tl": false,
           "platform": null,
