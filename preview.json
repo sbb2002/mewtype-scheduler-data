@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-30T09:17:22Z",
+  "generated_at": "2026-12-30T09:20:04Z",
   "items": [
     {
       "actual_start": "2026-12-30T09:12:55Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-30T09:17:22Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-30T09:00:00Z",
       "source": "api",
@@ -109,7 +108,7 @@
       "thumbnail": "https://i.ytimg.com/vi/xcGVySpi6JM/maxresdefault.jpg?v=6b34cafb",
       "time_tbd": false,
       "title": "【恐怖耐性診断テスト 】㊗初ソロホラゲ...怖いと思うから怖いんですよ？（笑）【ゆめみた/夢限大みゅーたいぷ】",
-      "title_ko": null,
+      "title_ko": "【공포 내성 진단 테스트】㊗첫 솔로 호라게... 무섭다고 생각해서 무서운 거예요?（웃음）【유메미타/무겐다이 뮤타입】",
       "url": "https://www.youtube.com/watch?v=xcGVySpi6JM",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "xcGVySpi6JM"
