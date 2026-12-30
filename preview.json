@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-30T14:00:00Z",
+  "generated_at": "2026-12-30T14:00:06Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-30T14:00:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-30T14:00:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/2iAiz6BbAhI/maxresdefault.jpg?v=6b350d77",
       "time_tbd": false,
       "title": "【 #アワーノーツ 】ガチャ大爆死常連女性声優バンドマン VS SSRメンバー確率2倍ミラスタフェス【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #アワーノーツ 】가챠 대폭사 상시 여성 성우 밴드맨 VS SSR 멤버 확률 2배 미라스타페스【 #千石ユノ / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=2iAiz6BbAhI",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "2iAiz6BbAhI"
