@@ -101,3 +101,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T05:04:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T05:09:40Z", "tweet_id": "2138137860373123410", "via": "ingest", "who": "arale"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T05:09:39Z", "tweet_id": "2138136616590061919", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change del · 오늘은 머리 아파서 오늘 예정된 방송을 쉬겠다고 밝혀 해당 방송을 취소한다. · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2026-12-30T05:09:40Z", "via": "ingest", "who": "arale"}
