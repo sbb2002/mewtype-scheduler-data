@@ -164,3 +164,4 @@
 {"detail": "mode: none · 공식 글 아님 · 리트윗: 폰 원문이 @PalworldOCG 의 글", "flow": "relay", "result": "ok", "ts": "2026-12-30T08:59:40Z", "via": "ingest", "who": ""}
 {"detail": "무시(반영 대상 아님) · 공식 글 아님 · 리트윗: 폰 원문이 @PalworldOCG 의 글", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T08:59:43Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T08:59:40Z", "tweet_id": "2138195852288283049", "via": "ingest", "who": "ritsu"}
+{"detail": "broadcast-change none · 게시물은 오늘 20:00에 진행되는 파루카NEWS 방송을 알리는 내용이며, 목록에 있는 23:30 뱅드림 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-30T08:59:40Z", "via": "ingest", "who": "ritsu"}
