@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-30T12:00:00Z",
+  "generated_at": "2026-12-30T12:00:56Z",
   "items": [
     {
       "actual_start": "2026-12-30T09:12:55Z",
@@ -128,21 +128,22 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "song",
-      "last_updated": "2026-12-30T12:00:00Z",
+      "last_updated": "2026-12-30T12:00:56Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-30T12:30:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2138107817135374742",
-      "state": "upcoming",
-      "state_since": "2026-12-27T07:50:45Z",
+      "state": "watching",
+      "state_since": "2026-12-30T12:00:56Z",
       "thumbnail": "https://i.ytimg.com/vi/pgSyYPQkba8/maxresdefault.jpg?v=6b30bf34",
       "time_tbd": false,
       "title": "【歌枠】🔥第4回ひとり歌合戦2026🔥勝つのはみやこか？それともみやこ？【ゆめみた/藤都子】",
       "title_ko": "【노래 방송】🔥제4회 1인 노래 대결2026🔥이길 사람은 미야코일까? 아니면 미야코?【유메미타/후지 미야코】",
       "url": "https://www.youtube.com/watch?v=pgSyYPQkba8",
       "video_channel_id": "UCZXxRYaP7mfuglPnptnBBCA",
-      "video_id": "pgSyYPQkba8"
+      "video_id": "pgSyYPQkba8",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
