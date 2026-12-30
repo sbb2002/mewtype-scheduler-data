@@ -74,3 +74,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_1b8e013e", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-30T03:14:25Z", "video_id": null, "who": "nonoka"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_78ac299e", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-30T03:14:25Z", "video_id": null, "who": "yuno"}
 {"detail": "새 예고 재확인 12/30 18:00 · 2137937128457937086 · 트윗 판정: 변경 없음 (게시물은 내일 방송이 저녁에 진행될 것이라고 언급하지만 구체적인 시간 변경이나 취소를 명시하지 않아 기존 일)", "flow": "tweet", "result": "ok", "ts": "2026-12-30T03:14:25Z", "via": "ingest", "who": "nonoka"}
+{"detail": "새 예고 재확인 12/30 18:00 · 2137914296906768577 · 트윗 판정: 변경 없음 (게시물 내용이 MV 공개와 감상 요청에 관한 것이며 방송 일정 취소나 변경을 언급하고 있지 않다)", "flow": "tweet", "result": "ok", "ts": "2026-12-30T03:14:25Z", "via": "ingest", "who": "nonoka"}
