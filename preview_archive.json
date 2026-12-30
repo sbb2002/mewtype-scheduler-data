@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:50:00Z",
+  "generated_at": "2026-12-30T19:00:00Z",
   "items": [
     {
       "actual_end": "2026-12-23T12:03:54Z",
@@ -963,6 +963,44 @@
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "cnroK9YjqhM",
       "yt_tunein": true
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": null,
+      "archived_at": "2026-12-30T19:00:00Z",
+      "assumed_live": false,
+      "cancelled": {
+        "at": "2026-12-30T05:09:40Z",
+        "by": "tweet",
+        "tweet_id": "2138137860373123410",
+        "tweet_url": "https://x.com/i/status/2138137860373123410"
+      },
+      "channel_key": "arale",
+      "collab_with": [],
+      "concurrent_viewers": null,
+      "expires_at": "2026-12-30T17:30:00Z",
+      "first_seen": "2026-12-27T12:31:49Z",
+      "host": null,
+      "id": "pv_a6a02a03",
+      "info_at": "2026-12-27T12:26:33Z",
+      "info_source": "personal",
+      "is_premiere": false,
+      "kind": "unknown",
+      "last_updated": "2026-12-30T05:09:40Z",
+      "membership": false,
+      "needs_tl": false,
+      "platform": null,
+      "scheduled_start": "2026-12-30T14:30:00Z",
+      "source": "personal",
+      "src_url": "https://x.com/i/status/2137163224093254097",
+      "state": "announced",
+      "state_since": "2026-12-27T12:31:49Z",
+      "thumbnail": null,
+      "time_tbd": false,
+      "title": null,
+      "title_ko": null,
+      "url": "https://www.youtube.com/@arale_yumemita",
+      "video_id": null
     }
   ]
 }
