@@ -213,3 +213,4 @@
 {"detail": "mode: added", "flow": "notice", "notice_id": "2138229066549645384", "result": "ok", "ts": "2026-12-30T11:01:54Z", "via": "ingest", "who": ""}
 {"detail": "banner mode: notice · 소식 added", "flow": "notice", "result": "ok", "ts": "2026-12-30T11:01:54Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T11:02:19Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-30T11:05:02Z", "via": "ingest", "who": "gap-check"}
