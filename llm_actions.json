@@ -10994,6 +10994,28 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_855bccd29c",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Haw_51BbYAAjpAm.jpg"
+        ],
+        "raw": "バンドストーリー公開キャンペーン📚\n\nMyGO!!!!!のバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開いたしました🧭\n\nhttps://youtu.be/lfMgCR8Tf3M\n\nさらに、公開から1週間後の1月6日(水)23:59までに、#マイゴバンスト公開CP をつけてストーリーの感想を投稿した方の中から、抽選で10名様に「スター×10000」プレゼント✨\n\n#アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2138229066549645384"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 외부의 유튜브 영상 공개와 댓글 이벤트이므로 outside 범주에 해당한다. (근거: 「MyGO!!!!!のバンドストーリーを、YouTube「バンドリちゃんねる☆」に」 「さらに、公開から1週間後の1月6日(水)23:59までに、#マイゴバンスト公開C」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 added)",
+      "ts": "2026-12-30T11:01:54Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
