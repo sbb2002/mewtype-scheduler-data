@@ -166,3 +166,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T08:59:40Z", "tweet_id": "2138195852288283049", "via": "ingest", "who": "ritsu"}
 {"detail": "broadcast-change none · 게시물은 오늘 20:00에 진행되는 파루카NEWS 방송을 알리는 내용이며, 목록에 있는 23:30 뱅드림 방송과는 관련이 없으므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-30T08:59:40Z", "via": "ingest", "who": "ritsu"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2026-12-30T09:00:01Z", "who": "group"}
+{"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T09:00:17Z", "who": "峰月律"}
