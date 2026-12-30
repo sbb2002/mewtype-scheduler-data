@@ -10975,6 +10975,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e483736309",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "ASMR確定！とか言ってる方々は千石ユノさんが神引きしたら逆にASMRやるんですよ？？\n囁いてもらいますよ？？？\n覚悟はいいですね？？？？？？？",
+        "tag": "p#https://x.com/#1tweet-2138206377571147938"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 ASMR 진행에 대한 언급일 뿐이며, 방송 일정 취소나 변경을 알리는 표현이 없기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T09:33:11Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
