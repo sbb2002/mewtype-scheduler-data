@@ -333,3 +333,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T14:07:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-30T14:17:45Z", "tweet_id": "2138277309610381689", "via": "ingest", "who": "miyako"}
 {"detail": "url-schedule skip: 이미 끝난 방송 pgSyYPQkba8", "flow": "tweet", "result": "ok", "ts": "2026-12-30T14:17:45Z", "via": "ingest", "who": "miyako"}
+{"detail": "broadcast-change none · 게시물은 12/30 오늘 방송을 알리는 내용이며, 목록에 있는 01/02 방송과는 관련이 없으므로 취소·변경 대상이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-30T14:17:45Z", "via": "ingest", "who": "miyako"}
