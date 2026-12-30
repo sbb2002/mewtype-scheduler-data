@@ -186,3 +186,4 @@
 {"detail": "broadcast-change none · 게시물에 방송 취소나 일정 변경에 대한 언급이 없고, 단순히 사과만 하고 있기 때문", "flow": "tweet", "result": "ok", "ts": "2026-12-30T09:18:58Z", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-30T09:19:14Z", "who": "宮永ののか🐰🩹"}
 {"candidates": 78, "detail": "candidates=78 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2026-12-30T09:20:04Z", "who": ""}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T09:22:03Z", "via": "ingest", "who": "gap-check"}
