@@ -11094,6 +11094,26 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a7a3d91620",
+      "input": {
+        "channel_key": "ritsu",
+        "quote": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n今夜23:30~\n今日は、アワーノーツをやります！\n絶対絶対SSR律を引く！\n#アワーノーツ\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/cnroK9YjqhM?si=Ogs0eRAkEwQWIePl\n\n🩵 ･･････････････････････ 🩵",
+        "raw": "はじめます。りっちゃん、マッテテネ",
+        "tag": "p#https://x.com/#1tweet-2138281484050145446"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 23:30에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T14:30:12Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
