@@ -10882,6 +10882,26 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_8cd867aad9",
+      "input": {
+        "channel_key": "nonoka",
+        "quote": "18:00初ソロホラゲ😭",
+        "raw": "やばいこれ17:00に言ったのにいま送信されたのほんとだもんごめんなさい",
+        "tag": "p#https://x.com/#1tweet-2138203163891269675"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 방송 취소나 일정 변경에 대한 언급이 없고, 단순히 사과만 하고 있기 때문",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T09:18:58Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
