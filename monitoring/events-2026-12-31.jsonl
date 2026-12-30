@@ -36,3 +36,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_73c3052d", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-30T23:32:10Z", "video_id": null, "who": "nonoka"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_a295edbf", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-30T23:32:10Z", "video_id": null, "who": "arale"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_8cf04d6e", "result": "ok", "title": null, "to_state": "announced", "ts": "2026-12-30T23:32:10Z", "video_id": null, "who": "yuno"}
+{"detail": "새 예고 재확인 12/31 18:00 · 2138307390160445807 · 트윗 판정: 변경 없음 (트윗 내용이 방송 일정 취소나 변경에 관한 언급이 없고, 단순히 새해 용돈 때문에 생활이 어려워질까 봐 무섭)", "flow": "tweet", "result": "ok", "ts": "2026-12-30T23:32:10Z", "via": "ingest", "who": "nonoka"}
