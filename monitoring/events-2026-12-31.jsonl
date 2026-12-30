@@ -3,3 +3,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-30T21:04:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T21:09:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "보관함 정리 tweet · 23건 → tweet_archive/2026-12-23.json, tweet_archive/2026-12-24.json · 캐시 106KB", "flow": "archive", "result": "ok", "ts": "2026-12-30T21:10:00Z", "who": ""}
+{"detail": "보관함 정리 notice · 1건 → notice_archive/2026-11-18.json · 캐시 58KB", "flow": "archive", "result": "ok", "ts": "2026-12-30T21:10:00Z", "who": ""}
