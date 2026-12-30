@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:59:35Z",
+  "generated_at": "2026-12-30T15:19:01Z",
   "tweets": {
     "arale": [
       {
@@ -548,6 +548,22 @@
         "text": "はじめます。りっちゃん、マッテテネ",
         "text_ko": "시작합니다. 리츠짱, 기다려라",
         "url": "https://x.com/i/status/2138281484050145446"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2027-01-01T15:18:55Z",
+        "handle": "ritsu_yumemita",
+        "id": "2138293761851736359",
+        "media": [
+          "https://pbs.twimg.com/media/Hay-187aQAAZQWc.jpg"
+        ],
+        "posted_at": "2026-12-30T15:18:55Z",
+        "quote": null,
+        "received_at": "2026-12-30T15:19:01Z",
+        "reply_to_id": null,
+        "text": "すぐに出てきてネ🈸でした",
+        "text_ko": "곧 나와서 네🈸였어요",
+        "url": "https://x.com/i/status/2138293761851736359"
       }
     ],
     "yuno": [
