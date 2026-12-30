@@ -384,3 +384,4 @@
 {"candidates": 76, "detail": "candidates=76 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2026-12-30T16:00:01Z", "who": ""}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_4affafc4", "result": "ok", "title": "【ありがとう】2026年最後の配信【峰月律/ゆめみた】", "to_state": "upcoming", "ts": "2026-12-30T16:00:01Z", "video_id": "eE8CSFfJml0", "who": "ritsu"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-30T16:04:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-fill · 2138301818681921554 · +15분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2026-12-30T16:06:08Z", "tweet_id": "2138301818681921554", "via": "ingest", "who": "nonoka"}
