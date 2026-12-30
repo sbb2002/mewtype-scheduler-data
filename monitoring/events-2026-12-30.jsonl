@@ -371,3 +371,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-30T15:23:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-30T15:30:00Z", "who": "cnroK9YjqhM"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_bbfe8803", "result": "ok", "title": "【 #アワーノーツ 】ガチャ大爆死常連女性声優バンドマン VS SSRメンバー確率2倍ミラスタフェス【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2026-12-30T15:30:00Z", "video_id": "2iAiz6BbAhI", "who": "yuno"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · eE8CSFfJml0 · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:eE8CSFfJml0", "result": "ok", "title": "【ありがとう】2026年最後の配信【峰月律/ゆめみた】", "ts": "2026-12-30T15:32:16Z", "video_id": "eE8CSFfJml0", "who": "ritsu"}
