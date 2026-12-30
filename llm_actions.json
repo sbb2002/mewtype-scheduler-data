@@ -10493,6 +10493,61 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_797f15941a",
+      "input": {
+        "channel_key": "arale",
+        "raw": "今日は実は配信予定だったけど…\n昨日からちょっと頭痛が重めだったので、今日はゆっくりおやすみしようと思います…💦\n\n冬恒例、ホラゲは…また来年……ｳｯ",
+        "tag": "p#https://x.com/#1tweet-2138137860373123410"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "오늘은 머리 아파서 오늘 예정된 방송을 쉬겠다고 밝혀 해당 방송을 취소한다.",
+      "summary": "방송 취소 1건(취소됨 표시) — 12/30 23:30 ",
+      "ts": "2026-12-30T05:09:40Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "arale",
+            "collab_with": [],
+            "concurrent_viewers": null,
+            "expires_at": "2026-12-30T17:30:00Z",
+            "first_seen": "2026-12-27T12:31:49Z",
+            "host": null,
+            "id": "pv_a6a02a03",
+            "info_at": "2026-12-27T12:26:33Z",
+            "info_source": "personal",
+            "is_premiere": false,
+            "kind": "unknown",
+            "last_updated": "2026-12-27T12:31:49Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2026-12-30T14:30:00Z",
+            "source": "personal",
+            "src_url": "https://x.com/i/status/2137163224093254097",
+            "state": "announced",
+            "state_since": "2026-12-27T12:31:49Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": "https://www.youtube.com/@arale_yumemita",
+            "video_id": null
+          }
+        ],
+        "type": "restore_items",
+        "unsuppress": []
+      },
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
