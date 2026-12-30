@@ -11074,6 +11074,26 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ec58d3a107",
+      "input": {
+        "channel_key": "miyako",
+        "quote": "💜配信よてい💜\n本日12/30(水)21:30~歌枠\n🎵🐶第4回ひとり歌合戦2026🐶🎵\n\n🔗https://youtube.com/live/pgSyYPQkba8?feature=share\n\n今年優勝するのは、みやこなのか\nそれともみやこなのかー？\n＃みるみやこ",
+        "raw": "第4回ひとり歌合戦🐶🎤🐶\nありゃとうございました🔥\n\n🎵ｾﾄﾘ🎵\n🤍哀 戦士\n❤️恋のミクル伝説\n🤍スリル\n❤️LoveLoveLoveのせいなのよ!\n🤍パーティーを止めないで\n❤️INTERNET OVERDOSE\n💜レッツゴー!陰陽師\n\nさっぱり浄化されたやろがい♪\nよいお年をぽすごしください🎍✨\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2138277309610381689"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/30 오늘 방송을 알리는 내용이며, 목록에 있는 01/02 방송과는 관련이 없으므로 취소·변경 대상이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-30T14:17:45Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
