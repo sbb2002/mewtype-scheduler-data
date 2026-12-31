@@ -492,27 +492,6 @@
     "ritsu": [
       {
         "channel_key": "ritsu",
-        "expires_at": "2026-12-31T07:04:57Z",
-        "handle": "ritsu_yumemita",
-        "id": "2137807066127569307",
-        "media": [],
-        "posted_at": "2026-12-29T07:04:57Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/Har9T5JbsAATJhf.jpg",
-            "https://pbs.twimg.com/media/Har9T5GbYAAcoK5.jpg"
-          ],
-          "text": "りつみねつき😭😭😭😭😭\n出てきてくれてよかった😭😭😭😭😭",
-          "text_ko": "리츠미네츠키😭😭😭😭😭\n나와줘서 고마워😭😭😭😭😭"
-        },
-        "received_at": "2026-12-29T07:14:47Z",
-        "reply_to_id": null,
-        "text": "さすが〜♡♡♡♡りっちゃんズのしゅりちゃんだね〜〜〜〜♡♡♡♡♡",
-        "text_ko": "역시~♡♡♡♡ 리츠짱의 슈리짱이네~♡♡♡♡♡",
-        "url": "https://x.com/i/status/2137807066127569307"
-      },
-      {
-        "channel_key": "ritsu",
         "expires_at": "2026-12-31T14:16:49Z",
         "handle": "ritsu_yumemita",
         "id": "2137915747355832781",
