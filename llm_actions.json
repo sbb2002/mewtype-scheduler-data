@@ -11071,6 +11071,25 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_4c308628ed",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "今年の2冊❣️\nぽまえらの応援のぽかげさまで、まんが家 藤都子として念願の画集とコミックスを出すことが叶った年でした✨\n\n来年もよろしゅうねฅ∬꒰ ◠ ᴥ ◠꙳꒱♪\n良いお年をお迎えくださいまし🎍",
+        "tag": "p#https://x.com/#1tweet-2138560803091464532"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 올해 출판 성과와 새해 인사에 대한 내용이며, 방송 일정 취소나 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-31T09:00:47Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
