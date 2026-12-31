@@ -190,3 +190,4 @@
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_263a550f", "result": "ok", "title": "【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts", "to_state": "live", "ts": "2026-12-31T09:02:53Z", "video_id": "XAH7UKKmrAg", "who": "nonoka"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T09:07:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 47, "detail": "candidates=47 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-31T09:10:03Z", "who": ""}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-31T09:16:25Z", "tweet_id": "2138562028939973100", "via": "ingest", "who": "nonoka"}
