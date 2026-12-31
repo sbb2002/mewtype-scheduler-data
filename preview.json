@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T16:40:00Z",
+  "generated_at": "2026-12-31T16:50:00Z",
   "items": [
     {
       "actual_start": null,
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T16:40:00Z",
+      "last_updated": "2026-12-31T16:50:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-01T04:00:00Z",
@@ -156,7 +156,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T16:40:00Z",
+      "last_updated": "2026-12-31T16:50:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-02T12:30:00Z",
@@ -186,7 +186,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T16:40:00Z",
+      "last_updated": "2026-12-31T16:50:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -217,7 +217,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T16:40:00Z",
+      "last_updated": "2026-12-31T16:50:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-31T14:00:00Z",
@@ -225,7 +225,7 @@
       "src_url": "https://x.com/i/status/2138628055275016379",
       "state": "end",
       "state_since": "2026-12-31T16:40:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/qrDd1VKwGeg/maxresdefault.jpg?v=6b36469d",
+      "thumbnail": "https://i.ytimg.com/vi/qrDd1VKwGeg/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【🟡年越し配信】2026年もありがとうございます！振り返りながら一緒に年越ししよう〜！✨️【 仲町あられ / 夢限大みゅーたいぷ 】",
       "title_ko": "【🟡년 넘기기 방송】2026년에도 감사합니다! 회고하면서 함께 새해 맞이하자~!✨️【 나카마치 아라레 / 무겐다이 뮤타입 】",
