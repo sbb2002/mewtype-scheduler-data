@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:00:38Z",
+  "generated_at": "2026-12-31T15:00:43Z",
   "tweets": {
     "arale": [
       {
@@ -795,6 +795,20 @@
         "text": "https://youtube.com/live/33TW-iq2vcY?feature=share",
         "text_ko": "https://youtube.com/live/33TW-iq2vcY?feature=share",
         "url": "https://x.com/i/status/2138642905690669088"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2027-01-02T15:00:33Z",
+        "handle": "yuno_yumemita",
+        "id": "2138651530110874014",
+        "media": [],
+        "posted_at": "2026-12-31T15:00:33Z",
+        "quote": null,
+        "received_at": "2026-12-31T15:00:43Z",
+        "reply_to_id": null,
+        "text": "【悲報】\n2026年、サ終\n\n【朗報】\n2027年、正式サービス開始",
+        "text_ko": "【슬픈 소식】2026년, 서비스 종료\n\n【희소식】2027년, 정식 서비스 시작",
+        "url": "https://x.com/i/status/2138651530110874014"
       }
     ]
   }
