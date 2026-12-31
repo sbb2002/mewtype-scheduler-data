@@ -153,3 +153,4 @@
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-31T06:43:12Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T06:43:19Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T06:50:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-31T06:51:59Z", "tweet_id": "2138528555307041154", "via": "ingest", "who": "yuno"}
