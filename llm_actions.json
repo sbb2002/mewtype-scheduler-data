@@ -11090,6 +11090,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_de9d392a28",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\n配信納め🎶歌枠納め🎶\n大晦日、いかようにおすごしかな？\n\n【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts https://www.youtube.com/live/XAH7UKKmrAg?si=1p0-42I0jwUyy1q-",
+        "tag": "p#https://x.com/#1tweet-2138562028939973100"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새 방송 시작을 알리는 내용이며, 기존에 공지된 방송을 취소하거나 일정 변경한다는 표현이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-31T09:16:25Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
