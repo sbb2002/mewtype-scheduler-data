@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:54:09Z",
+  "generated_at": "2026-12-31T01:43:17Z",
   "tweets": {
     "arale": [
       {
@@ -794,6 +794,22 @@
         "text": "https://youtube.com/live/2iAiz6BbAhI?feature=share",
         "text_ko": "https://youtube.com/live/2iAiz6BbAhI?feature=share",
         "url": "https://x.com/i/status/2138272974461608381"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2027-01-02T01:43:12Z",
+        "handle": "yuno_yumemita",
+        "id": "2138450868236439778",
+        "media": [
+          "https://pbs.twimg.com/media/Ha1NuwyaEAEnLSA.jpg"
+        ],
+        "posted_at": "2026-12-31T01:43:12Z",
+        "quote": null,
+        "received_at": "2026-12-31T01:43:17Z",
+        "reply_to_id": null,
+        "text": "ミラスタフェスでお迎えしたメンバー&スナップ編成したらスコアSSとれたし、ビッグマウスAPもできました\n神がとう\n#アワーノーツ",
+        "text_ko": "미라스타 페스에서 맞이한 멤버와 스냅 편성했더니 SS 점수 얻었고, 빅마우스 AP도 했어요  \n신이 고마워  \n#아워노츠",
+        "url": "https://x.com/i/status/2138450868236439778"
       }
     ]
   }
