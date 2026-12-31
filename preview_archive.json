@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:10:00Z",
+  "generated_at": "2026-12-31T21:50:01Z",
   "items": [
     {
       "actual_end": "2026-12-25T13:04:56Z",
@@ -1004,6 +1004,37 @@
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "qrDd1VKwGeg",
       "yt_tunein": true
+    },
+    {
+      "actual_start": null,
+      "api_start_seen": "2025-02-23T14:06:51Z",
+      "archived_at": "2026-12-31T21:50:01Z",
+      "assumed_live": false,
+      "channel_key": "ritsu",
+      "collab_with": null,
+      "concurrent_viewers": null,
+      "expires_at": "2025-02-23T17:06:51Z",
+      "first_seen": "2026-12-31T15:19:30Z",
+      "host": null,
+      "id": "pv_903d80e7",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-31T15:19:30Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2025-02-23T14:06:51Z",
+      "source": "api",
+      "state": "upcoming",
+      "state_since": "2026-12-31T15:19:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/eTaRp_68ukw/hqdefault.jpg",
+      "time_tbd": false,
+      "title": "【峰月律/夢限大みゅーたいぷ】",
+      "title_ko": "【미네츠키 리츠/무겐다이 뮤타입】",
+      "url": "https://www.youtube.com/watch?v=eTaRp_68ukw",
+      "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
+      "video_id": "eTaRp_68ukw"
     }
   ]
 }
