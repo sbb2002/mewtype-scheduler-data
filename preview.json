@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T16:05:46Z",
+  "generated_at": "2026-12-31T16:10:02Z",
   "items": [
     {
       "actual_start": "2026-12-31T14:00:11Z",
@@ -161,7 +161,6 @@
       "kind": null,
       "last_updated": "2026-12-31T16:05:46Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2027-01-01T04:00:00Z",
       "source": "api",
@@ -170,7 +169,7 @@
       "thumbnail": "https://i.ytimg.com/vi/f4J91Hcfiuo/maxresdefault.jpg?v=6b367d53",
       "time_tbd": false,
       "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡아워노츠】미네츠키 리츠 첫 SSR, 뽑는다! 자, 운시험!!!【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=f4J91Hcfiuo",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "f4J91Hcfiuo"
