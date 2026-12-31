@@ -11189,6 +11189,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e6370c8436",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n12/31 23:30～ 年越し配信\n\n2026年、ありがとうございました！\n今年も色んなことがあったね…！\n一緒に年越ししますよ～✌️\n\nみなさんには、ユノちゃんが親戚からより多くのお年玉を貰う方法を一緒に考えてもらいます\nなぜならアワーノーt",
+        "tag": "p#https://x.com/#1tweet-2138639430282088858"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/31 23:30에 연말 방송을 진행한다는 안내이며, 기존에 공지된 방송 일정과 내용이 변경되거나 취소된다는 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-31T14:18:25Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
