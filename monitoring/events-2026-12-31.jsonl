@@ -278,3 +278,4 @@
 {"detail": "broadcast-change none · 글에 방송 취소나 일정 변경에 대한 언급이 없고, 단순히 연말 인사와 회고를 하고 있기 때문에 취소·변경이 아니라 일반 후기로 판단했습니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-31T14:18:27Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T14:18:58Z", "who": "仲町あられ"}
 {"detail": "broadcast-change none · 게시물은 12/31 23:00에 예정된 ‘년 넘기기 방송’에 대한 안내이며, 취소나 일정 변경을 알리는 내용이 아니다.", "flow": "tweet", "result": "ok", "ts": "2026-12-31T14:18:28Z", "via": "ingest", "who": "arale"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T14:19:02Z", "via": "ingest", "who": "gap-check"}
