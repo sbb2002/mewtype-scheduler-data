@@ -59,3 +59,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T00:22:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-31T00:30:25Z", "who": "【ありがとう】2026年最後の配信【峰月律/ゆめみた】"}
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_4affafc4", "result": "ok", "title": "【ありがとう】2026年最後の配信【峰月律/ゆめみた】", "to_state": "watching", "ts": "2026-12-31T00:30:25Z", "video_id": "eE8CSFfJml0", "who": "ritsu"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T00:32:03Z", "via": "ingest", "who": "gap-check"}
