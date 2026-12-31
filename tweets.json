@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:16:25Z",
+  "generated_at": "2026-12-31T10:40:09Z",
   "tweets": {
     "arale": [
       {
@@ -813,6 +813,22 @@
         "text": "おいもうお金ない",
         "text_ko": "야, 이제 돈 없어",
         "url": "https://x.com/i/status/2138528555307041154"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2027-01-02T10:31:00Z",
+        "handle": "yuno_yumemita",
+        "id": "2138583694940229863",
+        "media": [
+          "https://pbs.twimg.com/media/Ha3GiTRbcAAvJOE.jpg"
+        ],
+        "posted_at": "2026-12-31T10:31:00Z",
+        "quote": null,
+        "received_at": "2026-12-31T10:40:09Z",
+        "reply_to_id": null,
+        "text": "千石ユノさんのわくわく大晦日",
+        "text_ko": "센고쿠 유노씨의 설레는 대설날",
+        "url": "https://x.com/i/status/2138583694940229863"
       }
     ]
   }
