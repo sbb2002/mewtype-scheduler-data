@@ -11284,6 +11284,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1c485a878e",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "【悲報】\n2026年、サ終\n\n【朗報】\n2027年、正式サービス開始",
+        "tag": "p#https://x.com/#1tweet-2138651530110874014"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 서비스 종료와 시작을 알리는 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-31T15:00:43Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
