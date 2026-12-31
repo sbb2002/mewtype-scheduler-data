@@ -290,3 +290,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-31T14:31:11Z", "who": "33TW-iq2vcY"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_7a9ec93f", "result": "ok", "title": "【 #年越し 】2026年、サ終。【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2026-12-31T14:31:11Z", "video_id": "33TW-iq2vcY", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T14:33:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "broadcast-change none · 게시물에 일정 변경이나 취소를 알리는 내용이 없고 단순히 영상 링크만 제공되어 있어", "flow": "tweet", "result": "ok", "ts": "2026-12-31T14:33:10Z", "via": "ingest", "who": "yuno"}
