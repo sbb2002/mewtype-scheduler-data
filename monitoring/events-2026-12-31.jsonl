@@ -126,3 +126,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-31T04:17:53Z", "tweet_id": "2138489778052198501", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경에 대한 언급이 아니라 게임 규칙과 기대감에 대한 이야기이기 때문에", "flow": "tweet", "result": "ok", "ts": "2026-12-31T04:17:53Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T04:18:08Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T04:23:02Z", "via": "ingest", "who": "gap-check"}
