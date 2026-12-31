@@ -11148,6 +11148,28 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5326f8cb94",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Ha3MVsKaIAA9Rp8.jpg"
+        ],
+        "raw": "バンドストーリー公開キャンペーン📚\n\nAve Mujicaのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開いたしました🌙\n\nhttps://youtu.be/-b2hWycU01I\n\nさらに、公開から1週間後の1月7日(木)23:59までに、#ムジカバンスト公開CP をつけてストーリーの感想を投稿した方の中から、抽選で10名様に「スター×10000」プレゼント✨\n\n#アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2138591360449909234"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 앱 외부의 유튜브 공개와 해시태그 캠페인으로, 앱 안에서 하는 활동이 아니다. (근거: 「Ave Mujicaのバンドストーリーを、YouTube「バンドリちゃんねる☆」」 「さらに、公開から1週間後の1月7日(木)23:59までに、#ムジカバンスト公開C」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 added)",
+      "ts": "2026-12-31T11:01:44Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
