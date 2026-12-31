@@ -322,3 +322,4 @@
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_903d80e7", "result": "ok", "title": "【峰月律/夢限大みゅーたいぷ】", "to_state": "upcoming", "ts": "2026-12-31T15:19:30Z", "video_id": "eTaRp_68ukw", "who": "ritsu"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · eTaRp_68ukw · 예고 upcoming", "flow": "websub", "merge_key": "websub-notify:eTaRp_68ukw", "result": "ok", "title": "【峰月律/夢限大みゅーたいぷ】", "ts": "2026-12-31T15:19:30Z", "video_id": "eTaRp_68ukw", "who": "ritsu"}
 {"candidates": 49, "detail": "candidates=49 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-31T15:20:05Z", "who": ""}
+{"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-31T15:20:03Z", "via": "ingest", "who": "bang_dream_on"}
