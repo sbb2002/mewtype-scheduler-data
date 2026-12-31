@@ -242,20 +242,6 @@
     "nonoka": [
       {
         "channel_key": "nonoka",
-        "expires_at": "2026-12-31T15:41:47Z",
-        "handle": "nonoka_yumemita",
-        "id": "2137937128457937086",
-        "media": [],
-        "posted_at": "2026-12-29T15:41:47Z",
-        "quote": null,
-        "received_at": "2026-12-29T15:49:07Z",
-        "reply_to_id": null,
-        "text": "明日の配信もゆうがたからになりそうです！",
-        "text_ko": "내일 방송도 저녁부터가 될 것 같아요!",
-        "url": "https://x.com/i/status/2137937128457937086"
-      },
-      {
-        "channel_key": "nonoka",
         "expires_at": "2027-01-01T09:15:24Z",
         "handle": "nonoka_yumemita",
         "id": "2138202282378559791",
