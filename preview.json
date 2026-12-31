@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T14:27:00Z",
+  "generated_at": "2026-12-31T14:30:02Z",
   "items": [
     {
       "actual_start": "2026-12-31T14:00:11Z",
@@ -132,7 +132,6 @@
       "kind": null,
       "last_updated": "2026-12-31T14:27:00Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-31T14:30:00Z",
       "source": "api",
@@ -141,7 +140,7 @@
       "thumbnail": "https://i.ytimg.com/vi/33TW-iq2vcY/maxresdefault.jpg?v=6b366574",
       "time_tbd": false,
       "title": "【 #年越し 】2026年、サ終。【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #年越し 】2026년, 사끝。【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=33TW-iq2vcY",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "33TW-iq2vcY"
