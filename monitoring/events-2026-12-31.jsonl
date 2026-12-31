@@ -330,3 +330,4 @@
 {"detail": "banner mode: none · 가챠 「限界を穿つAMBITIOUS ROCKガチャ」 버림 — 시작 일자가 적혀 있지 않고 붙을 배너도 없음", "flow": "notice", "result": "ok", "ts": "2026-12-31T15:24:02Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T15:24:11Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: notice · 소식 none", "flow": "notice", "result": "ok", "ts": "2026-12-31T15:26:07Z", "via": "ingest", "who": "bang_dream_on"}
+{"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T15:26:14Z", "who": "バンドリ！アワーノーツ"}
