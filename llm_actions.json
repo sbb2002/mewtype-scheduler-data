@@ -11347,6 +11347,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_e6dfedbab3",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Ha3PgWcbAAA2fJV.jpg"
+        ],
+        "raw": "最大30連が無料🎉\n2027新春 1日1回無料10連ガチャ🎍\n\n1月1日(金･祝)から1月3日(日)までの3日間、毎日無料で10連ガチャを引くことができます✨\n\n※ログインしなかった日の分は引けなくなるためご注意ください。\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2138656927622086834"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 무료 가챠를 진행한다는 내용이므로 인게임 이벤트에 해당한다. (근거: 「最大30連が無料🎉」 「2027新春 1日1回無料10連ガチャ🎍」 「1月1日(金･祝)から1月3日(日)までの3日間、毎日無料で10連ガチャを引くこ」) / 본문과 이미지에 가챠 이름이 괄호 안에 없고, 명시된 이벤트·가챠 이름이 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2026-12-31T15:22:04Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
