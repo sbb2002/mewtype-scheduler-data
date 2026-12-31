@@ -130,22 +130,6 @@
     "miyako": [
       {
         "channel_key": "miyako",
-        "expires_at": "2026-12-31T06:00:00Z",
-        "handle": "miyako_yumemita",
-        "id": "2137790721444774036",
-        "media": [
-          "https://pbs.twimg.com/media/HarbFmrbQAAyZkq.jpg"
-        ],
-        "posted_at": "2026-12-29T06:00:00Z",
-        "quote": null,
-        "received_at": "2026-12-29T06:04:17Z",
-        "reply_to_id": null,
-        "text": "さしいれど〜なち\nのこり もらちゃたよ\nはぴはぴ てぃ〜たいむ\n#ぬいみやこ",
-        "text_ko": "사시이레도~나치\n남은거 받았어\n해피해피 티~타임\n#ぬいみやこ",
-        "url": "https://x.com/i/status/2137790721444774036"
-      },
-      {
-        "channel_key": "miyako",
         "expires_at": "2026-12-31T11:58:30Z",
         "handle": "miyako_yumemita",
         "id": "2137880940504605169",
@@ -264,27 +248,6 @@
       }
     ],
     "nonoka": [
-      {
-        "channel_key": "nonoka",
-        "expires_at": "2026-12-31T05:30:22Z",
-        "handle": "nonoka_yumemita",
-        "id": "2137783263297245286",
-        "media": [],
-        "posted_at": "2026-12-29T05:30:22Z",
-        "quote": {
-          "media": [
-            "https://pbs.twimg.com/media/HaojFVkbEAA4B5R.jpg",
-            "https://pbs.twimg.com/media/HaojHzubAAIqorg.jpg"
-          ],
-          "text": "／\n🛸#ゆめみた\n12/29(火)の配信スケジュール🌟\n＼\n\n✨16:00～ 宮永ののか\nhttps://www.youtube.com/@nonoka_yumemita\n\n🛸21:00～ 全員\nhttps://youtube.com/live/bbKMsPkfb3M\n\n※時刻は予告なく変更の場合がございます。\n#バンドリ",
-          "text_ko": "🛸#ゆめみた\n12/29(화) 방송 일정🌟\n✨16:00～ 미야나가 노노카\nhttps://www.youtube.com/@nonoka_yumemita\n\n🛸21:00～ 전원\nhttps://youtube.com/live/bbKMsPkfb3M\n\n※시간은 사전 예고 없이 변경될 수 있습니다.\n#뱅드림"
-        },
-        "received_at": "2026-12-29T05:42:23Z",
-        "reply_to_id": null,
-        "text": "今日の16:00からの配信はお仕事の関係でおやすみにさせていただきます\n\n楽しみにしてくださっていたみなさま、申し訳ありません\n\n21:00からの全体配信で、おあいしましょう！！",
-        "text_ko": "오늘 16:00부터의 방송은 업무 관계로 휴식합니다  \n기대해 주셨던 여러분, 죄송합니다  \n21:00부터의 전체 방송에서, 만나죠!!",
-        "url": "https://x.com/i/status/2137783263297245286"
-      },
       {
         "channel_key": "nonoka",
         "expires_at": "2026-12-31T11:58:21Z",
