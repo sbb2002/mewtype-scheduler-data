@@ -11051,6 +11051,26 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_206f2a7170",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "📢明日0:00より開始！\n2027新春 福袋パック🎍\n\n下記のお得な期間限定パックがショップに登場予定✨\n\n・2027新春 福袋パック(松)\n・2027新春 福袋パック(竹)\n・2027新春 福袋パック(梅)\n・2027新春 ステッカーパック\n\n#バンドリ #アワーノーツ",
+        "raw": "おいもうお金ない",
+        "tag": "p#https://x.com/#1tweet-2138528555307041154"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 일정 취소나 변경을 언급하지 않고 단순히 금전 상황을 토로하고 있기 때문",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-31T06:51:59Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
