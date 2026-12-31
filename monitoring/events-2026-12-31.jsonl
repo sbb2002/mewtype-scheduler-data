@@ -232,3 +232,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T11:49:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-31T11:50:00Z", "who": "XAH7UKKmrAg"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_263a550f", "result": "ok", "title": "【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts", "to_state": "end", "ts": "2026-12-31T11:50:00Z", "video_id": "XAH7UKKmrAg", "who": "nonoka"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T11:53:03Z", "via": "ingest", "who": "gap-check"}
