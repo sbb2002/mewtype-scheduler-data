@@ -123,3 +123,4 @@
 {"detail": "broadcast-change none · 게시물에 방송 취소나 일정 변경을 알리는 내용이 없고 단순 인사와 활동 안내만 포함되어 있어", "flow": "tweet", "result": "ok", "ts": "2026-12-31T04:15:12Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T04:15:29Z", "who": "仲町あられ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T04:17:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-31T04:17:53Z", "tweet_id": "2138489778052198501", "via": "ingest", "who": "arale"}
