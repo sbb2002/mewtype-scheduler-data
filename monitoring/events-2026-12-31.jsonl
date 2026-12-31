@@ -304,3 +304,4 @@
 {"detail": "broadcast-change none · 게시물은 새해 인사와 다짐 내용만 포함하고 있으며, 방송 취소나 일정 변경을 언급하고 있지 않기 때문에", "flow": "tweet", "result": "ok", "ts": "2026-12-31T15:00:38Z", "via": "ingest", "who": "miyako"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-31T15:00:43Z", "tweet_id": "2138651530110874014", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 서비스 종료와 시작을 알리는 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-31T15:00:43Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T15:01:05Z", "who": "藤都子"}
