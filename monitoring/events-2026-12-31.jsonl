@@ -327,3 +327,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T15:22:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-31T15:22:04Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T15:22:17Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "banner mode: none · 가챠 「限界を穿つAMBITIOUS ROCKガチャ」 버림 — 시작 일자가 적혀 있지 않고 붙을 배너도 없음", "flow": "notice", "result": "ok", "ts": "2026-12-31T15:24:02Z", "via": "ingest", "who": "bang_dream_on"}
