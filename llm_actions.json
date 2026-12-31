@@ -10864,6 +10864,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5fd880edfd",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "ミラスタフェスでお迎えしたメンバー&スナップ編成したらスコアSSとれたし、ビッグマウスAPもできました\n神がとう\n#アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2138450868236439778"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 게임 스코어와 활동에 대한 후기이며 방송 일정 변경이나 취소를 언급하고 있지 않기 때문입니다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-31T01:43:17Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
