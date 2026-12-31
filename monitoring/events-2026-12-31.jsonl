@@ -347,3 +347,4 @@
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_81ec764b", "result": "ok", "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "upcoming", "ts": "2026-12-31T16:05:46Z", "video_id": "f4J91Hcfiuo", "who": "arale"}
 {"action": "notify", "count": 2, "detail": "알림 수신 · f4J91Hcfiuo · 예고 upcoming", "flow": "websub", "last_ts": "2026-12-31T16:06:06Z", "merge_key": "websub-notify:f4J91Hcfiuo", "result": "ok", "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2026-12-31T16:05:46Z", "video_id": "f4J91Hcfiuo", "who": "arale"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T16:06:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 5, "detail": "candidates=5 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2026-12-31T16:10:02Z", "who": ""}
