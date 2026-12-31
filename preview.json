@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T11:50:00Z",
+  "generated_at": "2026-12-31T11:55:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T11:50:00Z",
+      "last_updated": "2026-12-31T11:55:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-02T12:30:00Z",
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T11:50:00Z",
+      "last_updated": "2026-12-31T11:55:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -219,7 +219,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T11:50:00Z",
+      "last_updated": "2026-12-31T11:55:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-31T09:02:20Z",
@@ -227,7 +227,7 @@
       "src_url": "https://x.com/i/status/2138562028939973100",
       "state": "end",
       "state_since": "2026-12-31T11:50:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/XAH7UKKmrAg/maxresdefault.jpg?v=6b361a20",
+      "thumbnail": "https://i.ytimg.com/vi/XAH7UKKmrAg/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts",
       "title_ko": "【대년말 노래 방송】연말! 2026년 고마워!【유메미타/무겐다이 뮤타입】 #shorts",
