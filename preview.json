@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T16:50:00Z",
+  "generated_at": "2026-12-31T17:10:00Z",
   "items": [
     {
       "actual_start": null,
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T16:50:00Z",
+      "last_updated": "2026-12-31T17:10:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-01T04:00:00Z",
@@ -156,7 +156,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T16:50:00Z",
+      "last_updated": "2026-12-31T17:10:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-02T12:30:00Z",
@@ -186,7 +186,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T16:50:00Z",
+      "last_updated": "2026-12-31T17:10:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -199,40 +199,6 @@
       "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "ZZMwYj6PM9o"
-    },
-    {
-      "actual_end": "2026-12-31T16:39:48Z",
-      "actual_start": "2026-12-31T14:00:11Z",
-      "announced_start": "2026-12-31T14:00:00Z",
-      "api_start_seen": "2026-12-31T14:00:00Z",
-      "assumed_live": false,
-      "channel_key": "arale",
-      "collab_with": null,
-      "concurrent_viewers": 1292,
-      "expires_at": "2026-12-31T17:00:00Z",
-      "first_seen": "2026-12-31T12:20:07Z",
-      "host": null,
-      "id": "pv_0b773984",
-      "info_at": null,
-      "info_source": "api",
-      "is_premiere": false,
-      "kind": null,
-      "last_updated": "2026-12-31T16:50:00Z",
-      "membership": false,
-      "platform": null,
-      "scheduled_start": "2026-12-31T14:00:00Z",
-      "source": "api",
-      "src_url": "https://x.com/i/status/2138628055275016379",
-      "state": "end",
-      "state_since": "2026-12-31T16:40:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/qrDd1VKwGeg/maxresdefault.jpg",
-      "time_tbd": false,
-      "title": "【🟡年越し配信】2026年もありがとうございます！振り返りながら一緒に年越ししよう〜！✨️【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": "【🟡년 넘기기 방송】2026년에도 감사합니다! 회고하면서 함께 새해 맞이하자~!✨️【 나카마치 아라레 / 무겐다이 뮤타입 】",
-      "url": "https://www.youtube.com/watch?v=qrDd1VKwGeg",
-      "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
-      "video_id": "qrDd1VKwGeg",
-      "yt_tunein": true
     }
   ]
 }
