@@ -120,3 +120,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T04:03:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T04:07:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-31T04:15:12Z", "tweet_id": "2138488538631123401", "via": "ingest", "who": "arale"}
+{"detail": "broadcast-change none · 게시물에 방송 취소나 일정 변경을 알리는 내용이 없고 단순 인사와 활동 안내만 포함되어 있어", "flow": "tweet", "result": "ok", "ts": "2026-12-31T04:15:12Z", "via": "ingest", "who": "arale"}
