@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:55:00Z",
+  "generated_at": "2026-12-31T12:20:00Z",
   "items": [
     {
       "actual_end": "2026-12-24T16:00:15Z",
@@ -933,6 +933,40 @@
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "eE8CSFfJml0",
       "yt_tunein": true
+    },
+    {
+      "actual_end": "2026-12-31T11:45:16Z",
+      "actual_start": "2026-12-31T09:02:39Z",
+      "announced_start": "2026-12-31T09:00:00Z",
+      "api_start_seen": "2026-12-31T09:02:20Z",
+      "archived_at": "2026-12-31T12:20:00Z",
+      "assumed_live": false,
+      "channel_key": "nonoka",
+      "collab_with": null,
+      "concurrent_viewers": 389,
+      "expires_at": "2026-12-31T12:02:20Z",
+      "first_seen": "2026-12-31T09:02:53Z",
+      "host": null,
+      "id": "pv_263a550f",
+      "info_at": null,
+      "info_source": "api",
+      "is_premiere": false,
+      "kind": null,
+      "last_updated": "2026-12-31T12:20:00Z",
+      "membership": false,
+      "platform": null,
+      "scheduled_start": "2026-12-31T09:02:20Z",
+      "source": "api",
+      "src_url": "https://x.com/i/status/2138562028939973100",
+      "state": "out",
+      "state_since": "2026-12-31T12:20:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/XAH7UKKmrAg/maxresdefault.jpg",
+      "time_tbd": false,
+      "title": "【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts",
+      "title_ko": "【대년말 노래 방송】연말! 2026년 고마워!【유메미타/무겐다이 뮤타입】 #shorts",
+      "url": "https://www.youtube.com/watch?v=XAH7UKKmrAg",
+      "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
+      "video_id": "XAH7UKKmrAg"
     }
   ]
 }
