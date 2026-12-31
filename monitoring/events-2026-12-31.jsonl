@@ -156,3 +156,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-31T06:51:59Z", "tweet_id": "2138528555307041154", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경을 언급하지 않고 단순히 금전 상황을 토로하고 있기 때문", "flow": "tweet", "result": "ok", "ts": "2026-12-31T06:51:59Z", "via": "ingest", "who": "yuno"}
 {"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T06:52:16Z", "who": "千石ユノ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T06:54:02Z", "via": "ingest", "who": "gap-check"}
