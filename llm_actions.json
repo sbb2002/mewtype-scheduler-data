@@ -11303,6 +11303,28 @@
       "undo": null,
       "undone": null,
       "who": "yuno"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_72c2094599",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Ha3PSKlaUAAfEm2.jpg"
+        ],
+        "raw": "あけましておめでとうございます🎍\n\n今年も #アワーノーツ をよろしくお願いいたします！\n\n#バンドリ",
+        "tag": "p#https://x.com/#1tweet-2138656045723758646"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 글은 새해 인사와 응원 요청만 포함하고 있어 게임 내 특정 활동을 알리는 것이 아니다. (근거: 「あけましておめでとうございます🎍」 「今年も #アワーノーツ をよろしくお願いいたします！」 「#バンドリ」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 none)",
+      "ts": "2026-12-31T15:18:35Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
