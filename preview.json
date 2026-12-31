@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T00:30:25Z",
+  "generated_at": "2026-12-31T00:54:09Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-31T00:30:25Z",
+      "last_updated": "2026-12-31T00:54:09Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-31T01:00:00Z",
