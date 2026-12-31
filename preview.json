@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T09:02:53Z",
+  "generated_at": "2026-12-31T09:10:03Z",
   "items": [
     {
       "actual_start": "2026-12-31T09:02:39Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2026-12-31T09:02:53Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2026-12-31T09:02:20Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/XAH7UKKmrAg/maxresdefault.jpg?v=6b361a20",
       "time_tbd": false,
       "title": "【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts",
-      "title_ko": null,
+      "title_ko": "【대년말 노래 방송】연말! 2026년 고마워!【유메미타/무겐다이 뮤타입】 #shorts",
       "url": "https://www.youtube.com/watch?v=XAH7UKKmrAg",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "XAH7UKKmrAg"
