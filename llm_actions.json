@@ -11227,6 +11227,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b7430a187c",
+      "input": {
+        "channel_key": "arale",
+        "raw": "はじまりました！！！年越しの瞬間、一緒に迎えたいな\n\n【🟡年越し配信】2026年もありがとうございます！振り返りながら一緒に年越ししよう〜！✨️【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/qrDd1VKwGeg?si=jEBXhmSSOVvHbOZf @YouTubeより",
+        "tag": "p#https://x.com/#1tweet-2138638189586006124"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 12/31 23:00에 예정된 ‘년 넘기기 방송’에 대한 안내이며, 취소나 일정 변경을 알리는 내용이 아니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-31T14:18:28Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
