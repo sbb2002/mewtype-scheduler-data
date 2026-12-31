@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:20:07Z",
+  "generated_at": "2026-12-31T00:54:09Z",
   "tweets": {
     "arale": [
       {
@@ -658,6 +658,22 @@
         "text": "すぐに出てきてネ🈸でした",
         "text_ko": "곧 나와서 네🈸였어요",
         "url": "https://x.com/i/status/2138293761851736359"
+      },
+      {
+        "channel_key": "ritsu",
+        "expires_at": "2027-01-02T00:53:59Z",
+        "handle": "ritsu_yumemita",
+        "id": "2138438482502828295",
+        "media": [
+          "https://pbs.twimg.com/media/Ha1Ca9UbgAAgAvy.jpg"
+        ],
+        "posted_at": "2026-12-31T00:53:59Z",
+        "quote": null,
+        "received_at": "2026-12-31T00:54:09Z",
+        "reply_to_id": null,
+        "text": "【配信予定】\n🩵 ･･････････････････････ 🩵\n\nこのあと10:00〜\n2026年最後の配信！やります！\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/eE8CSFfJml0?si=OmvU6k3n7BBRGonH\n\n🩵 ･･････････････････････ 🩵",
+        "text_ko": "【방송 예정】\n🩵 ･･････････････････････ 🩵\n\n곧 10:00부터\n2026년 마지막 방송! 합니다!\n\n↻ ＵＲＬ\nhttps://www.youtube.com/live/eE8CSFfJml0?si=OmvU6k3n7BBRGonH\n\n🩵 ･･････････････････････ 🩵",
+        "url": "https://x.com/i/status/2138438482502828295"
       }
     ],
     "yuno": [
