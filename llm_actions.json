@@ -10949,6 +10949,28 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_b290523b05",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Ha1PLHBaYAAXAi7.jpg"
+        ],
+        "raw": "スマホカレンダープレゼント✨\n\n1月誕生日メンバーの描き下ろしイラスト入り！\nスマホカレンダーをプレゼントいたします💫\n\nぜひ設定してみてくださいね！\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2138471706171941220"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 앱 외부에서 제공되는 스마트폰 캘린더 선물 행사이므로 outside이다. (근거: 「スマホカレンダープレゼント✨」 「1月誕生日メンバーの描き下ろしイラスト入り！」 「スマホカレンダーをプレゼントいたします💫」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 none)",
+      "ts": "2026-12-31T03:09:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
