@@ -186,3 +186,5 @@
 {"candidates": 76, "detail": "candidates=76 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 102, "result": "ok", "ts": "2026-12-31T09:02:00Z", "who": ""}
 {"action": "notify", "count": 1, "detail": "알림 수신 · XAH7UKKmrAg · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:XAH7UKKmrAg", "result": "ok", "title": "【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts", "ts": "2026-12-31T09:02:23Z", "video_id": "XAH7UKKmrAg", "who": "nonoka"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2026-12-31T09:02:53Z", "who": "【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts"}
+{"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-31T09:02:53Z", "who": "XAH7UKKmrAg"}
+{"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_263a550f", "result": "ok", "title": "【大晦日歌枠】年末！2026年ありがとー！【ゆめみた/夢限大みゅーたいぷ】 #shorts", "to_state": "live", "ts": "2026-12-31T09:02:53Z", "video_id": "XAH7UKKmrAg", "who": "nonoka"}
