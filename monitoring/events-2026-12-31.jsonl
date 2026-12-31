@@ -96,3 +96,4 @@
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T03:00:18Z", "who": "バンドリ！アワーノーツ"}
 {"detail": "banner mode: none · 뽑을 이벤트 · 가챠 없음", "flow": "notice", "result": "ok", "ts": "2026-12-31T03:02:04Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T03:02:13Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "retweet skip: 폰 원문이 @iwashimo_cha 의 글", "flow": "tweet", "result": "ok", "ts": "2026-12-31T03:03:19Z", "via": "ingest", "who": "miyako"}
