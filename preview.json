@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T03:55:00Z",
+  "generated_at": "2026-12-31T09:02:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T03:55:00Z",
+      "last_updated": "2026-12-31T09:02:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-02T12:30:00Z",
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T03:55:00Z",
+      "last_updated": "2026-12-31T09:02:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -155,11 +155,12 @@
       "info_source": "x-relay",
       "is_premiere": false,
       "kind": "song",
-      "last_updated": "2026-12-30T23:32:10Z",
+      "last_updated": "2026-12-31T09:02:00Z",
       "membership": false,
       "needs_tl": false,
       "platform": null,
       "scheduled_start": "2026-12-31T09:00:00Z",
+      "search_checked": true,
       "source": "x-relay",
       "src_url": "https://x.com/i/status/2138417349795471805",
       "state": "announced",
