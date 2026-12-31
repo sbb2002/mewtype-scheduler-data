@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T03:24:34Z",
+  "generated_at": "2026-12-31T03:35:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T03:24:34Z",
+      "last_updated": "2026-12-31T03:35:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-02T12:30:00Z",
@@ -126,7 +126,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2026-12-31T03:24:34Z",
+      "last_updated": "2026-12-31T03:35:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -249,7 +249,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2026-12-31T03:24:34Z",
+      "last_updated": "2026-12-31T03:35:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2026-12-31T01:00:00Z",
@@ -257,7 +257,7 @@
       "src_url": "https://x.com/i/status/2138417349795471805",
       "state": "end",
       "state_since": "2026-12-31T03:24:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/eE8CSFfJml0/maxresdefault.jpg?v=6b3523fd",
+      "thumbnail": "https://i.ytimg.com/vi/eE8CSFfJml0/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【ありがとう】2026年最後の配信【峰月律/ゆめみた】",
       "title_ko": "【고마워】2026년 마지막 방송【미네츠키 리츠/유메미타】",
