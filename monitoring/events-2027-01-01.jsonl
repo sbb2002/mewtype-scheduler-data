@@ -18,3 +18,5 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T21:34:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2026-12-31T21:37:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T21:48:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 33, "detail": "candidates=33 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2026-12-31T21:50:01Z", "who": ""}
+{"assumed_live": false, "detail": "upcoming→out", "flow": "preview", "from_state": "upcoming", "item_id": "pv_903d80e7", "result": "ok", "title": "【峰月律/夢限大みゅーたいぷ】", "to_state": "out", "ts": "2026-12-31T21:50:01Z", "video_id": "eTaRp_68ukw", "who": "ritsu"}
