@@ -31,3 +31,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2026-12-31T22:40:58Z", "tweet_id": "2138765643088531634", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 새해 인사와 해시태그만 포함하고 있어 방송 취소나 일정 변경을 알리는 내용이 없으므로", "flow": "tweet", "result": "ok", "ts": "2026-12-31T22:40:58Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2026-12-31T22:41:11Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2026-12-31T22:48:02Z", "via": "ingest", "who": "gap-check"}
