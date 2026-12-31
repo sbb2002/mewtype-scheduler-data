@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-31T15:19:30Z",
+  "generated_at": "2026-12-31T15:20:05Z",
   "items": [
     {
       "actual_start": "2026-12-31T14:00:11Z",
@@ -163,7 +163,6 @@
       "kind": null,
       "last_updated": "2026-12-31T15:19:30Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2025-02-23T14:06:51Z",
       "source": "api",
@@ -172,7 +171,7 @@
       "thumbnail": "https://i.ytimg.com/vi/eTaRp_68ukw/hqdefault.jpg",
       "time_tbd": false,
       "title": "【峰月律/夢限大みゅーたいぷ】",
-      "title_ko": null,
+      "title_ko": "【미네츠키 리츠/무겐다이 뮤타입】",
       "url": "https://www.youtube.com/watch?v=eTaRp_68ukw",
       "video_channel_id": "UCxc0MrPoACKTFlV24GqX2sg",
       "video_id": "eTaRp_68ukw"
