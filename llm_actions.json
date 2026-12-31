@@ -11170,6 +11170,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_537463d4ad",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 12/31(木) 23:00~┊#年越し\n\n┊ 年越し配信 ┊2026年振り返ります\n\n🔗 https://www.youtube.com/live/qrDd1VKwGeg",
+        "tag": "p#https://x.com/#1tweet-2138628055275016379"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 일정 변경이나 취소를 알리는 내용이 없고 기존 방송을 그대로 알리는 내용이다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2026-12-31T13:37:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
