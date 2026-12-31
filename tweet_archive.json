@@ -1742,6 +1742,31 @@
       "text": "なにしてるんだこの人……",
       "text_ko": "이 사람 뭐하고 있냐……",
       "url": "https://x.com/i/status/2137528431843922421"
+    },
+    {
+      "archived_at": "2026-12-31T01:43:17Z",
+      "archived_reason": "expired",
+      "channel_key": "nonoka",
+      "expires_at": "2026-12-31T01:04:51Z",
+      "handle": "nonoka_yumemita",
+      "id": "2137716444314112077",
+      "media": [
+        "https://pbs.twimg.com/media/HaqxgSyasAAFK77.jpg",
+        "https://pbs.twimg.com/media/HaqxgUFbsAAEDEa.jpg"
+      ],
+      "posted_at": "2026-12-29T01:04:51Z",
+      "quote": {
+        "media": [
+          "https://pbs.twimg.com/media/HaniDChbAAAtn_0.jpg"
+        ],
+        "text": "🛸夢限大みゅーたいぷ 5th Single\n「これはぼくたちの生存のあらすじ」\nリリースイベント🛸\n📍animate hall BLACK\n\nご参加・ご声援いただき、ありがとうございました✨\n\n2nd Albumのリリースイベントもお楽しみに🛸\n\n🔗https://bushiroad-music.com/topics/23518/\n\n#バンドリ #ゆめみた",
+        "text_ko": "🛸무겐다이 뮤타입 5th Single\n「이것은 우리들의 생존 스토리」\n발매 이벤트🛸\n📍animate hall BLACK\n\n참가와 응원에 감사드립니다✨\n\n2nd Album 발매 이벤트도 기대해주세요🛸\n\n🔗https://bushiroad-music.com/topics/23518/\n\n#뱅드림 #ゆめみた"
+      },
+      "received_at": "2026-12-29T01:04:59Z",
+      "reply_to_id": null,
+      "text": "改めまして、昨日はリリースイベントありがとうございました✨\n\nちっちゃいころのみんなの、創作物？？\nどうだったかな？\n\nののちゃんは、台風の気持ちを考えていた子どもだったようです☆",
+      "text_ko": "다시 한 번, 어제는 릴리스 이벤트 감사합니다✨  \n어릴 적 모두의 창작물??  \n어땠을까?  \n노노카는, 태풍의 기분을 생각하고 있던 아이였던 것 같습니다☆",
+      "url": "https://x.com/i/status/2137716444314112077"
     }
   ]
 }
