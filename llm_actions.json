@@ -11259,6 +11259,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_7908fbbdca",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "♡🐰配信開始🩹♡\n\nあけましておめでとうございます\nおまたせしました\n運命のサイコロ\nよろしくお願いします\n#ののらーおとしだま2027 \n\n【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】 https://www.youtube.com/live/gdr51c7KsPI?si=UkXFXoTmaE52t5Fc",
+        "tag": "p#https://x.com/#1tweet-2138838361288982620"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "트윗이 예정된 01/01 12:20 방송의 시작을 알리고 링크를 제공하고 있어 취소·변경이 아니라 진행 중임을 알리는 내용이다",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-01T03:32:08Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
