@@ -4,34 +4,6 @@
     "arale": [
       {
         "channel_key": "arale",
-        "expires_at": "2027-01-01T04:54:28Z",
-        "handle": "arale_yumemita",
-        "id": "2138136616590061919",
-        "media": [],
-        "posted_at": "2026-12-30T04:54:28Z",
-        "quote": null,
-        "received_at": "2026-12-30T05:09:39Z",
-        "reply_to_id": null,
-        "text": "こんにちは☀️ﾁﾊｯ\n\n2026年……あと36時間ない……だと！？",
-        "text_ko": "안녕☀️치하\n2026년……아직 36시간도 안 남았다고!?.",
-        "url": "https://x.com/i/status/2138136616590061919"
-      },
-      {
-        "channel_key": "arale",
-        "expires_at": "2027-01-01T04:59:25Z",
-        "handle": "arale_yumemita",
-        "id": "2138137860373123410",
-        "media": [],
-        "posted_at": "2026-12-30T04:59:25Z",
-        "quote": null,
-        "received_at": "2026-12-30T05:09:40Z",
-        "reply_to_id": null,
-        "text": "今日は実は配信予定だったけど…\n昨日からちょっと頭痛が重めだったので、今日はゆっくりおやすみしようと思います…💦\n\n冬恒例、ホラゲは…また来年……ｳｯ",
-        "text_ko": "오늘은 원래 방송 예정이었는데…\n어제부터 두통이 심해서 오늘은 푹 쉬려고 해요…💦\n\n겨울마다 하는 호러게임은… 내년에도……우ㅜ",
-        "url": "https://x.com/i/status/2138137860373123410"
-      },
-      {
-        "channel_key": "arale",
         "expires_at": "2027-01-01T14:59:30Z",
         "handle": "arale_yumemita",
         "id": "2138288877286920681",
@@ -200,22 +172,6 @@
       }
     ],
     "miyako": [
-      {
-        "channel_key": "miyako",
-        "expires_at": "2027-01-01T04:39:47Z",
-        "handle": "miyako_yumemita",
-        "id": "2138132919478845882",
-        "media": [
-          "https://pbs.twimg.com/media/HawsZm3bEAAzbZ-.jpg"
-        ],
-        "posted_at": "2026-12-30T04:39:47Z",
-        "quote": null,
-        "received_at": "2026-12-30T04:52:09Z",
-        "reply_to_id": null,
-        "text": "💜配信よてい💜\n本日12/30(水)21:30〜歌枠\n🎵🐶第4回ひとり歌合戦2026🐶🎵\n\n🔗https://youtube.com/live/pgSyYPQkba8?feature=share\n\n今年優勝するのは、みやこなのか\nそれともみやこなのかー？\n＃みるみやこ",
-        "text_ko": "💜방송 예정💜\n오늘 12/30(수) 21:30~ 노래 방송\n🎵🐶제4회 1인 노래 대결 2026🐶🎵\n\n🔗https://youtube.com/live/pgSyYPQkba8?feature=share\n\n올해 우승은, 미야코일까\n아니면 미야코일까—?\n#みるみやこ",
-        "url": "https://x.com/i/status/2138132919478845882"
-      },
       {
         "channel_key": "miyako",
         "expires_at": "2027-01-01T12:33:01Z",
