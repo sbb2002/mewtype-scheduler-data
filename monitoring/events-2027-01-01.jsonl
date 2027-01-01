@@ -98,3 +98,4 @@
 {"detail": "gap-fill · 2138831505569051027 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2027-01-01T03:03:07Z", "tweet_id": "2138831505569051027", "via": "ingest", "who": "arale"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +11분 · 2138831505569051027", "flow": "tweet", "result": "ok", "ts": "2027-01-01T03:07:28Z", "tweet_id": "2138831505569051027", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T03:07:31Z", "who": "仲町あられ"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T03:07:27Z", "tweet_id": "2138831944486212085", "via": "ingest", "who": "nonoka"}
