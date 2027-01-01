@@ -329,3 +329,5 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T14:07:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T14:18:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T14:22:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T14:30:00Z", "who": "GgEA3FAnjlk"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_32a28b7b", "result": "ok", "title": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】", "to_state": "out", "ts": "2027-01-01T14:30:00Z", "video_id": "GgEA3FAnjlk", "who": "yuno"}
