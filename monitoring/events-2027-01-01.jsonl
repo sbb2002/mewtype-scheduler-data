@@ -364,3 +364,4 @@
 {"detail": "gap-fill · 2139030872447975489 · +9분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2027-01-01T16:17:37Z", "tweet_id": "2139030872447975489", "via": "ingest", "who": "arale"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +13분 · 2139030872447975489", "flow": "tweet", "result": "ok", "ts": "2027-01-01T16:21:46Z", "tweet_id": "2139030872447975489", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T16:21:51Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T16:22:02Z", "via": "ingest", "who": "gap-check"}
