@@ -11573,6 +11573,28 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f93aebabec",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Ha70vAMakAAwSdo.jpg"
+        ],
+        "raw": "バンドストーリー公開キャンペーン📚\n\n夢限大みゅーたいぷのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開いたしました🛸\n\nhttps://youtu.be/d2tD-rMxxLQ\n\nさらに、公開から1週間後の1月8日(金)23:59までに、#ゆめみたバンスト公開CP をつけてストーリーの感想を投稿した方の中から、抽選で10名様に「スター×10000」プレゼント✨\n\n#アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2138953528018379035"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 앱 밖에서 유튜브 영상 공개와 SNS 해시태그 이벤트를 진행하므로 outside이다. (근거: 「バンドストーリー公開キャンペーン📚」 「夢限大みゅーたいぷのバンドストーリーを、YouTube「バンドリちゃんねる☆」に」 「さらに、公開から1週間後の1月8日(金)23:59までに、#ゆめみたバンスト公開」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 added)",
+      "ts": "2027-01-01T11:00:39Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
