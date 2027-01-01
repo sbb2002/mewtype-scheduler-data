@@ -138,3 +138,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T04:21:34Z", "tweet_id": "2138851682171945158", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 취소나 일정 변경을 언급하고 있지 않으며, 단순히 시와 인사말만 포함하고 있다.", "flow": "tweet", "result": "ok", "ts": "2027-01-01T04:21:34Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T04:21:47Z", "who": "藤都子"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T04:22:03Z", "via": "ingest", "who": "gap-check"}
