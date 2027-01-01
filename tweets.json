@@ -708,6 +708,26 @@
       },
       {
         "channel_key": "ritsu",
+        "expires_at": "2027-01-03T05:33:03Z",
+        "handle": "ritsu_yumemita",
+        "id": "2138871100776079686",
+        "media": [],
+        "posted_at": "2027-01-01T05:33:03Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/Ha7J8QNasAESV8k.jpg"
+          ],
+          "text": "も〜♡りっちゃん遅いよぉ〜♡\n\n(ありがとうりっちゃん、かわいい🥹✨)",
+          "text_ko": "아~ 리츠야 늦다~♡\n\n(고마워 리츠, 귀여워🥹✨)"
+        },
+        "received_at": "2027-01-01T05:41:47Z",
+        "reply_to_id": null,
+        "text": "あられちゃん、きたよ♡♡♡",
+        "text_ko": "아라레짱, 왔어♡♡♡",
+        "url": "https://x.com/i/status/2138871100776079686"
+      },
+      {
+        "channel_key": "ritsu",
         "expires_at": "2027-01-03T05:35:18Z",
         "handle": "ritsu_yumemita",
         "id": "2138871668995141802",
