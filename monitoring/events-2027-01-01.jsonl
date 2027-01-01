@@ -160,3 +160,5 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T05:25:00Z", "who": "gdr51c7KsPI"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경을 알리는 것이 아니라 팬에게 보내는 응원 메시지이므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2027-01-01T05:24:47Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T05:25:10Z", "who": "仲町あられ"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T05:30:00Z", "who": "gdr51c7KsPI"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_81ec764b", "result": "ok", "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "out", "ts": "2027-01-01T05:30:00Z", "video_id": "f4J91Hcfiuo", "who": "arale"}
