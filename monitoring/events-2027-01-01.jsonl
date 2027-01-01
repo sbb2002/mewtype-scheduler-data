@@ -240,3 +240,6 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T10:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T10:48:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T10:53:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T10:56:48Z", "who": "mSSXyRG8hSY"}
+{"assumed_live": false, "detail": "None→watching", "flow": "preview", "from_state": null, "item_id": "pv_7b3c54c8", "result": "ok", "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】", "to_state": "watching", "ts": "2027-01-01T10:56:48Z", "video_id": "mSSXyRG8hSY", "who": "ritsu"}
+{"action": "notify", "count": 1, "detail": "알림 수신 · mSSXyRG8hSY · 예고 watching", "flow": "websub", "merge_key": "websub-notify:mSSXyRG8hSY", "result": "ok", "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】", "ts": "2027-01-01T10:56:48Z", "video_id": "mSSXyRG8hSY", "who": "ritsu"}
