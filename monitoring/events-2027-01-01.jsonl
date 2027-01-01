@@ -97,3 +97,4 @@
 {"detail": "broadcast-change none · 게시물은 1/1 13:00 방송을 예고하고 있으며 취소·변경을 언급하지 않음", "flow": "tweet", "result": "ok", "ts": "2027-01-01T03:03:07Z", "via": "ingest", "who": "arale"}
 {"detail": "gap-fill · 2138831505569051027 · +7분 · mode: added", "flow": "tweet", "result": "warn", "ts": "2027-01-01T03:03:07Z", "tweet_id": "2138831505569051027", "via": "ingest", "who": "arale"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +11분 · 2138831505569051027", "flow": "tweet", "result": "ok", "ts": "2027-01-01T03:07:28Z", "tweet_id": "2138831505569051027", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T03:07:31Z", "who": "仲町あられ"}
