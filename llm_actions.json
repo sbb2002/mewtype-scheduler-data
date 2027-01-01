@@ -11706,6 +11706,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_80ba6aa6c3",
+      "input": {
+        "channel_key": "arale",
+        "raw": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 1/1(金) 22:00~┊#イ中田丁なう\n\n┊ 歌枠 ┊2027初歌🎤セトリ決まってます\n\n🔗 https://youtube.com/live/gZ4uoMDgg4I?feature=share",
+        "tag": "p#https://x.com/#1tweet-2138984524759580742"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 1월 1일 22:00에 진행될 노래 방송을 예고하고 있을 뿐, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-01T13:11:46Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
