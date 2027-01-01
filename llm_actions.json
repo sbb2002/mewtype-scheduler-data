@@ -11554,6 +11554,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_2aea0218ee",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "🎍配信よてい🎍\n1/2(土)21:30~新年配信🌺\n\n🔗https://youtube.com/live/cfQ1uMDfVgE?feature=share\n\n書初めといけばなで\nはぴはぴ新年の幕開けじゃ♪\n＃みるみやこ",
+        "tag": "p#https://x.com/#1tweet-2138953390852059309"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 1월 2일 21:30에 새해 방송을 예고하고 있을 뿐, 취소나 일정 변경을 언급하지 않으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-01T11:00:32Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
