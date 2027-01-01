@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-01T03:21:48Z",
+  "generated_at": "2027-01-01T03:30:02Z",
   "items": [
     {
       "actual_start": "2027-01-01T03:21:37Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2027-01-01T03:21:48Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2027-01-01T03:20:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/gdr51c7KsPI/maxresdefault.jpg?v=6b371bb3",
       "time_tbd": false,
       "title": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】",
-      "title_ko": null,
+      "title_ko": "【2027년 새해】돈통 결정전(vs 파파에이)【유메미타/무겐다이 뮤타입】",
       "url": "https://www.youtube.com/watch?v=gdr51c7KsPI",
       "video_channel_id": "UCGeCnpimiSN5rgiKbJzHd3A",
       "video_id": "gdr51c7KsPI"
