@@ -249,3 +249,4 @@
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_7b3c54c8", "result": "ok", "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】", "to_state": "live", "ts": "2027-01-01T11:00:10Z", "video_id": "mSSXyRG8hSY", "who": "ritsu"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T11:00:32Z", "tweet_id": "2138953390852059309", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 1월 2일 21:30에 새해 방송을 예고하고 있을 뿐, 취소나 일정 변경을 언급하지 않으므로", "flow": "tweet", "result": "ok", "ts": "2027-01-01T11:00:32Z", "via": "ingest", "who": "miyako"}
+{"detail": "mode: added", "flow": "notice", "notice_id": "2138953528018379035", "result": "ok", "ts": "2027-01-01T11:00:39Z", "via": "ingest", "who": ""}
