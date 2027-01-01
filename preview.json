@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-01T11:59:03Z",
+  "generated_at": "2027-01-01T12:00:04Z",
   "items": [
     {
       "actual_start": null,
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2027-01-01T11:59:03Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2027-01-01T12:00:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/GgEA3FAnjlk/maxresdefault.jpg?v=6b3793ff",
       "time_tbd": false,
       "title": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #새해복 】센고쿠 신사 2027 ～YUNO’s 착한 아이 계획～【 #센고쿠 유노 / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=GgEA3FAnjlk",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "GgEA3FAnjlk"
