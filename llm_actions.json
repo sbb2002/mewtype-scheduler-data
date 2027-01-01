@@ -11509,6 +11509,26 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_22b06c8384",
+      "input": {
+        "channel_key": "yuno",
+        "quote": "千石ユノさんのわくわく大晦日",
+        "raw": "千石ユノさんのうきうきお正月",
+        "tag": "p#https://x.com/#1tweet-2138891655092785609"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용이 방송 취소나 일정 변경을 언급하지 않아",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-01T06:55:41Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
