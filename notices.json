@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:41:47Z",
+  "generated_at": "2027-01-01T11:00:39Z",
   "notices": [
     {
       "anchor_a": "si=sz3lKl3ntEKXqvGL",
@@ -212,6 +212,36 @@
       "title_slug": "バンドリアワーノーツの魅力をお届けするラジオ番組",
       "tweet_url": "https://x.com/i/status/2136798938200158548",
       "url": null
+    },
+    {
+      "anchor_a": "d2tD-rMxxLQ",
+      "anchor_b": "バンドリちゃんねる☆",
+      "body_for_llm": "バンドストーリー公開キャンペーン📚 夢限大みゅーたいぷのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開いたしました🛸 さらに、公開から1週間後の (金) までに、#ゆめみたバンスト公開CP をつけてストーリーの感想を投稿した方の中から、抽選で10名様に「スター×10000」プレゼント✨ #アワーノーツ",
+      "body_ko": "밴드 스토리 공개 캠페인📚\n\n무겐다이 뮤타입의 밴드 스토리를 YouTube「뱅드림 채널☆」에 공개했습니다🛸\n\nhttps://youtu.be/d2tD-rMxxLQ\n\n또한, 공개 후 1주일인 1월 8일(금) 23:59까지 #ゆめみたバンスト公開CP 를 달고 스토리 감상을 올린 분 중 추첨을 통해 10명에게 “스타×10000”을 선물합니다✨\n\n#アワーノーツ",
+      "body_raw": "バンドストーリー公開キャンペーン📚\n\n夢限大みゅーたいぷのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開いたしました🛸\n\nhttps://youtu.be/d2tD-rMxxLQ\n\nさらに、公開から1週間後の1月8日(金)23:59までに、#ゆめみたバンスト公開CP をつけてストーリーの感想を投稿した方の中から、抽選で10名様に「スター×10000」プレゼント✨\n\n#アワーノーツ",
+      "categories": [
+        "game"
+      ],
+      "category": "etc",
+      "date": "2027-01-08",
+      "deadline": false,
+      "expires_at": "2027-01-08T15:00:00Z",
+      "first_seen": "2027-01-01T11:00:39Z",
+      "id": "2138953528018379035",
+      "last_updated": "2027-01-01T11:00:39Z",
+      "participants": null,
+      "seen_ids": [
+        "2138953528018379035"
+      ],
+      "site": "web",
+      "src_handle": "@bang_dream_on",
+      "time": "23:59",
+      "title": "バンドストーリー公開キャンペーン",
+      "title_ko": "밴드 스토리 공개 캠페인",
+      "title_raw": "夢限大みゅーたいぷのバンドストーリーを、YouTube「バンドリちゃんねる☆」にて公開いたしました",
+      "title_slug": "夢限大みゅーたいぷのバンドストーリーをyoutu",
+      "tweet_url": "https://x.com/i/status/2138953528018379035",
+      "url": "https://youtu.be/d2tD-rMxxLQ"
     },
     {
       "anchor_a": "WVXO-NqxGAY",
