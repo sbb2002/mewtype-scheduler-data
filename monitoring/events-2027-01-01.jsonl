@@ -349,3 +349,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T15:48:02Z", "via": "ingest", "who": "gap-check"}
 {"candidates": 76, "detail": "candidates=76 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2027-01-01T15:50:05Z", "who": ""}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_ba0264e5", "result": "ok", "title": "【🟡ホラゲ】厄除け【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "upcoming", "ts": "2027-01-01T15:50:05Z", "video_id": "9ILYGTJ26Mo", "who": "arale"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T15:52:02Z", "via": "ingest", "who": "gap-check"}
