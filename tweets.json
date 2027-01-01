@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:48:10Z",
+  "generated_at": "2027-01-01T06:55:41Z",
   "tweets": {
     "arale": [
       {
@@ -996,6 +996,28 @@
         "text": "【悲報】\n2026年、サ終\n\n【朗報】\n2027年、正式サービス開始",
         "text_ko": "【슬픈 소식】2026년, 서비스 종료\n\n【희소식】2027년, 정식 서비스 시작",
         "url": "https://x.com/i/status/2138651530110874014"
+      },
+      {
+        "channel_key": "yuno",
+        "expires_at": "2027-01-03T06:54:43Z",
+        "handle": "yuno_yumemita",
+        "id": "2138891655092785609",
+        "media": [
+          "https://pbs.twimg.com/media/Ha7en8za0AAWfqO.jpg"
+        ],
+        "posted_at": "2027-01-01T06:54:43Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/Ha3GiTRbcAAvJOE.jpg"
+          ],
+          "text": "千石ユノさんのわくわく大晦日",
+          "text_ko": "센고쿠 유노씨의 설레는 대설날"
+        },
+        "received_at": "2027-01-01T06:55:41Z",
+        "reply_to_id": null,
+        "text": "千石ユノさんのうきうきお正月",
+        "text_ko": "센고쿠 유노씨의 설레는 새해",
+        "url": "https://x.com/i/status/2138891655092785609"
       }
     ]
   }
