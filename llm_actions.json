@@ -11595,6 +11595,60 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_fe293fa823",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "〈配信のおしらせ〉\n1/1 21:00～ 千石神社\n\nあけましておめでとうございます🙌\n2027年も楽しく活動していきますよ✌️\n\n今日は毎年恒例の千石神社！\n今年のみんなの運勢をユノちゃんの気まぐれで占います🫵",
+        "tag": "p#https://x.com/#1tweet-2138961936557715812"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "‘配信のおしらせ’와 함께 날짜·시각이 명시돼 있어 작성자의 향후 방송 예고임을 확인했습니다. (근거: 「1/1 21:00～」)",
+      "summary": "본인 예고로 등록 — 21:00 JST · 〈配信のおしらせ〉\n1/1 21:00～ 千石神社\n\nあけましておめでとうござい",
+      "ts": "2027-01-01T11:40:04Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": null,
+            "assumed_live": false,
+            "channel_key": "yuno",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2027-01-01T15:00:00Z",
+            "first_seen": "2027-01-01T01:00:10Z",
+            "host": null,
+            "id": "pv_e4006824",
+            "info_at": "2027-01-01T01:00:10Z",
+            "info_source": "x-relay",
+            "is_premiere": false,
+            "kind": "unknown",
+            "last_updated": "2027-01-01T01:00:10Z",
+            "membership": false,
+            "needs_tl": false,
+            "platform": null,
+            "scheduled_start": "2027-01-01T12:00:00Z",
+            "source": "x-relay",
+            "src_url": "https://x.com/i/status/2138802385288060944",
+            "state": "announced",
+            "state_since": "2027-01-01T01:00:10Z",
+            "thumbnail": null,
+            "time_tbd": false,
+            "title": null,
+            "title_ko": null,
+            "url": null,
+            "video_id": null
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
