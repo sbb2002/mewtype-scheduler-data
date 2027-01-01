@@ -74,3 +74,4 @@
 {"detail": "mode: added · 파싱 5건", "flow": "relay", "result": "ok", "ts": "2027-01-01T01:00:10Z", "via": "ingest", "who": ""}
 {"detail": "공식 스케줄 · 예고 5건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T01:01:03Z", "who": "夢限大みゅーたいぷ"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T01:05:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T01:07:03Z", "via": "ingest", "who": "gap-check"}
