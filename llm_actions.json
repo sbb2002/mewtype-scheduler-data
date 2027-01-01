@@ -11487,6 +11487,28 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_3256120cad",
+      "input": {
+        "acct": "bang_dream_on",
+        "media": [
+          "https://pbs.twimg.com/media/Ha7SJPgaYAAWPFV.jpg"
+        ],
+        "raw": "2027新春 カバー楽曲追加キャンペーン🎶\n\nMyGO!!!!!が歌うカバー楽曲『Henceforth』を追加しました🧭\n\nカバー楽曲は「楽曲ショップ」で「楽曲チケット×10」と交換できます💿️ぜひプレイしてみてくださいね！\n\n#バンドリ #アワーノーツ",
+        "tag": "p#https://x.com/#1tweet-2138878444918493565"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 안 — 게임 내에서 새로운 곡을 추가하고 티켓 교환으로 플레이하도록 안내하는 내용이므로 게임 앱 안에서 하는 일이다. (근거: 「MyGO!!!!!が歌うカバー楽曲『Henceforth』を追加しました🧭」 「カバー楽曲は「楽曲ショップ」で「楽曲チケット×10」と交換できます💿️ぜひプレイ」) / 본문과 이미지에 인게임 이벤트와 가챠 정보가 없으므로 추출할 항목이 없습니다.",
+      "summary": "행사 배너 — 해당 없음",
+      "ts": "2027-01-01T06:19:21Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
