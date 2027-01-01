@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:03:07Z",
+  "generated_at": "2027-01-01T03:07:27Z",
   "tweets": {
     "arale": [
       {
@@ -535,6 +535,20 @@
         "text": "あけましておめでとうございます",
         "text_ko": "새해 복 많이 받으세요",
         "url": "https://x.com/i/status/2138653208671297703"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2027-01-03T02:57:27Z",
+        "handle": "nonoka_yumemita",
+        "id": "2138831944486212085",
+        "media": [],
+        "posted_at": "2027-01-01T02:57:27Z",
+        "quote": null,
+        "received_at": "2027-01-01T03:07:27Z",
+        "reply_to_id": null,
+        "text": "❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
+        "text_ko": "두근두근두근두근두근두근두근두근두근두근두근두근두근두근두근두근두근두근",
+        "url": "https://x.com/i/status/2138831944486212085"
       }
     ],
     "ritsu": [
