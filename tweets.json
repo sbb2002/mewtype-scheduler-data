@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:14:24Z",
+  "generated_at": "2027-01-01T08:17:49Z",
   "tweets": {
     "arale": [
       {
@@ -618,6 +618,20 @@
         "text": "え、どゆこと？だれかののらーおとしだま2027専用サイト作ってくれたの？",
         "text_ko": "어, 무슨 상황이야? 누가 노라오토시다마2027 전용 사이트 만들어 줬어?",
         "url": "https://x.com/i/status/2138911689244606724"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2027-01-03T08:17:46Z",
+        "handle": "nonoka_yumemita",
+        "id": "2138912554219081873",
+        "media": [],
+        "posted_at": "2027-01-01T08:17:46Z",
+        "quote": null,
+        "received_at": "2027-01-01T08:17:49Z",
+        "reply_to_id": null,
+        "text": "ありがジョバンニ",
+        "text_ko": "고마워 조반니",
+        "url": "https://x.com/i/status/2138912554219081873"
       }
     ],
     "ritsu": [
