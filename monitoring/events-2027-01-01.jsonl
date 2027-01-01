@@ -54,3 +54,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T00:54:03Z", "via": "ingest", "who": "gap-check"}
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2027-01-01T01:00:02Z", "who": "group"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_5755b0ed", "result": "ok", "title": null, "to_state": "announced", "ts": "2027-01-01T01:00:10Z", "video_id": null, "who": "nonoka"}
+{"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_91405531", "result": "ok", "title": null, "to_state": "announced", "ts": "2027-01-01T01:00:10Z", "video_id": null, "who": "ritsu"}
