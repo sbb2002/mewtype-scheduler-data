@@ -159,3 +159,4 @@
 {"detail": "url-schedule skip: 이미 끝난 방송 f4J91Hcfiuo", "flow": "tweet", "result": "ok", "ts": "2027-01-01T05:24:47Z", "via": "ingest", "who": "arale"}
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T05:25:00Z", "who": "gdr51c7KsPI"}
 {"detail": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경을 알리는 것이 아니라 팬에게 보내는 응원 메시지이므로 취소·변경이 아니다.", "flow": "tweet", "result": "ok", "ts": "2027-01-01T05:24:47Z", "via": "ingest", "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T05:25:10Z", "who": "仲町あられ"}
