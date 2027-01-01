@@ -1,0 +1,3545 @@
+{
+  "backfillOnly": false,
+  "cmd": [],
+  "date": "2027-01-01",
+  "downRanges": [],
+  "eventCount": 409,
+  "hasLog": true,
+  "notice": [
+    {
+      "d": "mode: updated",
+      "nid": "2138832656150479001",
+      "t": "12:07",
+      "tone": "ok",
+      "ts": "2027-01-01T03:07:27Z",
+      "via": "ingest"
+    },
+    {
+      "d": "banner mode: notice · 소식 updated",
+      "nid": null,
+      "t": "12:07",
+      "tone": "ok",
+      "ts": "2027-01-01T03:07:27Z",
+      "via": "ingest"
+    },
+    {
+      "d": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter」(시작? ~ 2027-01-02 14:59) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated",
+      "nid": null,
+      "t": "12:37",
+      "tone": "ok",
+      "ts": "2027-01-01T03:37:54Z",
+      "via": "ingest"
+    },
+    {
+      "d": "banner mode: none · 뽑을 이벤트 · 가챠 없음",
+      "nid": null,
+      "t": "15:19",
+      "tone": "ok",
+      "ts": "2027-01-01T06:19:21Z",
+      "via": "ingest"
+    },
+    {
+      "d": "banner mode: notice · 소식 none",
+      "nid": null,
+      "t": "17:30",
+      "tone": "ok",
+      "ts": "2027-01-01T08:30:36Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "nid": "2138953528018379035",
+      "t": "20:00",
+      "tone": "ok",
+      "ts": "2027-01-01T11:00:39Z",
+      "via": "ingest"
+    },
+    {
+      "d": "banner mode: notice · 소식 added",
+      "nid": null,
+      "t": "20:00",
+      "tone": "ok",
+      "ts": "2027-01-01T11:00:39Z",
+      "via": "ingest"
+    },
+    {
+      "d": "banner mode: notice · 소식 none",
+      "nid": null,
+      "t": "00:08",
+      "tone": "ok",
+      "ts": "2027-01-01T15:08:56Z",
+      "via": "ingest"
+    }
+  ],
+  "nowHm": null,
+  "ops": [],
+  "preview": [
+    {
+      "member": "arale",
+      "segs": [
+        {
+          "from": "10:00",
+          "id": "pv_3a5defe0",
+          "s": "announced",
+          "title": null,
+          "to": "12:31",
+          "vid": null
+        },
+        {
+          "from": "12:31",
+          "id": "pv_81ec764b",
+          "s": "watching",
+          "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "13:09",
+          "vid": "f4J91Hcfiuo"
+        },
+        {
+          "from": "13:09",
+          "id": "pv_81ec764b",
+          "s": "live",
+          "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "14:00",
+          "vid": "f4J91Hcfiuo"
+        },
+        {
+          "from": "14:00",
+          "id": "pv_81ec764b",
+          "s": "end",
+          "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "14:30",
+          "vid": "f4J91Hcfiuo"
+        },
+        {
+          "from": "14:30",
+          "id": "pv_81ec764b",
+          "s": "out",
+          "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "21:30",
+          "vid": "f4J91Hcfiuo"
+        },
+        {
+          "from": "21:30",
+          "id": "pv_61837b4b",
+          "s": "upcoming",
+          "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "21:30",
+          "vid": "gZ4uoMDgg4I"
+        },
+        {
+          "from": "21:30",
+          "id": "pv_61837b4b",
+          "s": "watching",
+          "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "22:03",
+          "vid": "gZ4uoMDgg4I"
+        },
+        {
+          "from": "22:03",
+          "id": "pv_61837b4b",
+          "s": "live",
+          "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "00:50",
+          "vid": "gZ4uoMDgg4I"
+        },
+        {
+          "from": "00:50",
+          "id": "pv_ba0264e5",
+          "s": "upcoming",
+          "title": "【🟡ホラゲ】厄除け【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "00:58",
+          "vid": "9ILYGTJ26Mo"
+        },
+        {
+          "from": "00:58",
+          "id": "pv_61837b4b",
+          "s": "end",
+          "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "01:30",
+          "vid": "gZ4uoMDgg4I"
+        },
+        {
+          "from": "01:30",
+          "id": "pv_61837b4b",
+          "s": "out",
+          "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】",
+          "to": "01:33",
+          "vid": "gZ4uoMDgg4I"
+        }
+      ],
+      "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】"
+    },
+    {
+      "member": "yuno",
+      "segs": [
+        {
+          "from": "10:00",
+          "id": "pv_e4006824",
+          "s": "announced",
+          "title": null,
+          "to": "20:54",
+          "vid": null
+        },
+        {
+          "from": "20:54",
+          "id": "pv_32a28b7b",
+          "s": "watching",
+          "title": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】",
+          "to": "21:02",
+          "vid": "GgEA3FAnjlk"
+        },
+        {
+          "from": "21:02",
+          "id": "pv_32a28b7b",
+          "s": "live",
+          "title": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】",
+          "to": "23:00",
+          "vid": "GgEA3FAnjlk"
+        },
+        {
+          "from": "23:00",
+          "id": "pv_32a28b7b",
+          "s": "end",
+          "title": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】",
+          "to": "23:30",
+          "vid": "GgEA3FAnjlk"
+        },
+        {
+          "from": "23:30",
+          "id": "pv_32a28b7b",
+          "s": "out",
+          "title": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】",
+          "to": "23:33",
+          "vid": "GgEA3FAnjlk"
+        }
+      ],
+      "title": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】"
+    },
+    {
+      "member": "nonoka",
+      "segs": [
+        {
+          "from": "10:00",
+          "id": "pv_5755b0ed",
+          "s": "announced",
+          "title": null,
+          "to": "12:21",
+          "vid": null
+        },
+        {
+          "from": "12:21",
+          "id": "pv_bb0faf71",
+          "s": "live",
+          "title": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】",
+          "to": "14:20",
+          "vid": "gdr51c7KsPI"
+        },
+        {
+          "from": "14:20",
+          "id": "pv_bb0faf71",
+          "s": "end",
+          "title": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】",
+          "to": "14:50",
+          "vid": "gdr51c7KsPI"
+        },
+        {
+          "from": "14:50",
+          "id": "pv_bb0faf71",
+          "s": "out",
+          "title": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】",
+          "to": "14:53",
+          "vid": "gdr51c7KsPI"
+        }
+      ],
+      "title": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】"
+    },
+    {
+      "member": "ritsu",
+      "segs": [
+        {
+          "carried": true,
+          "from": "06:00",
+          "id": "pv_903d80e7",
+          "s": "upcoming",
+          "title": "【峰月律/夢限大みゅーたいぷ】",
+          "to": "06:50",
+          "vid": "eTaRp_68ukw"
+        },
+        {
+          "from": "06:50",
+          "id": "pv_903d80e7",
+          "s": "out",
+          "title": "【峰月律/夢限大みゅーたいぷ】",
+          "to": "10:00",
+          "vid": "eTaRp_68ukw"
+        },
+        {
+          "from": "10:00",
+          "id": "pv_91405531",
+          "s": "announced",
+          "title": null,
+          "to": "19:56",
+          "vid": null
+        },
+        {
+          "from": "19:56",
+          "id": "pv_7b3c54c8",
+          "s": "watching",
+          "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】",
+          "to": "20:00",
+          "vid": "mSSXyRG8hSY"
+        },
+        {
+          "from": "20:00",
+          "id": "pv_7b3c54c8",
+          "s": "live",
+          "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】",
+          "to": "20:59",
+          "vid": "mSSXyRG8hSY"
+        },
+        {
+          "from": "20:59",
+          "id": "pv_7b3c54c8",
+          "s": "end",
+          "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】",
+          "to": "21:30",
+          "vid": "mSSXyRG8hSY"
+        },
+        {
+          "from": "21:30",
+          "id": "pv_7b3c54c8",
+          "s": "out",
+          "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】",
+          "to": "21:33",
+          "vid": "mSSXyRG8hSY"
+        }
+      ],
+      "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】"
+    },
+    {
+      "member": "miyako",
+      "segs": [],
+      "title": null
+    }
+  ],
+  "relay": [
+    {
+      "d": "mode: added · 파싱 5건",
+      "nid": null,
+      "t": "10:00",
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    }
+  ],
+  "snapshotAt": "2027-01-01T21:10:00Z",
+  "song": [
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "06:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "06:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "06:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "07:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "08:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "09:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "10:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "11:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "12:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "12:02",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "13:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "14:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "15:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "16:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "17:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "18:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "19:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "20:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "20:02",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "21:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "21:02",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "22:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "22:02",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "23:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "00:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "01:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "02:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "03:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "04:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    },
+    {
+      "action": "rss_empty",
+      "d": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함",
+      "label": "RSS 비어 있음",
+      "ops": false,
+      "t": "05:00",
+      "title": "",
+      "tone": "warn",
+      "vid": ""
+    }
+  ],
+  "ticks": [
+    {
+      "d": "candidates=33 preview_changed=True",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 1,
+      "t": "06:50"
+    },
+    {
+      "d": "candidates=76 preview_changed=True",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 102,
+      "t": "12:02"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "12:21"
+    },
+    {
+      "d": "candidates=33 preview_changed=False",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 1,
+      "t": "12:30"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "13:09"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "14:00"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "14:05"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "14:20"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "14:25"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "14:30"
+    },
+    {
+      "d": "candidates=3 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "14:50"
+    },
+    {
+      "d": "candidates=3 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "19:56"
+    },
+    {
+      "d": "candidates=3 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "20:00"
+    },
+    {
+      "d": "candidates=77 preview_changed=True",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 2,
+      "t": "20:00"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "20:54"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "20:57"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "20:59"
+    },
+    {
+      "d": "candidates=18 preview_changed=False",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 1,
+      "t": "21:00"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "21:02"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "21:30"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "21:30"
+    },
+    {
+      "d": "candidates=47 preview_changed=False",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 1,
+      "t": "21:40"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "22:03"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "23:00"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "23:05"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "23:30"
+    },
+    {
+      "d": "candidates=76 preview_changed=True",
+      "kind": "tick",
+      "mode": "light",
+      "ok": true,
+      "quota": 2,
+      "t": "00:50"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "00:58"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "01:10"
+    },
+    {
+      "d": "candidates=4 preview_changed=True",
+      "kind": "wake",
+      "mode": "wake",
+      "ok": true,
+      "quota": 1,
+      "t": "01:30"
+    }
+  ],
+  "tweet": [
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "06:04",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T21:04:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "06:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T21:07:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "06:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T21:18:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "06:23",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T21:23:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "06:34",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T21:34:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "06:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T21:37:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "06:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T21:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "06:53",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T21:53:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "07:03",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T22:03:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "07:09",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T22:09:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "07:20",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T22:20:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "07:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T22:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "07:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T22:33:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "07:38",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T22:38:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "miyako",
+      "t": "07:40",
+      "tid": "2138765643088531634",
+      "tone": "ok",
+      "ts": "2026-12-31T22:40:58Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 새해 인사와 해시태그만 포함하고 있어 방송 취소나 일정 변경을 알리는 내용이 없으므로",
+      "member": "miyako",
+      "t": "07:40",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2026-12-31T22:40:58Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "07:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T22:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "07:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T22:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "08:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T23:02:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "08:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T23:07:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "08:17",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T23:17:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "08:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T23:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "08:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T23:33:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "08:38",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T23:38:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "08:49",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T23:49:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "08:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2026-12-31T23:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "09:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T00:02:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "09:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T00:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "09:17",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T00:17:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "09:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T00:22:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "09:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T00:32:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "09:38",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T00:38:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "09:49",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T00:49:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "09:54",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T00:54:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 12:00 · 2138653208671297703 · 트윗 판정: 변경 없음 (게시물은 새해 인사와 듀오링고 기록에 대한 내용만 포함하고 있어 방송 일정 취소나 변경을 알리는 표현이 없으)",
+      "member": "nonoka",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 12:00 · 2138653151226163543 · 트윗 판정: 변경 없음 (게시물은 새해 인사와 듀오링고 기록에 대한 내용만 포함하고 있어 방송 일정 취소나 변경을 알리는 표현이 없으)",
+      "member": "nonoka",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 12:00 · 2138652897978323320 · 트윗 판정: 변경 없음 (게시물 내용이 새해 인사와 트위터 실수에 대한 언급만 있고 방송 일정 취소나 변경에 대한 언급이 없으므로)",
+      "member": "nonoka",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 12:00 · 2138652608105738657 · 트윗 판정: 변경 없음 (게시물 내용이 듀오링고 연속 기록에 대한 이야기일 뿐이며, 방송 일정 변경이나 취소에 대한 언급이 없으므로)",
+      "member": "nonoka",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 20:00 · 2138651402989899843 · 트윗 판정: 변경 없음 (새해 인사와 현재 시각 안내만 있어 방송 취소·변경을 알리는 내용이 없으므로)",
+      "member": "ritsu",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 20:00 · 2138549845795480031 · 트윗 판정: 변경 없음 (글에 방송 취소나 일정 변경에 대한 언급이 없고, 단순히 새해 인사와 감사의 메시지만 포함되어 있기 때문입니)",
+      "member": "ritsu",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 21:00 · 2138651530110874014 · 트윗 판정: 변경 없음 (게시물은 서비스 종료와 시작을 알리는 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로)",
+      "member": "yuno",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 21:00 · 2138642905690669088 · 트윗 판정: 변경 없음 (게시물에 일정 변경이나 취소를 나타내는 표현이 없고 단순히 현재 시각과 링크만 제공되었기 때문)",
+      "member": "yuno",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 21:00 · 2138639430282088858 · 트윗 판정: 변경 없음 (게시물은 12/31 23:30에 연말 스트리밍을 알리는 내용이며, 01/01 21:00에 예정된 방송에 대한)",
+      "member": "yuno",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 21:00 · 2138588002335293473 · 트윗 판정: 변경 없음 (게시물 내용이 굿즈 재판매 안내이며 방송 일정 변경이나 취소와 관련된 언급이 없기 때문입니다.)",
+      "member": "yuno",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 22:00 · 2138680867434446880 · 트윗 판정: 변경 없음 (게시물에 방송 취소나 일정 변경을 알리는 내용이 없으며, 단순히 새해 인사와 앞으로의 기대를 표현한 문장이다)",
+      "member": "arale",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 22:00 · 2138638189586006124 · 트윗 판정: 변경 없음 (게시물은 12/31에 새로 시작되는 연말 스트리밍을 홍보하는 내용이며, 기존 01/01 22:00 방송의 취)",
+      "member": "arale",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 22:00 · 2138637226770874820 · 트윗 판정: 변경 없음 (게시물은 연말 인사와 감사 내용만 담고 있으며, 예정 방송에 대한 취소·연기 언급이 없으므로 취소·변경이 아)",
+      "member": "arale",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "새 예고 재확인 01/01 22:00 · 2138628055275016379 · 트윗 판정: 변경 없음 (게시물은 12/31 23:00에 진행될 새 연말 방송을 알리는 내용이며, 목록에 있는 01/01 22:00 )",
+      "member": "arale",
+      "t": "10:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T01:00:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "10:05",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T01:05:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "10:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T01:07:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "10:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T01:18:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "10:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T01:22:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "10:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T01:33:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "10:38",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T01:38:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "10:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T01:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "10:54",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T01:54:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "11:04",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T02:04:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "11:08",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T02:08:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "11:19",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T02:19:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "11:23",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T02:23:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "11:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T02:33:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "11:38",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T02:38:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "11:49",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T02:49:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "11:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T02:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "12:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T03:02:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 1/1 13:00 방송을 예고하고 있으며 취소·변경을 언급하지 않음",
+      "member": "arale",
+      "t": "12:03",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T03:03:07Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill · 2138831505569051027 · +7분 · mode: added",
+      "member": "arale",
+      "t": "12:03",
+      "tid": "2138831505569051027",
+      "tone": "warn",
+      "ts": "2027-01-01T03:03:07Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "nonoka",
+      "t": "12:07",
+      "tid": "2138831944486212085",
+      "tone": "ok",
+      "ts": "2027-01-01T03:07:27Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물에 일정 변경이나 취소를 나타내는 내용이 없고 단순히 현재 시각과 이모티콘만 포함되어 있다.",
+      "member": "nonoka",
+      "t": "12:07",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T03:07:27Z",
+      "via": "ingest"
+    },
+    {
+      "d": "폰 늦게 도착 · 보충 뒤 +11분 · 2138831505569051027",
+      "member": "arale",
+      "t": "12:07",
+      "tid": "2138831505569051027",
+      "tone": "ok",
+      "ts": "2027-01-01T03:07:28Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "12:09",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T03:09:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "12:20",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T03:20:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "12:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T03:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "12:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T03:32:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 트윗이 예정된 01/01 12:20 방송의 시작을 알리고 링크를 제공하고 있어 취소·변경이 아니라 진행 중임을 알리는 내용이다",
+      "member": "nonoka",
+      "t": "12:32",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T03:32:08Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill · 2138838361288982620 · +9분 · mode: added",
+      "member": "nonoka",
+      "t": "12:32",
+      "tid": "2138838361288982620",
+      "tone": "warn",
+      "ts": "2027-01-01T03:32:08Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "12:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T03:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "폰 늦게 도착 · 보충 뒤 +14분 · 2138838361288982620",
+      "member": "nonoka",
+      "t": "12:37",
+      "tid": "2138838361288982620",
+      "tone": "ok",
+      "ts": "2027-01-01T03:37:55Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "12:47",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T03:47:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "12:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T03:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "13:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T04:02:13Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "13:08",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T04:08:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "arale",
+      "t": "13:12",
+      "tid": "2138850575005737401",
+      "tone": "ok",
+      "ts": "2027-01-01T04:12:57Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 새로운 방송 시작을 알리는 내용이며, 일정 취소나 변경을 언급하고 있지 않다.",
+      "member": "arale",
+      "t": "13:12",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T04:12:57Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "13:19",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T04:19:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "miyako",
+      "t": "13:21",
+      "tid": "2138851682171945158",
+      "tone": "ok",
+      "ts": "2027-01-01T04:21:34Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물 내용이 방송 취소나 일정 변경을 언급하고 있지 않으며, 단순히 시와 인사말만 포함하고 있다.",
+      "member": "miyako",
+      "t": "13:21",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T04:21:34Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "13:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T04:22:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "13:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T04:33:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "13:38",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T04:38:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "13:49",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T04:49:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "13:53",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T04:53:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "14:03",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T05:03:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "14:09",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T05:09:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "14:19",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T05:19:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "14:24",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T05:24:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "arale",
+      "t": "14:24",
+      "tid": "2138868921159794850",
+      "tone": "ok",
+      "ts": "2027-01-01T05:24:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "url-schedule skip: 이미 끝난 방송 f4J91Hcfiuo",
+      "member": "arale",
+      "t": "14:24",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T05:24:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물 내용이 방송 일정 취소나 변경을 알리는 것이 아니라 팬에게 보내는 응원 메시지이므로 취소·변경이 아니다.",
+      "member": "arale",
+      "t": "14:24",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T05:24:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "14:35",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T05:35:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "14:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T05:37:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "ritsu",
+      "t": "14:41",
+      "tid": "2138871668995141802",
+      "tone": "ok",
+      "ts": "2027-01-01T05:41:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "ritsu",
+      "t": "14:41",
+      "tid": "2138871100776079686",
+      "tone": "ok",
+      "ts": "2027-01-01T05:41:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경을 나타내는 표현이 없으며, 단순 인사와 감탄만 포함되어 있어 방송 일정과 관련된 판단 근거가 없습니다.",
+      "member": "ritsu",
+      "t": "14:41",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T05:41:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "nonoka",
+      "t": "14:41",
+      "tid": "2138872252666130852",
+      "tone": "ok",
+      "ts": "2027-01-01T05:41:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "url-schedule skip: 이미 끝난 방송 gdr51c7KsPI",
+      "member": "nonoka",
+      "t": "14:41",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T05:41:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 오늘 밤 20시에 방송 예정임을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "member": "ritsu",
+      "t": "14:41",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T05:41:47Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "14:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T05:48:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill(자기 답글) · 2138872421843345732 · +9분 · mode: added",
+      "member": "nonoka",
+      "t": "14:48",
+      "tid": "2138872421843345732",
+      "tone": "ok",
+      "ts": "2027-01-01T05:48:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "14:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T05:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "15:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T06:02:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "15:09",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T06:09:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "15:19",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T06:19:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "15:24",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T06:24:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "15:34",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T06:34:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "15:38",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T06:38:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "15:49",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T06:49:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "15:53",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T06:53:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "yuno",
+      "t": "15:55",
+      "tid": "2138891655092785609",
+      "tone": "ok",
+      "ts": "2027-01-01T06:55:41Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물 내용이 방송 취소나 일정 변경을 언급하지 않아",
+      "member": "yuno",
+      "t": "15:55",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T06:55:41Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "16:04",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T07:04:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "16:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T07:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "16:17",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T07:17:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "16:24",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T07:24:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "16:35",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T07:35:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "16:39",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T07:39:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "16:50",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T07:50:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "16:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T07:52:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "17:03",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T08:03:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "17:09",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T08:09:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "nonoka",
+      "t": "17:14",
+      "tid": "2138911689244606724",
+      "tone": "ok",
+      "ts": "2027-01-01T08:14:24Z",
+      "via": "ingest"
+    },
+    {
+      "d": "retweet skip: 폰 원문이 @ne9617x 의 글",
+      "member": "nonoka",
+      "t": "17:17",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T08:17:38Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "nonoka",
+      "t": "17:17",
+      "tid": "2138912554219081873",
+      "tone": "ok",
+      "ts": "2027-01-01T08:17:49Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "nonoka",
+      "t": "17:18",
+      "tid": "2138912708804395436",
+      "tone": "ok",
+      "ts": "2027-01-01T08:18:26Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "nonoka",
+      "t": "17:18",
+      "tid": "2138912748641910935",
+      "tone": "ok",
+      "ts": "2027-01-01T08:18:36Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "17:20",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T08:20:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "17:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T08:22:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "17:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T08:33:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "17:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T08:37:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "17:47",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T08:47:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "17:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T08:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "18:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T09:02:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "18:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T09:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "18:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T09:18:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "18:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T09:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "18:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T09:32:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "18:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T09:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "18:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T09:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "18:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T09:52:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "19:03",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T10:03:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "19:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T10:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "19:17",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T10:17:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "19:24",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T10:24:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "19:34",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T10:34:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "19:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T10:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "19:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T10:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "19:53",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T10:53:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "miyako",
+      "t": "20:00",
+      "tid": "2138953390852059309",
+      "tone": "ok",
+      "ts": "2027-01-01T11:00:32Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 1월 2일 21:30에 새해 방송을 예고하고 있을 뿐, 취소나 일정 변경을 언급하지 않으므로",
+      "member": "miyako",
+      "t": "20:00",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T11:00:32Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "20:03",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T11:03:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "20:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T11:07:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "20:17",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T11:17:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "20:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T11:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "20:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T11:32:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "20:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T11:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "yuno",
+      "t": "20:40",
+      "tid": "2138961936557715812",
+      "tone": "ok",
+      "ts": "2027-01-01T11:40:04Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 1월 1일 21시에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "member": "yuno",
+      "t": "20:40",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T11:40:04Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "20:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T11:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "20:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T11:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "21:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T12:02:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "21:09",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T12:09:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "21:19",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T12:19:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "ritsu",
+      "t": "21:21",
+      "tid": "2138970155871031366",
+      "tone": "ok",
+      "ts": "2027-01-01T12:21:46Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "21:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T12:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "21:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T12:33:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "21:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T12:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "21:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T12:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "21:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T12:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "arale",
+      "t": "21:55",
+      "tid": "2138982332677980224",
+      "tone": "ok",
+      "ts": "2027-01-01T12:55:33Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없으며, 단순히 금액에 대한 언급만 있어 판단할 근거가 없습니다.",
+      "member": "arale",
+      "t": "21:55",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T12:55:33Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "22:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T13:02:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "22:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T13:07:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "arale",
+      "t": "22:11",
+      "tid": "2138984154155110834",
+      "tone": "ok",
+      "ts": "2027-01-01T13:11:46Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 방송을 취소하거나 일정 변경한다는 내용이 아니라 공지를 못한 점을 아쉬워하는 내용이므로",
+      "member": "arale",
+      "t": "22:11",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T13:11:46Z",
+      "via": "ingest"
+    },
+    {
+      "d": "mode: added",
+      "member": "arale",
+      "t": "22:11",
+      "tid": "2138984524759580742",
+      "tone": "ok",
+      "ts": "2027-01-01T13:11:46Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물은 1월 1일 22:00에 진행될 노래 방송을 예고하고 있을 뿐, 취소나 일정 변경을 언급하고 있지 않다.",
+      "member": "arale",
+      "t": "22:11",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T13:11:46Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "22:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T13:18:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "22:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T13:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "22:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T13:32:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "22:39",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T13:39:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "22:50",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T13:50:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "22:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T13:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "23:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T14:02:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "23:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T14:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "23:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T14:18:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "23:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T14:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "23:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T14:32:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "23:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T14:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "23:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T14:48:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "23:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T14:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "00:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T15:02:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "00:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T15:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "00:17",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T15:17:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "00:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T15:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "00:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T15:32:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "00:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T15:37:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "00:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T15:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "00:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T15:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "01:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T16:02:06Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "01:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T16:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "01:17",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T16:17:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill(자기 답글) · 2138912177369362943 · +480분 · mode: added",
+      "member": "nonoka",
+      "t": "01:17",
+      "tid": "2138912177369362943",
+      "tone": "ok",
+      "ts": "2027-01-01T16:17:10Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill(자기 답글) · 2138912897267118282 · +478분 · mode: added",
+      "member": "nonoka",
+      "t": "01:17",
+      "tid": "2138912897267118282",
+      "tone": "ok",
+      "ts": "2027-01-01T16:17:26Z",
+      "via": "ingest"
+    },
+    {
+      "d": "broadcast-change none · 게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없으며, 단순 새해 인사와 개인적인 이야기를 하고 있다.",
+      "member": "arale",
+      "t": "01:17",
+      "tid": null,
+      "tone": "ok",
+      "ts": "2027-01-01T16:17:37Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-fill · 2139030872447975489 · +9분 · mode: added",
+      "member": "arale",
+      "t": "01:17",
+      "tid": "2139030872447975489",
+      "tone": "warn",
+      "ts": "2027-01-01T16:17:37Z",
+      "via": "ingest"
+    },
+    {
+      "d": "폰 늦게 도착 · 보충 뒤 +13분 · 2139030872447975489",
+      "member": "arale",
+      "t": "01:21",
+      "tid": "2139030872447975489",
+      "tone": "ok",
+      "ts": "2027-01-01T16:21:46Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "01:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T16:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "01:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T16:33:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "01:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T16:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "01:47",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T16:47:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "01:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T16:52:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "02:03",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T17:03:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "02:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T17:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "02:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T17:18:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "02:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T17:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "02:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T17:32:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "02:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T17:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "02:47",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T17:47:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "02:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T17:52:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "03:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T18:02:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "03:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T18:07:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "03:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T18:18:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "03:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T18:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "03:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T18:33:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "03:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T18:37:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "03:47",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T18:47:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "03:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T18:52:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "04:02",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T19:02:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "04:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T19:07:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "04:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T19:18:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "04:22",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T19:22:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "04:32",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T19:32:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "04:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T19:37:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "04:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T19:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "04:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T19:52:03Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "05:03",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T20:03:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "05:07",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T20:07:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "05:18",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T20:18:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "05:23",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T20:23:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "05:33",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T20:33:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "05:37",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T20:37:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 쉬기 끝 — 재개",
+      "member": "gap-check",
+      "t": "05:48",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T20:48:02Z",
+      "via": "ingest"
+    },
+    {
+      "d": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "member": "gap-check",
+      "t": "05:52",
+      "tid": null,
+      "tone": "warn",
+      "ts": "2027-01-01T20:52:02Z",
+      "via": "ingest"
+    }
+  ],
+  "upstream": [
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 쉬기 끝 — 재개",
+      "derived": true,
+      "src": "x",
+      "t": "06:04",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "derived": true,
+      "src": "x",
+      "t": "06:07",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 쉬기 끝 — 재개",
+      "derived": true,
+      "src": "x",
+      "t": "06:18",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "derived": true,
+      "src": "x",
+      "t": "06:23",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 쉬기 끝 — 재개",
+      "derived": true,
+      "src": "x",
+      "t": "06:34",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "derived": true,
+      "src": "x",
+      "t": "06:37",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 쉬기 끝 — 재개",
+      "derived": true,
+      "src": "x",
+      "t": "06:48",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "derived": true,
+      "src": "x",
+      "t": "06:53",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 쉬기 끝 — 재개",
+      "derived": true,
+      "src": "x",
+      "t": "07:03",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "derived": true,
+      "src": "x",
+      "t": "07:09",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 쉬기 끝 — 재개",
+      "derived": true,
+      "src": "x",
+      "t": "07:20",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "derived": true,
+      "src": "x",
+      "t": "07:22",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 쉬기 끝 — 재개",
+      "derived": true,
+      "src": "x",
+      "t": "07:33",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · gap-check: fxtwitter 연속 실패 3회 — 10분 쉼",
+      "derived": true,
+      "src": "x",
+      "t": "07:38",
+      "tone": "ok",
+      "who": "gap-check"
+    },
+    {
+      "d": "개인 트윗 · mode: added",
+      "derived": true,
+      "src": "x",
+      "t": "07:40",
+      "tone": "ok",
+      "who": "miyako"
+    },
+    {
+      "d": "개인 트윗 · miyako",
+      "src": "x",
+      "t": "07:41",
+      "tone": "ok",
+      "who": "藤都子"
+    },
+    {
+      "d": "공식 스케줄 · 예고 5건",
+      "src": "x",
+      "t": "10:01",
+      "tone": "ok",
+      "who": "夢限大みゅーたいぷ"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "12:07",
+      "tone": "ok",
+      "who": "仲町あられ"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "12:07",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "처리됨",
+      "src": "x",
+      "t": "12:07",
+      "tone": "ok",
+      "who": "バンドリ！アワーノーツ"
+    },
+    {
+      "d": "유튜브 sub_start",
+      "src": "yt",
+      "t": "12:21",
+      "tone": "ok",
+      "who": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】"
+    },
+    {
+      "d": "유튜브 tunein",
+      "src": "yt",
+      "t": "12:31",
+      "tone": "ok",
+      "who": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "12:37",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "처리됨",
+      "src": "x",
+      "t": "12:38",
+      "tone": "ok",
+      "who": "バンドリ！アワーノーツ"
+    },
+    {
+      "d": "유튜브 reminder",
+      "src": "yt",
+      "t": "13:09",
+      "tone": "ok",
+      "who": "仲町あられ -Nakamachi Arale- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "13:13",
+      "tone": "ok",
+      "who": "仲町あられ"
+    },
+    {
+      "d": "개인 트윗 · miyako",
+      "src": "x",
+      "t": "13:21",
+      "tone": "ok",
+      "who": "藤都子"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "14:25",
+      "tone": "ok",
+      "who": "仲町あられ"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "14:42",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "개인 트윗 · ritsu",
+      "src": "x",
+      "t": "14:42",
+      "tone": "ok",
+      "who": "峰月律"
+    },
+    {
+      "d": "개인 트윗 · ritsu",
+      "src": "x",
+      "t": "14:42",
+      "tone": "ok",
+      "who": "峰月律"
+    },
+    {
+      "d": "처리됨",
+      "src": "x",
+      "t": "15:19",
+      "tone": "ok",
+      "who": "バンドリ！アワーノーツ"
+    },
+    {
+      "d": "개인 트윗 · yuno",
+      "src": "x",
+      "t": "15:56",
+      "tone": "ok",
+      "who": "千石ユノ"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "17:14",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "17:17",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "17:17",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "17:18",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "개인 트윗 · nonoka",
+      "src": "x",
+      "t": "17:18",
+      "tone": "ok",
+      "who": "宮永ののか🐰🩹"
+    },
+    {
+      "d": "처리됨",
+      "src": "x",
+      "t": "17:30",
+      "tone": "ok",
+      "who": "バンドリ！アワーノーツ"
+    },
+    {
+      "d": "개인 트윗 · miyako",
+      "src": "x",
+      "t": "20:01",
+      "tone": "ok",
+      "who": "藤都子"
+    },
+    {
+      "d": "처리됨",
+      "src": "x",
+      "t": "20:01",
+      "tone": "ok",
+      "who": "バンドリ！アワーノーツ"
+    },
+    {
+      "d": "유튜브 sub_start",
+      "src": "yt",
+      "t": "20:01",
+      "tone": "ok",
+      "who": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】"
+    },
+    {
+      "d": "개인 트윗 · yuno",
+      "src": "x",
+      "t": "20:40",
+      "tone": "ok",
+      "who": "千石ユノ"
+    },
+    {
+      "d": "유튜브 sub_start",
+      "src": "yt",
+      "t": "21:02",
+      "tone": "ok",
+      "who": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】"
+    },
+    {
+      "d": "개인 트윗 · ritsu",
+      "src": "x",
+      "t": "21:21",
+      "tone": "ok",
+      "who": "峰月律"
+    },
+    {
+      "d": "유튜브 tunein",
+      "src": "yt",
+      "t": "21:30",
+      "tone": "ok",
+      "who": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "21:55",
+      "tone": "ok",
+      "who": "仲町あられ"
+    },
+    {
+      "d": "유튜브 sub_start",
+      "src": "yt",
+      "t": "22:03",
+      "tone": "ok",
+      "who": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "22:12",
+      "tone": "ok",
+      "who": "仲町あられ"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "22:12",
+      "tone": "ok",
+      "who": "仲町あられ"
+    },
+    {
+      "d": "처리됨",
+      "src": "x",
+      "t": "00:09",
+      "tone": "ok",
+      "who": "バンドリ！アワーノーツ"
+    },
+    {
+      "d": "개인 트윗 · arale",
+      "src": "x",
+      "t": "01:21",
+      "tone": "ok",
+      "who": "仲町あられ"
+    }
+  ],
+  "vercelDeploys": {
+    "error": 0,
+    "preview": 0,
+    "production": 0,
+    "total": 0
+  }
+}
