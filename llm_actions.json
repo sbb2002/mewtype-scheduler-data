@@ -11468,6 +11468,25 @@
       "undo": null,
       "undone": null,
       "who": "ritsu"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_1f022ae6d8",
+      "input": {
+        "channel_key": "ritsu",
+        "raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n夜20:00~\nぽんちゃんと新年のご挨拶🐻‍🐶🎍\n\n開始ツイート出来ないかもなので、時間になったらこちらに集合！\n\n↻ ＵＲＬ\nhttps://youtube.com/@ritsu_yumemita?si=sz3lKl3ntEKXqvGL\n\n🩵 ･･････････････････････ 🩵",
+        "tag": "p#https://x.com/#1tweet-2138871668995141802"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 오늘 밤 20시에 방송 예정임을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-01T05:41:47Z",
+      "undo": null,
+      "undone": null,
+      "who": "ritsu"
     }
   ]
 }
