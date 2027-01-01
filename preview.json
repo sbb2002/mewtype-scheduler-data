@@ -134,7 +134,7 @@
       "platform": null,
       "scheduled_start": "2027-01-01T13:00:00Z",
       "source": "api",
-      "state": "upcoming",
+      "state": "watching",
       "state_since": "2027-01-01T12:30:27Z",
       "thumbnail": "https://i.ytimg.com/vi/gZ4uoMDgg4I/maxresdefault.jpg?v=6b3799cd",
       "time_tbd": false,
@@ -142,7 +142,8 @@
       "title_ko": null,
       "url": "https://www.youtube.com/watch?v=gZ4uoMDgg4I",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
-      "video_id": "gZ4uoMDgg4I"
+      "video_id": "gZ4uoMDgg4I",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
