@@ -128,3 +128,5 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T04:02:13Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · f4J91Hcfiuo · 예고 watching", "flow": "websub", "merge_key": "websub-notify:f4J91Hcfiuo", "result": "ok", "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2027-01-01T04:08:04Z", "video_id": "f4J91Hcfiuo", "who": "arale"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T04:08:03Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T04:09:00Z", "who": "f4J91Hcfiuo"}
+{"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_81ec764b", "result": "ok", "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "live", "ts": "2027-01-01T04:09:00Z", "video_id": "f4J91Hcfiuo", "who": "arale"}
