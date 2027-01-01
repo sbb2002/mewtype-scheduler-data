@@ -11240,6 +11240,25 @@
       "undo": null,
       "undone": null,
       "who": "nonoka"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_919a6d6242",
+      "input": {
+        "acct": "bang_dream_on",
+        "raw": "📢1月8日(金)13:00頃より生配信！\n「ブシロード新春大発表会2027」\n\n配信内のバンドリ！パートにて、#アワーノーツ の最新情報をお届けいたします！お楽しみに✨\n\n#バンドリ",
+        "tag": "p#https://x.com/#1tweet-2138832656150479001"
+      },
+      "kind": "banner_judge",
+      "parent_id": null,
+      "reason": "게임 밖 — 게임 앱 외부에서 진행되는 생방송 행사이므로 outside이다. (근거: 「📢1月8日(金)13:00頃より生配信！」 「「ブシロード新春大発表会2027」」 「配信内のバンドリ！パートにて、#アワーノーツ の最新情報をお届けいたします！お楽」)",
+      "summary": "행사 배너 아님 — 게임 밖 콜라보 · 행사라 소식으로 (소식 updated)",
+      "ts": "2027-01-01T03:07:27Z",
+      "undo": null,
+      "undone": null,
+      "who": "bang_dream_on"
     }
   ]
 }
