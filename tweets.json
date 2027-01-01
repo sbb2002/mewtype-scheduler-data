@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:21:46Z",
+  "generated_at": "2027-01-01T12:55:33Z",
   "tweets": {
     "arale": [
       {
@@ -169,6 +169,20 @@
         "text": "も〜♡りっちゃん遅いよぉ〜♡\n\n(ありがとうりっちゃん、かわいい🥹✨)",
         "text_ko": "아~ 리츠야 늦다~♡\n\n(고마워 리츠, 귀여워🥹✨)",
         "url": "https://x.com/i/status/2138868921159794850"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2027-01-03T12:55:03Z",
+        "handle": "arale_yumemita",
+        "id": "2138982332677980224",
+        "media": [],
+        "posted_at": "2027-01-01T12:55:03Z",
+        "quote": null,
+        "received_at": "2027-01-01T12:55:33Z",
+        "reply_to_id": null,
+        "text": "#ののらーおとしだま2027\n8000円だった……。全然6出なかった……。",
+        "text_ko": "8000엔이었어……. 전혀 6출 안 나왔어…….",
+        "url": "https://x.com/i/status/2138982332677980224"
       }
     ],
     "miyako": [
