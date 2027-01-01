@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:18:36Z",
+  "generated_at": "2027-01-01T11:00:32Z",
   "tweets": {
     "arale": [
       {
@@ -275,6 +275,22 @@
         "text": "もちもちや\n　もちもちすぎる\n　　もちもちや\n\n〜みやこ 元日もちもち一句〜",
         "text_ko": "쫀쫀해  \n너무 쫀쫀해  \n쫀쫀해  \n\n~미야코 새해 첫날 쫀쫀 한 구절~",
         "url": "https://x.com/i/status/2138851682171945158"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2027-01-03T11:00:02Z",
+        "handle": "miyako_yumemita",
+        "id": "2138953390852059309",
+        "media": [
+          "https://pbs.twimg.com/media/Ha66AW1bEAAw4Wu.jpg"
+        ],
+        "posted_at": "2027-01-01T11:00:02Z",
+        "quote": null,
+        "received_at": "2027-01-01T11:00:32Z",
+        "reply_to_id": null,
+        "text": "🎍配信よてい🎍\n1/2(土)21:30〜新年配信🌺\n\n🔗https://youtube.com/live/cfQ1uMDfVgE?feature=share\n\n書初めといけばなで\nはぴはぴ新年の幕開けじゃ♪\n＃みるみやこ",
+        "text_ko": "🎍방송 예정🎍\n1/2(토)21:30~새해 방송🌺\n\n🔗https://youtube.com/live/cfQ1uMDfVgE?feature=share\n\n서예와 꽃꽂이로\n하피하피 새해 시작이야♪\n#みるみやこ",
+        "url": "https://x.com/i/status/2138953390852059309"
       }
     ],
     "nonoka": [
