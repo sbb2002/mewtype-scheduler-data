@@ -122,3 +122,4 @@
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T03:37:58Z", "who": "宮永ののか🐰🩹"}
 {"detail": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter」(시작? ~ 2027-01-02 14:59) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2027-01-01T03:37:54Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T03:38:05Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T03:47:03Z", "via": "ingest", "who": "gap-check"}
