@@ -205,3 +205,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T08:03:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T08:09:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T08:14:24Z", "tweet_id": "2138911689244606724", "via": "ingest", "who": "nonoka"}
+{"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T08:14:35Z", "who": "宮永ののか🐰🩹"}
