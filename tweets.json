@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:11:46Z",
+  "generated_at": "2027-01-01T16:17:10Z",
   "tweets": {
     "arale": [
       {
@@ -555,7 +555,7 @@
       },
       {
         "channel_key": "nonoka",
-        "expires_at": "2027-01-03T08:14:20Z",
+        "expires_at": "2027-01-03T08:16:16Z",
         "handle": "nonoka_yumemita",
         "id": "2138911689244606724",
         "media": [],
@@ -566,6 +566,20 @@
         "text": "え、どゆこと？だれかののらーおとしだま2027専用サイト作ってくれたの？",
         "text_ko": "어, 무슨 상황이야? 누가 노라오토시다마2027 전용 사이트 만들어 줬어?",
         "url": "https://x.com/i/status/2138911689244606724"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2027-01-03T08:16:16Z",
+        "handle": "nonoka_yumemita",
+        "id": "2138912177369362943",
+        "media": [],
+        "posted_at": "2027-01-01T08:16:16Z",
+        "quote": null,
+        "received_at": "2027-01-01T16:17:10Z",
+        "reply_to_id": "2138911689244606724",
+        "text": "だ、誰？\n元ツイートはどこ！？",
+        "text_ko": "뭐, 누구? 원본 트윗은 어디야!?",
+        "url": "https://x.com/i/status/2138912177369362943"
       },
       {
         "channel_key": "nonoka",
