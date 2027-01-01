@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:17:10Z",
+  "generated_at": "2027-01-01T16:17:26Z",
   "tweets": {
     "arale": [
       {
@@ -459,7 +459,7 @@
       },
       {
         "channel_key": "nonoka",
-        "expires_at": "2027-01-03T08:18:23Z",
+        "expires_at": "2027-01-03T08:19:08Z",
         "handle": "nonoka_yumemita",
         "id": "2138912708804395436",
         "media": [],
@@ -484,6 +484,20 @@
         "text": "☆",
         "text_ko": "☆",
         "url": "https://x.com/i/status/2138912748641910935"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2027-01-03T08:19:08Z",
+        "handle": "nonoka_yumemita",
+        "id": "2138912897267118282",
+        "media": [],
+        "posted_at": "2027-01-01T08:19:08Z",
+        "quote": null,
+        "received_at": "2027-01-01T16:17:26Z",
+        "reply_to_id": "2138912708804395436",
+        "text": "はあジェミンニにすればよかった",
+        "text_ko": "하아, 제민이에게 하면 좋았을 텐데",
+        "url": "https://x.com/i/status/2138912897267118282"
       }
     ],
     "ritsu": [
