@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:55:41Z",
+  "generated_at": "2027-01-01T08:14:24Z",
   "tweets": {
     "arale": [
       {
@@ -604,6 +604,20 @@
         "text": "みなさんのおとしだま結果も楽しくみます🎶",
         "text_ko": "여러분의 새해복주머니 결과도 즐겁게 볼게요🎶",
         "url": "https://x.com/i/status/2138872421843345732"
+      },
+      {
+        "channel_key": "nonoka",
+        "expires_at": "2027-01-03T08:14:20Z",
+        "handle": "nonoka_yumemita",
+        "id": "2138911689244606724",
+        "media": [],
+        "posted_at": "2027-01-01T08:14:20Z",
+        "quote": null,
+        "received_at": "2027-01-01T08:14:24Z",
+        "reply_to_id": null,
+        "text": "え、どゆこと？だれかののらーおとしだま2027専用サイト作ってくれたの？",
+        "text_ko": "어, 무슨 상황이야? 누가 노라오토시다마2027 전용 사이트 만들어 줬어?",
+        "url": "https://x.com/i/status/2138911689244606724"
       }
     ],
     "ritsu": [
