@@ -263,3 +263,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T11:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T11:40:04Z", "tweet_id": "2138961936557715812", "via": "ingest", "who": "yuno"}
 {"detail": "broadcast-change none · 게시물은 1월 1일 21시에 진행될 방송을 알리는 내용이며, 취소나 일정 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2027-01-01T11:40:04Z", "via": "ingest", "who": "yuno"}
+{"detail": "개인 트윗 · yuno", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T11:40:32Z", "who": "千石ユノ"}
