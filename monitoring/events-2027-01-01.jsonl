@@ -347,3 +347,5 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · 9ILYGTJ26Mo · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:9ILYGTJ26Mo", "result": "ok", "title": "【🟡ホラゲ】厄除け【 仲町あられ / 夢限大みゅーたいぷ 】", "ts": "2027-01-01T15:32:40Z", "video_id": "9ILYGTJ26Mo", "who": "arale"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T15:37:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T15:48:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 76, "detail": "candidates=76 preview_changed=True", "flow": "tick", "mode": "light", "preview_changed": true, "quota": 2, "result": "ok", "ts": "2027-01-01T15:50:05Z", "who": ""}
+{"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_ba0264e5", "result": "ok", "title": "【🟡ホラゲ】厄除け【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "upcoming", "ts": "2027-01-01T15:50:05Z", "video_id": "9ILYGTJ26Mo", "who": "arale"}
