@@ -286,3 +286,5 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T12:21:46Z", "tweet_id": "2138970155871031366", "via": "ingest", "who": "ritsu"}
 {"detail": "개인 트윗 · ritsu", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T12:21:59Z", "who": "峰月律"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T12:22:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T12:30:00Z", "who": "GgEA3FAnjlk"}
+{"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_7b3c54c8", "result": "ok", "title": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】", "to_state": "out", "ts": "2027-01-01T12:30:00Z", "video_id": "mSSXyRG8hSY", "who": "ritsu"}
