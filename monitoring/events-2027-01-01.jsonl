@@ -157,3 +157,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T05:24:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T05:24:47Z", "tweet_id": "2138868921159794850", "via": "ingest", "who": "arale"}
 {"detail": "url-schedule skip: 이미 끝난 방송 f4J91Hcfiuo", "flow": "tweet", "result": "ok", "ts": "2027-01-01T05:24:47Z", "via": "ingest", "who": "arale"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T05:25:00Z", "who": "gdr51c7KsPI"}
