@@ -278,3 +278,5 @@
 {"action": "rss_empty", "detail": "뮤타입 음원 채널 RSS 가 비어 있음(조회 실패 가능) — 신곡 감지 못 함", "flow": "song", "result": "warn", "ts": "2027-01-01T12:02:00Z", "who": "group"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T12:02:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2027-01-01T12:02:30Z", "who": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T12:02:30Z", "who": "GgEA3FAnjlk"}
+{"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_32a28b7b", "result": "ok", "title": "【 #あけおめ 】千石神社 2027 ～YUNO’sいい子計画～【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2027-01-01T12:02:30Z", "video_id": "GgEA3FAnjlk", "who": "yuno"}
