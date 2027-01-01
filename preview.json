@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-01T12:30:27Z",
+  "generated_at": "2027-01-01T12:40:31Z",
   "items": [
     {
       "actual_start": "2027-01-01T12:02:10Z",
@@ -130,7 +130,6 @@
       "kind": null,
       "last_updated": "2027-01-01T12:30:27Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2027-01-01T13:00:00Z",
       "source": "api",
@@ -139,7 +138,7 @@
       "thumbnail": "https://i.ytimg.com/vi/gZ4uoMDgg4I/maxresdefault.jpg?v=6b3799cd",
       "time_tbd": false,
       "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】",
-      "title_ko": null,
+      "title_ko": "【🟡노래 방송】2027 첫 노래, 세트리 정해졌어요【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=gZ4uoMDgg4I",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
       "video_id": "gZ4uoMDgg4I",
