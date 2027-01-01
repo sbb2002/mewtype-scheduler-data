@@ -6,3 +6,4 @@
 {"detail": "보관함 정리 notice · 2건 → notice_archive/2026-10-21.json, notice_archive/2026-11-02.json · 캐시 61KB", "flow": "archive", "result": "ok", "ts": "2027-01-01T21:10:00Z", "who": ""}
 {"detail": "보관함 정리 llm · 9건 → llm_actions/2026-12-11.json · 캐시 557KB", "flow": "archive", "result": "ok", "ts": "2027-01-01T21:10:00Z", "who": ""}
 {"detail": "보관함 정리 preview · 7건 → preview_archive/2026-12-25.json, preview_archive/2026-12-26.json · 캐시 37KB", "flow": "archive", "result": "ok", "ts": "2027-01-01T21:10:00Z", "who": ""}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T21:18:02Z", "via": "ingest", "who": "gap-check"}
