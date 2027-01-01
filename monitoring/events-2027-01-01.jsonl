@@ -73,3 +73,4 @@
 {"detail": "새 예고 재확인 01/01 22:00 · 2138628055275016379 · 트윗 판정: 변경 없음 (게시물은 12/31 23:00에 진행될 새 연말 방송을 알리는 내용이며, 목록에 있는 01/01 22:00 )", "flow": "tweet", "result": "ok", "ts": "2027-01-01T01:00:10Z", "via": "ingest", "who": "arale"}
 {"detail": "mode: added · 파싱 5건", "flow": "relay", "result": "ok", "ts": "2027-01-01T01:00:10Z", "via": "ingest", "who": ""}
 {"detail": "공식 스케줄 · 예고 5건", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T01:01:03Z", "who": "夢限大みゅーたいぷ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T01:05:03Z", "via": "ingest", "who": "gap-check"}
