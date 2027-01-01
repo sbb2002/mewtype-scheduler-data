@@ -111,3 +111,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T03:21:48Z", "who": "gdr51c7KsPI"}
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_bb0faf71", "result": "ok", "title": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】", "to_state": "live", "ts": "2027-01-01T03:21:48Z", "video_id": "gdr51c7KsPI", "who": "nonoka"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T03:22:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 33, "detail": "candidates=33 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 1, "result": "ok", "ts": "2027-01-01T03:30:02Z", "who": ""}
