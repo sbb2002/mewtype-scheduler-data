@@ -1,6 +1,36 @@
 {
-  "generated_at": "2027-01-01T03:07:27Z",
+  "generated_at": "2027-01-01T05:41:47Z",
   "notices": [
+    {
+      "anchor_a": "si=sz3lKl3ntEKXqvGL",
+      "anchor_b": null,
+      "body_for_llm": "【配信予定】 🩵 ･･････････････････････ 🩵 夜 〜 ぽんちゃんと新年のご挨拶🐻‍🐶🎍 開始ツイート出来ないかもなので、時間になったらこちらに集合！ ↻ ＵＲＬ 🩵 ･･････････････････････ 🩵",
+      "body_ko": "【방송 예정】 \n🩵 ･･････････････････････ 🩵 \n\n밤 20:00부터\n폰짱과 새해 인사🐻‍🐶🎍\n\n시작 트윗을 못 할 수도 있어서, 시간이 되면 여기로 모여 주세요!\n\n↻ ＵＲＬ\nhttps://youtube.com/@ritsu_yumemita?si=sz3lKl3ntEKXqvGL\n\n🩵 ･･････････････････････ 🩵",
+      "body_raw": "【配信予定】 \n🩵 ･･････････････････････ 🩵 \n\n夜20:00〜\nぽんちゃんと新年のご挨拶🐻‍🐶🎍\n\n開始ツイート出来ないかもなので、時間になったらこちらに集合！\n\n↻ ＵＲＬ\nhttps://youtube.com/@ritsu_yumemita?si=sz3lKl3ntEKXqvGL\n\n🩵 ･･････････････････････ 🩵",
+      "categories": [
+        "broadcast"
+      ],
+      "category": "live",
+      "date": "2027-01-01",
+      "deadline": false,
+      "expires_at": "2027-01-01T15:00:00Z",
+      "first_seen": "2027-01-01T05:41:47Z",
+      "id": "2138871668995141802",
+      "last_updated": "2027-01-01T05:41:47Z",
+      "participants": null,
+      "seen_ids": [
+        "2138871668995141802"
+      ],
+      "site": "web",
+      "src_handle": "@BDP_yumemita",
+      "time": "20:00",
+      "title": "夜 〜 ぽんちゃんと新年のご挨拶",
+      "title_ko": "밤 〜 ぽんちゃん과 새해 인사",
+      "title_raw": "【配信予定】",
+      "title_slug": "配信予定",
+      "tweet_url": "https://x.com/i/status/2138871668995141802",
+      "url": "https://youtube.com/@ritsu_yumemita?si=sz3lKl3ntEKXqvGL"
+    },
     {
       "anchor_a": null,
       "anchor_b": null,
