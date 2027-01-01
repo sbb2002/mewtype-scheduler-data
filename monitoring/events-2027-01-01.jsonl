@@ -253,3 +253,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T11:01:12Z", "who": "藤都子"}
 {"detail": "banner mode: notice · 소식 added", "flow": "notice", "result": "ok", "ts": "2027-01-01T11:00:39Z", "via": "ingest", "who": "bang_dream_on"}
 {"detail": "처리됨", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T11:01:18Z", "who": "バンドリ！アワーノーツ"}
+{"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2027-01-01T11:01:34Z", "who": "【実写】ぽんちゃんと新年のご挨拶【峰月律/夢限大みゅーたいぷ】"}
