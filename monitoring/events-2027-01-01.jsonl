@@ -120,3 +120,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T03:37:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "폰 늦게 도착 · 보충 뒤 +14분 · 2138838361288982620", "flow": "tweet", "result": "ok", "ts": "2027-01-01T03:37:55Z", "tweet_id": "2138838361288982620", "via": "ingest", "who": "nonoka"}
 {"detail": "개인 트윗 · nonoka", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T03:37:58Z", "who": "宮永ののか🐰🩹"}
+{"detail": "banner mode: updated · 가챠 「ミラスタフェス 27 Winter」(시작? ~ 2027-01-02 14:59) 「2027新春 チャレンジライブイベント」의 가챠 갱신 → updated", "flow": "notice", "result": "ok", "ts": "2027-01-01T03:37:54Z", "via": "ingest", "who": "bang_dream_on"}
