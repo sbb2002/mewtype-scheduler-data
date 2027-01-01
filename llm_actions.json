@@ -11366,6 +11366,30 @@
       },
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9d1eb8ad31",
+      "input": {
+        "guest_keys": [
+          "ritsu"
+        ],
+        "host_key": "arale",
+        "raw": "初おポンではじまりました～～.....運！！！\n\n【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/f4J91Hcfiuo?si=kCvakHbFAFPExCQ8 @YouTubeより",
+        "target": {
+          "video_id": "f4J91Hcfiuo"
+        }
+      },
+      "kind": "collab_guest",
+      "parent_id": null,
+      "reason": "",
+      "summary": "게스트 아님 판정 — ritsu · 【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！",
+      "ts": "2027-01-01T04:12:57Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
