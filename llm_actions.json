@@ -11744,6 +11744,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_5e872a309b",
+      "input": {
+        "channel_key": "arale",
+        "raw": "新年1日目から、夜遅くまでありがとうね⸜🌷︎⸝‍✨️\n\n~余談~\nののらーおとしだま…… 悔しくて今もっかいしたら0円になった……泣いた……",
+        "tag": "p#https://x.com/#1tweet-2139030872447975489"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물 내용에 방송 취소나 일정 변경을 알리는 표현이 없으며, 단순 새해 인사와 개인적인 이야기를 하고 있다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-01T16:17:37Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
