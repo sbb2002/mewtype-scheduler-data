@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-01T03:30:02Z",
+  "generated_at": "2027-01-01T03:31:17Z",
   "items": [
     {
       "actual_start": "2027-01-01T03:21:37Z",
@@ -127,21 +127,22 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "game",
-      "last_updated": "2027-01-01T03:21:48Z",
+      "last_updated": "2027-01-01T03:31:17Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-01T04:00:00Z",
       "source": "api",
       "src_url": "https://x.com/i/status/2138802385288060944",
-      "state": "upcoming",
-      "state_since": "2026-12-31T16:05:46Z",
+      "state": "watching",
+      "state_since": "2027-01-01T03:31:17Z",
       "thumbnail": "https://i.ytimg.com/vi/f4J91Hcfiuo/maxresdefault.jpg?v=6b367d53",
       "time_tbd": false,
       "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】",
       "title_ko": "【🟡아워노츠】미네츠키 리츠 첫 SSR, 뽑는다! 자, 운시험!!!【 나카마치 아라레 / 무겐다이 뮤타입 】",
       "url": "https://www.youtube.com/watch?v=f4J91Hcfiuo",
       "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
-      "video_id": "f4J91Hcfiuo"
+      "video_id": "f4J91Hcfiuo",
+      "yt_tunein": true
     },
     {
       "actual_start": null,
