@@ -58,3 +58,4 @@
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_e4006824", "result": "ok", "title": null, "to_state": "announced", "ts": "2027-01-01T01:00:10Z", "video_id": null, "who": "yuno"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_3a5defe0", "result": "ok", "title": null, "to_state": "announced", "ts": "2027-01-01T01:00:10Z", "video_id": null, "who": "arale"}
 {"detail": "새 예고 재확인 01/01 12:00 · 2138653208671297703 · 트윗 판정: 변경 없음 (게시물은 새해 인사와 듀오링고 기록에 대한 내용만 포함하고 있어 방송 일정 취소나 변경을 알리는 표현이 없으)", "flow": "tweet", "result": "ok", "ts": "2027-01-01T01:00:10Z", "via": "ingest", "who": "nonoka"}
+{"detail": "새 예고 재확인 01/01 12:00 · 2138653151226163543 · 트윗 판정: 변경 없음 (게시물은 새해 인사와 듀오링고 기록에 대한 내용만 포함하고 있어 방송 일정 취소나 변경을 알리는 표현이 없으)", "flow": "tweet", "result": "ok", "ts": "2027-01-01T01:00:10Z", "via": "ingest", "who": "nonoka"}
