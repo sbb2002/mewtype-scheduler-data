@@ -134,3 +134,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T04:12:57Z", "tweet_id": "2138850575005737401", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change none · 게시물은 새로운 방송 시작을 알리는 내용이며, 일정 취소나 변경을 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2027-01-01T04:12:57Z", "via": "ingest", "who": "arale"}
 {"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-01T04:13:22Z", "who": "仲町あられ"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T04:19:03Z", "via": "ingest", "who": "gap-check"}
