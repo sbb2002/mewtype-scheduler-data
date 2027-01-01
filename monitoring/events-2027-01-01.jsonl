@@ -156,3 +156,4 @@
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_bb0faf71", "result": "ok", "title": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】", "to_state": "end", "ts": "2027-01-01T05:20:00Z", "video_id": "gdr51c7KsPI", "who": "nonoka"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T05:24:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-01T05:24:47Z", "tweet_id": "2138868921159794850", "via": "ingest", "who": "arale"}
+{"detail": "url-schedule skip: 이미 끝난 방송 f4J91Hcfiuo", "flow": "tweet", "result": "ok", "ts": "2027-01-01T05:24:47Z", "via": "ingest", "who": "arale"}
