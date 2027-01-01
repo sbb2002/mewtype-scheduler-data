@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:12:57Z",
+  "generated_at": "2027-01-01T04:21:34Z",
   "tweets": {
     "arale": [
       {
@@ -283,6 +283,20 @@
         "text": "あけぽめ\nことよろ\n＃ぬいみやこ",
         "text_ko": "새해 복 많이 받으세요\n올해도 잘 부탁해\n#ぬ이미야코",
         "url": "https://x.com/i/status/2138765643088531634"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2027-01-03T04:15:53Z",
+        "handle": "miyako_yumemita",
+        "id": "2138851682171945158",
+        "media": [],
+        "posted_at": "2027-01-01T04:15:53Z",
+        "quote": null,
+        "received_at": "2027-01-01T04:21:34Z",
+        "reply_to_id": null,
+        "text": "もちもちや\n　もちもちすぎる\n　　もちもちや\n\n〜みやこ 元日もちもち一句〜",
+        "text_ko": "쫀쫀해  \n너무 쫀쫀해  \n쫀쫀해  \n\n~미야코 새해 첫날 쫀쫀 한 구절~",
+        "url": "https://x.com/i/status/2138851682171945158"
       }
     ],
     "nonoka": [
