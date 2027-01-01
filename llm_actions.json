@@ -11221,6 +11221,25 @@
       },
       "undone": null,
       "who": "notice"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_92851ff75f",
+      "input": {
+        "channel_key": "nonoka",
+        "raw": "❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
+        "tag": "p#https://x.com/#1tweet-2138831944486212085"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물에 일정 변경이나 취소를 나타내는 내용이 없고 단순히 현재 시각과 이모티콘만 포함되어 있다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-01T03:07:27Z",
+      "undo": null,
+      "undone": null,
+      "who": "nonoka"
     }
   ]
 }
