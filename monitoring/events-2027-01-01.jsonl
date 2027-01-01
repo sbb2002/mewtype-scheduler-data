@@ -107,3 +107,4 @@
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-01T03:09:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T03:20:02Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · gdr51c7KsPI · 방송 아님(일반 영상 · 종료 등)", "flow": "websub", "merge_key": "websub-notify:gdr51c7KsPI", "result": "ok", "title": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】", "ts": "2027-01-01T03:21:24Z", "video_id": "gdr51c7KsPI", "who": "nonoka"}
+{"detail": "유튜브 sub_start", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2027-01-01T03:21:48Z", "who": "【お正月2027】おとしだま決定戦(vsパパ永)【ゆめみた/夢限大みゅーたいぷ】"}
