@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:55:33Z",
+  "generated_at": "2027-01-01T13:11:46Z",
   "tweets": {
     "arale": [
       {
@@ -183,6 +183,20 @@
         "text": "#ののらーおとしだま2027\n8000円だった……。全然6出なかった……。",
         "text_ko": "8000엔이었어……. 전혀 6출 안 나왔어…….",
         "url": "https://x.com/i/status/2138982332677980224"
+      },
+      {
+        "channel_key": "arale",
+        "expires_at": "2027-01-03T13:02:17Z",
+        "handle": "arale_yumemita",
+        "id": "2138984154155110834",
+        "media": [],
+        "posted_at": "2027-01-01T13:02:17Z",
+        "quote": null,
+        "received_at": "2027-01-01T13:11:46Z",
+        "reply_to_id": null,
+        "text": "あーーーー！！！枠だけ立てて、告知してなかった！！！！",
+        "text_ko": "아—!!! 방송만 잡아놓고, 공지 안 했어!!!",
+        "url": "https://x.com/i/status/2138984154155110834"
       }
     ],
     "miyako": [
