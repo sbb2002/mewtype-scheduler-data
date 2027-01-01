@@ -11124,6 +11124,30 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_ac7d406ac6",
+      "input": {
+        "guest_keys": [
+          "ritsu"
+        ],
+        "host_key": "arale",
+        "raw": "❑ ━━━ 配信予定━━━ ❑\n\n┊ 1/1(金) 13:00~┊#イ中田丁なう\n\n┊#アワーノーツ┊新年1発目！運試し〜〜〜りっちゃぁああああんん！！🙏\n\n🔗 https://www.youtube.com/live/f4J91Hcfiuo",
+        "target": {
+          "video_id": "f4J91Hcfiuo"
+        }
+      },
+      "kind": "collab_guest",
+      "parent_id": null,
+      "reason": "",
+      "summary": "게스트 아님 판정 — ritsu · 【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！",
+      "ts": "2027-01-01T03:03:07Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
