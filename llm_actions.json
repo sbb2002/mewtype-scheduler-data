@@ -11390,6 +11390,25 @@
       "undo": null,
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_9bb801db37",
+      "input": {
+        "channel_key": "arale",
+        "raw": "初おポンではじまりました～～.....運！！！\n\n【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】 https://www.youtube.com/live/f4J91Hcfiuo?si=kCvakHbFAFPExCQ8 @YouTubeより",
+        "tag": "p#https://x.com/#1tweet-2138850575005737401"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새로운 방송 시작을 알리는 내용이며, 일정 취소나 변경을 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-01T04:12:57Z",
+      "undo": null,
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
