@@ -115,3 +115,4 @@
 {"detail": "유튜브 tunein", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2027-01-01T03:31:18Z", "who": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】"}
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_81ec764b", "result": "ok", "title": "【🟡アワーノーツ】峰月律初SSR、引くぞ！いざ、運試し！！！【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2027-01-01T03:31:17Z", "video_id": "f4J91Hcfiuo", "who": "arale"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T03:32:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "broadcast-change none · 트윗이 예정된 01/01 12:20 방송의 시작을 알리고 링크를 제공하고 있어 취소·변경이 아니라 진행 중임을 알리는 내용이다", "flow": "tweet", "result": "ok", "ts": "2027-01-01T03:32:08Z", "via": "ingest", "who": "nonoka"}
