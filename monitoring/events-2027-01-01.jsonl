@@ -292,3 +292,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-01T12:30:27Z", "who": "gZ4uoMDgg4I"}
 {"assumed_live": false, "detail": "None→upcoming", "flow": "preview", "from_state": null, "item_id": "pv_61837b4b", "result": "ok", "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "upcoming", "ts": "2027-01-01T12:30:27Z", "video_id": "gZ4uoMDgg4I", "who": "arale"}
 {"detail": "upcoming→watching (yt-notif tunein)", "flow": "preview", "from_state": "upcoming", "item_id": "pv_61837b4b", "result": "ok", "title": "【🟡歌枠】2027初歌、セトリ決まってます【 仲町あられ / 夢限大みゅーたいぷ 】", "to_state": "watching", "ts": "2027-01-01T12:30:27Z", "video_id": "gZ4uoMDgg4I", "who": "arale"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-01T12:33:02Z", "via": "ingest", "who": "gap-check"}
