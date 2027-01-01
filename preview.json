@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-01T03:02:00Z",
+  "generated_at": "2027-01-01T03:03:07Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "game",
-      "last_updated": "2027-01-01T03:02:00Z",
+      "last_updated": "2027-01-01T03:03:07Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-01T04:00:00Z",
