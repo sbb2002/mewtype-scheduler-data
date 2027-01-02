@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:35:09Z",
+  "generated_at": "2027-01-02T14:10:22Z",
   "tweets": {
     "arale": [
       {
@@ -357,6 +357,28 @@
         "text": "新年初配信🌺はじまる❣",
         "text_ko": "새해 첫 방송🌺시작❣",
         "url": "https://x.com/i/status/2139338778737353141"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2027-01-04T13:57:38Z",
+        "handle": "miyako_yumemita",
+        "id": "2139360469668536430",
+        "media": [
+          "https://pbs.twimg.com/media/HbCJAgBaMAAsPFM.jpg"
+        ],
+        "posted_at": "2027-01-02T13:57:38Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/Ha66AW1bEAAw4Wu.jpg"
+          ],
+          "text": "🎍配信よてい🎍\n1/2(土)21:30~新年配信🌺\n\n🔗https://youtube.com/live/cfQ1uMDfVgE?feature=share\n\n書初めといけばなで\nはぴはぴ新年の幕開けじゃ♪\n＃みるみやこ",
+          "text_ko": "🎍방송 예정🎍\n1/2(토)21:30~새해 방송🌺\n\n🔗https://youtube.com/live/cfQ1uMDfVgE?feature=share\n\n서예와 꽃꽂이로 해피해피 새해의 시작이야♪\n#みるみやこ"
+        },
+        "received_at": "2027-01-02T14:10:22Z",
+        "reply_to_id": null,
+        "text": "🎍新年🎍おは〜なかきぞめ配信\nありゃとうございました🌸\nおめでたい紅白のおは〜なですぞ❣️\n\n健康♪左様♪栄養♪舞踊♪\nことしもはぴはぴな一年にしていきませうね✨🐶🦆✨\n#みるみやこ",
+        "text_ko": "🎍새해🎍안녕~ 나카키조메 방송\n감사했습니다🌸\n축하하는 흑백의 안녕이에요❣️\n\n건강♪그대로♪영양♪무용♪\n올해도 파피파피한 한 해가 되길요✨🐶🦆✨\n#みるみやこ",
+        "url": "https://x.com/i/status/2139360469668536430"
       }
     ],
     "nonoka": [
