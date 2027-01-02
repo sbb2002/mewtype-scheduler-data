@@ -174,3 +174,4 @@
 {"detail": "broadcast-change none · 게시물은 8만 명 기념 일러스트에 대한 감사와 배경 일러스트 공개 시점을 알리는 내용이며, 방송 일정 취소나 변경에 대한 언급이 없으므로", "flow": "tweet", "result": "ok", "ts": "2027-01-02T11:19:08Z", "via": "ingest", "who": "yuno"}
 {"detail": "gap-fill(자기 답글) · 2139320538531320085 · +0분 · mode: added · 원글 함께", "flow": "tweet", "result": "ok", "ts": "2027-01-02T11:19:08Z", "tweet_id": "2139320538531320085", "via": "ingest", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-02T11:22:02Z", "via": "ingest", "who": "gap-check"}
+{"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-02T11:32:02Z", "via": "ingest", "who": "gap-check"}
