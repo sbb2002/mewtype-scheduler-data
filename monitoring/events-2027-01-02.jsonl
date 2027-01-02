@@ -179,3 +179,4 @@
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-02T11:44:37Z", "tweet_id": "2139326977257648500", "via": "ingest", "who": "arale"}
 {"detail": "broadcast-change del · 게시물에 오늘(01/02) 방송을 쉬겠다고 명시했기 때문에 해당 날짜의 방송을 취소로 판단했습니다 · 대상 1건", "flow": "tweet", "result": "ok", "ts": "2027-01-02T11:44:37Z", "via": "ingest", "who": "arale"}
 {"collab_with": null, "detail": "arale 방송 취소(LLM) · announced→cancelled", "flow": "preview", "from_state": "announced", "id": "pv_8eaade49", "result": "ok", "title": null, "to_state": "cancelled", "ts": "2027-01-02T11:44:37Z", "video_id": null, "who": "arale"}
+{"detail": "개인 트윗 · arale", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-02T11:45:05Z", "who": "仲町あられ"}
