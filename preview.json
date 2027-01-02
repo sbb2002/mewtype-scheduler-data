@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T14:10:00Z",
+  "generated_at": "2027-01-02T19:00:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2027-01-02T14:10:00Z",
+      "last_updated": "2027-01-02T19:00:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-03T13:00:00Z",
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2027-01-02T14:10:00Z",
+      "last_updated": "2027-01-02T19:00:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -140,43 +140,6 @@
       "url": "https://www.youtube.com/watch?v=ZZMwYj6PM9o",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "ZZMwYj6PM9o"
-    },
-    {
-      "actual_start": null,
-      "api_start_seen": null,
-      "assumed_live": false,
-      "cancelled": {
-        "at": "2027-01-02T11:44:37Z",
-        "by": "tweet",
-        "tweet_id": "2139326977257648500",
-        "tweet_url": "https://x.com/i/status/2139326977257648500"
-      },
-      "channel_key": "arale",
-      "collab_with": null,
-      "concurrent_viewers": null,
-      "expires_at": "2027-01-02T16:00:00Z",
-      "first_seen": "2027-01-02T03:06:03Z",
-      "host": null,
-      "id": "pv_8eaade49",
-      "info_at": "2027-01-02T03:06:03Z",
-      "info_source": "x-relay",
-      "is_premiere": false,
-      "kind": "unknown",
-      "last_updated": "2027-01-02T11:44:37Z",
-      "membership": false,
-      "needs_tl": false,
-      "platform": null,
-      "scheduled_start": "2027-01-02T13:00:00Z",
-      "source": "x-relay",
-      "src_url": "https://x.com/i/status/2139194993172726241",
-      "state": "announced",
-      "state_since": "2027-01-02T03:06:03Z",
-      "thumbnail": null,
-      "time_tbd": false,
-      "title": null,
-      "title_ko": null,
-      "url": null,
-      "video_id": null
     }
   ]
 }
