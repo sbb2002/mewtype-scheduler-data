@@ -11966,6 +11966,25 @@
       "undo": null,
       "undone": null,
       "who": "miyako"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_cd508f1594",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "お正月ごはん作り動画を撮りました🌸🎍\nはじめてのにんじんれんこん飾り切り🐶ﾑｽﾞｶｼ！\n\nhttps://www.instagram.com/reel/DhsOEpNtoS1/?gwpx=MThwMDMxZjBvNnp4aQ%3D%3D",
+        "tag": "p#https://x.com/#1tweet-2139327039631228964"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 새해 인사 방송과 관련된 내용이 아니라 요리 영상 촬영에 대한 안내이며, 방송 일정 변경이나 취소를 언급하고 있지 않다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-02T11:48:09Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
