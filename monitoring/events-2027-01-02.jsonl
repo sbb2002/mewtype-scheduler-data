@@ -68,3 +68,4 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-02T03:02:02Z", "via": "ingest", "who": "gap-check"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_db3c377f", "result": "ok", "title": null, "to_state": "announced", "ts": "2027-01-02T03:06:03Z", "video_id": null, "who": "yuno"}
 {"assumed_live": false, "detail": "None→announced", "flow": "preview", "from_state": null, "item_id": "pv_8eaade49", "result": "ok", "title": null, "to_state": "announced", "ts": "2027-01-02T03:06:03Z", "video_id": null, "who": "arale"}
+{"detail": "새 예고 재확인 01/02 21:00 · 2138961936557715812 · 트윗 판정: 변경 없음 (게시물은 1월 1일 21:00에 천석신사에서의 오프라인 행사 안내이며, 1월 2일 21:00 개인 채널 방송)", "flow": "tweet", "result": "ok", "ts": "2027-01-02T03:06:03Z", "via": "ingest", "who": "yuno"}
