@@ -188,3 +188,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-02T11:47:48Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-02T11:48:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "broadcast-change none · 게시물은 새해 인사 방송과 관련된 내용이 아니라 요리 영상 촬영에 대한 안내이며, 방송 일정 변경이나 취소를 언급하고 있지 않다.", "flow": "tweet", "result": "ok", "ts": "2027-01-02T11:48:09Z", "via": "ingest", "who": "miyako"}
+{"detail": "gap-fill(자기 답글) · 2139327039631228964 · +3분 · mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-02T11:48:09Z", "tweet_id": "2139327039631228964", "via": "ingest", "who": "miyako"}
