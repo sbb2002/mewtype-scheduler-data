@@ -232,3 +232,4 @@
 {"action": "notify", "count": 1, "detail": "알림 수신 · cfQ1uMDfVgE · 예고 live", "flow": "websub", "merge_key": "websub-notify:cfQ1uMDfVgE", "result": "ok", "title": "【新年】あけぽめ🌸書初めといけばなで幸先がよろし♪【ゆめみた/藤都子】", "ts": "2027-01-02T13:39:09Z", "video_id": "cfQ1uMDfVgE", "who": "miyako"}
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-02T13:40:00Z", "who": "cfQ1uMDfVgE"}
 {"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_483a9283", "result": "ok", "title": "【新年】あけぽめ🌸書初めといけばなで幸先がよろし♪【ゆめみた/藤都子】", "to_state": "end", "ts": "2027-01-02T13:40:00Z", "video_id": "cfQ1uMDfVgE", "who": "miyako"}
+{"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-02T13:45:00Z", "who": "cfQ1uMDfVgE"}
