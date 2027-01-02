@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T11:19:08Z",
+  "generated_at": "2027-01-02T11:44:37Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2027-01-02T03:06:03Z",
+      "last_updated": "2027-01-02T11:44:37Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-02T12:30:00Z",
