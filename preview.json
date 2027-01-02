@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T03:06:03Z",
+  "generated_at": "2027-01-02T11:19:08Z",
   "items": [
     {
       "actual_start": null,
@@ -182,11 +182,11 @@
       "first_seen": "2027-01-02T03:06:03Z",
       "host": null,
       "id": "pv_db3c377f",
-      "info_at": "2027-01-02T03:06:03Z",
-      "info_source": "x-relay",
+      "info_at": "2027-01-02T11:18:56Z",
+      "info_source": "personal",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2027-01-02T03:06:03Z",
+      "last_updated": "2027-01-02T11:19:08Z",
       "membership": false,
       "needs_tl": false,
       "platform": null,
