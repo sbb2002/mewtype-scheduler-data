@@ -162,3 +162,4 @@
 {"detail": "broadcast-change none · 글에 방송 취소나 일정 변경을 알리는 표현이 없고, 단순히 잡담 내용만 포함되어 있기 때문입니다.", "flow": "tweet", "result": "ok", "ts": "2027-01-02T11:00:05Z", "via": "ingest", "who": "miyako"}
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-02T11:00:40Z", "who": "藤都子"}
 {"detail": "mode: added", "flow": "notice", "notice_id": "2139316059610186130", "result": "ok", "ts": "2027-01-02T11:01:13Z", "via": "ingest", "who": ""}
+{"detail": "banner mode: notice · 소식 added", "flow": "notice", "result": "ok", "ts": "2027-01-02T11:01:13Z", "via": "ingest", "who": "bang_dream_on"}
