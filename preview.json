@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T13:40:00Z",
+  "generated_at": "2027-01-02T13:45:00Z",
   "items": [
     {
       "actual_start": null,
@@ -96,7 +96,7 @@
       "info_source": "personal",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2027-01-02T13:40:00Z",
+      "last_updated": "2027-01-02T13:45:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-03T13:00:00Z",
@@ -127,7 +127,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": null,
-      "last_updated": "2027-01-02T13:40:00Z",
+      "last_updated": "2027-01-02T13:45:00Z",
       "membership": false,
       "scheduled_start": "2028-01-01T14:30:00Z",
       "source": "api",
@@ -194,7 +194,7 @@
       "info_source": "api",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2027-01-02T13:40:00Z",
+      "last_updated": "2027-01-02T13:45:00Z",
       "membership": false,
       "platform": null,
       "scheduled_start": "2027-01-02T12:30:00Z",
@@ -202,7 +202,7 @@
       "src_url": "https://x.com/i/status/2138953390852059309",
       "state": "end",
       "state_since": "2027-01-02T13:40:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/cfQ1uMDfVgE/maxresdefault.jpg?v=6b30bfb1",
+      "thumbnail": "https://i.ytimg.com/vi/cfQ1uMDfVgE/maxresdefault.jpg",
       "time_tbd": false,
       "title": "【新年】あけぽめ🌸書初めといけばなで幸先がよろし♪【ゆめみた/藤都子】",
       "title_ko": "【새해】새해 인사🌸서예와 꽃꽂이로 기운 상승♪【유메미타/후지 미야코】",
