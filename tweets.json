@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:48:09Z",
+  "generated_at": "2027-01-02T12:35:09Z",
   "tweets": {
     "arale": [
       {
@@ -337,6 +337,26 @@
         "text": "いま1時間ぐらいかけて\nがんばって画角を調整しています❕\n\nおは〜な、背が高いから…\n果たして画面に入りきるのか❕❔\n🌸🐶ﾋﾞｬｰ",
         "text_ko": "지금 1시간 정도 걸려서 열심히 화면 각도를 조정하고 있습니다❕\n\n안녕~ 키가 커서… 과연 화면에 들어갈 수 있을까❕❔\n🌸🐶비야",
         "url": "https://x.com/i/status/2139327694882107776"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2027-01-04T12:31:26Z",
+        "handle": "miyako_yumemita",
+        "id": "2139338778737353141",
+        "media": [],
+        "posted_at": "2027-01-02T12:31:26Z",
+        "quote": {
+          "media": [
+            "https://pbs.twimg.com/media/Ha66AW1bEAAw4Wu.jpg"
+          ],
+          "text": "🎍配信よてい🎍\n1/2(土)21:30~新年配信🌺\n\n🔗https://youtube.com/live/cfQ1uMDfVgE?feature=share\n\n書初めといけばなで\nはぴはぴ新年の幕開けじゃ♪\n＃みるみやこ",
+          "text_ko": "🎍방송 예정🎍\n1/2(토)21:30~새해 방송🌺\n\n🔗https://youtube.com/live/cfQ1uMDfVgE?feature=share\n\n서예와 꽃꽂이로 해피해피 새해의 시작이야♪\n#みるみやこ"
+        },
+        "received_at": "2027-01-02T12:35:09Z",
+        "reply_to_id": null,
+        "text": "新年初配信🌺はじまる❣",
+        "text_ko": "새해 첫 방송🌺시작❣",
+        "url": "https://x.com/i/status/2139338778737353141"
       }
     ],
     "nonoka": [
