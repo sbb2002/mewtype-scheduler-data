@@ -209,3 +209,4 @@
 {"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-02T12:33:00Z", "who": "cfQ1uMDfVgE"}
 {"assumed_live": false, "detail": "watching→live", "flow": "preview", "from_state": "watching", "item_id": "pv_483a9283", "result": "ok", "title": "【新年】あけぽめ🌸書初めといけばなで幸先がよろし♪【ゆめみた/藤都子】", "to_state": "live", "ts": "2027-01-02T12:33:00Z", "video_id": "cfQ1uMDfVgE", "who": "miyako"}
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2027-01-02T12:35:06Z", "who": "藤都子 -Fuji Miyako- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
+{"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-02T12:35:09Z", "tweet_id": "2139338778737353141", "via": "ingest", "who": "miyako"}
