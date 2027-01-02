@@ -11705,6 +11705,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_f28545aca2",
+      "input": {
+        "channel_key": "yuno",
+        "raw": "【2027年1月 配信スケジュール】   \n\n#バンドリ！ #夢限大みゅーたいぷ \nDJ & Mp. 千石ユノです🖤🩷  \n\nエゴサ▶︎ #みてユノ\n配信▶︎ #ユノの生存報告\nFA▶︎ #ユノ展\nVG▶︎ #ユノちとヴァンガード \n\nYouTube : https://youtube.com/@yuno_yumemita",
+        "tag": "p#https://x.com/#1tweet-2139319312058056952"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "게시물은 2027년 1월 방송 일정 안내이며, 취소나 일정 변경을 알리는 내용이 없으므로",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-02T11:14:10Z",
+      "undo": null,
+      "undone": null,
+      "who": "yuno"
     }
   ]
 }
