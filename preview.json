@@ -79,7 +79,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T12:02:30Z",
+  "generated_at": "2027-01-02T12:10:03Z",
   "items": [
     {
       "actual_start": "2027-01-02T12:02:19Z",
@@ -99,7 +99,6 @@
       "kind": null,
       "last_updated": "2027-01-02T12:02:30Z",
       "membership": false,
-      "needs_tl": true,
       "platform": null,
       "scheduled_start": "2027-01-02T12:00:00Z",
       "source": "api",
@@ -108,7 +107,7 @@
       "thumbnail": "https://i.ytimg.com/vi/trv0OohfR7A/maxresdefault.jpg?v=6b38e664",
       "time_tbd": false,
       "title": "【 #アワーノーツ 】お正月の課金は義務【 #千石ユノ / #バンドリ 】",
-      "title_ko": null,
+      "title_ko": "【 #アワーノーツ 】새해 첫날 과금은 의무【 #千石ユノ / #뱅드림 】",
       "url": "https://www.youtube.com/watch?v=trv0OohfR7A",
       "video_channel_id": "UC99kOG6_9RD0mR3OG4EOfxw",
       "video_id": "trv0OohfR7A"
