@@ -241,3 +241,4 @@
 {"candidates": 3, "detail": "candidates=3 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-02T14:10:00Z", "who": "cfQ1uMDfVgE"}
 {"assumed_live": false, "detail": "end→out", "flow": "preview", "from_state": "end", "item_id": "pv_483a9283", "result": "ok", "title": "【新年】あけぽめ🌸書初めといけばなで幸先がよろし♪【ゆめみた/藤都子】", "to_state": "out", "ts": "2027-01-02T14:10:00Z", "video_id": "cfQ1uMDfVgE", "who": "miyako"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-02T14:10:22Z", "tweet_id": "2139360469668536430", "via": "ingest", "who": "miyako"}
+{"detail": "url-schedule skip: 이미 끝난 방송 cfQ1uMDfVgE", "flow": "tweet", "result": "ok", "ts": "2027-01-02T14:10:22Z", "via": "ingest", "who": "miyako"}
