@@ -201,3 +201,4 @@
 {"assumed_live": false, "detail": "None→live", "flow": "preview", "from_state": null, "item_id": "pv_cde92f37", "result": "ok", "title": "【 #アワーノーツ 】お正月の課金は義務【 #千石ユノ / #バンドリ 】", "to_state": "live", "ts": "2027-01-02T12:02:30Z", "video_id": "trv0OohfR7A", "who": "yuno"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-02T12:03:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-02T12:07:02Z", "via": "ingest", "who": "gap-check"}
+{"candidates": 77, "detail": "candidates=77 preview_changed=False", "flow": "tick", "mode": "light", "preview_changed": false, "quota": 2, "result": "ok", "ts": "2027-01-02T12:10:03Z", "who": ""}
