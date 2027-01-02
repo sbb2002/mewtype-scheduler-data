@@ -211,3 +211,4 @@
 {"detail": "유튜브 reminder", "flow": "upstream", "result": "ok", "source": "yt", "ts": "2027-01-02T12:35:06Z", "who": "藤都子 -Fuji Miyako- / 夢限大みゅーたいぷ 실시간 스트리밍 시작"}
 {"detail": "mode: added", "flow": "tweet", "result": "ok", "ts": "2027-01-02T12:35:09Z", "tweet_id": "2139338778737353141", "via": "ingest", "who": "miyako"}
 {"detail": "broadcast-change none · 게시물은 방송 시작을 알리는 내용이며 일정 변경이나 취소를 언급하지 않는다.", "flow": "tweet", "result": "ok", "ts": "2027-01-02T12:35:09Z", "via": "ingest", "who": "miyako"}
+{"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-02T12:35:31Z", "who": "藤都子"}
