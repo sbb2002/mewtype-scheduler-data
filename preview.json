@@ -206,6 +206,12 @@
       "actual_start": null,
       "api_start_seen": null,
       "assumed_live": false,
+      "cancelled": {
+        "at": "2027-01-02T11:44:37Z",
+        "by": "tweet",
+        "tweet_id": "2139326977257648500",
+        "tweet_url": "https://x.com/i/status/2139326977257648500"
+      },
       "channel_key": "arale",
       "collab_with": null,
       "concurrent_viewers": null,
@@ -217,7 +223,7 @@
       "info_source": "x-relay",
       "is_premiere": false,
       "kind": "unknown",
-      "last_updated": "2027-01-02T03:06:03Z",
+      "last_updated": "2027-01-02T11:44:37Z",
       "membership": false,
       "needs_tl": false,
       "platform": null,
