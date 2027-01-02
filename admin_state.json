@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "arale 방송 취소(LLM)",
-    "at": "2027-01-02T11:44:37Z",
+    "action": "본인 예고 나카마치 아라레 (明日、22:00~は\n冬恒例『ホラゲ』配信です…………)",
+    "at": "2027-01-02T11:45:24Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "70aa5724b954330589b3028ec173d11949b95c9d",
+    "new_sha": "c412f2a0b64655b12991105574c550988aaaca23",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -256,6 +256,12 @@
           "actual_start": null,
           "api_start_seen": null,
           "assumed_live": false,
+          "cancelled": {
+            "at": "2027-01-02T11:44:37Z",
+            "by": "tweet",
+            "tweet_id": "2139326977257648500",
+            "tweet_url": "https://x.com/i/status/2139326977257648500"
+          },
           "channel_key": "arale",
           "collab_with": null,
           "concurrent_viewers": null,
@@ -267,7 +273,7 @@
           "info_source": "x-relay",
           "is_premiere": false,
           "kind": "unknown",
-          "last_updated": "2027-01-02T03:06:03Z",
+          "last_updated": "2027-01-02T11:44:37Z",
           "membership": false,
           "needs_tl": false,
           "platform": null,
