@@ -11874,6 +11874,59 @@
       },
       "undone": null,
       "who": "arale"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_7233a10a94",
+      "input": {
+        "channel_key": "arale",
+        "raw": "明日、22:00~は\n冬恒例『ホラゲ』配信です…………",
+        "tag": "p#https://x.com/#1tweet-2139327177913196594"
+      },
+      "kind": "own_broadcast",
+      "parent_id": null,
+      "reason": "작성자가 내일 22시부터 진행할 자신의 방송을 날짜와 시간과 함께 알리고 있기 때문에 예고이다. (근거: 「明日、22:00~は\n冬恒例『ホラゲ』配信です」)",
+      "summary": "본인 예고로 등록 — 22:00 JST · 明日、22:00~は\n冬恒例『ホラゲ』配信です…………",
+      "ts": "2027-01-02T11:45:24Z",
+      "undo": {
+        "items": [
+          {
+            "actual_start": null,
+            "api_start_seen": "2027-01-03T13:00:00Z",
+            "assumed_live": false,
+            "channel_key": "arale",
+            "collab_with": null,
+            "concurrent_viewers": null,
+            "expires_at": "2027-01-03T16:00:00Z",
+            "first_seen": "2027-01-01T15:50:05Z",
+            "host": null,
+            "id": "pv_ba0264e5",
+            "info_at": null,
+            "info_source": "api",
+            "is_premiere": false,
+            "kind": null,
+            "last_updated": "2027-01-01T16:30:00Z",
+            "membership": false,
+            "platform": null,
+            "scheduled_start": "2027-01-03T13:00:00Z",
+            "source": "api",
+            "state": "upcoming",
+            "state_since": "2027-01-01T15:50:05Z",
+            "thumbnail": "https://i.ytimg.com/vi/9ILYGTJ26Mo/maxresdefault.jpg",
+            "time_tbd": false,
+            "title": "【🟡ホラゲ】厄除け【 仲町あられ / 夢限大みゅーたいぷ 】",
+            "title_ko": "【🟡호라게】악귀 쫓기【 나카마치 아라레 / 무겐다이 뮤타입 】",
+            "url": "https://www.youtube.com/watch?v=9ILYGTJ26Mo",
+            "video_channel_id": "UCWfF0DB6m_t2CE3KcOOOX7g",
+            "video_id": "9ILYGTJ26Mo"
+          }
+        ],
+        "type": "replace_items"
+      },
+      "undone": null,
+      "who": "arale"
     }
   ]
 }
