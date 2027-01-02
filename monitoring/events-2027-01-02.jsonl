@@ -216,3 +216,5 @@
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-02T12:48:02Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-02T12:52:03Z", "via": "ingest", "who": "gap-check"}
 {"action": "notify", "count": 1, "detail": "알림 수신 · trv0OohfR7A · 예고 live", "flow": "websub", "merge_key": "websub-notify:trv0OohfR7A", "result": "ok", "title": "【 #アワーノーツ 】お正月の課金は義務【 #千石ユノ / #バンドリ 】", "ts": "2027-01-02T12:58:38Z", "video_id": "trv0OohfR7A", "who": "yuno"}
+{"candidates": 4, "detail": "candidates=4 preview_changed=True", "flow": "wake", "mode": "wake", "preview_changed": true, "quota": 1, "result": "ok", "ts": "2027-01-02T13:00:00Z", "who": "cfQ1uMDfVgE"}
+{"assumed_live": false, "detail": "live→end", "flow": "preview", "from_state": "live", "item_id": "pv_cde92f37", "result": "ok", "title": "【 #アワーノーツ 】お正月の課金は義務【 #千石ユノ / #バンドリ 】", "to_state": "end", "ts": "2027-01-02T13:00:00Z", "video_id": "trv0OohfR7A", "who": "yuno"}
