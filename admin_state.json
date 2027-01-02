@@ -42,11 +42,11 @@
     }
   ],
   "undo": {
-    "action": "본인 예고 센고쿠 유노 (〈配信のおしらせ〉\n1/2 21:00～ #アワーノーツ \n\nガチャ引こう～！！)",
-    "at": "2027-01-02T11:19:08Z",
+    "action": "URL 확정 예고 miyako (cfQ1uMDfVgE)",
+    "at": "2027-01-02T11:44:37Z",
     "cmd": null,
     "contents": null,
-    "new_sha": "6bfb498e7d99efc0abbb60d5f734fef840e9d751",
+    "new_sha": "aada4a2bd3a08bca707c4616b8847a813fad7780",
     "path": "preview.json",
     "prev_content": {
       "channel_order": [
@@ -129,7 +129,7 @@
           ]
         }
       },
-      "generated_at": "2027-01-02T03:06:03Z",
+      "generated_at": "2027-01-02T11:19:08Z",
       "items": [
         {
           "actual_start": null,
@@ -232,11 +232,11 @@
           "first_seen": "2027-01-02T03:06:03Z",
           "host": null,
           "id": "pv_db3c377f",
-          "info_at": "2027-01-02T03:06:03Z",
-          "info_source": "x-relay",
+          "info_at": "2027-01-02T11:18:56Z",
+          "info_source": "personal",
           "is_premiere": false,
           "kind": "unknown",
-          "last_updated": "2027-01-02T03:06:03Z",
+          "last_updated": "2027-01-02T11:19:08Z",
           "membership": false,
           "needs_tl": false,
           "platform": null,
