@@ -83,7 +83,29 @@
       ],
       "start_at": "2026-12-31T15:00:00Z",
       "start_time_tbd": null
+    },
+    {
+      "end_at": "2027-01-08T05:59:00Z",
+      "first_seen": "2027-01-02T06:20:05Z",
+      "gacha_only": true,
+      "gachas": [],
+      "hold": null,
+      "id": "bn_1d24c97a",
+      "image_urls": [
+        "https://pbs.twimg.com/media/HbAe68Va8AE6Sqi.jpg"
+      ],
+      "last_updated": "2027-01-02T06:20:05Z",
+      "match_keys": [
+        "百花咲く新春の宴"
+      ],
+      "name_ja": "百花咲く新春の宴",
+      "name_ko": "백화가 피는 새해 연회",
+      "src_ids": [
+        "2139243454328922208"
+      ],
+      "start_at": "2027-01-02T06:00:00Z",
+      "start_time_tbd": null
     }
   ],
-  "generated_at": "2027-01-01T03:37:54Z"
+  "generated_at": "2027-01-02T06:20:05Z"
 }
