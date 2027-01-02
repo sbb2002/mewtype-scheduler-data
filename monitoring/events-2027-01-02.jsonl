@@ -108,3 +108,4 @@
 {"detail": "개인 트윗 · miyako", "flow": "upstream", "result": "ok", "source": "x", "ts": "2027-01-02T06:03:21Z", "who": "藤都子"}
 {"detail": "gap-check: fxtwitter 연속 실패 3회 — 10분 쉼", "flow": "tweet", "result": "warn", "ts": "2027-01-02T06:08:03Z", "via": "ingest", "who": "gap-check"}
 {"detail": "gap-check: fxtwitter 쉬기 끝 — 재개", "flow": "tweet", "result": "warn", "ts": "2027-01-02T06:19:03Z", "via": "ingest", "who": "gap-check"}
+{"detail": "banner mode: added · 가챠 「百花咲く新春の宴」(2027-01-02 15:00 ~ 2027-01-08 14:59) 붙을 이벤트 없음 → 가챠 단독 배너 → added", "flow": "notice", "result": "ok", "ts": "2027-01-02T06:20:05Z", "via": "ingest", "who": "bang_dream_on"}
