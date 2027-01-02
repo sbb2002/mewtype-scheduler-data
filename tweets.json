@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:53:08Z",
+  "generated_at": "2027-01-02T11:00:05Z",
   "tweets": {
     "arale": [
       {
@@ -267,6 +267,22 @@
         "text": "んめぇ〜\nめぇ〜\n#ぬいみやこ",
         "text_ko": "음메~ 메~ #ぬいみ야코",
         "url": "https://x.com/i/status/2139241025667551571"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2027-01-04T11:00:00Z",
+        "handle": "miyako_yumemita",
+        "id": "2139315769943240800",
+        "media": [
+          "https://pbs.twimg.com/media/Ha8poFSagAEqqLa.jpg"
+        ],
+        "posted_at": "2027-01-02T11:00:00Z",
+        "quote": null,
+        "received_at": "2027-01-02T11:00:05Z",
+        "reply_to_id": null,
+        "text": "もちもち あちあち\nにんじん おは〜な\n#ぬいみやこ",
+        "text_ko": "쫀쫀 뜨거워\n당근 안녕~  \n#ぬい미야코",
+        "url": "https://x.com/i/status/2139315769943240800"
       }
     ],
     "nonoka": [
