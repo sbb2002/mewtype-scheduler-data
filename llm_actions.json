@@ -11664,6 +11664,25 @@
       "undo": null,
       "undone": null,
       "who": "bang_dream_on"
+    },
+    {
+      "by": "llm",
+      "flow_id": null,
+      "followup": null,
+      "id": "llm_a7087c40cf",
+      "input": {
+        "channel_key": "miyako",
+        "raw": "もちもち あちあち\nにんじん おは〜な\n#ぬいみやこ",
+        "tag": "p#https://x.com/#1tweet-2139315769943240800"
+      },
+      "kind": "broadcast_change",
+      "parent_id": null,
+      "reason": "글에 방송 취소나 일정 변경을 알리는 표현이 없고, 단순히 잡담 내용만 포함되어 있기 때문입니다.",
+      "summary": "방송 취소 · 변경 아님",
+      "ts": "2027-01-02T11:00:05Z",
+      "undo": null,
+      "undone": null,
+      "who": "miyako"
     }
   ]
 }
