@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:47:28Z",
+  "generated_at": "2027-01-02T11:48:09Z",
   "tweets": {
     "arale": [
       {
@@ -290,7 +290,7 @@
       },
       {
         "channel_key": "miyako",
-        "expires_at": "2027-01-04T11:00:00Z",
+        "expires_at": "2027-01-04T11:44:47Z",
         "handle": "miyako_yumemita",
         "id": "2139315769943240800",
         "media": [
@@ -303,6 +303,20 @@
         "text": "もちもち あちあち\nにんじん おは〜な\n#ぬいみやこ",
         "text_ko": "쫀쫀 뜨거워\n당근 안녕~  \n#ぬい미야코",
         "url": "https://x.com/i/status/2139315769943240800"
+      },
+      {
+        "channel_key": "miyako",
+        "expires_at": "2027-01-04T11:44:47Z",
+        "handle": "miyako_yumemita",
+        "id": "2139327039631228964",
+        "media": [],
+        "posted_at": "2027-01-02T11:44:47Z",
+        "quote": null,
+        "received_at": "2027-01-02T11:48:09Z",
+        "reply_to_id": "2139315769943240800",
+        "text": "お正月ごはん作り動画を撮りました🌸🎍\nはじめてのにんじんれんこん飾り切り🐶ﾑｽﾞｶｼ！\n\nhttps://www.instagram.com/reel/DhsOEpNtoS1/?gwpx=MThwMDMxZjBvNnp4aQ%3D%3D",
+        "text_ko": "설날 음식 만들기 영상을 찍었어요🌸🎍  \n처음 하는 당근 연근 장식 자르기🐶 어려워!  \n\nhttps://www.instagram.com/reel/DhsOEpNtoS1/?gwpx=MThwMDMxZjBvNnp4aQ%3D%3D",
+        "url": "https://x.com/i/status/2139327039631228964"
       },
       {
         "channel_key": "miyako",
